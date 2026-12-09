@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- STAGED, not loaded: the hare's action set, for CalradiaWorldEngine/ModuleData/action_sets.xml in the same commit as
+     the pack that holds its clips (README.md). An action set naming clips the game lacks is what native ships commented
+     out; an animal on a missing set crashed the 2026-10-24 playtest. Laid out on native's as_dog (the quadruped our wolf
+     runs on, all 54 of its action types), every action on one of the ten cwe_hare_* clips of clips.tsv. -->
+<action_sets>
+  <action_set id="cwe_hare" skeleton="hare_skeleton" movement_system="quadrupedal">
+    <action type="act_horse_stand_for_movement_data" animation="cwe_hare_stand_for_movement_data" />
+    <action type="act_horse_stand_1" animation="cwe_hare_idle" />
+    <action type="act_horse_stand_2" animation="cwe_hare_idle_ears" />
+    <action type="act_horse_idle_1" animation="cwe_hare_idle" />
+    <action type="act_horse_idle_2" animation="cwe_hare_idle_ears" />
+    <action type="act_horse_forward_walk_stand" animation="cwe_hare_walk" />
+    <action type="act_horse_forward_walk" animation="cwe_hare_walk" />
+    <action type="act_horse_forward_walk_strafe_left" animation="cwe_hare_walk" />
+    <action type="act_horse_forward_walk_strafe_right" animation="cwe_hare_walk" />
+    <action type="act_horse_forward_trot_stand" animation="cwe_hare_lope" />
+    <action type="act_horse_forward_trot" animation="cwe_hare_lope" />
+    <action type="act_horse_forward_trot_strafe_right" animation="cwe_hare_lope" />
+    <action type="act_horse_forward_trot_strafe_left" animation="cwe_hare_lope" />
+    <action type="act_horse_forward_canter_stand" animation="cwe_hare_run" />
+    <action type="act_horse_forward_canter" animation="cwe_hare_run" />
+    <action type="act_horse_forward_canter_strafe_right" animation="cwe_hare_run" />
+    <action type="act_horse_forward_canter_strafe_left" animation="cwe_hare_run" />
+    <action type="act_horse_forward_gallop_right_foot_stand" animation="cwe_hare_sprint" />
+    <action type="act_horse_forward_gallop_right_foot" animation="cwe_hare_sprint" />
+    <action type="act_horse_forward_gallop_right_foot_strafe_right" animation="cwe_hare_sprint" />
+    <action type="act_horse_forward_gallop_right_foot_strafe_left" animation="cwe_hare_sprint" />
+    <action type="act_horse_forward_gallop_left_foot_stand" animation="cwe_hare_sprint" />
+    <action type="act_horse_forward_gallop_left_foot" animation="cwe_hare_sprint" />
+    <action type="act_horse_forward_gallop_left_foot_strafe_right" animation="cwe_hare_sprint" />
+    <action type="act_horse_forward_gallop_left_foot_strafe_left" animation="cwe_hare_sprint" />
+    <action type="act_jump_loop" animation="cwe_hare_walk" />
+    <action type="act_jump_end" animation="cwe_hare_walk" />
+    <action type="act_jump_end_hard" animation="cwe_hare_walk" />
+    <action type="act_jump_loop_left_stance" animation="cwe_hare_walk" />
+    <action type="act_jump_end_left_stance" animation="cwe_hare_walk" />
+    <action type="act_jump_end_hard_left_stance" animation="cwe_hare_walk" />
+    <action type="act_horse_fall_right" animation="cwe_hare_death" />
+    <action type="act_horse_fall_left" animation="cwe_hare_death" />
+    <action type="act_horse_fall_roll" animation="cwe_hare_death" />
+    <action type="act_horse_fall_slow_right" animation="cwe_hare_death" />
+    <action type="act_horse_fall_slow_left" animation="cwe_hare_death" />
+    <action type="act_horse_backward_walk_stand" animation="cwe_hare_walk" />
+    <action type="act_horse_backward_walk" animation="cwe_hare_walk" />
+    <action type="act_horse_backward_walk_strafe_right" animation="cwe_hare_walk" />
+    <action type="act_horse_backward_walk_strafe_left" animation="cwe_hare_walk" />
+    <action type="act_horse_turn_right" animation="cwe_hare_turn_right" />
+    <action type="act_horse_turn_left" animation="cwe_hare_turn_left" />
+    <action type="act_horse_strafe_right" animation="cwe_hare_walk" />
+    <action type="act_horse_strafe_left" animation="cwe_hare_walk" />
+    <action type="act_horse_turn_right_head" animation="cwe_hare_turn_right" />
+    <action type="act_horse_turn_left_head" animation="cwe_hare_turn_left" />
+    <action type="act_horse_jump_start" animation="cwe_hare_walk" />
+    <action type="act_horse_dash" animation="cwe_hare_sprint" />
+  </action_set>
+</action_sets>

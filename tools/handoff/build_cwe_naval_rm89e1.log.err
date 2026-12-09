@@ -1,0 +1,2 @@
+C:\Users\tjgg2\AppData\Local\Temp\claude\0d6bfd928b01e9ad\73c3e8f6-6dc9-4d58-b511-dad1632f1851\scratchpad\wt_daily\tools\world\build_native_scene.py:3054: DeprecationWarning: 'mode' parameter for changing data types is deprecated and will be removed in Pillow 13 (2026-10-15)
+  hght[index(x, y)] = png_bytes(Image.fromarray(q16, mode='I;16'))

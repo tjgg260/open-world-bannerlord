@@ -1,0 +1,5 @@
+# Rooms turned OFF in built worlds: they go back to sky pockets (a room with no row in interiors_in_buildings_<world>.tsv is a pocket:
+# CalradiaWorldEngine Gameplay/Interiors/InBuildings.cs). Read by tools/world/rooms_off.py after a build's rooms table is set, and by
+# the release wrapper. A row comes off this list only when its stitched fit passes the rooms gate.
+# settlement	location	why
+town_V1	tavern	D021: the stitched room crosses out of the house at street level (R-98 run A 20261116_030718); the relay 16-11, recommended option: a pocket until a stitched fit passes the rooms gate

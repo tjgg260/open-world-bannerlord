@@ -1,0 +1,27 @@
+  world stats: row 1/6  world stats: row 2/6  world stats: row 3/6  world stats: row 4/6  world stats: row 5/6  world stats: row 6/6
+region (battle scene)        core km2  ovl |   small w/n     big w/n dense w/n  bare w/n patch w/n | result
+battle_terrain_t                  4.0  25% |  69.6/ 73.5  21.6/ 39.2  70/ 55%  29/ 43%    108/73 | FAIL big,dense,bare,roles [short_grass 19/0, trees_broadleaf 15/25]
+battle_terrain_biome_012          3.8   4% |  68.0/ 37.9  17.2/  6.2  90/ 76%   8/  0%    146/30 | FAIL small,big,dense,patch,roles [short_grass 37/60, meadow_grass 32/6]
+battle_terrain_011                3.7  43% |  65.7/ 57.1  19.1/ 33.3  81/ 61%  18/ 36%    154/57 | FAIL big,dense,bare,patch,roles [short_grass 24/0, meadow_grass 35/48, trees_broadleaf 15/22]
+battle_terrain_020                3.3  48% |  65.2/ 54.8  22.1/ 31.9  88/ 76%  11/ 22%   118/141 | FAIL big,dense,bare,roles [short_grass 28/3, trees_broadleaf 5/1]
+battle_terrain_biome_034          3.2   7% |  53.6/ 37.3  10.8/ 25.9  75/ 49%  21/ 39%    105/30 | FAIL small,big,dense,bare,patch,roles [short_grass 28/0, meadow_grass 20/35]
+battle_terrain_025                3.2  29% |  56.3/ 37.2   4.5/  0.0  79/ 59%  15/ 29%     56/15 | FAIL small,big,dense,bare,patch,roles [meadow_grass 8/0]
+battle_terrain_003                3.2   7% |  94.4/152.4  29.3/ 68.5  97/ 95%   2/  3%   324/158 | FAIL small,big,patch,roles [short_grass 27/0, meadow_grass 54/77]
+battle_terrain_023                2.5  17% |  60.0/ 36.8   9.9/  0.0  84/ 59%  11/ 26%     74/13 | FAIL small,big,dense,bare,patch,roles [meadow_grass 18/0, trees_conifer 18/32]
+battle_terrain_biome_030          2.1  32% |  86.1/ 68.8   8.1/  1.8  99/100%   1/  0% 1907/46442 | FAIL small,big,patch,roles [meadow_grass 15/1]
+battle_terrain_z                  1.8  35% |  51.3/145.4  11.2/ 40.9  61/ 49%  38/ 51%     55/18 | FAIL small,big,dense,bare,patch,roles [short_grass 29/0, meadow_grass 21/45, trees_conifer 19/27, trees_broadleaf 4/0]
+battle_terrain_032                1.6  53% |  84.7/134.0  32.9/ 70.4  97/100%   3/  0%  589/3551 | FAIL small,big,patch,roles [short_grass 16/3, meadow_grass 61/96]
+battle_terrain_biome_028          1.6  10% |  55.9/ 85.9   1.2/  0.0  74/ 72%  18/ 21%     51/38 | FAIL small,roles [trees_conifer 9/12]
+battle_terrain_biome_027          1.4  24% |  54.9/ 79.8   0.0/  0.0  83/ 93%   8/  4%     65/85 | FAIL small,roles [short_grass 4/0]
+battle_terrain_biome_006          1.4  31% |  44.1/ 37.4   3.7/  0.0  69/ 74%  23/ 20%     85/94 | FAIL big,roles [meadow_grass 7/0, trees_broadleaf 5/0]
+battle_terrain_004                1.1  30% |  65.2/131.5  20.7/ 50.1  74/ 90%  22/  7%     85/75 | FAIL small,big,dense,bare,roles [short_grass 17/0, meadow_grass 38/63]
+forest in battle_terrain_020      2.7   0% |  78.1/109.1  20.2/ 23.3  90/ 72%   9/ 23%    130/93 | trees 8.5/16.5 FAIL tree,small,dense,bare
+forest in battle_terrain_011      2.6   0% |  86.8/109.1  22.6/ 23.3  92/ 72%   7/ 23%    220/93 | trees 7.7/16.5 FAIL tree,dense,bare,patch
+forest in battle_terrain_032      1.7   0% |  93.1/109.1  29.8/ 23.3  94/ 72%   6/ 23%    234/93 | trees 9.4/16.5 FAIL tree,big,dense,bare,patch
+forest in battle_terrain_025      1.2   0% |  78.0/109.1   8.4/ 23.3  88/ 72%   8/ 23%     98/93 | trees 10.3/16.5 FAIL tree,small,big,dense,bare
+forest in battle_terrain_t        1.1   0% |  80.7/109.1  20.7/ 23.3  83/ 72%  16/ 23%    157/93 | trees 7.0/16.5 FAIL tree,small,dense
+gate: 0/20 gated regions pass (47 km2 of native-sampled core land in 20 regions; columns world/native, ovl = share of the region land under overlays, not gated)
+hard checks: slot 0 meshes YES (FAIL); weight slices level 8: 543 (limit 2048 a level); flora on sea floor 128822 texels (31.06% of 414727), on the beach band 70.45%; 29 texels under inland water not counted
+sea-floor flora, wilderness: the largest patches (per node; a patch over a node edge counts as two): (12210,17094) 66049 texels (2671131 m2), near village_V7_2 2206 m; (13837,17125) 62773 texels (2538644 m2), near village_V7_2 1870 m
+sea-floor flora on settlement ground: 2394 texels
+sea-floor flora, settlement ground (within r + 120 m; not in the share above): the largest patches (per node; a patch over a node edge counts as two): (12664,22593) 325 texels (13144 m2), near castle_village_V2_1 208 m; (11599,20405) 315 texels (12739 m2), near village_V6_3 76 m; (12114,24806) 161 texels (6511 m2), near village_V3_3 101 m; (11709,20390) 157 texels (6349 m2), near village_V6_3 65 m; (16398,17970) 96 texels (3882 m2), near hideout_seaside_11 238 m

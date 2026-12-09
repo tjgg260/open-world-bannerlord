@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calradia World Engine: monsters for the wild animals (src/Gameplay/Wildlife, WISHLIST_WORLD 4).
+     cwe_dog: the native dog skeleton and action set (as_dog: walk, trot, canter, gallop, idles, turns, strikes, death),
+       which no native monster uses; our wolf (and its stand-in, the native dog mesh) stands on it.
+     No hare yet: cwe_hare waits in tools/assets/animals/hare for its own clips. The 2026-10-24 23:17 crash was a hare
+     on native's "hare" action set, which 1.5.5 ships commented out (and whose clips are in no package): no set at all.
+     cwe_horse_wild: the horse that can't be ridden (the deer stand-in and the steppe herds, like native mule_unmountable).
+     Bone names: animal_skeletons.json (play:wildlife's probe and "meshdump skeletons"). -->
+<Monsters>
+	<Monster
+		id="cwe_dog"
+		action_set="as_dog"
+		monster_usage="animals"
+		weight="45"
+		hit_points="60"
+		num_paces="6"
+		jump_acceleration="3"
+		sound_and_collision_info_class="dog"
+		standing_chest_height="0.55"
+		standing_pelvis_height="0.55"
+		standing_eye_height="0.70"
+		eye_offset_wrt_head="0.07, -0.05, 0.0"
+		jump_speed_limit="5"
+		family_type="11"
+		ragdoll_bone_to_check_for_corpses_0="Dog_root"
+		ragdoll_bone_to_check_for_corpses_1="Spine_02"
+		ragdoll_bone_to_check_for_corpses_2="Spine_04"
+		ragdoll_bone_to_check_for_corpses_3="Neck_01"
+		ragdoll_bone_to_check_for_corpses_4="Rig_Head"
+		ragdoll_bone_to_check_for_corpses_5="L_Scapula"
+		ragdoll_bone_to_check_for_corpses_6="L_humerus"
+		ragdoll_bone_to_check_for_corpses_7="R_Scapula"
+		ragdoll_bone_to_check_for_corpses_8="R_humerus"
+		ragdoll_bone_to_check_for_corpses_9="L_Patella"
+		ragdoll_bone_to_check_for_corpses_10="R_Patella"
+		ragdoll_fall_sound_bone_0="Dog_root"
+		ragdoll_fall_sound_bone_1="Spine_02"
+		ragdoll_fall_sound_bone_2="Neck_01"
+		ragdoll_fall_sound_bone_3="Rig_Head"
+		head_look_direction_bone="Rig_Head"
+		thorax_look_direction_bone="Chest_01"
+		neck_root_bone="Neck_01"
+		pelvis_bone="Dog_root"
+		right_upper_arm_bone="R_humerus"
+		left_upper_arm_bone="L_humerus"
+		fall_blow_damage_bone="L_humerus"
+		terrain_decal_bone_0="R_Phalange_back"
+		terrain_decal_bone_1="R_Phalange"
+		front_bone_to_detect_ground_slope_index="2"
+		back_bone_to_detect_ground_slope_index="4"
+		bones_to_modify_on_sloping_ground_0="Neck_01"
+		bones_to_modify_on_sloping_ground_1="L_Scapula"
+		bones_to_modify_on_sloping_ground_2="R_Scapula"
+		bones_to_modify_on_sloping_ground_3="L_Patella"
+		bones_to_modify_on_sloping_ground_4="R_Patella"
+		body_rotation_reference_bone="Spine_04">
+		<Capsules>
+			<body_capsule
+				radius="0.22"
+				pos1="0, 0.45, 0.5"
+				pos2="0, -0.4, 0.5" />
+		</Capsules>
+		<Flags
+			CanWander="true"
+			MoveForwardOnly="true" />
+	</Monster>
+	<Monster
+		id="cwe_horse_wild"
+		base_monster="horse">
+		<Flags
+			CanRear="true"
+			RunsAwayWhenHit="true"
+			CanWander="true" />
+	</Monster>
+</Monsters>

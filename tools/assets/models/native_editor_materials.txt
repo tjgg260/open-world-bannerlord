@@ -1,0 +1,32 @@
+# Palette materials (assetlib.MATERIALS and fallbacks) that Native's own packages name: a scan of all 151
+# Modules/Native/AssetPackages/*.tpac on 2026-10-25 (v1.5.5). The editor loads Native alone, so the editor FBX use the
+# first of each key's chain in this list (assetlib.editor_material).
+adobe_wall_white
+awning_cloth_a
+battania_walls_inside
+bd_fabric_a
+crude_iron
+empire_wall_a
+empire_wall_brick
+fence_old_b
+ground_soil_b
+interior_wood_a
+khuzait_brick_a
+khuzait_carpets
+khuzait_tent_a
+moss_wall_a
+natural_stone_wall_noparallax
+plank_b2
+plank_c_trunk
+rock_1_plain
+roman_roof
+roof_normal
+shop_sign
+stone_wall_2a_noparallax
+stone_wall_new_b
+stucco_9
+tent_vlandia_a
+tents_pict_a
+thatched_roof
+thatched_roof_b
+water_plane_dirty

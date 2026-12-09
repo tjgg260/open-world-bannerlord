@@ -1,0 +1,22 @@
+# Hero spots on Sargot's roads (R-121 weeks 3-4; tools/design/HERO_SPOTS.md). Map metres (the tour lists' frame). One row a spot:
+#   id    branch letter + order out from the gate (W west road, N north road, E east road)
+#   kind  the kit (tools/world/hero_spots.py KITS)
+#   x y   the anchor on the verge, 5-7 m off the road's centre line
+#   facing  compass degrees: where the scene looks, toward its road
+#   road  the native road graph edge it stands on (native_road_graph_<scene>.tsv, first column)
+#   side  L / R of that road's direction
+#   branch, at  the branch and the road metres from Sargot's gate cluster (the spacing: 300-520 m between neighbours)
+#   flip  1 = the kit mirrored to fit the ground
+#   note  the player moment, in a sentence
+# Fitted by hand and by the ground (slope under every piece, the road graph, the land growth run's land use, round 5, S5, 2026-11-21).
+id	kind	x	y	facing	road	side	branch	at	flip	note
+W1	gallows	15530.2	20885.3	335	44	R	W	85	0	The town's law at its gate: an empty gallows, the boundary stone, a dead tree and a carter's wain; you leave Sargot under its beam.
+W2	brokencart	15197.0	20853.8	0	128	R	W	427	0	A cart that did not make it: wheel in the ditch, spilled barrels and sacks; something happened here (the ambush lure's kind of place).
+W3	haywain	14896.1	20702.9	134	128	L	W	772	0	A haywain at a field gate, the rick behind, a bench and a basket: harvesters' bread; the land is worked.
+W4	well	14561.2	20647.0	194	160	R	W	1161	0	The village well and trough at the village approach: buckets, a bench, the day's talk (people stand here in week 5).
+N1	shrine	15516.2	21418.2	245	118	L	N	409	0	A wayside shrine where a lane crosses the road: the herm on its cairn, offerings, a pilgrims' bench (S5's crossroads shrine, made by hand).
+N2	plough	15265.2	21640.4	27	29	R	N	746	0	A plough left standing in the furrow with a dropped sack and the wain: who left, and why? (the levy, a raid: the story is yours).
+N3	camp	14965.8	21879.1	25	29	R	N	1133	0	Pilgrims' fire at a crossroads: the hearth ring, log seats, a tent; at dusk the one light on the hill.
+E1	charcoal	15993.3	20975.0	116	41	R	E	418	0	A charcoal burner's clamp at the wood's edge: hut, wood heaps, the stone ring; smoke through the trees.
+E2	fold	16416.9	20910.0	226	37	R	E	924	1	A shepherd's fold on the open hill: hut, trough, hurdles; the first place you see sheep and the first place you could rest.
+E3	ruin	16606.5	20665.2	63	36	R	E	1264	1	A farm the war passed over this week: the burned house still smoking, rubble, a cart no one came back for; the village you passed on Tuesday.

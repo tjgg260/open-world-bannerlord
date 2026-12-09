@@ -1,0 +1,48 @@
+# R-126 replay fixture: run	day	cause	id	distance_units	facts (tools/design/world_quests/fresh_runs_fixture.py)
+20261123_190804	2	muster	muster:Battania	77.0	host,next,raider
+20261123_190804	4	claim	claim:Romund	102.6	realm,other
+20261123_190804	6	starving	starving:Lageta	77.0	town
+20261123_205538	2	muster	muster:Vlandia	262.3	host,next,raider
+20261123_205538	2	robbed	robbed:Villagers of Rodetan:1	39.7	goods,band
+20261123_205538	4	claim	claim:Morcon	102.6	realm,other
+20261123_205538	4	robbed	robbed:Villagers of Lysia:2	91.4	goods,band
+20261123_205538	4	robbed	robbed:Convoy of Rinana the Horsetrader:3	147.6	band
+20261123_205538	6	muster	muster:Battania	77.0	host,next,raider
+20261123_205538	6	robbed	robbed:Villagers of Andurn:4	154.8	goods,band
+20261123_205538	6	robbed	robbed:Villagers of Lysia:5	138.1	goods,band
+20261123_205538	7	robbed	robbed:Villagers of Deriat:6	77.5	goods,band
+20261123_205538	8	starving	starving:Sargot	0.0	town
+20261123_205538	8	robbed	robbed:Villagers of Imlagh:7	151.2	goods,band
+20261123_205538	8	robbed	robbed:Villagers of Druimmor:8	138.7	goods,band
+20261123_205538	8	robbed	robbed:Villagers of Oritan:9	71.2	goods,band
+20261124_121020	2	muster	muster:Battania	77.0	host,next,raider
+20261124_121020	2	robbed	robbed:Villagers of Furbec:1	108.9	goods,band
+20261124_121020	2	robbed	robbed:Villagers of Diantogmail:2	57.6	goods,band
+20261124_121020	4	claim	claim:Romund	102.6	realm,other
+20261124_135514	2	muster	muster:Battania	77.0	host,next,raider
+20261124_135514	4	claim	claim:Romund	102.6	realm,other
+20261124_135514	4	robbed	robbed:Villagers of Llanoc Hen:1	60.1	goods,band
+20261124_135514	4	robbed	robbed:Villagers of Nevyansk:2	154.9	goods,band
+20261124_135514	4	robbed	robbed:Villagers of Rodetan:3	23.5	goods,band
+20261124_135514	4	robbed	robbed:Convoy of Samar the Goodstrader:4	159.7	band
+20261124_135514	4	robbed	robbed:Villagers of Druimmor:5	92.6	goods,band
+20261124_135514	6	starving	starving:Lageta	77.0	town
+20261124_135514	6	robbed	robbed:Villagers of Diantogmail:6	68.9	goods,band
+20261124_135514	6	robbed	robbed:Villagers of Veron:7	43.9	goods,band
+20261124_135514	6	robbed	robbed:Villagers of Goleryn:8	76.7	goods,band
+20261124_135514	8	claim	claim:Mengus	114.1	realm,other
+20261124_135514	8	robbed	robbed:Villagers of Gersegos:9	158.3	goods,band
+20261124_135514	8	robbed	robbed:Villagers of Verecsand:10	43.7	goods,band
+20261124_135514	8	robbed	robbed:Villagers of Nideon:11	121.3	goods,band
+20261124_135514	9	robbed	robbed:Fishers of Tasheba:12	157.8	goods,band
+20261124_135514	10	starving	starving:Sargot	0.0	town
+20261124_135514	10	robbed	robbed:Villagers of Elvania:13	118.1	goods,band
+20261124_135514	11	robbed	robbed:Villagers of Druimmor:14	118.9	goods,band
+20261124_135514	12	robbed	robbed:Villagers of Diantogmail:15	103.4	goods,band
+20261124_135514	12	robbed	robbed:Villagers of Nideon:16	92.9	goods,band
+20261124_135514	12	robbed	robbed:Villagers of Palisont:17	144.1	goods,band
+20261124_135514	13	robbed	robbed:Villagers of Ferton:18	120.0	goods,band
+20261124_135514	13	robbed	robbed:Villagers of Inveth:19	60.3	goods,band
+20261124_170731	2	muster	muster:Battania	77.0	host,next,raider
+20261124_194505	2	muster	muster:Battania	77.0	host,next,raider
+20261124_194505	4	claim	claim:Romund	102.6	realm,other

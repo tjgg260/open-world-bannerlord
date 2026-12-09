@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The voice pack (tools/voice/voice_pack.py). Under ModuleData/Voice, so native's start-up scan of ModuleData/Languages never reads it:
+     Gameplay/Conversation/VoiceLines.cs registers it at run time when battle_settings voice_lines=1. -->
+<LanguageData id="English">
+  <VoiceFile xml_path="VoicedLines/cwe_voiced_lines_en.xml" />
+</LanguageData>

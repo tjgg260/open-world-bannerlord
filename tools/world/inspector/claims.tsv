@@ -1,0 +1,89 @@
+# C1's claims (R-132 M2): every file a world build writes is claimed. pattern: a regex over the path relative to the module,
+# with {w} for the world's name, matched whole. status: read (an inspector part reads and judges it: by = module.function,
+# which must exist), copy (a run-time copy of a file that is read: by = what it copies), later (the player sees what it places,
+# judged from the milestone named in by), invisible (nothing the player sees comes from it: why). The first matching row wins.
+# pattern	status	by	why
+SceneObj/{w}/scene\.xscene	read	kit.World.resolve	the world scene: our placed pieces, far stand-ins, markers
+SceneObj/{w}/terrain\.bin	read	grounds.coarse	the coarse ground (12.72 m) and its paint layers (W9)
+SceneObj/{w}/flora\.bin	later	M6 P2	the engine's scattered undergrowth from the paint layers (cover); trees in water are W9's from the weights
+SceneObj/{w}/atmosphere\.xml	later	M6 P5	fog and sky: the look, not a placed thing
+SceneObj/{w}/navmesh\.bin	invisible		the walking surface; nothing is drawn from it
+SceneObj/{w}/scene\.xscene\.baked	invisible		the engine's baked copy of scene.xscene (a shader-cache key, TerrainShaderCache.KeyFiles)
+SceneObj/{w}/ShaderCache(/.*)?	invisible		compiled shaders
+SceneObj/{w}/prt_(data|window)\.bin	invisible		baked light probes: light, not a placed thing (the inspector draws no light)
+SceneObj/{w}/prt_pilot\.txt	invisible		the light bake's log
+SceneObj/{w}__prewarm/scene\.xscene	invisible		a one-entity scene loaded off view to warm the loader (NativeSettlementLoader prewarm)
+SceneObj/{w}_flprewarm[0-3]/scene\.xscene	invisible		a season's flora prewarm scene, loaded off view (FloraRegions.FloraPrewarmScene)
+SceneObj/{w}_interiors\d*__prewarm/scene\.xscene	invisible		an interior set's prewarm scene, loaded off view (InteriorLoader)
+SceneObj/{w}__[A-Za-z0-9_]+__far\d+/scene\.xscene	read	kit.World.resolve	far shell chunks (native_far_shells)
+SceneObj/{w}__[A-Za-z0-9_]+__\d+(_m)?/scene\.xscene	copy	StreamPacks/{w}	a settlement or tile piece unpacked from its pack at run time (NativeSettlementLoader.StartUnpack; _m = merged chunks)
+SceneObj/{w}__tile_f[a-z]_\d+_\d+__([a-z]|s\d+)/scene\.xscene	copy	StreamPacks/{w}_flora	a flora region's piece unpacked at run time (FloraRegions)
+StreamPacks/{w}/[A-Za-z0-9_]+\.pack	read	kit.World.resolve	every settlement's and tile's pieces
+StreamPacks/{w}_flora/r_-?\d+_-?\d+\.fpk	read	flora.resolve	the placed flora, per region
+StreamPacks/{w}_flora_hedges/positions\.npy	read	flora.resolve	the lane hedges' positions among the regions (--lane-hedges, R-127 asset 6): a plan's hedges stand in for them
+StreamPacks/{w}_flora_plan/(r_-?\d+_-?\d+\.fpk|positions\.npy)	read	flora.resolve	a plan's own lane hedges (the plan stop; a build never writes them)
+StreamPacks/{w}_interiors\d*/.*	later	M7 T2	interiors: rooms inside buildings and sky pockets
+SiegeLayers/{w}/[A-Za-z0-9_]+\.pack	read	siege.resolve	what a besieged settlement adds (judged on its own: rules --siege)
+SiegeLayers/{w}/[A-Za-z0-9_]+\.tsv	read	siege.resolve	the siege pack's manifest
+terrain_fine_{w}/meta\.txt	read	grounds.fine	the fine ground's frame
+terrain_fine_{w}/-?\d+_-?\d+\.u16	read	grounds.fine	the fine ground (1.59 m)
+terrain_fine_{w}(/.*)?	invisible		other files of the fine ground folder
+native_props_{w}\.tsv	read	rules.c3	the settlements' props as placed (C3; its variant s rows: the siege layer's cross-check)
+native_far_shells_{w}\.tsv	read	kit.World.resolve	which chunk scenes make each settlement's far shell
+native_wall_levels_{w}\.tsv	read	kit.World.resolve	each settlement's wall level (nested levels)
+native_scene_map_{w}\.txt	read	grounds.window_origin	the window's corner: scene against map metres
+native_settlements_{w}\.tsv	read	rules.w9	settlements: where they are, their radius
+float_native_ground_{w}\.tsv	read	rules.s3	the raised-ground census (S3)
+road_gates_{w}\.tsv	read	road_gate_rule.g1	each settlement's gate exits and road joins (--road-gate-join, G1)
+custom_assets_{w}\.tsv	read	own.place	our own models' placements
+terrain_coarse_plan_{w}\.npy	read	own.engine_ground	a plan's coarse heights (it writes no terrain.bin): our models' 'auto' heights (R-134)
+own_yards_{w}\.tsv	invisible		the --own-yards census: the ground it changed is in the fine and coarse heights
+own_buildings_{w}\.tsv	invisible		R-134's census of our buildings' sites and causes: what stands is in custom_assets
+water_field_{w}\.bin	read	rules.w8	the played water: class and level per cell
+water_ribbons_{w}\.tsv	read	rules.w1	the rivers' sections
+water_planes_{w}\.tsv	read	water.w6	the still-water planes drawn (lakes, ponds)
+native_bridges_{w}\.tsv	read	geometry.s7	the bridges (S7 tangles, W12 spans)
+native_roads_{w}\.tsv	read	road_rules.r1	the road lines (scene metres)
+native_road_graph_{w}\.tsv	read	road_rules.r1	the road graph's edges (map metres)
+native_road_nodes_{w}\.tsv	read	road_rules.r1	the road graph's nodes
+native_land_paths_{w}\.tsv	read	road_rules.r1	tracks and paths the land growth laid
+terrain_flora_masks_{w}\.bin	read	rules.w9	the flora masks (W9)
+terrain_palettes_{w}\.txt	read	rules.w9	the paint palettes (W9 reads the layers' flora; P1 in M6)
+native_ground_{w}\.tsv	read	rules.w9	the ground stats the painter wrote (W9)
+native_flora_budget_{w}\.txt	read	rules.w9	the flora budget (W9)
+native_ship_lanes_{w}\.tsv	read	water.w11	the river ship lanes (W11)
+ship_lanes_(plan|report|preview)_{w}\.(json|txt|png)	invisible		the ship-lane planner's report
+water_field_vectors_{w}\.bin	invisible		the water's flow vectors (the surface's motion, not its shape)
+river_flood_{w}\.tsv	later	M2 W6 flood	what a flood raises (RiverFloods): drawn only in a flood
+river_flood_planes_{w}\.tsv	later	M2 W6 flood	the flood planes (RiverFloods): drawn only in a flood
+water_falls_props_{w}\.tsv	invisible		the builder's list of the falls' foam, sound and waterfall props; the props themselves are in scene.xscene (kit.World.resolve)
+road_ruts_{w}\.tsv	later	M6 R3	road rut decals (road_ruts, cut for 0.2: D079)
+road_tier_{w}\.png	invisible		the road network's tier map for parties (RoadNetwork)
+wilderness_sites_{w}\.tsv	read	spawned.wild_sites	wayside sites whose props game code places (WildSites; M7 T1)
+wilderness_sites_{w}\.tsv\.as_read	invisible		the builder's copy of the sites as it read them, before it wrote them again (a plan reads it: R-132 M5)
+yard_tables_{w}\.tsv	invisible		TavernLife reads it only with yard_planned_table, 0 in the profile; the yards it does place are spawned.tavern_yards
+native_signposts_{w}\.tsv	later	M7 T1	signposts
+interiors_in_buildings(_extra)?_{w}\.tsv	later	M7 T2	rooms inside buildings
+native_interiors\d*_{w}\.tsv	later	M7 T2	interior sets
+native_offground_{w}\.tsv	later	M2 C3	the builder's own list of props off the ground (C3's third source)
+float_native_{w}\.tsv	invisible		the builder's report of lifted native pieces (S1 measures them itself)
+native_baked_{w}\.txt	invisible		the builder's record of what was baked
+native_stream_{w}\.tsv	invisible		the stream manifest (which pieces load where); the packs themselves are read
+native_settlement_nav_{w}\.tsv	invisible		settlement navmesh joins
+native_siege_nav_{w}\.tsv	invisible		baked siege navmesh
+nav_obstacles_{w}\.tsv	invisible		navmesh obstacles
+sight_{w}\.(bin|txt)	invisible		line-of-sight data for the AI
+prt_(native|proxies)_{w}\.bin(\.key)?	invisible		light-probe proxies (the light bake's input)
+native_spots_{w}\.tsv	invisible		people's spots (markers)
+native_gates_{w}\.tsv	invisible		gate points (markers)
+native_alleys_{w}\.tsv	invisible		alley points for quests (markers)
+native_workshops_{w}\.tsv	invisible		workshop points (markers)
+native_worksites_{w}\.tsv	invisible		work spots (markers)
+native_hideout_shift_{w}\.tsv	invisible		the builder's hideout moves (the moved pieces are in the packs)
+native_settlement_shift_{w}\.tsv	invisible		the builder's settlement moves (the moved pieces are in the packs)
+city_extent_{w}\.tsv	invisible		the settlements' extents (data for game logic)
+hybrid_features_{w}\.tsv	invisible		the builder's feature list
+lg_flora_footprints_{w}\.tsv	invisible		footprints the land growth kept clear of flora (data)
+land_(lookouts|places|trips|ways|woods|work)_{w}\.tsv	later	M2 C4	the simulation's asked-for places (C4: asked against built)
+native_flora_stream_{w}\.txt	invisible		the grass streaming settings (FloraStream: tree budget and grid); the flora itself is read
+StreamPacks/{w}_flora/regions\.json	invisible		the flora packs' index (hashes and counts); the region files are read

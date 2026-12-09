@@ -1,0 +1,44 @@
+{
+ "_about": "The captain's report after a fight (R-146 battle_summary_in_world; tools/design/CAPTAIN_REPORT_VOICE.md), khuzait. Written by tools/voice/make_captain_casts.py; lines tools/voice/captain_lines.tsv. role captain: never given to anyone by the game's voice model (VoiceLines.RoleOf); the report's own player (CaptainVoice) asks for it by name.",
+ "accent": "khuzait",
+ "voices": [
+  {
+   "name": "captain",
+   "gender": "male",
+   "persona": "curt",
+   "role": "captain",
+   "age": "middle",
+   "classes": "captain",
+   "describe": "A man in his forties, a hardened soldier and captain of a lord's men, just out of a fight, measured and tired, low steady voice a little hoarse from shouting, a clipped Central Asian-tinged English accent, plain and unhurried",
+   "seed": "It's done. We lost four, and two more won't walk tomorrow. The rest of the lads are stripping the dead."
+  },
+  {
+   "name": "captainf",
+   "gender": "female",
+   "persona": "curt",
+   "role": "captain",
+   "age": "middle",
+   "classes": "captain",
+   "describe": "A woman in her thirties, a hardened soldier and captain of a lord's men, just out of a fight, measured and tired, low steady voice a little hoarse from shouting, a clipped Central Asian-tinged English accent, plain and unhurried",
+   "seed": "It's done. We lost four, and two more won't walk tomorrow. The rest are stripping the dead."
+  }
+ ],
+ "groups": {
+  "capt_open": [
+   "captain",
+   "captainf"
+  ],
+  "capt_count": [
+   "captain",
+   "captainf"
+  ],
+  "capt_ask": [
+   "captain",
+   "captainf"
+  ],
+  "capt_ack": [
+   "captain",
+   "captainf"
+  ]
+ }
+}

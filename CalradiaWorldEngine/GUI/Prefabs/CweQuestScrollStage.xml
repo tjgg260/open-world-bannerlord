@@ -1,0 +1,88 @@
+<Prefab>
+  <!-- One written note of a quest on the scroll (GUI/Prefabs/CweQuestScroll.xml), on SandBox's QuestStageVM: an ink dot
+       (wax red while new), the date in sepia, the note with its links, and the task's progress pencilled as tally marks
+       (CweInkWidget Tally). The native progress widget stays, its stones clipped away, so its own logic still shows the
+       tick when the task is done. -->
+  <Constants>
+    <Constant Name="StageTask.ProgressStone.Width" BrushName="StageTask.ProgressStone" BrushLayer="Default" BrushValueType="Width" />
+    <Constant Name="StageTask.ProgressStone.Height" BrushName="StageTask.ProgressStone" BrushLayer="Default" BrushValueType="Height" />
+  </Constants>
+  <Window>
+    <QuestStageItemWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Command.ResetGlow="ExecuteResetUpdated" IsNew="@IsNew">
+      <Children>
+        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+          <Children>
+
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren">
+              <Children>
+                <BoolStateChangerBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" SuggestedHeight="10" VerticalAlignment="Top" MarginTop="12" MarginLeft="4" BooleanCheck="@IsNew" FalseState="Default" TrueState="Highlighted" Brush="CweScroll.StageBullet" UseGlobalTimeForAnimation="true" />
+                <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" Brush="CweScroll.StageDate" Text="@DateText" />
+                <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" Brush="CweScroll.Stage" Command.LinkClick="ExecuteLink" Text="@DescriptionText" MarginLeft="28" MarginRight="120" MarginTop="2" />
+              </Children>
+            </Widget>
+
+            <Widget DataSource="{StageTask}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Top">
+              <Children>
+
+                <!-- Two-way progress (rare): the native slider, faded into the paper -->
+                <ValueBasedVisibilityWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" HorizontalAlignment="Center" WatchType="Equal" IndexToBeVisible="3" MarginBottom="30" IndexToWatch="@ProgressType">
+                  <Children>
+                    <SliderWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="350" SuggestedHeight="65" HorizontalAlignment="Center" Brush="StageTask.TwoWayProgress.Fill" DoNotUpdateHandleSize="true" Handle="SliderHandle" IsDiscrete="true" Locked="false" MaxValueInt="@TargetProgress" MinValueInt="@NegativeTargetProgress" ValueInt="@CurrentProgress" MarginTop="10" IsEnabled="false" AlphaFactor="0.7" SaturationFactor="-60">
+                      <Children>
+                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="400" SuggestedHeight="65" HorizontalAlignment="Center" Sprite="Quest\twoway_frame" PositionXOffset="2" />
+                        <Widget Id="SliderHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="14" SuggestedHeight="75" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="Quest\twoway_progress_bar_indicator" IsEnabled="false">
+                          <Children>
+                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Top" PositionYOffset="50" MarginTop="10" Brush="CweScroll.Note" IntText="@CurrentProgress" />
+                          </Children>
+                        </Widget>
+                        <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Center" PositionXOffset="-360" Brush="CweScroll.Note" IntText="@NegativeTargetProgress" />
+                        <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" PositionXOffset="360" Brush="CweScroll.Note" IntText="@TargetProgress" />
+                      </Children>
+                    </SliderWidget>
+                  </Children>
+                </ValueBasedVisibilityWidget>
+
+                <!-- Counted progress: pencil tallies over the native widget (kept for its done-tick logic; its stones are clipped away) -->
+                <ValueBasedVisibilityWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" WatchType="Equal" IndexToBeVisible="2" IndexToWatch="@ProgressType">
+                  <Children>
+                    <QuestProgressVisualWidget TargetProgress="@TargetProgress" CurrentProgress="@CurrentProgress" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" ProgressStoneWidth="!StageTask.ProgressStone.Width" ProgressStoneHeight="!StageTask.ProgressStone.Height" HorizontalSpacingBetweenStones="3" VerticalAlignment="Top" HorizontalAlignment="Left" MarginLeft="28" MarginTop="4" AlphaFactor="0" BarWidget="Bar" SliderWidget="Slider" IsValid="@IsValid" CheckboxVisualWidget="..\..\..\CheckboxVisual">
+                      <Children>
+                        <ListPanel Id="Bar" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1" SuggestedHeight="1" ClipContents="true" />
+                        <Widget Id="Slider" WidthSizePolicy="Fixed" SuggestedWidth="1" HeightSizePolicy="Fixed" SuggestedHeight="1" ClipContents="true" />
+                      </Children>
+                    </QuestProgressVisualWidget>
+                    <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" HorizontalAlignment="Left" MarginLeft="28" MarginTop="4">
+                      <Children>
+                        <CweInkWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="460" SuggestedHeight="36" VerticalAlignment="Center" Mark="Tally" InkColor="#3C3A38FF" Thickness="2" InkAlpha="0.85" CurrentProgress="@CurrentProgress" TargetProgress="@TargetProgress" />
+                        <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="12" Brush="CweScroll.Note" IntText="@CurrentProgress" />
+                        <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="4" MarginRight="4" Brush="CweScroll.Note" Text="/" />
+                        <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="CweScroll.Note" IntText="@TargetProgress" />
+                      </Children>
+                    </ListPanel>
+                  </Children>
+                </ValueBasedVisibilityWidget>
+              </Children>
+            </Widget>
+
+            <!-- The task done: an ink tick (shown by the native progress widget) -->
+            <Widget Id="CheckboxVisual" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="34" HorizontalAlignment="Left" MarginLeft="28" IsVisible="false">
+              <Children>
+                <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Mark="Tick" Thickness="2.6" InkAlpha="0.9" Seed="71" />
+              </Children>
+            </Widget>
+
+            <!-- The task -->
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" MarginLeft="28" MarginRight="120" IsVisible="@HasATask">
+              <Children>
+                <RichTextWidget DataSource="{StageTask}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Text="@TaskName" Brush="CweScroll.Stage" Brush.FontSize="20" Command.LinkClick="ExecuteLink" />
+              </Children>
+            </Widget>
+
+            <CweInkWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="120" SuggestedHeight="10" HorizontalAlignment="Center" MarginTop="8" Mark="Rule" Thickness="1.2" InkAlpha="0.3" Seed="81" />
+
+          </Children>
+        </ListPanel>
+      </Children>
+    </QuestStageItemWidget>
+  </Window>
+</Prefab>

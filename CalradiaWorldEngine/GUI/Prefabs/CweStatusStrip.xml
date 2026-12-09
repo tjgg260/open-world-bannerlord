@@ -1,0 +1,30 @@
+<Prefab>
+  <!-- The status strip and the quest list (src/Gameplay/StatusStrip/StatusStripView.cs): date, hour, denars, influence, food, morale and the
+       daily balance on one line at the top centre, with what wants attention beside it in amber; under it the quests the player is on,
+       one line each. Takes no input; hidden where other panels sit. -->
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+      <Children>
+        <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="@TopMargin"
+                   StackLayout.LayoutMethod="VerticalTopToBottom" IsVisible="@IsShown" DoNotAcceptEvents="true">
+          <Children>
+            <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center"
+                       StackLayout.LayoutMethod="HorizontalLeftToRight" IsVisible="@HasLine" DoNotAcceptEvents="true">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="CweStatus.Text" Text="@Line" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="CweStatus.Warn" Text="@WarnLine" MarginLeft="18"
+                            IsVisible="@HasWarn" DoNotAcceptEvents="true" />
+              </Children>
+            </ListPanel>
+            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="CweStatus.Quest" Text="@Quest1"
+                        IsVisible="@HasQuest1" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="CweStatus.Quest" Text="@Quest2"
+                        IsVisible="@HasQuest2" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="CweStatus.Quest" Text="@Quest3"
+                        IsVisible="@HasQuest3" DoNotAcceptEvents="true" />
+          </Children>
+        </ListPanel>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

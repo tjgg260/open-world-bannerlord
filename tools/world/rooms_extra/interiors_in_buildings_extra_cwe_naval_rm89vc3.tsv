@@ -1,0 +1,6 @@
+# Sargot's tavern, back in its house (D021 took the first row out: it crossed the house's collision, up to 0.61 m, R-98 run A 20261116_030718).
+# The v3 fit's candidate (tools/world/interiors_rows.py on claude/r-6-tavern-rows, hyw 15737.824 20650.604 87.837 1.43406): the door-on-door row 1.5 m inward;
+# offline: nearest wall 0.78 m, roof 2.81 m over, enclosed 16/16, nothing in the room, step -0.06 m. In this window frame (11396, 16280 less) it is the same row translated.
+# Read only with interiors_extra_rows=1, and only where the world's own table has no town_V1 tavern row. Never seen in game: pair tour first (Sargot street corners, terrace, roof, inside).
+# settlement	location	x	y	z	yaw	scale	scene
+town_V1	tavern	4341.824	4370.604	87.837	1.43406	1.00	vlandia_tavern_interior_a

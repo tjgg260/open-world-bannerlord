@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calradia World Engine: bone scales for the animal stand-ins (src/Gameplay/Wildlife, cwe_animals.xml), the native
+     way of reshaping a skeleton per variant (as native's sturgia_horse and battania_horse do).
+     cwe_deer_standin: the brown horse slimmed (thinner legs, neck and head, a short tail) until our deer comes in.
+     cwe_boar_standin: the hog given a boar's heavy neck and shoulders. -->
+<Scales>
+	<Scale
+		id="cwe_deer_standin"
+		skeleton="horse_skeleton"
+		mount_sit_bone_scale="1,1,1"
+		mount_radius_adder="0.0">
+		<BoneScales>
+			<BoneScale bone_name="horsepelvis" scale="0.900, 0.950, 0.950" />
+			<BoneScale bone_name="horsespine1" scale="0.900, 0.950, 0.950" />
+			<BoneScale bone_name="horsespine2" scale="0.900, 0.950, 0.950" />
+			<BoneScale bone_name="horsespine3" scale="0.900, 0.950, 0.950" />
+			<BoneScale bone_name="horselleg1" scale="0.750, 0.800, 1.000" />
+			<BoneScale bone_name="horserleg1" scale="0.750, 0.800, 1.000" />
+			<BoneScale bone_name="horselleg2" scale="0.750, 0.800, 1.000" />
+			<BoneScale bone_name="horserleg2" scale="0.750, 0.800, 1.000" />
+			<BoneScale bone_name="horselfemur" scale="0.800, 0.850, 1.000" />
+			<BoneScale bone_name="horserfemur" scale="0.800, 0.850, 1.000" />
+			<BoneScale bone_name="horseltibia" scale="0.750, 0.800, 1.000" />
+			<BoneScale bone_name="horsertibia" scale="0.750, 0.800, 1.000" />
+			<BoneScale bone_name="horseneck1" scale="0.800, 1.000, 0.850" />
+			<BoneScale bone_name="horseneck2" scale="0.800, 1.000, 0.850" />
+			<BoneScale bone_name="horse_head" scale="0.850, 0.900, 0.850" />
+			<BoneScale bone_name="horsetail1" scale="0.400, 0.400, 0.400" />
+			<BoneScale bone_name="horsetail2" scale="0.300, 0.300, 0.300" />
+			<BoneScale bone_name="horsetail3" scale="0.200, 0.200, 0.200" />
+		</BoneScales>
+	</Scale>
+	<Scale
+		id="cwe_boar_standin"
+		skeleton="hog_skeleton"
+		mount_sit_bone_scale="1,1,1"
+		mount_radius_adder="0.0">
+		<BoneScales>
+			<BoneScale bone_name="hog_spine_3_joint" scale="1.100, 1.150, 1.100" />
+			<BoneScale bone_name="hog_neck_1_joint" scale="1.250, 1.250, 1.200" />
+			<BoneScale bone_name="hog_head_joint" scale="1.100, 1.100, 1.100" />
+		</BoneScales>
+	</Scale>
+</Scales>

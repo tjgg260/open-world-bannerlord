@@ -1,0 +1,81 @@
+using Mono.Cecil;
+using Mono.Cecil.Cil;
+using System.Text;
+
+// Cecil only: never loads or runs a mod. Emits one row per menu call:
+//  OPT  mod, menuId, optionId, text, condition flags (T town, V village, C castle, H hideout, S settlement), leads_to, method
+//  MENU mod, menuId, kind (menu|wait), method
+//  GOTO mod, menuId, "", "", "", method        (ActivateGameMenu / SwitchToMenu calls: how a menu is reached)
+string modules = args[0];
+var o = new StringBuilder();
+int dlls = 0, errs = 0;
+string[] skipMods = { "Native", "SandBox", "SandBoxCore", "StoryMode", "CustomBattle", "Multiplayer", "NavalDLC", "BirthAndDeath", "FastMode" };
+IEnumerable<string> Strs(MethodDefinition m) => m.HasBody ? m.Body.Instructions.Where(i => i.OpCode == OpCodes.Ldstr).Select(i => (string)i.Operand) : Enumerable.Empty<string>();
+string Flags(MethodDefinition m)
+{
+    var f = new SortedSet<char>();
+    if (m == null || !m.HasBody) return "";
+    foreach (var i in m.Body.Instructions)
+        if (i.Operand is MethodReference r)
+            switch (r.Name) { case "get_IsTown": f.Add('T'); break; case "get_IsVillage": f.Add('V'); break; case "get_IsCastle": f.Add('C'); break; case "get_IsHideout": f.Add('H'); break; case "get_CurrentSettlement": f.Add('S'); break; }
+    return string.Join("", f);
+}
+List<string> Goto(MethodDefinition m)
+{
+    var l = new List<string>();
+    if (m == null || !m.HasBody) return l;
+    var ins = m.Body.Instructions;
+    for (int i = 0; i < ins.Count; i++)
+        if (ins[i].Operand is MethodReference r && (r.Name is "ActivateGameMenu" or "SwitchToMenu" or "ForceSwitchToMenu"))
+            for (int j = i - 1; j >= Math.Max(0, i - 6); j--) if (ins[j].OpCode == OpCodes.Ldstr) { l.Add((string)ins[j].Operand); break; }
+    return l;
+}
+foreach (string mod in Directory.GetDirectories(modules))
+{
+    string name = Path.GetFileName(mod);
+    string bin = Path.Combine(mod, "bin", "Win64_Shipping_Client");
+    if (!Directory.Exists(bin) || skipMods.Contains(name) || name.StartsWith("scratch") || name.StartsWith("CalradiaWorldEngine")) continue;
+    foreach (string dll in Directory.GetFiles(bin, "*.dll"))
+    {
+        string fn = Path.GetFileName(dll);
+        if (fn.StartsWith("TaleWorlds.") || fn.StartsWith("System.") || fn.StartsWith("Mono.") || fn.StartsWith("0Harmony") || fn.StartsWith("Newtonsoft") || fn.StartsWith("Microsoft.")) continue;
+        try
+        {
+            using var asm = AssemblyDefinition.ReadAssembly(dll, new ReaderParameters { InMemory = true });
+            dlls++;
+            foreach (var t in asm.MainModule.GetTypes())
+                foreach (var m in t.Methods)
+                {
+                    if (!m.HasBody) continue;
+                    var ins = m.Body.Instructions;
+                    string where = $"{t.FullName}::{m.Name}";
+                    foreach (string g in Goto(m)) o.AppendLine($"GOTO\t{name}\t{g}\t\t\t\t{where}");
+                    for (int i = 0; i < ins.Count; i++)
+                    {
+                        if (ins[i].Operand is not MethodReference mr) continue;
+                        if (mr.Name is "AddGameMenu" or "AddWaitGameMenu")
+                        {
+                            var s = ins.Skip(Math.Max(0, i - 12)).Take(Math.Min(i, 12)).Where(x => x.OpCode == OpCodes.Ldstr).Select(x => (string)x.Operand).ToList();
+                            o.AppendLine($"MENU\t{name}\t{(s.Count > 0 ? s[0] : "")}\t{(mr.Name == "AddWaitGameMenu" ? "wait" : "menu")}\t\t\t{where}");
+                        }
+                        else if (mr.Name is "AddGameMenuOption")
+                        {
+                            var win = ins.Skip(Math.Max(0, i - 30)).Take(Math.Min(i, 30)).ToList();
+                            var s = win.Where(x => x.OpCode == OpCodes.Ldstr).Select(x => (string)x.Operand).ToList();
+                            var fts = win.Where(x => x.OpCode == OpCodes.Ldftn && x.Operand is MethodDefinition).Select(x => (MethodDefinition)x.Operand).ToList();
+                            string menu = s.Count >= 3 ? s[^3] : s.Count == 2 ? s[0] : "?";
+                            string opt = s.Count >= 3 ? s[^2] : s.Count == 2 ? s[1] : "?";
+                            string text = s.Count >= 3 ? s[^1] : "?";
+                            string flags = fts.Count > 0 ? Flags(fts[0]) : "";
+                            string leads = fts.Count > 1 ? string.Join(",", Goto(fts[1]).Distinct()) : "";
+                            string cons = fts.Count > 1 ? $"{fts[1].DeclaringType.FullName}::{fts[1].Name}" : "";
+                            o.AppendLine($"OPT\t{name}\t{menu}\t{opt}\t{text.Replace('\t', ' ').Replace('\n', ' ')}\t{flags}\t{leads}\t{where}");
+                        }
+                    }
+                }
+        }
+        catch (Exception) { errs++; }
+    }
+}
+File.WriteAllText(args[1], o.ToString());
+Console.WriteLine($"dlls read {dlls}, unreadable {errs}");

@@ -1,0 +1,7 @@
+<Brushes>
+  <Brush Name="CweCombat.Small" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F0D9B5FF" FontSize="18" TextOutlineColor="#000000FF" TextOutlineAmount="0.6" />
+    </Styles>
+  </Brush>
+</Brushes>

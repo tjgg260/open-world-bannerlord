@@ -1,0 +1,19 @@
+mission scene=battle_terrain_h start=(524.8,399.5,2.8)
+[PASS] A navmesh import: faces 23563->24587 (+1024, expect +1024) group2=True faceUnder=True faceGroup=2 pathAcrossTile=True
+streaming started: cells=25 built=25 lastBuild=58.6ms collisionFail=25
+ray at (565,399): hit=True hitZ=157.85 groundZ=157.85
+step 1: pos=(565,399,157.85) expectedZ=157.85 cellGroup=1000051 faceGroup=1000051 seam(x=589 groups 1000051|1000251 path=True) cells=25 built=25 unloaded=0 lastBuild=58.6ms
+ray at (605,399): hit=True hitZ=161.31 groundZ=161.31
+step 2: pos=(605,399,161.31) expectedZ=161.31 cellGroup=1000251 faceGroup=1000251 seam(x=589 groups 1000051|1000251 path=True) cells=30 built=30 unloaded=0 lastBuild=65.5ms
+ray at (645,399): hit=True hitZ=161.97 groundZ=161.97
+step 3: pos=(645,399,161.97) expectedZ=161.97 cellGroup=1000251 faceGroup=1000251 seam(x=589 groups 1000051|1000251 path=True) cells=30 built=30 unloaded=0 lastBuild=65.5ms
+step 10: pos=(925,399,149.37) expectedZ=149.37 cellGroup=1001301 faceGroup=1001301 seam(x=973 groups 1001301|1001551 path=True) cells=30 built=40 unloaded=10 lastBuild=78.0ms
+step 20: pos=(1325,399,136.94) expectedZ=136.94 cellGroup=1002051 faceGroup=1002051 seam(x=1357 groups 1002051|1002301 path=True) cells=30 built=55 unloaded=25 lastBuild=104.9ms
+step 30: pos=(1725,399,152.14) expectedZ=152.14 cellGroup=1002801 faceGroup=1002801 seam(x=1741 groups 1002801|1003051 path=True) cells=30 built=70 unloaded=40 lastBuild=133.5ms
+step 40: pos=(2125,399,145.32) expectedZ=145.32 cellGroup=1003801 faceGroup=1003551 seam(x=2125 groups 1003551|1003801 path=True) cells=20 built=80 unloaded=60 lastBuild=156.9ms
+[PASS] B collision raycasts: 40 ok, 0 fail
+[PASS] C player stands on streamed ground: 40 ok, 0 fail
+[PASS] D1 cell navmesh under player: 40 ok, 0 fail
+[PASS] D2 AI path across cell seams: 40 ok, 0 fail (stitches=0)
+[PASS] E streaming over 1600 m: built=80 unloaded=60 live=20 (HasPhysicsBody flag false on 80; collision itself is checked by B)
+AUTOTEST DONE

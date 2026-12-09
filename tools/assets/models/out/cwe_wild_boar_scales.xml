@@ -1,0 +1,7 @@
+<!-- skeleton_scales entry for cwe_wild_boar on hog_skeleton (NEW_ASSETS.md 2.2) -->
+<Scale_for_skeleton id="cwe_wild_boar" skeleton="hog_skeleton">
+  <bone name="hog_spine_3_joint" scale="1.060, 1.060, 1.060"/>
+  <bone name="hog_spine_4_joint" scale="1.060, 1.060, 1.060"/>
+  <bone name="hog_neck_1_joint" scale="1.060, 1.060, 1.060"/>
+  <bone name="hog_neck_2_joint" scale="1.060, 1.060, 1.060"/>
+</Scale_for_skeleton>

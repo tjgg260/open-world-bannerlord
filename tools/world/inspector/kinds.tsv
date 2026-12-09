@@ -1,0 +1,31 @@
+# The inspector's name lists (R-132 M2, plan 8.1 C6: "no name fragments in code"): every kind a rule judges or exempts by name is
+# a row here. kind: the list's name (kinds.py); label: the row's own name, counted per run (a rule's exemptions print by label);
+# regex: matched case-blind against the mesh or entity name; why: the reason, for the report. Rows of one kind are tried in order.
+# kind	label	regex	why
+building	building	(?<![a-z])(house|houses|hut|barn|shed|mill|tent|building|cottage|stable|storehouse|storage|granary)(?![a-z])	a whole building of a settlement: S1, S2, W8 judge it on the ground
+not_building	part	wall|keep|tower|roof|corner|part|interior|door|window|stair|platform|grandstand|gate|arena|fence|sack|bridge|^sp_|spawn|icon|_set|detail|column|support|beam|pillar	a part of a building, a wall or a prop: not a whole building
+water_kind	boat	ship|boat|pontoon|mooring|buoy	boats stand in water
+water_kind	dock	dock|pier|jetty|quay|wharf|harbo	docks and piers stand in water
+water_kind	bridge	bridge|ford|stepping	bridges and fords cross water (W12 judges bridges)
+water_kind	fishing	fishing|fish_|net_|_net	fishing gear stands by and in water
+water_kind	plant	reed|lily	water plants
+water_kind	mill	mill	water mills stand in their race
+water_kind	water	water	pieces named for water (wells, troughs, water planes)
+skip_mesh	editor	arrow_new_icon|animation_stand_arrow|_icon|^icon_|^animation_stand_cage|^plane_8x8$|^valid_tile$|editor(?!_plane_high)|debug|helper|^sp_cube$	editor markers the player never sees (referee run 20261128_191715: animation_stand_cage_blue, icon_*, plane_8x8, valid_tile never shown; editor_plane_high is shown, 17 at the 12 stops)
+skip_mesh	standin	^(body|feet|head|hands)_(male|female)_[a-z]$|^adam\d*$	character stand-ins in native scenes (spawn and pose markers): the game never shows them (referee run 20261128_191715)
+skip_mesh	volume	^barrier$|nav_|collision_|^bo_|volume|invisible	gameplay volumes and physics bodies
+skip_mesh	marker	spawn_|_marker	spawn and marker meshes
+marker_name	spot	^sp_|spawn|_point$|^point_|landing|leveler|walk_area|stealth|patrol|common_area	game spots with no mesh
+marker_name	camera	camera	cameras
+marker_name	volume	_barrier|barrier_|navigation|volume_box|^_|marker	volumes and named markers
+marker_name	effect	emitter|sound|light|particle|fx_|_fx|smoke|fire|torch_light	effects: sound, light, particles
+coarse_skip	near_cover	puddle	small flat ground cover drawn only near the player, where the fine ground is drawn: S1c and S2c (the far coarse ground) leave it to S1 and S2 (vc11 plan 11-29: 79 puddles 1-3 cm off the coarse grid)
+s4_skip	ground	decal|road_part|ground|terrain|grass|_floor|carpet|rug|mud|puddle|soil|path_	ground cover lies on and in other pieces by design (S4)
+r2_kind	prop	rock|stone|crop|fence|sack|barrel|crate|cart|pile|log|stump|bush|tree|cwe_	our props that block a carriageway (R2)
+s6_border	border	mountain_border	TaleWorlds' map edge pieces: never in a world (S6)
+natural	rock	rock|stone|boulder|cliff|crag|pebble|scree	natural ground pieces: the builder varies their scale and scatters them in the wild (S6, S8 do not judge them; S4 not against each other)
+skip_mesh	usable	sit_position|_usable_point|_user_position	usable spot markers (sitting places): drawn in the editor only
+skip_mesh	editor_unseen	^pandora$|^occ_box$|^sp_maingate$	the nav-mesh deactivator, the occluder box and the main-gate spawn mesh: in none of the 12 referee censuses of run 20261128_191715 while the inspector drew them (the engine draws them in the editor only)
+natural	plant	reed|cwe_flora|bush|shrub	wild plants placed by the builder: nature, not props (S6, S8)
+ours_building	building	^cwe_(alehouse_vlandia|animal_mill_aserai|bath_house_empire|beacon_pyre|beacon_varda|chapel_empire|chapel_sturgia|chapel_vlandia|charcoal_clamp|church_empire|church_nord|church_sturgia|church_vlandia|clochan_battania|ferry_landing|gate_tower|holy_well_battania|inn_battania|inn_empire|inn_khuzait|inn_sturgia|inn_vlandia|minaret_aserai|mine_mouth|monastery_empire|monastery_vlandia|mosque_aserai|motte|olive_press|qubba_aserai|relay_empire|salt_pans|shrine_khuzait|timber_keep|toll_booth|toll_empire|trading_post|watchtower_a|watchtower_battania|watchtower_empire|watchtower_khuzait|watchtower_nord|watchtower_sturgia|watchtower_vlandia|watermill_empire|watermill_vlandia|well_station_aserai|windmill_vlandia|zawiya_aserai)$	our own countryside buildings (R-134 audit: the 49 of RuntimeAssets that are buildings or structures; markers and parts are not): O1 judges their yard, spacing and what runs through them
+ours_stack	keep_on_motte	^cwe_timber_keep$	a timber keep stands on its motte by design (placement.tsv dz=5): not too close (O1)

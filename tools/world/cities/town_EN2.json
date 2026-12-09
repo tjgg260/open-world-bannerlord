@@ -1,0 +1,1288 @@
+{
+ "settlement": "town_EN2",
+ "scene": "empire_town_q",
+ "tier": "capital",
+ "culture": "empire",
+ "note": "Diathma (CITIES_1200 phase 1), the Empire's capital as Constantinople c. 1200: the native town is the kastron on its headland; the land wall on an arc 580 m out from the south-western shore to the north-eastern one, the Golden Gate on the south road with a triumphal arch before it; the Mese from the Golden Gate north through the Forum Tauri (column, arch) and the Forum of Constantine (column, equestrian statue) to the kastron gate; the open ground before the kastron's south walls kept as the Strategion (the native siege field: deployment, tower and ram lanes); the lower town both sides of the Mese, Psamathia west of it down to the shore, the Harbour of Theodosius on the west coast; the workshop street along the east road (Regia); the hippodrome on the flattest ground east; the palace quarter between kastron and hippodrome; the Neorion on the lagoon's south shore; an eastern suburb with villas; the aqueduct of Valens from the south-east hills to a cistern at the Mese. Scene frame (empire_town_q), metres; land and water as the deployed world has them (the town's own ground reaches 202 m).",
+ "core": {
+  "keep": "native"
+ },
+ "radius": 620,
+ "glacis": 50,
+ "districts": [
+  {
+   "name": "mese quarter",
+   "kind": "lower_town",
+   "outline": [
+    [
+     560,
+     455
+    ],
+    [
+     548,
+     400
+    ],
+    [
+     552,
+     330
+    ],
+    [
+     585,
+     272
+    ],
+    [
+     640,
+     252
+    ],
+    [
+     688,
+     258
+    ],
+    [
+     745,
+     285
+    ],
+    [
+     785,
+     340
+    ],
+    [
+     800,
+     400
+    ],
+    [
+     795,
+     440
+    ],
+    [
+     730,
+     470
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_b",
+     "empire_town_f",
+     "empire_town_i",
+     "empire_town_n",
+     "empire_town_s",
+     "empire_town_o",
+     "empire_town_a"
+    ],
+    "max_relief": 6,
+    "min_houses": 3
+   },
+   "density": 0.8
+  },
+  {
+   "name": "psamathia",
+   "kind": "lower_town",
+   "outline": [
+    [
+     330,
+     600
+    ],
+    [
+     330,
+     470
+    ],
+    [
+     380,
+     400
+    ],
+    [
+     450,
+     330
+    ],
+    [
+     552,
+     330
+    ],
+    [
+     548,
+     400
+    ],
+    [
+     560,
+     455
+    ],
+    [
+     480,
+     540
+    ],
+    [
+     470,
+     600
+    ],
+    [
+     420,
+     630
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_b",
+     "empire_town_f",
+     "empire_town_i",
+     "empire_town_n",
+     "empire_town_s",
+     "empire_town_o",
+     "empire_town_a"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   },
+   "density": 0.65
+  },
+  {
+   "name": "harbour of theodosius",
+   "kind": "harbour",
+   "outline": [
+    [
+     318,
+     612
+    ],
+    [
+     400,
+     618
+    ],
+    [
+     420,
+     660
+    ],
+    [
+     395,
+     700
+    ],
+    [
+     380,
+     760
+    ],
+    [
+     330,
+     775
+    ],
+    [
+     312,
+     700
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_b",
+     "empire_town_n",
+     "empire_town_o",
+     "empire_town_s"
+    ],
+    "max_relief": 5,
+    "min_houses": 2
+   },
+   "density": 0.6
+  },
+  {
+   "name": "regia",
+   "kind": "workshops",
+   "outline": [
+    [
+     812,
+     470
+    ],
+    [
+     845,
+     438
+    ],
+    [
+     905,
+     445
+    ],
+    [
+     965,
+     418
+    ],
+    [
+     1010,
+     428
+    ],
+    [
+     1042,
+     452
+    ],
+    [
+     1040,
+     520
+    ],
+    [
+     990,
+     560
+    ],
+    [
+     925,
+     565
+    ],
+    [
+     900,
+     600
+    ],
+    [
+     830,
+     640
+    ],
+    [
+     812,
+     600
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_f",
+     "empire_town_i",
+     "empire_town_e",
+     "empire_town_m",
+     "empire_town_k",
+     "empire_town_p",
+     "empire_town_l"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   },
+   "density": 0.75
+  },
+  {
+   "name": "palace quarter",
+   "kind": "gardens",
+   "outline": [
+    [
+     820,
+     700
+    ],
+    [
+     925,
+     690
+    ],
+    [
+     925,
+     800
+    ],
+    [
+     905,
+     880
+    ],
+    [
+     860,
+     893
+    ],
+    [
+     790,
+     893
+    ],
+    [
+     770,
+     860
+    ],
+    [
+     760,
+     780
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_g",
+     "empire_town_d",
+     "empire_town_c",
+     "empire_town_h"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   },
+   "density": 0.4
+  },
+  {
+   "name": "eastern suburb",
+   "kind": "suburb",
+   "outline": [
+    [
+     1045,
+     600
+    ],
+    [
+     1100,
+     640
+    ],
+    [
+     1125,
+     740
+    ],
+    [
+     1105,
+     820
+    ],
+    [
+     1060,
+     880
+    ],
+    [
+     1000,
+     900
+    ],
+    [
+     950,
+     860
+    ],
+    [
+     950,
+     800
+    ],
+    [
+     1045,
+     790
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_d",
+     "empire_town_c",
+     "empire_town_h",
+     "empire_town_k",
+     "empire_town_e"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   },
+   "density": 0.45
+  },
+  {
+   "name": "neorion",
+   "kind": "harbour",
+   "outline": [
+    [
+     790,
+     905
+    ],
+    [
+     905,
+     900
+    ],
+    [
+     960,
+     915
+    ],
+    [
+     1000,
+     930
+    ],
+    [
+     1010,
+     1000
+    ],
+    [
+     985,
+     1065
+    ],
+    [
+     940,
+     1035
+    ],
+    [
+     905,
+     1000
+    ],
+    [
+     860,
+     975
+    ],
+    [
+     800,
+     990
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_b",
+     "empire_town_n",
+     "empire_town_o",
+     "empire_town_s"
+    ],
+    "max_relief": 5,
+    "min_houses": 2
+   },
+   "density": 0.6
+  },
+  {
+   "name": "south-east gardens",
+   "kind": "gardens",
+   "outline": [
+    [
+     800,
+     452
+    ],
+    [
+     810,
+     400
+    ],
+    [
+     800,
+     340
+    ],
+    [
+     840,
+     320
+    ],
+    [
+     880,
+     350
+    ],
+    [
+     905,
+     440
+    ],
+    [
+     845,
+     438
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_g",
+     "empire_town_d",
+     "empire_town_c",
+     "empire_town_h"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   },
+   "density": 0.35
+  }
+ ],
+ "streets": [
+  {
+   "name": "mese",
+   "line": [
+    [
+     659,
+     232
+    ],
+    [
+     661,
+     290
+    ],
+    [
+     663,
+     345
+    ],
+    [
+     678,
+     405
+    ],
+    [
+     682,
+     455
+    ],
+    [
+     672,
+     520
+    ],
+    [
+     655,
+     575
+    ],
+    [
+     628,
+     622
+    ],
+    [
+     610,
+     650
+    ]
+   ],
+   "width": 20,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "regia",
+   "line": [
+    [
+     745,
+     500
+    ],
+    [
+     800,
+     488
+    ],
+    [
+     845,
+     470
+    ],
+    [
+     905,
+     465
+    ],
+    [
+     965,
+     440
+    ],
+    [
+     1010,
+     445
+    ],
+    [
+     1046,
+     468
+    ]
+   ],
+   "width": 10,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "makros embolos",
+   "line": [
+    [
+     450,
+     380
+    ],
+    [
+     560,
+     378
+    ],
+    [
+     663,
+     375
+    ],
+    [
+     790,
+     382
+    ]
+   ],
+   "width": 8,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "south cross street",
+   "line": [
+    [
+     560,
+     300
+    ],
+    [
+     663,
+     298
+    ],
+    [
+     760,
+     305
+    ]
+   ],
+   "width": 7,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "psamathia lane",
+   "line": [
+    [
+     560,
+     430
+    ],
+    [
+     480,
+     450
+    ],
+    [
+     400,
+     500
+    ],
+    [
+     340,
+     580
+    ]
+   ],
+   "width": 6,
+   "surface": "road",
+   "front": true
+  },
+  {
+   "name": "theodosian quay",
+   "line": [
+    [
+     345,
+     620
+    ],
+    [
+     360,
+     700
+    ],
+    [
+     345,
+     760
+    ]
+   ],
+   "width": 6,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "palace avenue",
+   "line": [
+    [
+     760,
+     760
+    ],
+    [
+     830,
+     760
+    ],
+    [
+     925,
+     800
+    ]
+   ],
+   "width": 6,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "suburb lane",
+   "line": [
+    [
+     1045,
+     620
+    ],
+    [
+     1095,
+     700
+    ],
+    [
+     1100,
+     790
+    ]
+   ],
+   "width": 5,
+   "surface": "road",
+   "front": true
+  },
+  {
+   "name": "suburb cross lane",
+   "line": [
+    [
+     960,
+     830
+    ],
+    [
+     1040,
+     850
+    ],
+    [
+     1075,
+     860
+    ]
+   ],
+   "width": 5,
+   "surface": "road",
+   "front": true
+  },
+  {
+   "name": "neorion quay",
+   "line": [
+    [
+     800,
+     975
+    ],
+    [
+     860,
+     962
+    ],
+    [
+     905,
+     988
+    ],
+    [
+     945,
+     1028
+    ],
+    [
+     985,
+     1058
+    ]
+   ],
+   "width": 7,
+   "surface": "paved",
+   "front": true
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "golden gate arch",
+   "prefab": "empire_triumphal_arch_a",
+   "at": [
+    652,
+    205
+   ],
+   "yaw": -35,
+   "solid": false
+  },
+  {
+   "name": "arch of theodosius",
+   "prefab": "empire_triumphal_arch_a",
+   "at": [
+    663,
+    318
+   ],
+   "yaw": -2,
+   "solid": false
+  },
+  {
+   "name": "forum tauri fountain",
+   "prefab": "empire_market_fountain",
+   "at": [
+    642,
+    350
+   ],
+   "yaw": 0,
+   "plaza": 34
+  },
+  {
+   "name": "column of theodosius",
+   "prefab": "empire_column_b",
+   "at": [
+    690,
+    352
+   ],
+   "yaw": 0
+  },
+  {
+   "name": "column of constantine",
+   "prefab": "empire_column_a",
+   "at": [
+    706,
+    468
+   ],
+   "yaw": 0,
+   "plaza": 36
+  },
+  {
+   "name": "equestrian statue",
+   "prefab": "empire_statue_horse",
+   "at": [
+    655,
+    472
+   ],
+   "yaw": 90
+  },
+  {
+   "name": "hippodrome",
+   "prefab": "empire_hippodrome_a",
+   "at": [
+    980,
+    660
+   ],
+   "yaw": 0,
+   "footprint": [
+    102,
+    205
+   ],
+   "offset": [
+    4,
+    17.5
+   ]
+  },
+  {
+   "name": "neorion fountain",
+   "prefab": "empire_street_fountain_a",
+   "at": [
+    930,
+    975
+   ],
+   "yaw": 180,
+   "plaza": 8
+  }
+ ],
+ "walls": [
+  {
+   "name": "land wall",
+   "line": [
+    [
+     23.3,
+     613.5
+    ],
+    [
+     37.8,
+     575.7
+    ],
+    [
+     54.9,
+     539.0
+    ],
+    [
+     74.5,
+     503.6
+    ],
+    [
+     96.6,
+     469.6
+    ],
+    [
+     121.0,
+     437.3
+    ],
+    [
+     147.5,
+     406.7
+    ],
+    [
+     176.1,
+     378.1
+    ],
+    [
+     206.7,
+     351.6
+    ],
+    [
+     239.0,
+     327.2
+    ],
+    [
+     273.0,
+     305.1
+    ],
+    [
+     308.4,
+     285.5
+    ],
+    [
+     345.1,
+     268.4
+    ],
+    [
+     382.9,
+     253.9
+    ],
+    [
+     421.6,
+     242.1
+    ],
+    [
+     461.0,
+     233.0
+    ],
+    [
+     501.0,
+     226.6
+    ],
+    [
+     541.3,
+     223.1
+    ],
+    [
+     581.8,
+     222.4
+    ],
+    [
+     622.3,
+     224.5
+    ],
+    [
+     662.4,
+     229.4
+    ],
+    [
+     702.2,
+     237.2
+    ],
+    [
+     741.3,
+     247.6
+    ],
+    [
+     779.6,
+     260.8
+    ],
+    [
+     816.8,
+     276.6
+    ],
+    [
+     852.9,
+     295.0
+    ],
+    [
+     887.6,
+     315.9
+    ],
+    [
+     920.8,
+     339.1
+    ],
+    [
+     952.2,
+     364.6
+    ],
+    [
+     981.8,
+     392.2
+    ],
+    [
+     1009.4,
+     421.8
+    ],
+    [
+     1034.9,
+     453.2
+    ],
+    [
+     1058.1,
+     486.4
+    ],
+    [
+     1079.0,
+     521.1
+    ],
+    [
+     1097.4,
+     557.2
+    ],
+    [
+     1113.2,
+     594.4
+    ],
+    [
+     1126.4,
+     632.7
+    ],
+    [
+     1136.8,
+     671.8
+    ],
+    [
+     1144.6,
+     711.6
+    ],
+    [
+     1149.5,
+     751.7
+    ],
+    [
+     1151.6,
+     792.2
+    ],
+    [
+     1150.9,
+     832.7
+    ],
+    [
+     1147.4,
+     873.0
+    ],
+    [
+     1141.0,
+     913.0
+    ],
+    [
+     1131.9,
+     952.4
+    ],
+    [
+     1120.1,
+     991.1
+    ],
+    [
+     1105.6,
+     1028.9
+    ],
+    [
+     1088.5,
+     1065.6
+    ],
+    [
+     1068.9,
+     1101.0
+    ],
+    [
+     1046.8,
+     1135.0
+    ],
+    [
+     1022.4,
+     1167.3
+    ],
+    [
+     995.9,
+     1197.9
+    ],
+    [
+     967.3,
+     1226.5
+    ]
+   ],
+   "piece": "empire_wall_a",
+   "pitch": 20,
+   "tower": "empire_wall_tower_a",
+   "tower_every": 4,
+   "keep_off": 14,
+   "gates": [
+    {
+     "name": "golden gate",
+     "at": [
+      659,
+      229
+     ],
+     "prefab": "empire_gatehouse_b",
+     "width": 22
+    },
+    {
+     "name": "gate of the regia",
+     "at": [
+      1046,
+      468
+     ],
+     "prefab": "empire_gatehouse_b",
+     "width": 22
+    },
+    {
+     "name": "south-east gate",
+     "at": [
+      906,
+      329
+     ],
+     "prefab": "empire_gatehouse_b",
+     "width": 22
+    }
+   ]
+  }
+ ],
+ "aqueducts": [
+  {
+   "name": "aqueduct of valens",
+   "line": [
+    [
+     1010,
+     190
+    ],
+    [
+     800,
+     445
+    ]
+   ],
+   "span": 89,
+   "sink": 8
+  }
+ ],
+ "villas": [
+  {
+   "at": [
+    860,
+    830
+   ],
+   "yaw": 0,
+   "house": "roman_house_big_a",
+   "garden": [
+    40,
+    34
+   ]
+  },
+  {
+   "at": [
+    880,
+    740
+   ],
+   "yaw": 90,
+   "house": "roman_houses_b",
+   "garden": [
+    30,
+    26
+   ]
+  },
+  {
+   "at": [
+    1080,
+    700
+   ],
+   "yaw": 0,
+   "house": "roman_house_big_a",
+   "garden": [
+    36,
+    30
+   ]
+  },
+  {
+   "at": [
+    1030,
+    850
+   ],
+   "yaw": 270,
+   "house": "roman_houses_c",
+   "garden": [
+    30,
+    26
+   ]
+  },
+  {
+   "at": [
+    850,
+    385
+   ],
+   "yaw": 30,
+   "house": "roman_houses_a",
+   "garden": [
+    30,
+    26
+   ]
+  }
+ ],
+ "clear_zones": [
+  {
+   "name": "strategion",
+   "kind": "siege_approach",
+   "outline": [
+    [
+     490,
+     552
+    ],
+    [
+     505,
+     492
+    ],
+    [
+     552,
+     465
+    ],
+    [
+     662,
+     463
+    ],
+    [
+     724,
+     483
+    ],
+    [
+     772,
+     518
+    ],
+    [
+     802,
+     600
+    ],
+    [
+     810,
+     634
+    ],
+    [
+     814,
+     672
+    ],
+    [
+     790,
+     702
+    ],
+    [
+     720,
+     712
+    ],
+    [
+     640,
+     650
+    ],
+    [
+     515,
+     628
+    ]
+   ]
+  },
+  {
+   "name": "cistern",
+   "kind": "water",
+   "outline": [
+    [
+     785,
+     425
+    ],
+    [
+     825,
+     425
+    ],
+    [
+     825,
+     465
+    ],
+    [
+     785,
+     465
+    ]
+   ]
+  }
+ ],
+ "crowd": {
+  "budget": 250,
+  "by_district": {
+   "mese quarter": 70,
+   "psamathia": 35,
+   "harbour of theodosius": 25,
+   "regia": 40,
+   "palace quarter": 15,
+   "eastern suburb": 25,
+   "neorion": 30,
+   "south-east gardens": 10
+  },
+  "hours": [
+   6,
+   21
+  ]
+ },
+ "triumph": {
+  "half_width": 10,
+  "keep": [
+   677.9,
+   873.6
+  ],
+  "route": [
+   {
+    "at": [
+     652,
+     190
+    ],
+    "kind": "gate"
+   },
+   {
+    "at": [
+     660,
+     240
+    ],
+    "kind": "way"
+   },
+   {
+    "at": [
+     662,
+     345
+    ],
+    "kind": "forum"
+   },
+   {
+    "at": [
+     680,
+     440
+    ],
+    "kind": "stand"
+   },
+   {
+    "at": [
+     680,
+     468
+    ],
+    "kind": "forum"
+   },
+   {
+    "at": [
+     608,
+     640
+    ],
+    "kind": "way"
+   }
+  ]
+ }
+}

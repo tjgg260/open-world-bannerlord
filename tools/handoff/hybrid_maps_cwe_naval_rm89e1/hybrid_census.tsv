@@ -1,0 +1,72 @@
+id	kind	scene	today_ha	core_ha	keep_pct	edge_min_m	edge_max_m	today_max_m	roots	roots_cut	cut_pct	set_by	siege_pts	siege_reach_m	quays	quays_cut	flags
+castle_B1	castle	battania_castle_a	16.6	6.3	38	133	196	271	2152	161	7	footprint:143,rocks:14,siege:9,walls:14	26	48	0	0	
+castle_B2	castle	battania_castle_b	28.1	8.2	29	133	297	367	2242	156	7	footprint:124,rocks:36,walls:20	26	64	0	0	siege_far
+castle_EW1	castle	empire_castle_g	25.1	10.3	41	161	303	316	2096	152	7	footprint:127,rocks:30,siege:15,walls:8	29	114	0	0	siege_far
+castle_EW4	castle	empire_castle_004	42.2	4.5	11	111	183	407	2856	517	18	footprint:135,rocks:32,walls:13	32	13	0	0	
+castle_EW5	castle	empire_siege_001	17.4	5.0	29	111	209	268	1092	46	4	footprint:150,rocks:8,siege:7,walls:15	24	86	0	0	siege_far
+castle_V1	castle	vlandia_castle_d	15.7	4.9	31	112	189	223	1240	98	8	footprint:155,rocks:7,siege:8,walls:10	30	65	0	0	siege_far
+castle_V2	castle	vlandia_castle_a	10.4	4.4	42	109	177	216	1427	107	7	footprint:157,siege:11,walls:12	30	56	0	0	
+castle_V7	castle	vlandia_castle_005a	50.0	6.2	12	113	223	399	1710	174	10	footprint:130,rocks:18,siege:11,walls:21	33	95	0	0	siege_far
+castle_V8	castle	vlandia_castle_b	20.1	6.1	30	115	231	271	1293	44	3	footprint:143,rocks:6,siege:14,walls:17	34	101	0	0	siege_far
+castle_village_B1_1	village	battania_village_e	18.8	5.4	28	130	141	305	1378	92	7	footprint:163,houses:11,people:6	0		0	0	
+castle_village_B1_2	village	battania_village_d_raid	10.8	5.4	50	130	142	219	1320	51	4	footprint:165,houses:8,people:7	0		0	0	
+castle_village_B2_1	village	battania_village_d_raid	10.0	5.4	54	130	142	205	1320	47	4	footprint:165,houses:8,people:7	0		0	0	
+castle_village_B2_2	village	battania_village_l	12.9	5.3	41	130	130	226	665	31	5	footprint:180	0		0	0	
+castle_village_EW1_1	village	empire_village_008	15.3	5.3	35	130	137	241	710	40	6	footprint:176,houses:4	0		0	0	
+castle_village_EW4_1	village	empire_village_v	35.2	5.7	16	130	181	350	1508	729	48	footprint:149,houses:11,people:7,quays:13	0		3	0	
+castle_village_EW4_2	village	empire_village_s	29.5	5.4	18	130	144	314	2892	864	30	footprint:165,houses:10,people:2,quays:3	0		2	0	
+castle_village_EW5_1	village	empire_village_r_navalraid	33.7	5.5	16	130	142	338	2288	1527	67	footprint:162,houses:13,people:5	0		0	0	cut_most
+castle_village_EW5_2	village	empire_village_r_navalraid	33.6	5.5	16	130	142	337	2288	1527	67	footprint:162,houses:13,people:5	0		0	0	cut_most
+castle_village_V1_1	village	vlandia_village_m	26.2	5.6	22	130	209	341	1127	142	13	footprint:169,houses:4,quays:7	0		1	0	
+castle_village_V2_1	village	vlandia_village_b_navalraid	27.6	5.4	20	130	140	369	1343	364	27	footprint:173,houses:7	0		2	0	
+castle_village_V7_1	village	vlandia_village_b_navalraid	27.5	5.4	20	130	140	369	1343	364	27	footprint:173,houses:7	0		2	0	
+castle_village_V7_2	village	vlandia_village_i	17.1	5.9	34	130	166	289	1270	177	14	footprint:131,houses:3,people:38,quays:8	0		2	0	
+castle_village_V8_1	village	vlandia_village_c	30.9	5.4	18	130	142	358	986	277	28	footprint:159,houses:17,people:4	0		0	0	
+castle_village_V8_2	village	vlandia_village_i	17.1	5.9	34	130	166	289	1270	177	14	footprint:131,houses:3,people:38,quays:8	0		2	0	
+hideout_forest_15	hideout	forest_hideout_004_sv										kept whole					
+hideout_forest_6	hideout	forest_hideout_004_sv										kept whole					
+hideout_mountain_2	hideout	mountain_hideout_004_sv										kept whole					
+hideout_mountain_3	hideout	mountain_hideout_002_sv										kept whole					
+hideout_mountain_8	hideout	mountain_hideout_002_sv										kept whole					
+hideout_seaside_11	hideout	sea_bandit_b_sv										kept whole					
+hideout_seaside_17	hideout	sea_bandit_c_sv										kept whole					
+town_B1	town	battania_town_d	14.5	11.6	80	169	216	216	3227	8	0	footprint:103,rocks:16,siege:2,walls:59	29	72	0	0	siege_far
+town_B2	town	battania_town_e	29.3	13.0	44	179	286	372	1670	120	7	footprint:114,siege:10,walls:56	26	64	0	0	siege_far
+town_B5	town	battania_town_c	19.6	17.4	89	178	288	288	5018	53	1	footprint:30,rocks:22,siege:1,walls:127	28	68	0	0	siege_far
+town_EW1	town	empire_town_f	19.5	19.5	100	249	249	249	5644	0	0	footprint:93,rocks:4,siege:8,walls:75	23	29	4	0	
+town_EW1_port	port	empire_shipyard										kept whole					
+town_EW4	town	empire_town_c	7.4	7.4	100	153	153	153	2702	0	0	footprint:116,rocks:16,siege:10,walls:38	14	37	3	0	
+town_EW4_port	port	empire_shipyard										kept whole					
+town_V1	town	vlandia_town_e	21.4	15.0	70	208	268	268	2947	7	0	footprint:145,siege:3,walls:32	33	69	0	0	siege_far
+town_V2	town	vlandia_town_h	22.5	22.5	100	268	268	268	2617	0	0	footprint:163,rocks:4,siege:2,walls:11	18	13	1	0	
+town_V3	town	vlandia_town_a	20.0	11.6	58	149	257	257	3053	40	1	footprint:54,rocks:14,siege:15,walls:97	34	89	1	0	siege_far
+town_V3_port	port	vlandia_shipyard										kept whole					
+town_V6	town	vlandia_city_a	39.7	14.6	37	155	319	375	4016	338	8	footprint:84,rocks:21,siege:4,walls:71	28	30	0	0	
+town_V7	town	vlandia_town_g	8.6	8.6	100	165	165	165	2696	0	0	footprint:131,rocks:25,walls:24	15	43	1	0	
+town_V7_port	port	vlandia_shipyard										kept whole					
+village_B1_1	village	battania_village_k	33.5	5.6	17	130	141	336	1516	254	17	footprint:147,houses:31,people:2	0		0	0	
+village_B1_2	village	battania_village_m	16.0	5.3	33	130	139	230	835	106	13	footprint:175,houses:3,people:2	0		0	0	
+village_B1_3	village	battania_village_i	12.1	5.5	45	130	141	205	671	81	12	footprint:144,houses:9,people:27	0		0	0	
+village_B1_4	village	battania_village_i	18.6	5.5	30	130	141	318	671	128	19	footprint:144,houses:9,people:27	0		0	0	
+village_B2_1	village	battania_village_j	14.9	5.4	36	130	135	258	777	109	14	footprint:171,houses:9	0		0	0	
+village_B2_2	village	battania_village_l	12.9	5.3	41	130	130	226	665	31	5	footprint:180	0		0	0	
+village_B4_2	village	battania_village_j	14.9	5.4	36	130	135	258	777	109	14	footprint:171,houses:9	0		0	0	
+village_B5_1	village	battania_village_k	33.5	5.6	17	130	141	336	1516	254	17	footprint:147,houses:31,people:2	0		0	0	
+village_B5_2	village	battania_village_h	12.9	5.4	42	130	142	238	1022	50	5	footprint:160,houses:18,people:2	0		0	0	
+village_B5_3	village	battania_village	19.6	5.4	28	130	142	281	791	67	8	footprint:163,houses:3,people:14	0		0	0	
+village_EW1_1	village	empire_village_i	38.5	5.5	14	130	142	350	1118	500	45	footprint:155,houses:18,people:7	0		0	0	
+village_EW1_2	village	empire_village_008	15.3	5.3	35	130	137	241	710	40	6	footprint:176,houses:4	0		0	0	
+village_EW4_3	village	empire_village_x	21.3	5.4	25	130	152	261	588	80	14	footprint:166,houses:5,people:2,quays:7	0		2	0	
+village_EW4_4	village	empire_village_007	19.9	5.3	27	130	134	276	734	80	11	footprint:179,houses:1	0		0	0	
+village_V1_1	village	vlandia_village_k	37.4	5.4	14	130	139	350	951	170	18	footprint:163,houses:12,people:5	0		0	0	
+village_V1_2	village	vlandia_village_e	19.5	5.4	28	130	142	287	1016	206	20	footprint:166,houses:3,people:11	0		0	0	
+village_V2_1	village	vlandia_village_c	31.5	5.4	17	130	142	384	986	279	28	footprint:159,houses:17,people:4	0		0	0	
+village_V2_2	village	vlandia_village_m	28.0	5.6	20	130	209	350	1127	144	13	footprint:169,houses:4,quays:7	0		1	0	
+village_V2_3	village	vlandia_village_g	17.1	5.5	32	130	142	255	1192	212	18	footprint:143,houses:8,people:29	0		1	0	
+village_V3_3	village	vlandia_village_b_navalraid	17.0	5.4	32	130	140	241	1343	258	19	footprint:173,houses:7	0		2	0	
+village_V6_1	village	vlandia_village_j	18.5	5.3	29	130	140	313	730	80	11	footprint:176,houses:1,people:3	0		0	0	
+village_V6_2	village	vlandia_village_l	21.7	5.5	25	130	141	263	1009	184	18	footprint:158,houses:22	0		0	0	
+village_V6_3	village	vlandia_village_k	37.4	5.4	14	130	139	350	951	170	18	footprint:163,houses:12,people:5	0		0	0	
+village_V6_4	village	vlandia_village_m	28.0	5.6	20	130	209	350	1127	144	13	footprint:169,houses:4,quays:7	0		1	0	
+village_V7_1	village	vlandia_village_m	28.0	5.6	20	130	209	350	1127	144	13	footprint:169,houses:4,quays:7	0		1	0	
+village_V7_2	village	vlandia_village_m	28.0	5.6	20	130	209	350	1127	144	13	footprint:169,houses:4,quays:7	0		1	0	

@@ -1,0 +1,82 @@
+{
+ "_about": "R-94 empire town cast (tools/voice/make_casts.py): seven voices designed from descriptions, the same roles and names as sargot_cast.json; accent imperial_low as the game's model gives it.",
+ "accent": "imperial_low",
+ "voices": [
+  {
+   "name": "guard1",
+   "gender": "male",
+   "persona": "curt",
+   "role": "guard",
+   "describe": "A man in his thirties, a city watchman at a magistrate's door, weary and clipped, low dry voice, a Mediterranean-tinged English accent, streetwise city speech",
+   "seed": "Papers, or move along. The magistrate sees no one before the third bell."
+  },
+  {
+   "name": "keeper1",
+   "gender": "male",
+   "persona": "earnest",
+   "role": "keeper",
+   "describe": "A broad middle-aged man, a tavern keeper in an old city, genial and talkative, warm rounded voice, a Mediterranean-tinged English accent, streetwise city speech",
+   "seed": "Sit, sit. The wine is watered no more than anywhere else in this city."
+  },
+  {
+   "name": "merchant1",
+   "gender": "male",
+   "persona": "ironic",
+   "role": "merchant",
+   "describe": "A man in his forties, a market trader, fast and persuasive, bright nasal voice, always selling, a Mediterranean-tinged English accent, streetwise city speech",
+   "seed": "Oil from the south, cloth from the east, and a fair price for a friend."
+  },
+  {
+   "name": "towns1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A young man in his twenties, a city labourer, cheerful and quick, light voice, a Mediterranean-tinged English accent, streetwise city speech",
+   "seed": "The procession blocked the whole street again. Took me an hour to cross it."
+  },
+  {
+   "name": "townsold1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old man in his sixties, a retired soldier, gravelly and slow, proud and bitter, a Mediterranean-tinged English accent, streetwise city speech",
+   "seed": "I marched with the legions when they still meant something."
+  },
+  {
+   "name": "towns2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A woman in her thirties, a city wife with a market basket, sharp and practical, clear voice, a Mediterranean-tinged English accent, streetwise city speech",
+   "seed": "Two coppers more for bread, and they call it the price of glory."
+  },
+  {
+   "name": "townsold2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old woman in her sixties, a city widow, wry and knowing, thin dry voice, a Mediterranean-tinged English accent, streetwise city speech",
+   "seed": "Emperors come and go. The tax collector never misses a year."
+  }
+ ],
+ "groups": {
+  "ask": [
+   "guard1",
+   "keeper1",
+   "merchant1",
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ],
+  "guard": [
+   "guard1"
+  ],
+  "patron": [
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+Calradia World Engine plays the whole sandbox campaign in one seamless, open 3D world: the full War Sails map at walking scale, with no loading screens. Parties walk the land at their real size, battles and sieges are fought where they happen, and towns, taverns and halls are places you walk into.
+
+Requires: Bannerlord v1.5.5, the War Sails DLC, Harmony (subscribe to it as a required item). Load order: Harmony, Native, SandBoxCore, Sandbox, StoryMode, NavalDLC, Calradia World Engine.
+Sandbox campaigns only. Start or load a sandbox campaign, then press Ctrl+O on the campaign map to step into the world.
+Needs a PC with 32 GB of RAM. Early alpha: read the known issues before playing.

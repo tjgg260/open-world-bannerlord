@@ -1,0 +1,13 @@
+# The builder gates that are red on every build, dated, with an owner (audit 11-27, land finding 7). oddity_gate.py --strict
+# fails a build on any FAIL whose key is not listed here; a listed one prints KNOWN RED with its line. Keep it short: a row
+# leaves when its gate goes green, or on its until date (then it fails builds again).
+# gate	since	owner	until	what it needs to go green
+A13	2026-11-22	unassigned (relay: interiors)	2026-12-06	doors: exit 1 is the deliberate placeholder row (1 door without a current passage); give it a passage or drop the row
+B9	2026-11-22	unassigned (relay: ports)	2026-12-06	town_V7_port (Charas) joins the open sea only at +6 m: a sea channel from its quay (audit land finding 6)
+B9b	2026-12-01	naval lane (D102)	2026-12-06	town_EW1_port (Lageta, vc13) moors its ships in a shut-in lake 600 m off its quay (+11.65 m of land out): naval_berth_table=1 with port_berths_<scene>.tsv (port_berths.py) in the build
+B5	2026-11-23	S5	2026-12-03	flora over fine water 2,847 texels (622 tree texels; rm89f1 had 33): the final weights' tree roles off fine ground under the sea or drawn water (build B)
+B2	2026-11-28	S5	2026-12-03	with --b2-frame its first true count: 470 props over 4 m with nothing under them; B11 names the structures; B2 goes back to a count guard
+B11	2026-11-28	S5 + D078 lane (town_V1)	2026-12-03	800 roots over 1 m: castle_village_EW4_2 vine rows 658 (1-2 m: a ground offset), castle_EW1 fences 46, Sargot 23 buildings (up to 26.8 m), 2 tile crates
+water_field	2026-11-21	S5 (One Water Field)	2026-12-06	drawn surface vs the plan p99 5.7 cm, worst 14.1 cm at (13818,23307): the line-23 bend (D042-D047); invisible in play, so either the bend's ribbons or a visible-level tolerance
+B12	2026-11-28	S5	2026-12-03	bridges (rm89vc11): a 6-bridge tangle round (2078,7032), the 518 m span with a 16 m bridge at its end, spans of 518, 278 and 207 m over the cap: the bridge rule in bridges.choose (build B)
+B13	2026-11-28	S5	2026-12-03	boulders (rm89vc11): 195 native cliff rocks on flat ground outside the hideouts: --boulder-rule 12 (build B)

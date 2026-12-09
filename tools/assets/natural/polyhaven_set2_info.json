@@ -1,0 +1,637 @@
+{
+ "ceramic_pot": {
+  "name": "Ceramic Pot",
+  "dimensions_mm": [
+   656.2502980232239,
+   501.7523765563965,
+   371.66545377112925
+  ],
+  "authors": [
+   "Aron \u0141yczek"
+  ],
+  "polycount": 3592
+ },
+ "cross_pein_hammer": {
+  "name": "Cross Pein Hammer",
+  "dimensions_mm": [
+   99.07165542244911,
+   24.275743402540684,
+   300.2498894929886
+  ],
+  "authors": [
+   "Tics"
+  ],
+  "polycount": 2124
+ },
+ "dead_tree_trunk": {
+  "name": "Dead Tree Trunk",
+  "dimensions_mm": [
+   3051.015019416809,
+   277.52751111984253,
+   290.43155536055565
+  ],
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "polycount": 101802
+ },
+ "dead_tree_trunk_02": {
+  "name": "Dead Tree Trunk 02",
+  "dimensions_mm": [
+   4053.7197589874268,
+   1056.6102862358093,
+   1055.4723739624023
+  ],
+  "authors": [
+   "Jenelle van Heerden",
+   "Rico Cilliers"
+  ],
+  "polycount": 155864
+ },
+ "dry_branches_medium_01": {
+  "name": "Dry Branches Medium 01",
+  "dimensions_mm": [
+   1059.486210346222,
+   1299.152910709381,
+   340.9853130578995
+  ],
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "polycount": 16803
+ },
+ "fern_02": {
+  "name": "Fern 02",
+  "dimensions_mm": [
+   1972.5302457809448,
+   1724.0281701087952,
+   427.6947118341923
+  ],
+  "authors": [
+   "Rob Tuytel",
+   "Rico Cilliers"
+  ],
+  "polycount": 6232
+ },
+ "food_apple_01": {
+  "name": "Food Apple 01",
+  "dimensions_mm": [
+   97.56118059158325,
+   95.90170904994011,
+   85.38994403897959
+  ],
+  "authors": [
+   "Oliver Harries"
+  ],
+  "polycount": 7012
+ },
+ "hatchet": {
+  "name": "Hatchet",
+  "dimensions_mm": [
+   26.022234931588173,
+   104.27016951143742,
+   288.7292727828026
+  ],
+  "authors": [
+   "James Ray Cock",
+   "Ulan Cabanilla"
+  ],
+  "polycount": 5250
+ },
+ "modular_wooden_pier": {
+  "name": "Modular Wooden Pier",
+  "dimensions_mm": [
+   3101.5628576278687,
+   19026.371479034424,
+   7515.67667722702
+  ],
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "polycount": 84780
+ },
+ "moss_01": {
+  "name": "Moss 01",
+  "dimensions_mm": [
+   838.9523178339005,
+   300.28730630874634,
+   298.94982278347015
+  ],
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "polycount": 246170
+ },
+ "mountainside": {
+  "name": "Mountainside",
+  "dimensions_mm": [
+   10214.37692642212,
+   5254.634857177734,
+   10526.674702763557
+  ],
+  "authors": [
+   "Dario Barresi",
+   "Rico Cilliers"
+  ],
+  "polycount": 287755
+ },
+ "namaqualand_boulder_03": {
+  "name": "Namaqualand Boulder 03",
+  "dimensions_mm": [
+   2407.663106918335,
+   3065.406084060669,
+   1473.654329776764
+  ],
+  "authors": [
+   "Jenelle van Heerden",
+   "Dario Barresi"
+  ],
+  "polycount": 121546
+ },
+ "namaqualand_boulder_04": {
+  "name": "Namaqualand Boulder 04",
+  "dimensions_mm": [
+   2523.1549739837646,
+   2500.7030963897705,
+   1904.316272586584
+  ],
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "polycount": 110746
+ },
+ "namaqualand_boulder_06": {
+  "name": "Namaqualand Boulder 06",
+  "dimensions_mm": [
+   675.0632524490356,
+   1213.3429050445557,
+   651.8799550831318
+  ],
+  "authors": [
+   "Greg Zaal",
+   "Jenelle van Heerden"
+  ],
+  "polycount": 204584
+ },
+ "nettle_plant": {
+  "name": "Nettle Plant",
+  "dimensions_mm": [
+   1084.1034203767776,
+   94.6834422647953,
+   218.78226287662983
+  ],
+  "authors": [
+   "Rob Tuytel",
+   "Rico Cilliers"
+  ],
+  "polycount": 46195
+ },
+ "picke_dirty_01": {
+  "name": "Picke Dirty 01",
+  "dimensions_mm": [
+   549.7921109199524,
+   69.11072321236134,
+   1115.6014502048492
+  ],
+  "authors": [
+   "Dennis Halbeck"
+  ],
+  "polycount": 6196
+ },
+ "pine_roots": {
+  "name": "Pine Roots",
+  "dimensions_mm": [
+   1772.075891494751,
+   1893.0891752243042,
+   154.80004251003265
+  ],
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "polycount": 162693
+ },
+ "rock_09": {
+  "name": "Rock 09",
+  "dimensions_mm": [
+   74.13503155112267,
+   144.81624960899353,
+   32.94885210925713
+  ],
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "polycount": 23280
+ },
+ "rock_face_01": {
+  "name": "Rock Face 01",
+  "dimensions_mm": [
+   7108.232021331787,
+   5624.304533004761,
+   4980.4371148347855
+  ],
+  "authors": [
+   "Dario Barresi"
+  ],
+  "polycount": 20174
+ },
+ "rock_face_02": {
+  "name": "Rock Face 02",
+  "dimensions_mm": [
+   4870.411515235901,
+   3472.859501838684,
+   4734.235167503357
+  ],
+  "authors": [
+   "Dario Barresi",
+   "Rico Cilliers"
+  ],
+  "polycount": 29566
+ },
+ "rock_moss_set_01": {
+  "name": "Rock Moss Set 01",
+  "dimensions_mm": [
+   8004.603862762451,
+   6948.764801025391,
+   1768.319845199585
+  ],
+  "authors": [
+   "Kless Gyzen"
+  ],
+  "polycount": 63127
+ },
+ "root_cluster_01": {
+  "name": "Root Cluster 01",
+  "dimensions_mm": [
+   4122.708559036255,
+   2682.776689529419,
+   1509.2801377177238
+  ],
+  "authors": [
+   "Jenelle van Heerden",
+   "Rico Cilliers"
+  ],
+  "polycount": 225261
+ },
+ "root_cluster_02": {
+  "name": "Root Cluster 02",
+  "dimensions_mm": [
+   2382.428765296936,
+   2705.4203748703003,
+   198.60657304525375
+  ],
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "polycount": 339641
+ },
+ "rusted_spade_01": {
+  "name": "Rusted Spade 01",
+  "dimensions_mm": [
+   168.1148111820221,
+   45.56426405906677,
+   1100.9047627449036
+  ],
+  "authors": [
+   "Blemonade"
+  ],
+  "polycount": 11436
+ },
+ "shrub_01": {
+  "name": "Shrub 01",
+  "dimensions_mm": [
+   2586.938261985779,
+   218.97432953119278,
+   395.9742886945605
+  ],
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "polycount": 282224
+ },
+ "shrub_02": {
+  "name": "Shrub 02",
+  "dimensions_mm": [
+   5340.904712677002,
+   2060.703456401825,
+   2070.5229938030243
+  ],
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "polycount": 52317
+ },
+ "shrub_03": {
+  "name": "Shrub 03",
+  "dimensions_mm": [
+   1366.9319450855255,
+   151.20302885770798,
+   402.78380597010255
+  ],
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "polycount": 16955
+ },
+ "shrub_04": {
+  "name": "Shrub 04",
+  "dimensions_mm": [
+   746.7864416539669,
+   186.9201734662056,
+   280.6698549538851
+  ],
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "polycount": 47813
+ },
+ "single_root": {
+  "name": "Single Root",
+  "dimensions_mm": [
+   555.1624298095703,
+   1835.9535336494446,
+   178.15251648426056
+  ],
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "polycount": 114424
+ },
+ "spinning_wheel_01": {
+  "name": "Spinning Wheel 01",
+  "dimensions_mm": [
+   489.3998056650162,
+   1024.8570144176483,
+   966.2211883987766
+  ],
+  "authors": [
+   "Sofia Pahaoja"
+  ],
+  "polycount": 52023
+ },
+ "stone_01": {
+  "name": "Stone 01",
+  "dimensions_mm": [
+   147.15217798948288,
+   89.41811323165894,
+   71.89157977700233
+  ],
+  "authors": [
+   "Dario Barresi",
+   "Rico Cilliers"
+  ],
+  "polycount": 71916
+ },
+ "stone_fire_pit": {
+  "name": "Stone Fire Pit",
+  "dimensions_mm": [
+   1448.4962224960327,
+   1433.234453201294,
+   388.32607865333557
+  ],
+  "authors": [
+   "Sebastian Platen"
+  ],
+  "polycount": 3887
+ },
+ "street_rat": {
+  "name": "Street Rat",
+  "dimensions_mm": [
+   32.26977214217186,
+   148.4108306467533,
+   34.03247334063053
+  ],
+  "authors": [
+   "Sean Buckley"
+  ],
+  "polycount": 14286
+ },
+ "sweet_potato": {
+  "name": "Sweet Potato",
+  "dimensions_mm": [
+   58.12427029013634,
+   60.989297926425934,
+   100.46296194195747
+  ],
+  "authors": [
+   "Jan Martens"
+  ],
+  "polycount": 2042
+ },
+ "treasure_chest": {
+  "name": "Treasure Chest",
+  "dimensions_mm": [
+   959.0365290641785,
+   522.853434085846,
+   618.9745217561722
+  ],
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "polycount": 103330
+ },
+ "tree_stump_01": {
+  "name": "Tree Stump 01",
+  "dimensions_mm": [
+   1425.5504608154297,
+   1590.3143286705017,
+   572.6675391197205
+  ],
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "polycount": 41046
+ },
+ "tree_stump_02": {
+  "name": "Tree Stump 02",
+  "dimensions_mm": [
+   1521.6976404190063,
+   1392.5331234931946,
+   522.0921486616135
+  ],
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "polycount": 62345
+ },
+ "wicker_basket_01": {
+  "name": "Wicker Basket 01",
+  "dimensions_mm": [
+   383.2242637872696,
+   295.01520097255707,
+   117.42293369024992
+  ],
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "polycount": 22276
+ },
+ "wine_barrel_01": {
+  "name": "Wine Barrel 01",
+  "dimensions_mm": [
+   741.9015169143677,
+   756.035715341568,
+   871.2633550167084
+  ],
+  "authors": [
+   "James Ray Cock"
+  ],
+  "polycount": 10820
+ },
+ "wooden_axe_03": {
+  "name": "Wooden Axe 03",
+  "dimensions_mm": [
+   50.4691693931818,
+   158.34461152553558,
+   631.799966096878
+  ],
+  "authors": [
+   "Ulan Cabanilla"
+  ],
+  "polycount": 3886
+ },
+ "wooden_barrels_01": {
+  "name": "Wooden Barrels 01",
+  "dimensions_mm": [
+   4440.432071685791,
+   3344.5359468460083,
+   956.7059241235256
+  ],
+  "authors": [
+   "James Ray Cock"
+  ],
+  "polycount": 33142
+ },
+ "wooden_bowl_01": {
+  "name": "Wooden Bowl 01",
+  "dimensions_mm": [
+   313.08163702487946,
+   309.1423809528351,
+   93.69255532510579
+  ],
+  "authors": [
+   "Oliver Harries"
+  ],
+  "polycount": 14122
+ },
+ "wooden_broom": {
+  "name": "Wooden Broom",
+  "dimensions_mm": [
+   490.23744463920593,
+   112.51410469412804,
+   1453.56784760952
+  ],
+  "authors": [
+   "Balen"
+  ],
+  "polycount": 14258
+ },
+ "wooden_bucket_01": {
+  "name": "Wooden Bucket 01",
+  "dimensions_mm": [
+   366.97085201740265,
+   342.2211855649948,
+   549.862340092659
+  ],
+  "authors": [
+   "James Ray Cock"
+  ],
+  "polycount": 5116
+ },
+ "wooden_bucket_02": {
+  "name": "Wooden Bucket 02",
+  "dimensions_mm": [
+   615.3266429901123,
+   616.3034439086914,
+   350.42548179626465
+  ],
+  "authors": [
+   "James Ray Cock"
+  ],
+  "polycount": 7252
+ },
+ "wooden_candlestick": {
+  "name": "Wooden Candlestick",
+  "dimensions_mm": [
+   98.3029305934906,
+   99.87897053360939,
+   219.74407136440277
+  ],
+  "authors": [
+   "Josh Dean"
+  ],
+  "polycount": 3328
+ },
+ "wooden_crate_01": {
+  "name": "Wooden Crate 01",
+  "dimensions_mm": [
+   825.2729177474976,
+   408.9537411928177,
+   349.6182831004262
+  ],
+  "authors": [
+   "James Ray Cock"
+  ],
+  "polycount": 6576
+ },
+ "wooden_crate_02": {
+  "name": "Wooden Crate 02",
+  "dimensions_mm": [
+   1166.325867176056,
+   529.1010439395905,
+   463.95453810691833
+  ],
+  "authors": [
+   "James Ray Cock",
+   "Jurita Burger"
+  ],
+  "polycount": 5176
+ },
+ "wooden_lantern_01": {
+  "name": "Wooden Lantern 01",
+  "dimensions_mm": [
+   221.04809433221817,
+   234.72441732883453,
+   530.1365610212088
+  ],
+  "authors": [
+   "James Ray Cock"
+  ],
+  "polycount": 8321
+ },
+ "wooden_stool_01": {
+  "name": "Wooden Stool 01",
+  "dimensions_mm": [
+   425.3551661968231,
+   442.36281514167786,
+   437.35266576914
+  ],
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "polycount": 10946
+ },
+ "wooden_stool_02": {
+  "name": "Wooden Stool 02",
+  "dimensions_mm": [
+   265.1771306991577,
+   183.12730640172958,
+   181.92848344915546
+  ],
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "polycount": 11146
+ },
+ "wooden_table_02": {
+  "name": "Wooden Table 02",
+  "dimensions_mm": [
+   1134.41663980484,
+   706.0248255729675,
+   799.5428870490286
+  ],
+  "authors": [
+   "Serhii Khromov"
+  ],
+  "polycount": 196
+ }
+}

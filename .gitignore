@@ -1,0 +1,34 @@
+# Build caches and generated data (multi-GB, rebuilt by the tools)
+tools/world/.cache/
+**/__pycache__/
+*.pyc
+*.npy
+*.pkl
+tools/world/p.out
+
+# C# build output
+CalradiaWorldEngine/obj/
+CalradiaWorldEngine/bin/
+
+# Scratch screenshots / previews
+screens/
+
+# Release packaging output (tools/package/package.py)
+dist/
+tools/harmonycheck/obj/
+tools/harmonycheck/bin/
+
+# Third-party asset downloads (Poly Haven scans etc.): kept outside the repo, never committed (tools/assets/natural)
+cwe_asset_sources/
+*.part
+CalradiaWorldEngine/RuntimeAssets/sky/*.dds
+# ...except the cloud noise atlas, which ships (sky_own_noise_file; CloudNoiseFileTests byte-compares it with CloudNoise.Atlas)
+!CalradiaWorldEngine/RuntimeAssets/sky/cwe_cloud_noise.dds
+CalradiaWorldEngine/RuntimeAssets/sky/*.png
+CalradiaWorldEngine/RuntimeAssets/sky/*.json
+tools/tests/CalradiaWorldEngine.Tests/bin/
+tools/tests/CalradiaWorldEngine.Tests/obj/
+tools/tests/CalradiaWorldEngine.GameLibTests/bin/
+tools/tests/CalradiaWorldEngine.GameLibTests/obj/
+CalradiaWorldEngine.AII/obj/
+CalradiaWorldEngine.AII/bin/

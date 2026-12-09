@@ -1,0 +1,30 @@
+# Names of the mod's combat clips (Gameplay/Combat/ClipNames). Change a name here when the editor import gives a clip
+# another name; no code change. A clip the agent's action set doesn't have is skipped (native's clip plays).
+
+# The 360-degree sector clips (COMBAT.md 9.4; tools/anim/make_swings.py writes them under these names).
+# {stage} ready | release | blocked; {anchor} 045 135 225 315; {half} a | b; {cls} 1h | 2h | staff | fist;
+# {mount} "_horseback" when mounted, else empty.
+swing_pattern=act_{stage}_swing_{anchor}{half}_{cls}{mount}
+
+# One clip named outright, over the pattern, e.g.:
+# swing.045a.1h.ready=act_ready_swing_045a_1h
+# swing.045a.1h.ready.horseback=act_ready_swing_045a_1h_horseback
+
+# CombatAnims (combat_anims): the shield punch, the dodges, the limp.
+shield_punch=act_cwe_shield_punch
+dodge_right=act_cwe_dodge_sidestep_right
+dodge_left=act_cwe_dodge_sidestep_left
+limp_walk=act_cwe_limp_walk_forward
+limp_set=as_human_warrior_cwe_limp
+limp_set_female=as_human_female_warrior_cwe_limp
+
+# Lasting wounds' rigid stand-ins (CombatWoundProps, combat_wound_props): prefab|bone|x,y,z|yaw,pitch,roll|size.
+# bone: a HumanBone (Head, HandL, HandR, CalfL, CalfR...); x,y,z: metres in the bone's frame; size: the prop's longest
+# side in metres (the prefab's bounding box is scaled to it). Native stand-ins until real meshes exist.
+prop.eye_left=hawk_strap|Head|-0.035,0.09,0.075|0,0,0|0.06
+prop.eye_right=hawk_strap|Head|0.035,0.09,0.075|0,0,0|0.06
+prop.blindfold=hawk_strap|Head|0,0.09,0.07|0,0,90|0.18
+prop.hook_left=kitchen_hook|HandL|0,0,0|0,0,0|0.14
+prop.hook_right=kitchen_hook|HandR|0,0,0|0,0,0|0.14
+prop.peg_left=bd_wood_stick_a|CalfL|0,0,0|0,0,0|0.42
+prop.peg_right=bd_wood_stick_a|CalfR|0,0,0|0,0,0|0.42

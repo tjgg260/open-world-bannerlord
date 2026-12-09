@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- R-158 (tools/design/AII_BRIDGE.md): the AI Influence bridge's glue. Built beside CalradiaWorldEngine.dll in the same module's
+       bin; loaded by AiiFacts.TryStart only when compat_aiinfluence_bridge=1 and AI Influence is loaded. TaleWorlds never loads it
+       (not in SubModule.xml), and our JitWarm never walks it (another assembly). AIInfluence.Modding.dll is referenced, never copied:
+       a second copy has its own empty storage (MODDING_API_EN.md). Without AI Influence installed this project is skipped. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>10.0</LangVersion>
+    <AssemblyName>CalradiaWorldEngine.AII</AssemblyName>
+    <RootNamespace>CalradiaWorldEngine.AII</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=CalradiaWorldEngine.AII</PathMap>
+    <BannerlordDir Condition="'$(BannerlordDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord</BannerlordDir>
+    <ModuleName Condition="'$(ModuleName)' == ''">CalradiaWorldEngine</ModuleName>
+    <ModuleDir>$(BannerlordDir)\Modules\$(ModuleName)</ModuleDir>
+    <OutputPath>$(ModuleDir)\bin\Win64_Shipping_Client</OutputPath>
+    <AiiModding>$(BannerlordDir)\Modules\AIInfluence\bin\Win64_Shipping_Client\AIInfluence.Modding.dll</AiiModding>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the main DLL as built into the same module (it builds this project after itself: no ProjectReference, no loop) -->
+    <Reference Include="$(OutputPath)\CalradiaWorldEngine.dll" Private="false" />
+    <Reference Include="$(AiiModding)" Private="false" Condition="Exists('$(AiiModding)')" />
+  </ItemGroup>
+
+  <!-- No AI Influence on this machine: nothing to build against. The DLL is built empty (AiiFacts.TryStart then logs "failed" and
+       stays off); a release is staged from a machine with AI Influence (stage_alpha checks the type is in it). -->
+  <ItemGroup Condition="!Exists('$(AiiModding)')">
+    <Compile Remove="**/*.cs" />
+  </ItemGroup>
+  <Target Name="NoAiiNoBridge" BeforeTargets="Build" Condition="!Exists('$(AiiModding)')">
+    <Warning Text="AI Influence is not installed ($(AiiModding)): CalradiaWorldEngine.AII.dll is not built." />
+  </Target>
+
+  <!-- Never ship AI Influence's API next to ours. -->
+  <Target Name="NoAiiCopy" AfterTargets="Build">
+    <Error Condition="Exists('$(OutputPath)\AIInfluence.Modding.dll')" Text="AIInfluence.Modding.dll was copied into $(OutputPath): reference it with Private=false only." />
+  </Target>
+
+</Project>

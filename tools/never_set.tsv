@@ -1,0 +1,6 @@
+# Levers a test word list (set:key=value), a run file or the shipping profile must never set to the value here: each one drew a
+# defect in a game run. tools/check_test_words.py refuses them; run_autotest.ps1 calls it before a ticket is written (R-132, 11-30:
+# D079 reached vc12's run through new_switches.py's all-on list). A defect row in look_qa\DEFECTS.md may also say
+# "never set: key=value" (check_test_words.py --defects reads those too). Columns: key, the forbidden value, defect, why.
+road_ruts	1	D079	the ruts draw as bright wooden planks and black squares on every road (vc10 run 20261127_153159); cut for 0.2
+road_ruts_native_maps	1	D079	vc10's native groove maps on the decals' tangent frame: the plank ridges (0 is the fix)

@@ -1,0 +1,23 @@
+# Which rules judge each inspector part (R-132 M5): a file the plan changes is claimed by a part (claims.tsv 'read' rows, column 'by'),
+# and these rules are run on it. Every rule of wi rules' default run is reached from some part (test_prebuild.py checks both ways).
+# part	rules	why
+kit.World.resolve	C2,C3,C7,C4,C5,S1,S2,S3,S4,S6,S7,S8,S9,W8,P8	every placed piece: its mesh, its count, its seat on the ground and water, its clips and doubles (P8: the region road kits)
+own.place	C2,S1,S2,S4,S6,W8,O1	our runtime assets, seated as the pieces are
+own.engine_ground	S1,S2,O1	a plan's coarse heights: the 'auto' height our models stand at (R-134)
+grounds.fine	S1,S2,S9f,S5,W1,W2,W3,W4,W5,W6,W7,W8,W10,W11,W12,R1,R2	the fine ground: what the pieces, the water and the roads sit on
+grounds.coarse	S1,S2,S9,W4,W6,W7	the coarse ground, drawn away from the player's ring
+grounds.window_origin	C7,S1,S2,S9	the window's frame: every place in scene metres
+flora.resolve	W9,S5,R4	the placed flora (trees in water, habitat)
+siege.resolve	C3s,S1s,S2s,W8s	the siege layer, judged on its own
+rules.w1	W1,W2,W3,W4,W5,W6,W7,W8,W10,W11,W12,S1,S2	the ribbons (sloped rivers) as drawn: every water rule, and what pieces stand in
+rules.w8	W1,W2,W3,W4,W5,W6,W7,W8,W10,W11,W12,S1,S2	the water field: where the game draws water
+rules.w9	W9,C3,S5,R4	the paint, palettes, masks and the settlements table
+rules.s3	S3,S1,S2	the D078 ground lift under native buildings (float_native_ground)
+rules.c3	C3,S1	the native props table against the packs
+road_rules.r1	R1,R2,R4,P6	the roads (and their ruts table: the run-time decal recipes)
+road_gate_rule.g1	G1	the roads at the settlements' gates (--road-gate-join's record and the built road weight)
+water.w6	W1,W2,W3,W4,W5,W6,W7,W8,W10,W11,W12,S1,S2	the water planes (pools, lakes, floods)
+water.w11	W11	the ship lanes
+geometry.s7	S7	bridges and their tangles
+contract.c1	C1	every file a build writes is claimed
+spawned.wild_sites	S1,S2,S4,S6,S7,S8,W8	the wayside sites game code places props at (WildSites; M7 T1): its props judged as pieces, the sites themselves in S8

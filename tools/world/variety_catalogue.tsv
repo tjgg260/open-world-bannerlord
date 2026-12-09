@@ -1,0 +1,490 @@
+# The native pieces a countryside rule could place (tools/world/variety_catalogue.py, R-138). placed / in_settlements: cwe_naval_rm89vc11's kit.
+family	culture	prefab	x0	y0	x1	y1	z0	z1	triangles	parts	body	hazards	placed	in_settlements	source
+barn		cwe_pb_cattle_shed	-6.94	-3.47	7.35	4.20	-2.84	4.03	52290	15	body		0	0	ours
+barn		cwe_pb_cattle_shed_long	-6.94	-3.47	7.83	11.14	-2.84	4.03	63328	18	body		0	0	ours
+barn		cwe_pb_hen_run	-3.06	-2.75	2.77	2.87	-0.90	2.38	17490	12	body		0	0	ours
+barn		wood_storage_a	-3.48	-6.58	3.68	2.89	-2.80	4.95	48744	19	body		5	8	native
+barn	aserai	aserai_village_barn_a	-9.49	-5.87	9.92	8.60	-3.17	6.90	7955	1	body		0	0	native
+barn	battania	battania_barn_a	-17.66	-5.40	15.23	12.06	-5.83	7.64	327814	178	body	no_shape	0	0	native
+barn	battania	battania_barn_b	-4.88	-4.41	5.69	8.79	-4.45	4.03	123425	34	body	no_shape	0	0	native
+barn	battania	battania_barn_c	-9.62	-4.41	7.87	6.62	-4.07	5.31	126937	138	body	no_shape	0	0	native
+barn	battania	battania_storage_wood_a	-4.52	-4.05	5.34	5.07	-1.94	5.09	42292	13	body	no_shape	0	0	native
+barn	battania	battania_storage_wood_b	-6.18	-3.79	5.80	5.03	-1.96	5.67	49786	20	body		0	0	native
+barn	battania	battania_storage_wood_c	-3.58	-4.25	3.59	3.05	-3.03	4.04	36732	19	body	no_shape	0	0	native
+barn	battania	battania_storage_wood_d	-6.41	-5.90	7.30	6.53	-1.36	4.24	94962	61	body	no_shape	0	0	native
+barn	empire	empire_house_shed_a	-2.49	-4.43	2.43	4.45	-1.44	5.28	21074	1	body		0	51	native
+barn	empire	empire_house_storage_a	-1.86	-1.59	1.93	1.65	-1.42	3.66	7333	1	body		0	32	native
+barn	empire	empire_village_barn_a	-8.44	-5.10	8.38	5.69	-3.90	8.54	8405	1	body		4	11	native
+barn	empire	empire_village_barn_a2	-8.44	-5.10	8.38	5.69	-3.90	8.54	8261	1	body		1	5	native
+barn	khuzait	khuzait_barn_a	-6.61	-5.52	6.66	5.23	-2.38	5.04	87744	1	body		0	0	native
+barn	sturgia	sturgia_village_barn_a	-11.71	-6.48	3.68	6.48	-3.39	5.64	44932	1	body		0	0	native
+barn	sturgia	sturgia_village_barn_b	-11.71	-6.48	3.68	6.48	-3.39	5.64	61401	1	body		0	0	native
+barn	vlandia	european_village_barn_a	-8.20	-6.75	8.30	6.25	-2.65	8.95	24055	1	body		7	37	native
+barn	vlandia	european_village_barn_b	-8.20	-6.75	8.30	6.25	-2.65	8.95	21203	1	body		0	59	native
+barn	vlandia	european_village_storage_a	-8.13	-5.83	6.59	5.74	-3.11	8.81	34086	1	body		0	41	native
+cart		bd_cart_a	-3.48	-1.11	0.97	1.12	0.00	2.17	13604	1	body		0	48	native
+cart		bd_cart_b	-0.70	-0.92	0.80	1.97	-0.02	1.19	3680	1	body		4	82	native
+cart		bd_cart_c	-0.88	-1.10	0.97	2.33	0.10	1.82	4322	1	body		28	45	native
+cart		bd_cartbroken_a	-1.58	-2.63	1.58	2.60	-0.06	2.29	3143	1	body		60	145	native
+cart		bd_cartbroken_b	-2.29	-3.02	2.27	2.83	-0.13	1.02	2225	1	body		0	276	native
+cart		bd_cartbroken_c	-2.45	-2.16	2.58	1.57	-0.09	1.65	1959	1	body		0	151	native
+cart		bd_cartbroken_d	-3.00	-1.69	2.59	1.11	-0.07	1.60	1622	1	body		0	82	native
+cart		bd_hay_cart_a	-1.38	-3.34	1.38	1.91	-0.08	2.07	50330	1	body		19	59	native
+cart		bd_hay_cart_b	-1.38	-3.34	1.38	1.91	-0.08	2.11	52911	1	body		29	147	native
+cart		bd_wheelbarrow_a	-3.07	-0.62	0.36	0.62	-0.03	1.25	6280	1	body		3	105	native
+cart		cwe_pb_handcart	-0.70	-0.92	0.80	1.97	-0.02	1.19	3680	1	body		0	0	ours
+cart		olive_cart_a	-3.48	-1.11	1.81	1.12	0.00	2.17	30532	9	body	no_shape	6	5	native
+fence		barn_fence_a	-0.04	-2.02	0.05	2.01	-0.05	2.04	96	1	body		0	632	native
+fence		barn_fence_b	-0.07	-1.48	0.02	2.49	-0.05	2.01	96	1	body		0	629	native
+fence		barn_fence_c	-0.04	-1.99	0.05	1.99	-0.05	1.96	96	1	body		0	511	native
+fence		barn_fence_d	-2.15	-0.16	1.76	0.11	-0.04	2.04	228	1	body		0	11	native
+fence		barn_fence_e	-1.03	-0.79	0.98	0.81	-0.04	2.04	228	1	body		0	5	native
+fence		fence_a	-3.04	-0.21	2.88	0.17	-0.37	2.00	954	1	body		1763	451	native
+fence		fence_b	-1.83	-0.21	1.72	0.12	-0.37	1.95	470	1	body		0	16	native
+fence		fence_c	-0.13	-0.10	0.12	0.14	-0.42	1.94	180	1	body		0	144	native
+fence		fence_d	-0.11	-0.09	0.10	0.12	-0.42	1.94	36	1	body		0	848	native
+fence		fence_e	-3.25	-0.18	3.25	0.18	-0.00	1.70	513	1	body		0	631	native
+fence		fence_f	-2.00	-0.15	2.00	0.15	-0.00	1.70	339	1	body		0	910	native
+fence		fence_g	-0.93	-0.13	0.93	0.13	0.04	1.71	174	1	body		0	311	native
+fence		fence_h	-0.06	-0.06	0.06	0.06	0.01	1.68	33	1	body		0	1307	native
+fence		fence_old_a1	-0.05	-0.07	1.20	0.06	-0.21	1.53	1160	1	body		4	45	native
+fence		fence_old_a2	-0.05	-0.10	1.35	0.09	-0.20	1.66	1381	1	body		0	47	native
+fence		fence_old_a3	-0.05	-0.09	1.21	0.09	-0.20	1.53	1593	1	body		0	108	native
+fence		fence_old_a4	-0.04	-0.12	3.32	0.10	-0.21	1.53	2690	1	body		88	792	native
+fence		fence_old_a5	-0.04	-0.09	3.32	0.15	-0.21	1.41	3156	1	body		16689	1435	native
+fence		fence_old_a6	-0.06	-0.06	0.06	0.05	-0.19	1.39	277	1	body		2	127	native
+fence		fence_old_b1	-0.04	-0.06	1.21	0.05	-0.25	1.63	274	1	body		0	13	native
+fence		fence_old_b2	-0.05	-0.06	1.21	0.07	-0.19	1.30	430	1	body		0	26	native
+fence		fence_old_b3	-0.04	-0.06	1.77	0.07	-0.20	1.23	624	1	body		0	12	native
+fence		fence_old_b4	-0.04	-0.07	1.81	0.05	-0.21	1.36	512	1	body		0	30	native
+fence		fence_old_b5	-0.04	-0.06	1.77	0.05	-0.22	1.26	336	1	body		0	144	native
+fence		fence_old_b6	-0.04	-0.09	5.37	0.13	-0.22	1.40	1522	1	body		0	172	native
+fence		fence_old_b7	-0.04	-0.04	0.04	0.04	-0.17	1.38	100	1	body		0	21	native
+fence		fence_old_c1	-0.09	-0.41	2.48	0.27	-0.43	1.68	1678	1	body		0	0	native
+fence		fence_old_c2	-0.19	-0.39	2.48	0.26	-0.43	1.66	1678	1	body		0	1	native
+fence		fence_old_c3	-0.19	-0.39	7.05	0.41	-0.43	1.75	5076	1	body		0	10	native
+fence		fence_old_c4	-0.13	-0.34	0.13	0.34	-0.43	1.68	886	1	body		0	6	native
+fence		stonewall_2a1	-3.41	-0.62	3.47	0.68	-3.93	1.29	2818	1	body		4	305	native
+fence		stonewall_2a2	-3.56	-0.81	3.37	0.65	-3.85	1.51	3006	1	body		0	435	native
+fence		stonewall_2a3	-3.45	-0.64	3.43	0.61	-3.84	1.29	4346	1	body		6	390	native
+fence		stonewall_2b1	-1.28	-0.54	1.28	0.53	-3.95	1.22	1728	1	body		4	425	native
+fence		stonewall_2b2	-1.28	-0.53	1.24	0.55	-3.95	0.98	2328	1	body		5	401	native
+fence		stonewall_2b3	-1.26	-0.55	1.25	0.58	-3.95	1.21	2464	1	body		18	1961	native
+fence		stonewall_2b4	-0.94	-0.41	1.60	0.49	-3.93	1.03	2088	1	body		2	414	native
+fence		stonewall_2c	-0.82	-0.71	0.84	0.71	-3.95	1.61	1534	1	body		2	782	native
+fence	aserai	fence_adobe_a	-2.64	-0.46	2.52	0.40	-0.39	1.59	162	1	body		0	0	native
+fence	aserai	fence_adobe_b	-2.64	-2.60	0.31	0.36	-0.39	1.58	198	1	body		0	0	native
+fence	aserai	fence_adobe_c	-1.81	-0.62	2.52	0.51	-0.39	1.55	997	1	body		0	0	native
+fence	empire	empire_garden_wall_a1	-1.78	-0.29	1.78	0.31	-0.76	1.11	1905	1	body		0	25	native
+fence	empire	empire_garden_wall_a2	-1.83	-0.29	1.81	0.33	-0.77	1.13	1814	1	body		0	14	native
+fence	empire	empire_garden_wall_a_damaged	-1.78	-0.36	1.79	0.34	-0.76	1.12	1995	1	body		0	7	native
+fence	empire	empire_garden_wall_a_end	-0.32	-0.37	0.33	0.35	-0.76	1.24	1224	1	body		0	0	native
+fence	empire	empire_garden_wall_a_round1	-1.49	-1.69	1.50	1.55	-0.77	1.14	2754	1	body		0	4	native
+fence	empire	empire_garden_wall_a_round2	-1.68	-1.22	0.17	0.91	-0.77	1.12	2164	1	body		0	1	native
+fence	empire	empire_garden_wall_a_short1	-0.97	-0.29	0.98	0.31	-0.76	1.12	1094	1	body		0	0	native
+fence	empire	empire_garden_wall_b1	-1.77	-0.29	1.79	0.31	-0.76	1.12	1905	1	body		0	62	native
+fence	empire	empire_garden_wall_b2	-1.83	-0.29	1.81	0.33	-0.77	1.11	1902	1	body		0	38	native
+fence	empire	empire_garden_wall_b_damaged	-1.78	-0.34	1.78	0.38	-0.76	1.12	2355	1	body		0	34	native
+fence	empire	empire_garden_wall_b_end	-0.33	-0.35	0.33	0.35	-0.76	1.23	1368	1	body		0	2	native
+fence	empire	empire_garden_wall_b_round1	-1.50	-1.69	1.49	1.55	-0.77	1.13	2868	1	body		0	7	native
+fence	empire	empire_garden_wall_b_round2	-1.68	-1.22	0.17	0.91	-0.77	1.11	2294	1	body		0	9	native
+fence	empire	empire_garden_wall_b_short1	-0.97	-0.28	0.98	0.29	-0.76	1.11	1088	1	body		0	18	native
+fence	empire	empire_garden_wall_c1	-1.79	-0.29	1.81	0.30	-0.76	1.11	1979	1	body		0	115	native
+fence	empire	empire_garden_wall_c2	-1.83	-0.29	1.81	0.33	-0.77	1.14	1914	1	body		8	194	native
+fence	empire	empire_garden_wall_c_end	-0.34	-0.37	0.33	0.35	-0.76	1.24	1246	1	body		0	40	native
+fence	empire	empire_garden_wall_c_round1	-1.49	-1.69	1.50	1.55	-0.77	1.15	2784	1	body		0	21	native
+fence	empire	empire_garden_wall_c_round2	-1.68	-1.22	0.18	0.91	-0.77	1.12	2224	1	body		0	15	native
+fence	empire	empire_garden_wall_c_short1	-0.96	-0.29	0.98	0.31	-0.76	1.12	1146	1	body		0	85	native
+fence	empire	empire_garden_wall_d1	-1.78	-0.33	1.81	0.33	-0.76	1.41	2460	1	body		6	83	native
+fence	empire	empire_garden_wall_d2	-1.76	-0.33	1.82	0.33	-0.76	1.41	2228	1	body		4	37	native
+fence	empire	empire_garden_wall_d_end	-0.34	-0.37	0.34	0.37	-1.14	1.25	1481	1	body		0	2	native
+fence	empire	empire_garden_wall_d_round1	-1.49	-1.69	1.54	1.57	-0.77	1.45	3677	1	body		2	7	native
+fence	empire	empire_garden_wall_d_round2	-1.72	-1.24	0.26	0.96	-0.76	1.45	2887	1	body		0	5	native
+fence	empire	empire_garden_wall_d_short1	-0.96	-0.32	1.02	0.32	-0.76	1.41	1637	1	body		0	25	native
+fence	empire	empire_garden_wall_top_a1	-0.15	-0.12	3.08	0.11	-0.58	3.65	232	1	body		0	18	native
+fence	empire	empire_garden_wall_top_a2	-0.16	-0.12	3.08	0.11	-0.60	3.65	230	1	body		0	20	native
+fence	empire	empire_garden_wall_top_a_end	-0.09	-0.11	0.09	0.09	-0.87	3.58	60	1	body		0	67	native
+fence	empire	empire_garden_wall_top_a_round1	-1.40	-1.55	1.38	1.56	-0.89	3.67	340	1	body		0	0	native
+fence	empire	empire_garden_wall_top_a_round2	-0.82	-1.04	0.79	0.90	-0.87	3.65	228	1	body		0	0	native
+fence	empire	empire_garden_wall_top_a_short	-0.82	-0.13	0.83	0.13	-0.87	3.65	112	1	body		0	1	native
+fence	empire	empire_garden_wall_top_b1	-1.61	-0.10	1.67	0.06	-0.09	1.03	286	1	body		0	95	native
+fence	empire	empire_garden_wall_top_b2	-1.63	-0.07	1.66	0.08	-0.10	1.02	252	1	body		0	122	native
+fence	empire	empire_garden_wall_top_b_end	-0.09	-0.07	0.05	0.07	-0.13	0.97	26	1	body		0	34	native
+fence	empire	empire_garden_wall_top_b_round1	-1.27	-1.55	1.29	1.42	-0.09	1.03	384	1	body		0	12	native
+fence	empire	empire_garden_wall_top_b_round2	-0.93	-1.06	0.76	0.81	-0.07	1.03	260	1	body		0	11	native
+fence	empire	empire_garden_wall_top_b_short	-0.57	-0.09	0.59	0.06	-0.09	1.02	98	1	body		0	34	native
+fence	empire	empire_garden_wall_top_c1	-1.62	-0.10	1.67	0.07	-0.09	1.11	402	1	body		0	15	native
+fence	empire	empire_garden_wall_top_c2	-1.63	-0.12	1.67	0.07	-0.09	1.12	402	1	body		0	13	native
+fence	empire	empire_garden_wall_top_c_end	-0.07	-0.06	0.07	0.07	-0.13	1.09	18	1	body		0	11	native
+fence	empire	empire_garden_wall_top_c_round1	-1.24	-1.55	1.28	1.37	-0.09	1.09	672	1	body		0	0	native
+fence	empire	empire_garden_wall_top_c_round2	-0.91	-1.07	0.78	0.79	-0.09	1.09	462	1	body		0	0	native
+fence	empire	empire_garden_wall_top_c_short	-0.56	-0.10	0.59	0.07	-0.09	1.09	122	1	body		0	29	native
+fence	empire	fence_empire_a	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		856	159	native
+fence	empire	fence_empire_a_01	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_02	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_03	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_04	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_06	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_10	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_11	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_12	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_13	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_14	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_15	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_16	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_17	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_a_18	-5.77	-0.22	0.17	0.13	-0.95	1.65	262	1	body		0	0	native
+fence	empire	fence_empire_b	-1.87	-0.09	0.17	0.10	-0.95	1.45	98	1	body		0	126	native
+fence	empire	fence_empire_c	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	27	native
+fence	empire	fence_empire_c_01	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	0	native
+fence	empire	fence_empire_c_02	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	0	native
+fence	empire	fence_empire_c_03	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	0	native
+fence	empire	fence_empire_c_05	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	0	native
+fence	empire	fence_empire_c_06	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	0	native
+fence	empire	fence_empire_c_08	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	0	native
+fence	empire	fence_empire_c_09	-0.07	-0.07	0.09	0.10	-0.95	1.45	26	1	body		0	0	native
+goods		bd_barrel_1	-0.44	-0.45	0.46	0.46	-0.01	1.17	7611	1	body		0	0	native
+goods		bd_barrel_2	-0.44	-0.45	0.46	0.46	-0.01	1.17	7611	1	body		0	0	native
+goods		bd_barrel_3	-0.44	-0.45	0.46	0.46	-0.01	1.17	7611	1	body		0	0	native
+goods		bd_barrel_a	-0.44	-0.45	0.46	0.46	-0.01	1.17	7611	1	body		236	3382	native
+goods		bd_barrel_b	-0.44	-0.45	0.46	0.46	-0.01	1.17	11784	1	body		103	924	native
+goods		bd_barrel_c	-1.01	-0.62	1.01	0.61	-0.15	1.33	30554	1	body		9	203	native
+goods		bd_barrel_d	-0.85	-0.62	0.85	0.62	-0.05	0.90	3745	1	body		1	163	native
+goods		bd_barrel_e	-0.70	-0.46	0.62	0.54	-0.02	1.18	2140	1	body		1	223	native
+goods		bd_barrel_f	-0.81	-0.56	0.80	0.56	-0.03	0.91	2015	1	body		6	290	native
+goods		bd_barrel_heap_a	-0.44	-0.45	1.47	0.55	-0.01	2.32	22833	3	body		36	271	native
+goods		bd_barrel_heap_b	-0.20	-0.67	1.93	0.68	-0.10	1.52	23195	5	body		15	160	native
+goods		bd_basket_a	-0.40	-0.39	0.40	0.39	0.00	1.05	3836	1	body		259	829	native
+goods		bd_basket_heap_a	-0.58	-1.31	1.54	0.58	-0.03	1.07	15270	8	body	no_shape	15	90	native
+goods		bd_basket_heap_a2	-0.90	-1.28	1.32	0.58	-0.09	1.07	15270	8	body	no_shape	3	45	native
+goods		bd_bucket_a	-0.26	-0.29	0.26	0.23	-0.02	0.57	8689	1	body		120	2883	native
+goods		bd_bucket_b	-0.26	-0.29	0.26	0.23	-0.02	0.57	8227	1	body		26	592	native
+goods		bd_heap_a	-1.68	-1.26	2.30	1.16	-0.07	1.76	30416	10	body	no_shape	11	178	native
+goods		bd_heap_b	-1.92	-1.02	1.87	1.15	-0.08	2.24	30416	10	body	no_shape	1	183	native
+goods		bd_heap_c	-1.34	-0.80	1.90	1.99	-0.13	1.29	39566	10	body	no_shape	30	298	native
+goods		bd_heap_d	-1.13	-1.31	1.89	1.40	-0.58	2.16	39566	10	body	no_shape	23	211	native
+goods		bd_heap_e	-1.90	-1.19	0.86	1.04	-0.06	1.21	36840	5	body		5	150	native
+goods		bd_log_and_axe	-0.38	-0.39	0.92	0.39	-0.01	1.06	1244	1	body		26	169	native
+goods		bd_manure_a	-1.26	-1.16	1.25	1.29	-0.05	1.00	4361	1	body		2	314	native
+goods		bd_plough_a	-1.87	-2.91	1.86	3.52	-0.03	1.65	28201	1	body		40	7	native
+goods		bd_plough_b	-1.86	-2.95	1.86	3.49	-0.01	1.65	15962	1	body		0	15	native
+goods		bd_plough_c	-1.88	-2.70	1.74	2.43	-0.25	1.84	15999	1	body		1	13	native
+goods		bd_sack_a	-0.49	-0.34	0.49	0.34	-0.00	1.23	1667	1	body		76	1477	native
+goods		bd_sack_b	-0.49	-0.32	0.49	0.31	-0.01	1.33	2854	1	body		202	3121	native
+goods		bd_sack_c	-0.65	-0.44	0.72	0.46	-0.02	0.54	1898	1	body		768	6967	native
+goods		bd_sack_heap_a	-0.65	-1.31	0.80	0.46	-0.04	0.96	5694	3	body		73	442	native
+goods		bd_sack_heap_b	-0.72	-1.39	2.05	1.04	-0.18	1.31	20878	11	body		32	225	native
+goods		bd_sack_heap_c	-1.72	-1.32	1.36	1.72	-0.67	1.33	23746	11	body		0	0	native
+goods		bd_straw_a	-1.71	-1.68	1.66	1.77	0.00	1.78	418	1	body		140	957	native
+goods		bd_straw_a_dark	-1.71	-1.68	1.66	1.77	0.00	1.78	793	1	body		5	48	native
+goods		bd_straw_b	-1.78	-0.61	1.75	0.77	-0.03	1.09	5503	1	body		2	167	native
+goods		bd_straw_b_dark	-1.78	-0.61	1.75	0.77	-0.03	1.09	1422	1	body		0	6	native
+goods		bd_straw_c	-1.78	-0.65	1.78	0.65	-0.50	0.99	4232	1	body		83	213	native
+goods		bd_straw_c_dark	-1.78	-0.65	1.77	0.65	-0.50	0.99	1964	1	body		0	5	native
+goods		bd_straw_d	-2.29	-2.80	2.83	2.43	-0.23	-0.01	104	1		no_shape	26	407	native
+goods		bd_straw_e	-0.34	-0.50	0.34	0.50	0.00	0.00	2	1		no_shape	1	58	native
+goods		bd_straw_f	-0.34	-0.50	0.35	0.50	0.00	0.00	2	1		no_shape	0	109	native
+goods		bd_straw_g	-0.31	-0.50	0.31	0.50	0.00	0.00	2	1		no_shape	0	81	native
+goods		bd_straw_h	-2.08	-1.50	2.26	1.72	0.00	0.00	23	1		no_shape	0	836	native
+goods		bd_trough_a	-1.78	-0.65	1.77	0.65	-0.50	0.99	3424	1	body		38	151	native
+goods		bd_urn_a	-0.47	-0.49	0.49	0.49	0.00	1.01	3557	1	body		7	195	native
+goods		bd_urn_b	-0.52	-0.46	0.47	0.48	0.00	1.01	3759	1	body		6	131	native
+goods		bd_urn_cloth	-0.52	-0.46	0.47	0.48	-0.34	0.05	2572	1		no_shape	0	9	native
+goods		bd_wood_c	-1.99	-0.44	1.82	0.46	-0.00	0.29	40	1		no_shape	144	1981	native
+goods		bd_wood_heap_a	-1.20	-0.81	1.09	0.35	-0.01	1.12	3236	1	body		56	295	native
+goods		bd_wood_heap_b	-2.08	-1.21	2.21	1.13	-0.02	1.94	2278	1	body		45	781	native
+goods		bd_wood_heap_c	-2.76	-1.20	3.14	1.07	-0.02	1.14	2752	1	body		146	3368	native
+goods		bd_wood_heap_d	-0.97	-1.40	0.97	1.39	-0.02	4.37	5443	1	body		9	83	native
+goods		bd_wood_heap_e	-0.89	-1.64	0.89	1.64	0.00	4.15	4658	1	body		6	104	native
+goods		bd_wood_heap_f	-1.67	-1.90	1.66	1.90	-0.02	4.10	8492	1	body		3	283	native
+goods		crate_a	-0.54	-0.45	0.53	0.46	-0.01	0.74	3512	1	body		7	291	native
+goods		crate_b	-0.54	-0.45	0.53	0.47	-0.01	0.74	3673	1	body		18	478	native
+goods		crate_c	-0.61	-0.43	0.59	0.46	-0.01	1.03	4085	1	body		2	70	native
+goods		cwe_pb_apples	-0.33	-0.32	0.32	0.33	0.00	0.48	2619	1	body		0	0	ours
+goods		cwe_pb_boards	-0.77	-0.50	0.82	0.49	-0.05	2.17	4435	1	body		0	0	ours
+goods		cwe_pb_cabbages	-0.53	-0.51	0.51	0.53	0.00	0.50	3264	1	body		0	0	ours
+goods		cwe_pb_flour_sacks	-0.77	-0.45	0.75	0.47	-0.02	0.76	1794	1	body		0	0	ours
+goods		cwe_pb_grain_sacks	-0.83	-0.48	0.92	0.48	-0.01	0.89	1746	1	body		0	0	ours
+goods		cwe_pb_grapes	-0.71	-0.39	0.70	0.38	-0.01	0.62	6166	1	body		0	0	ours
+goods		cwe_pb_hides	-0.41	-0.70	0.38	0.69	-0.03	0.46	2312	1	body		0	0	ours
+goods		cwe_pb_leeks	-0.62	-0.61	0.61	0.64	-0.00	0.80	3661	1	body		0	0	ours
+goods		cwe_pb_log_pile	-0.66	-3.01	0.66	3.01	-0.29	1.85	2336	1	body		0	0	ours
+goods		cwe_pb_melons	-0.50	-0.49	0.49	0.50	-0.00	0.74	1226	1	body		0	0	ours
+goods		cwe_pb_olives	-0.39	-0.39	0.39	0.39	-0.00	0.57	1146	1	body		0	0	ours
+goods		cwe_pb_wool	-0.67	-0.37	0.70	0.40	-0.01	0.82	2573	1	body		0	0	ours
+goods		cwe_pb_wool_bales	-1.48	-0.99	1.48	1.00	-0.06	1.34	5797	1	body		0	0	ours
+goods		stand_straw_a	-3.97	-2.92	3.80	2.38	-1.63	6.63	1151	1	body		84	85	native
+goods		stand_straw_b	-3.97	-2.92	3.80	2.11	-1.63	6.63	1433	1	body		57	122	native
+goods	aserai	bd_basket_aserai_a	-0.39	-0.43	0.39	0.43	0.00	1.21	2094	1	body		9	73	native
+goods	aserai	bd_basket_aserai_b	-0.31	-0.34	0.31	0.34	-0.00	0.94	2434	1	body		33	205	native
+goods	aserai	bd_basket_aserai_c	-0.41	-0.39	0.42	0.40	0.00	1.12	2400	1	body		10	175	native
+goods	aserai	bd_basket_aserai_d	-0.31	-0.31	0.31	0.31	0.00	0.95	1855	1	body		9	186	native
+goods	aserai	bd_basket_aserai_e	-0.39	-0.43	0.39	0.43	0.00	0.93	1843	1	body		11	182	native
+goods	aserai	bd_basket_heap_aserai_a	-1.14	-1.00	1.18	0.43	-0.00	1.21	10626	5	body		3	53	native
+goods	aserai	bd_basket_heap_aserai_b	-1.03	-1.26	0.99	0.43	-0.03	1.47	10626	5	body		1	49	native
+house	aserai	aserai_village_house_a	-6.93	-5.84	8.16	6.97	-3.56	6.75	7082	1	body		0	0	native
+house	aserai	aserai_village_house_b	-7.21	-8.90	7.69	7.71	-3.36	7.56	11367	1	body		0	0	native
+house	aserai	aserai_village_house_c	-10.86	-10.19	10.79	10.19	-4.93	7.92	37513	1	body		0	0	native
+house	battania	pict_houses_b	-4.73	-5.19	4.73	4.48	-3.97	8.61	34373	1	body		2	51	native
+house	battania	pict_houses_c	-7.37	-3.33	7.36	3.36	-4.01	5.40	40599	1	body		0	49	native
+house	battania	pict_houses_d	-7.34	-3.38	7.32	3.39	-3.99	6.75	47246	1	body		2	36	native
+house	battania	pict_houses_e	-9.67	-10.49	9.72	10.09	-3.86	12.17	43211	1	body		2	21	native
+house	battania	pict_houses_f	-9.67	-10.30	9.72	10.09	-3.86	11.39	51438	1	body		0	39	native
+house	battania	pict_houses_g	-9.76	-10.12	9.77	10.20	-3.86	12.63	43416	1	body		0	37	native
+house	battania	pict_houses_h	-12.48	-5.10	12.60	4.95	-3.96	5.38	36400	1	body		2	34	native
+house	battania	pict_houses_m	-10.64	-6.33	10.90	6.50	-3.94	7.40	12972	1	body		2	75	native
+house	battania	pict_houses_storage	-3.30	-3.70	3.30	3.29	-3.18	3.80	6152	1	body		1	106	native
+house	empire	empire_house_a	-5.54	-4.72	7.59	7.83	-1.40	12.23	83713	3	body	no_shape	0	24	native
+house	empire	empire_house_b	-4.78	-6.30	5.67	5.88	-1.59	8.47	34949	3	body	no_shape	0	41	native
+house	empire	empire_house_c	-9.23	-10.21	9.35	11.36	-4.05	15.68	59618	3	body	no_shape	0	15	native
+house	empire	empire_house_d	-12.43	-9.34	12.79	13.21	-4.03	20.87	93974	3	body	no_shape	0	13	native
+house	empire	empire_village_house_a	-12.43	-8.75	10.42	8.27	-4.21	13.19	19626	1	body		2	33	native
+house	empire	empire_village_house_b	-6.54	-5.25	6.99	7.40	-4.20	7.71	7911	1	body		4	56	native
+house	empire	empire_village_house_c	-14.73	-14.56	16.26	11.20	-4.39	13.59	40309	2	body		2	14	native
+house	empire	empire_village_house_d	-6.02	-5.25	6.02	5.25	-3.38	6.52	10306	1	body		5	23	native
+house	empire	roman_house_big_a	-18.91	-20.56	18.54	20.08	-4.31	16.40	37948	1	body		0	5	native
+house	empire	roman_houses_a	-6.17	-5.53	6.98	8.05	-1.89	8.77	6904	1	body		0	14	native
+house	empire	roman_houses_b	-6.05	-11.83	5.95	9.28	-2.71	10.96	9027	2	body		0	14	native
+house	empire	roman_houses_c	-8.21	-6.75	10.11	9.00	-3.26	14.37	10912	1	body		0	10	native
+house	khuzait	khuzait_house_a	-8.21	-5.83	7.87	4.80	-1.96	8.25	25698	2	body	no_shape	0	0	native
+house	khuzait	khuzait_house_b	-18.81	-13.77	14.26	15.49	-3.49	8.78	89747	5	body	no_shape	0	0	native
+house	khuzait	khuzait_house_c	-12.43	-11.37	12.42	11.38	-2.15	8.31	67324	5	body	no_shape	0	0	native
+house	khuzait	khuzait_house_d	-12.35	-10.15	10.95	13.48	-2.03	11.46	72823	4	body	no_shape	0	0	native
+house	khuzait	khuzait_house_e2	-14.74	-16.06	14.92	15.94	-2.43	8.85	85461	5	body	no_shape	0	0	native
+house	khuzait	khuzait_house_f2	-6.94	-7.52	14.24	12.86	-1.66	8.46	42939	4	body	no_shape	0	0	native
+house	khuzait	khuzait_house_g	-13.59	-12.30	13.36	12.89	-2.36	11.40	62052	4	body	no_shape	0	0	native
+house	khuzait	khuzait_village_house_a	-7.17	-6.67	6.88	6.40	-2.37	4.18	21225	1	body		0	0	native
+house	khuzait	khuzait_village_house_b	-6.61	-5.52	6.66	5.23	-2.12	5.31	22691	1	body		0	0	native
+house	khuzait	khuzait_village_house_c	-6.11	-5.29	5.31	4.97	-2.36	5.13	18377	1	body		0	0	native
+house	khuzait	khuzait_village_house_g	-5.18	-3.85	5.52	4.35	-2.51	4.99	18330	1	body		0	0	native
+house	khuzait	khuzait_village_house_h	-6.40	-5.07	6.00	4.75	-2.20	4.71	21021	1	body		0	0	native
+house	sturgia	sturgia_house_a	-12.38	-10.90	8.48	7.22	-3.29	10.00	55270	4	body	no_shape	0	0	native
+house	sturgia	sturgia_house_b	-8.39	-13.42	10.06	12.01	-3.16	10.31	43335	3	body	no_shape	0	0	native
+house	sturgia	sturgia_house_c	-6.22	-8.99	9.27	10.92	-3.45	8.31	43643	3	body	no_shape	0	0	native
+house	sturgia	sturgia_house_d	-11.06	-12.62	13.84	12.71	-3.29	11.51	79814	4	body	no_shape	0	0	native
+house	sturgia	sturgia_village_house_a	-6.96	-5.16	7.05	5.16	-2.91	5.81	64501	1	body		0	0	native
+house	sturgia	sturgia_village_house_b	-7.59	-7.41	7.45	7.59	-3.32	8.13	72535	1	body		0	0	native
+house	sturgia	sturgia_village_house_c	-9.76	-5.46	9.94	5.55	-2.77	6.79	106106	1	body		0	0	native
+house	sturgia	sturgia_village_house_d	-6.58	-6.80	6.52	7.11	-3.37	8.13	73619	1	body		0	0	native
+house	sturgia	sturgia_village_house_entrance	-1.86	-2.34	1.87	2.34	-2.89	3.63	24580	1	body		0	0	native
+house	sturgia	sturgia_village_house_f	-9.46	-10.96	7.05	5.18	-2.92	5.77	109743	1	body		0	0	native
+house	sturgia	sturgia_village_house_g	-9.76	-8.68	9.94	5.55	-2.83	6.79	131530	1	body		0	0	native
+house	sturgia	sturgia_village_house_window	-1.44	-0.95	1.44	0.96	-0.01	0.96	2954	1	body		0	0	native
+house	vlandia	european_village_house_a	-13.65	-7.42	13.70	7.39	-2.52	9.90	28026	1	body		114	54	native
+house	vlandia	european_village_house_b	-10.59	-7.65	10.69	7.37	-2.70	11.32	29720	1	body		10	42	native
+house	vlandia	european_village_house_c	-7.99	-5.83	6.59	5.74	-2.92	8.81	19256	1	body		10	57	native
+house	vlandia	european_village_house_d	-8.13	-5.83	6.59	5.74	-3.11	8.81	28938	1	body		0	12	native
+house	vlandia	european_village_house_f	-17.46	-9.02	17.22	8.86	-2.50	11.93	40194	1	body		4	35	native
+hut		hut_a	-3.47	-2.22	3.48	2.42	-1.71	4.55	1878	1	body		318	68	native
+hut		hut_b	-4.57	-3.13	4.36	2.42	-1.94	5.74	2666	1	body		444	95	native
+hut		hut_b_fishing	-6.01	-4.20	7.12	3.83	-1.94	6.27	122016	41	body	no_shape	3	33	native
+hut		hut_c	-3.31	-2.22	3.18	2.39	-1.91	4.95	980	1	body		162	300	native
+hut		hut_c_fishing	-3.31	-2.27	3.18	3.02	-1.91	4.95	57703	14	body	no_shape	6	24	native
+hut		hut_d	-2.19	-1.41	1.94	1.52	-1.09	2.75	1506	1	body		47	99	native
+log		brushwood_a	-0.42	-1.39	0.42	1.39	-0.01	0.16	17	1		no_shape	79	270	native
+log		brushwood_b	-0.85	-0.61	0.85	0.61	-0.00	0.07	26	1		no_shape	66	120	native
+log		brushwood_c	-0.82	-1.22	0.82	1.22	-0.03	0.18	24	1		no_shape	73	149	native
+log		brushwood_d	-0.84	-0.95	0.84	0.95	0.00	0.06	8	1		no_shape	76	55	native
+log		brushwood_e	-0.85	-1.91	0.85	1.91	-0.03	0.12	23	1		no_shape	82	115	native
+log		brushwood_f	-0.64	-0.81	0.64	0.81	-0.04	0.09	13	1		no_shape	93	61	native
+log		forest_ruinous_pine_a	-0.46	-0.81	11.79	0.38	-0.02	0.75	236	1	body		26	13	native
+log		forest_ruinous_pine_b	-0.07	-0.54	7.01	1.13	-0.09	1.49	226	1	body		30	7	native
+log		forest_ruinous_pine_c	-0.05	-0.42	4.96	0.99	-0.04	0.81	174	1	body		22	10	native
+log		forest_ruinous_tree_a	-0.46	-0.81	11.79	0.38	-0.02	0.75	236	1	body		23	9	native
+log		forest_ruinous_tree_b	-0.07	-0.54	7.01	1.18	-0.09	1.53	226	1	body		0	30	native
+log		forest_ruinous_tree_beech__broken_a	-0.10	-0.12	0.16	0.16	-0.72	1.97	87	1	body		78	1	native
+log		forest_ruinous_tree_beech__broken_b	-0.13	-0.57	9.28	1.12	-0.79	1.16	409	1	body		0	9	native
+log		forest_ruinous_tree_beech__broken_c	-0.10	-0.12	0.16	0.16	-0.72	1.97	87	1	body		74	107	native
+log		forest_ruinous_tree_beech__broken_d	-0.13	-0.57	9.28	1.12	-0.79	1.16	409	1	body		66	7	native
+log		forest_ruinous_tree_beech__cutted_a	-1.14	-0.99	1.30	1.31	-0.85	0.84	344	1	body		68	9	native
+log		forest_ruinous_tree_beech__cutted_b	-1.14	-0.99	1.30	1.31	-0.85	0.84	344	1	body		70	15	native
+log		forest_ruinous_tree_beech_a	-0.05	-0.41	4.95	1.04	-0.04	0.81	310	1	body		0	17	native
+log		forest_ruinous_tree_beech_b	-0.11	-0.44	6.97	1.28	-0.09	1.53	366	1	body		0	8	native
+log		forest_ruinous_tree_beech_c	-0.46	-0.81	11.79	0.38	-0.03	0.74	428	1	body		0	6	native
+log		forest_ruinous_tree_beech_d	-0.05	-0.41	4.95	1.04	-0.04	0.81	310	1	body		0	2	native
+log		forest_ruinous_tree_beech_e	-0.11	-0.44	6.97	1.28	-0.09	1.53	366	1	body		0	48	native
+log		forest_ruinous_tree_beech_f	-0.46	-0.81	11.79	0.38	-0.03	0.74	428	1	body		0	5	native
+log		forest_ruinous_tree_c	-0.05	-0.42	4.96	1.04	-0.04	0.81	174	1	body		0	77	native
+log		forest_ruinous_tree_palm_a	-8.74	-0.21	0.01	0.39	-0.02	0.47	308	1	body		0	0	native
+log		forest_ruinous_tree_palm_b	-5.00	-0.22	0.01	0.31	-0.02	0.50	288	1	body		0	0	native
+log		log_beech_a	-0.30	-2.81	0.30	2.81	-0.05	0.48	364	1	body		117	8	native
+log		log_beech_b	-0.26	-3.02	0.26	3.02	-0.05	0.48	492	1	body		131	0	native
+log		log_beech_c	-0.27	-2.90	0.27	2.90	-0.06	0.50	526	1	body		113	0	native
+log		log_beech_d	-0.26	-1.56	0.26	1.56	-0.01	0.45	236	1	body		127	0	native
+log		log_beech_e	-0.23	-0.78	0.23	0.78	0.02	0.42	170	1	body		0	3	native
+log		log_beech_f	-0.23	-0.76	0.23	0.76	0.02	0.42	168	1	body		0	0	native
+log		log_beech_group_a	-1.29	-3.28	1.29	3.28	-0.13	1.50	6068	1	body		0	1	native
+log		log_beech_group_b	-0.66	-3.11	0.66	3.11	-0.29	1.85	4730	1	body		0	1	native
+log		log_beech_group_c	-0.67	-3.11	0.67	3.11	-0.29	1.85	3844	1	body		0	0	native
+log		log_beech_group_d	-0.78	-2.27	0.78	2.27	-0.06	0.70	894	1	body		0	1	native
+log		log_beech_group_e	-1.43	-2.37	1.43	2.37	-0.07	1.10	4564	1	body		0	8	native
+log		log_beech_group_f	-0.82	-2.37	0.82	2.37	-0.07	1.02	2822	1	body		0	2	native
+log		log_beech_group_g	-0.44	-2.13	0.44	2.13	-0.04	0.79	1340	1	body		0	6	native
+log		log_beech_group_h	-0.38	-2.37	0.38	2.37	-0.07	0.64	1100	1	body		0	5	native
+log		log_pine_a	-0.31	-3.03	0.31	3.03	-0.03	0.47	426	1	body		32	27	native
+log		log_pine_b	-0.29	-2.97	0.29	2.97	-0.09	0.53	478	1	body		25	42	native
+log		log_pine_c	-0.28	-3.03	0.28	3.03	-0.07	0.51	524	1	body		18	23	native
+log		log_pine_d	-0.30	-2.81	0.30	2.81	-0.07	0.51	406	1	body		14	6	native
+log		log_pine_e	-0.26	-3.02	0.26	3.02	-0.05	0.48	492	1	body		28	43	native
+log		log_pine_f	-0.31	-2.81	0.31	2.81	-0.11	0.55	418	1	body		0	23	native
+log		log_pine_g	-0.27	-3.01	0.27	3.01	-0.05	0.49	468	1	body		21	18	native
+log		log_pine_group_a	-1.55	-3.28	1.55	3.28	-0.13	1.17	5484	1	body		1	20	native
+log		log_pine_group_b	-1.29	-3.28	1.29	3.28	-0.13	1.50	6068	1	body		0	7	native
+log		log_pine_group_c	-1.36	-3.27	1.36	3.27	-0.29	1.85	5384	1	body		1	18	native
+log		log_pine_group_d	-0.66	-3.11	0.66	3.11	-0.29	1.85	4730	1	body		0	5	native
+log		log_pine_group_e	-0.67	-3.11	0.67	3.11	-0.29	1.85	3844	1	body		0	12	native
+log		log_pine_group_f	-0.66	-3.01	0.66	3.01	-0.29	1.85	2336	1	body		0	8	native
+log		log_pine_group_g	-0.78	-2.27	0.78	2.27	-0.06	0.70	894	1	body		2	20	native
+log		log_pine_group_h	-1.27	-2.37	1.27	2.37	-0.11	1.33	6134	1	body		0	21	native
+log		log_pine_group_i	-1.43	-2.37	1.43	2.37	-0.07	1.10	4564	1	body		0	22	native
+log		log_pine_group_j	-0.82	-2.37	0.82	2.37	-0.07	1.02	2822	1	body		0	16	native
+log		log_pine_group_k	-0.38	-2.37	0.38	2.37	-0.07	0.64	1100	1	body		3	13	native
+log		log_pine_group_l	-0.44	-2.13	0.44	2.13	-0.04	0.79	1340	1	body		0	17	native
+log		log_pine_h	-0.27	-2.90	0.27	2.90	-0.06	0.50	526	1	body		37	35	native
+log		log_pine_i	-0.26	-1.56	0.26	1.56	-0.01	0.45	236	1	body		2	36	native
+log		log_pine_j	-0.23	-0.78	0.23	0.78	0.02	0.42	170	1	body		4	65	native
+log		log_pine_k	-0.23	-0.76	0.23	0.76	0.02	0.42	168	1	body		3	16	native
+log		log_pine_m	-0.19	-0.21	0.19	0.21	-2.53	2.46	80	1	body		0	279	native
+log		log_tree_high_a	-0.29	-2.97	0.29	2.97	-0.09	0.53	478	1	body		26	6	native
+log		log_tree_high_b	-0.28	-3.03	0.28	3.03	-0.07	0.51	524	1	body		29	37	native
+log		log_tree_high_c	-0.27	-2.90	0.27	2.90	-0.06	0.50	526	1	body		117	43	native
+log		log_tree_high_d	-0.26	-1.56	0.26	1.56	-0.01	0.45	236	1	body		115	33	native
+log		log_tree_high_e	-0.23	-0.78	0.23	0.78	0.02	0.42	170	1	body		0	16	native
+log		log_tree_high_f	-0.23	-0.76	0.23	0.76	0.02	0.42	168	1	body		0	13	native
+log		log_tree_high_group_a	-1.55	-3.28	1.55	3.28	-0.13	1.17	5484	1	body		6	29	native
+log		log_tree_high_group_b	-0.66	-3.01	0.66	3.01	-0.29	1.85	2336	1	body		0	11	native
+log		log_tree_high_group_c	-0.78	-2.27	0.78	2.27	-0.06	0.70	894	1	body		0	28	native
+log		log_tree_high_group_d	-0.82	-2.37	0.82	2.37	-0.07	1.02	2822	1	body		0	22	native
+log		log_tree_high_group_e	-0.44	-2.13	0.44	2.13	-0.04	0.79	1340	1	body		0	13	native
+log		log_tree_high_group_f	-0.38	-2.37	0.38	2.37	-0.07	0.64	1100	1	body		0	7	native
+marker		river_crossing_brown	-0.87	-0.87	0.86	0.91	-0.29	0.15	274	5		no_shape	0	0	native
+marker		river_crossing_grey	-0.87	-0.77	0.86	0.91	-0.29	0.15	274	5		no_shape	0	0	native
+marker	battania	bd_battania_landmark_statue_a	-3.28	-3.53	3.26	3.42	-0.08	7.68	22504	1	body		3	0	native
+marker	battania	bd_battania_landmark_statue_b	-3.28	-3.53	3.26	3.42	-0.03	8.33	22502	1	body		0	0	native
+marker	battania	bd_battania_landmark_statue_b_moss	-3.28	-3.53	3.26	3.42	-0.03	8.33	30658	1	body		0	4	native
+marker	battania	bd_battania_landmark_statue_foundation	-0.86	-0.92	0.85	0.95	-0.15	3.64	17582	1	body		0	0	native
+marker	battania	bd_battania_landmark_statue_foundation_moss	-0.87	-0.93	0.85	0.95	-0.12	3.66	23666	1	body		0	5	native
+marker	battania	bd_battania_landmark_statue_foundation_tree	-1.79	-1.95	1.87	1.94	-0.15	6.15	30990	1	body		0	0	native
+marker	battania	bd_battania_statue_a	-0.10	-0.07	0.10	0.12	0.00	0.44	908	1	body		0	3	native
+marker	battania	bd_battania_statue_b	-0.09	-0.09	0.09	0.09	0.00	0.48	792	1	body		0	6	native
+marker	battania	bd_battania_statue_boudica	-0.37	-0.40	0.37	0.40	-0.13	3.10	3524	1	body		0	1	native
+marker	battania	bd_battania_statue_female_medium	-0.37	-0.37	0.37	0.37	-0.03	2.25	2625	1	body		0	0	native
+marker	battania	bd_battania_statue_female_small	-0.35	-0.32	0.35	0.33	-0.05	1.44	2168	1	body		0	0	native
+marker	battania	bd_battania_statue_female_tall	-0.37	-0.37	0.37	0.37	-0.04	2.57	2719	1	body		0	0	native
+marker	battania	bd_battania_statue_male_medium	-0.34	-0.33	0.33	0.34	-0.03	2.37	1361	1	body		0	1	native
+marker	battania	bd_battania_statue_male_small	-0.31	-0.29	0.31	0.29	-0.05	1.54	874	1	body		0	0	native
+marker	empire	empire_house_shrine_a	-5.53	-5.68	5.56	5.56	-3.23	13.69	84704	1	body		4	4	native
+marker	empire	empire_statue_bust_a	-0.31	-0.31	0.35	0.31	-0.01	2.40	5926	1	body		0	13	native
+marker	empire	empire_statue_plinth_a	-0.61	-0.57	0.61	0.58	-0.74	1.68	818	1	body		0	4	native
+marker	empire	empire_statue_plinth_b	-0.61	-0.61	0.61	0.61	-0.70	1.62	2066	1	body		0	0	native
+marker	empire	empire_statue_plinth_c	-1.08	-1.08	1.08	1.08	-2.66	3.40	3970	1	body		0	3	native
+marker	empire	empire_statue_plinth_d	-1.08	-1.68	1.08	1.67	-2.66	3.27	4438	1	body		0	5	native
+marker	empire	empire_statue_plinth_e	-1.59	-2.94	1.59	2.94	-2.66	3.27	5224	1	body		0	0	native
+marker	sturgia	bd_sturgia_statue	-0.04	-0.09	0.05	0.09	-0.00	0.32	1783	1	body		0	0	native
+mill	battania	battania_watermill	-4.22	-7.67	4.56	5.59	-4.62	6.44	8025	2	body	script:WindMill	0	0	native
+mill	battania	battania_watermill_base	-4.22	-5.45	4.56	5.59	-4.62	6.44	4849	1	body		0	4	native
+mill	battania	battania_watermill_mill	-2.84	-2.33	2.84	0.83	-2.82	2.82	3176	1	body	script:WindMill	0	3	native
+mill	battania	battania_windmill	-5.01	-5.47	5.09	5.09	-4.00	20.27	11245	1	body		0	19	native
+mill	sturgia	sturgia_windmill_a	-3.44	-3.45	3.43	12.41	-3.49	12.76	10734	2	body		0	0	native
+mill	sturgia	sturgia_windmill_fan_a_close	-8.01	-2.82	8.01	2.82	-8.72	8.72	7187	1	body	script:AmbientSoundEmitter,script:WindMill	0	0	native
+mill	sturgia	sturgia_windmill_fan_a_open	-8.01	-2.82	8.01	2.82	-8.72	8.72	4723	1	body	script:AmbientSoundEmitter,script:WindMill	0	0	native
+rock		rock_001	-0.20	-0.16	0.21	0.14	-0.10	0.08	181	1	body		15	165	native
+rock		rock_002	-0.17	-0.13	0.18	0.12	-0.08	0.08	137	1	body		0	5	native
+rock		rock_003	-0.11	-0.11	0.15	0.11	-0.06	0.06	161	1	body		0	10	native
+rock		rock_004	-0.06	-0.11	0.11	0.10	-0.05	0.05	111	1	body		0	8	native
+rock		rock_005	-0.20	-0.18	0.20	0.11	-0.12	0.10	207	1	body		0	10	native
+rock		rock_006	-0.14	-0.14	0.13	0.13	-0.07	0.10	175	1	body		0	21	native
+rock		rock_007	-0.16	-0.16	0.24	0.10	-0.07	0.08	119	1	body		0	2	native
+rock		rock_new_a	-0.58	-0.70	0.70	0.61	-0.32	1.12	300	1	body		328	8	native
+rock		rock_new_b	-0.49	-0.73	0.62	0.74	-0.11	0.88	300	1	body		0	7	native
+rock		rock_new_c	-0.35	-0.53	0.61	0.50	-0.19	0.82	300	1	body		0	15	native
+rock		rock_new_d	-0.46	-0.53	0.59	0.46	-0.09	0.79	300	1	body		0	1	native
+rock		rock_new_e	-0.64	-0.53	0.81	0.50	-0.17	0.92	300	1	body		0	11	native
+rock		rock_new_green_a	-0.50	-0.51	0.60	0.61	-0.36	0.98	564	1	body		11	4	native
+rock		rock_new_green_b	-0.44	-0.56	0.49	0.69	-0.12	0.60	552	1	body		13	14	native
+rock		rock_new_green_c	-0.37	-0.48	0.42	0.46	-0.23	0.66	572	1	body		13	45	native
+rock		rock_new_green_d	-0.43	-0.37	0.49	0.39	-0.13	0.60	572	1	body		0	40	native
+rock		rock_new_green_e	-0.64	-0.44	0.66	0.42	-0.19	0.71	552	1	body		0	40	native
+rock		stone_pile_a	-1.33	-1.40	1.39	1.18	-0.19	0.52	2098	1	body		105	222	native
+rock		stone_pile_a_usable	-1.33	-1.40	1.39	1.18	-0.19	1.78	2210	2	body	no_shape,script:StandingPointWithWeaponRequirement,script:StonePile	0	3	native
+rock		stone_pile_b	-0.90	-0.83	0.93	0.75	-0.16	0.30	926	1	body		53	186	native
+rock		stone_pile_b_usable	-0.85	-0.79	0.82	0.81	-0.20	1.78	9298	2	body	no_shape,script:StandingPointWithWeaponRequirement,script:StonePile	0	0	native
+rock		stone_pile_c	-0.71	-0.67	0.61	0.57	-0.18	0.26	914	1	body		64	362	native
+rock		stone_pile_c_usable	-0.64	-0.54	0.64	0.54	-0.03	2.05	6327	2	body	no_shape,script:StandingPointWithWeaponRequirement,script:StonePile	0	0	native
+rock		stone_pile_d	-1.45	-0.69	1.52	1.22	-0.16	0.60	1244	1	body		107	3143	native
+rock		stone_pile_desert_a	-2.10	-0.69	1.11	0.43	-0.32	0.42	878	1	body		0	4	native
+rock		stone_pile_desert_b	-1.54	-0.44	1.54	0.44	-0.31	0.40	792	1	body		0	2	native
+rock		stone_pile_desert_c	-1.20	-0.37	1.20	0.37	-0.28	0.31	620	1	body		0	2	native
+rock		stone_pile_desert_d	-1.36	-0.62	1.74	0.62	-0.35	0.63	1448	1	body		0	2	native
+rock		stone_pile_desert_e	-0.24	-0.39	0.43	0.47	-0.04	0.39	92	1	body		0	3	native
+rock		stone_pile_desert_f	-0.20	-0.53	0.42	0.75	-0.09	0.47	146	1	body		0	5	native
+rock		stone_pile_desert_j	-0.20	-0.53	0.42	0.75	-0.09	0.47	146	1	body		0	13	native
+rock		stone_pile_e	-0.82	-0.72	0.77	0.76	-0.22	0.34	926	1	body		129	2583	native
+rock		stone_pile_f	-0.87	-1.08	0.86	0.89	-0.14	0.57	6562	1	body		3	340	native
+rock		stone_pile_g	-0.82	-0.81	0.82	0.93	-0.14	0.98	9556	1	body		2	310	native
+rock		stone_pile_green_a	-0.24	-0.39	0.43	0.47	-0.04	0.39	92	1	body		49	11	native
+rock		stone_pile_green_b	-0.20	-0.53	0.42	0.75	-0.09	0.47	146	1	body		48	5	native
+rock		stone_pile_h	-1.60	-0.82	1.75	0.87	-0.28	0.35	2626	1	body		57	3181	native
+rock		stone_pile_i	-0.86	-0.61	0.70	0.60	-0.20	0.46	888	1	body		17	1028	native
+rock		stone_pile_j	-1.65	-0.86	1.70	0.77	-0.22	0.58	3192	1	body		2	486	native
+rock		stone_pile_k	-1.18	-0.84	1.29	1.11	-0.22	0.50	2194	1	body		6	549	native
+rock		stone_pile_l_usable	-2.29	-2.50	2.18	2.00	-0.19	2.89	2212	3	body	no_shape,script:StandingPointWithWeaponRequirement,script:StonePile	0	0	native
+rock		stone_pile_wall_desert_g	-3.58	-0.68	3.60	0.70	-0.15	1.29	3030	1	body		0	0	native
+rock		stone_pile_wall_desert_h	-3.58	-0.68	3.60	0.69	-0.14	1.27	2456	1	body		0	0	native
+rock		stone_pile_wall_desert_j	-3.58	-0.68	3.60	0.70	-0.15	1.29	3030	1	body		0	192	native
+rock		stone_pile_wall_desert_k	-3.58	-0.68	3.60	0.69	-0.14	1.27	2456	1	body		0	18	native
+rock		stone_pile_wall_green_a	-3.58	-0.68	3.60	0.70	-0.15	1.29	3030	1	body		1	345	native
+rock		stone_pile_wall_green_b	-3.58	-0.68	3.60	0.69	-0.14	1.27	2456	1	body		1	128	native
+rock		terrain_green_rock_a	-2.18	-2.21	2.62	2.56	-0.38	2.16	780	1	body		326	15	native
+rock		terrain_green_rock_b	-0.71	-0.96	0.88	1.01	-0.23	1.00	256	1	body		332	23	native
+rock		terrain_green_rock_big_a	-27.37	-23.31	28.71	17.41	-7.28	23.05	1683	1	body		0	18	native
+rock		terrain_green_rock_big_b	-12.60	-11.32	13.01	18.24	-5.56	16.79	701	1	body		0	14	native
+rock		terrain_green_rock_big_c	-10.90	-14.31	10.37	17.83	-2.91	11.70	1800	1	body		0	29	native
+rock		terrain_green_rock_c	-1.17	-1.32	1.59	1.69	-0.41	1.23	192	1	body		0	10	native
+rock		terrain_green_rock_d	-6.25	-4.44	6.38	5.13	-2.06	2.11	478	1	body		0	25	native
+rock		terrain_rock_a	-2.38	-2.53	3.47	2.56	-1.66	2.72	680	1	body		0	1	native
+rock		terrain_rock_a2	-2.38	-2.53	3.47	2.56	-1.66	2.72	680	1	body		0	8	native
+rock		terrain_rock_b	-3.58	-6.52	3.86	5.84	-3.01	2.82	844	1	body		0	1	native
+rock		terrain_rock_b2	-3.58	-6.52	3.86	5.84	-3.01	2.82	844	1	body		0	5	native
+rock		terrain_rock_small_a	-0.48	-0.59	0.56	0.59	-0.28	0.92	224	1	body		342	7	native
+rock		terrain_rock_small_a2	-0.48	-0.59	0.56	0.59	-0.28	0.92	224	1	body		0	2	native
+rock		terrain_rock_small_b	-0.90	-0.57	0.81	0.61	-0.31	0.99	224	1	body		318	5	native
+rock		terrain_rock_small_b2	-0.90	-0.57	0.81	0.61	-0.31	0.99	224	1	body		0	1	native
+rock		terrain_rock_small_c	-0.79	-0.72	0.79	0.73	-0.51	1.17	224	1	body		79	6	native
+rock		terrain_rock_small_c2	-0.79	-0.72	0.79	0.73	-0.51	1.17	224	1	body		0	0	native
+rock		terrain_rock_small_d	-0.61	-0.59	0.62	0.50	-0.35	1.02	224	1	body		0	1	native
+rock		terrain_rock_small_d2	-0.61	-0.59	0.62	0.50	-0.35	1.02	224	1	body		0	1	native
+rock	sturgia	nord_mossy_forest_rock_a	-1.29	-0.79	1.30	0.91	-0.04	1.40	1219	1	body		16	0	native
+rock	sturgia	nord_mossy_forest_rock_b	-1.49	-1.05	1.60	0.91	-0.09	1.17	1207	1	body		16	0	native
+rock	sturgia	nord_mossy_forest_rock_big_a	-6.85	-6.97	6.32	6.34	-0.89	2.46	2712	1	body		0	14	native
+rock	sturgia	nord_mossy_forest_rock_big_b	-5.92	-4.46	6.60	3.56	-0.41	3.47	2636	1	body		0	2	native
+rock	sturgia	nord_mossy_forest_rock_big_c	-3.91	-2.90	4.04	3.02	-0.15	1.72	1544	1	body		0	0	native
+rock	sturgia	nord_mossy_forest_rock_big_d	-3.43	-2.53	3.07	2.35	-0.22	1.90	1220	1	body		0	4	native
+rock	sturgia	nord_mossy_forest_rock_big_e	-2.36	-2.32	3.27	1.38	-0.60	1.75	1851	1	body		0	36	native
+rock	sturgia	nord_mossy_forest_rock_c	-1.52	-1.30	1.50	1.22	-0.04	1.47	1231	1	body		12	0	native
+rock	sturgia	nord_mossy_forest_rock_d	-1.36	-1.30	1.41	1.35	-0.18	1.18	1118	1	body		11	0	native
+rock	sturgia	nord_mossy_forest_rock_e	-2.02	-1.07	1.91	1.16	-0.06	1.10	1490	1	body		13	0	native
+rock	sturgia	nord_mossy_forest_rock_f	-2.24	-1.35	2.12	1.29	-0.09	1.41	1201	1	body		12	0	native
+rock	sturgia	nord_mossy_forest_rock_g	-1.85	-0.87	1.63	0.88	-0.09	1.93	1127	1	body		0	0	native
+rock	sturgia	nord_mossy_forest_rock_h	-2.19	-1.48	2.24	1.90	-0.15	2.19	1106	1	body		0	0	native
+rock	sturgia	nord_mossy_rock_a	-1.52	-1.09	1.60	0.96	-0.07	1.40	1403	1	body		11	0	native
+rock	sturgia	nord_mossy_rock_b	-1.99	-1.03	2.32	1.05	-0.09	2.02	1247	1	body		9	0	native
+rock	sturgia	nord_mossy_rock_c	-1.27	-1.28	1.16	1.24	-0.06	1.55	1235	1	body		0	0	native
+rock	sturgia	nord_mossy_rock_d	-1.62	-1.28	1.66	1.34	-0.07	1.71	1174	1	body		0	6	native
+rock	sturgia	nord_small_rock_01	-0.55	-0.49	0.56	0.49	-0.45	0.45	128	1			18	0	native
+rock	sturgia	nord_small_rock_02	-0.69	-0.76	0.69	0.76	-0.43	0.43	150	1			13	0	native
+rock	sturgia	nord_small_rock_03	-0.73	-1.56	0.73	1.56	-0.46	0.46	182	1			9	0	native
+rock	sturgia	nord_small_rock_04	-0.81	-1.34	0.81	1.34	-0.63	0.63	162	1			9	0	native
+rock	sturgia	nord_small_rock_05	-0.69	-1.45	0.69	1.45	-0.44	0.44	120	1			4	0	native
+rock	sturgia	nord_small_rock_06	-0.36	-0.27	0.36	0.27	-0.22	0.22	156	1			165	0	native
+rock	sturgia	nord_small_rock_07	-0.46	-0.36	0.46	0.36	-0.19	0.19	144	1			74	0	native
+rock	sturgia	nord_small_rock_08	-0.41	-0.42	0.41	0.42	-0.19	0.19	200	1			126	0	native
+rock	sturgia	nord_small_rock_09	-0.38	-0.32	0.38	0.32	-0.16	0.16	130	1			73	0	native
+rock	sturgia	nord_small_rock_10	-0.80	-0.88	0.80	0.88	-0.45	0.41	192	1			35	0	native
+rock	sturgia	nord_small_rock_11	-0.64	-0.75	0.64	0.75	-0.43	0.43	134	1			70	0	native
+rock	sturgia	nord_small_rock_12	-0.64	-0.71	0.65	0.71	-0.46	0.46	196	1			123	2	native
+rock	sturgia	nord_small_rock_13	-0.64	-1.87	0.64	1.87	-0.45	0.45	152	1			18	0	native
+rock	sturgia	nord_small_rock_14	-0.64	-0.70	0.64	0.70	-0.40	0.40	150	1			66	0	native
+well		bd_waterwell_a	-1.90	-1.68	1.51	1.72	-0.64	3.64	33020	1	body	script:AmbientSoundEmitter	43	41	native
+well		bd_waterwell_b	-2.03	-2.34	1.73	1.39	-2.02	3.56	37820	5	body	script:AmbientSoundEmitter,script:mesh_bender	0	0	native
+well	empire	empire_street_quad_well	-1.13	-1.13	1.13	1.13	0.00	3.45	22448	1	body		0	10	native

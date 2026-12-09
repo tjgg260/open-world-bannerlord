@@ -1,0 +1,123 @@
+# incidents_dialogue (D153): the spoken openings to record, one clip a row (Logic/IncidentOpenings.cs is the source; regenerate from it).
+# Owner of the lines: things-todo-wild; recording: ambient-talk (R-94). Voices: role and sex as listed; 'who' is who brings it in the world.
+# A row '<id>_lady' is the same row said to a woman player ('my lady'); the shown text is the clip's key (VoiceLines.Key), char for char.
+id	voice	who	line
+rooster_theft	villager_man	local	Hey! Hold there! That man of yours has my best hen under his arm. I'll have it back, or the price of it!
+suitable_boy	villager_woman	local	That one. Yes, you, in your company. He's the father, and he knows it. Now what's to be done about it?
+desperate_times	villager_man	local	Please, a moment. We walked in from the farms with nothing. The children haven't eaten in days.
+no_country_for_the_afflicted	townsman	local	You've seen them under the walls, the lepers by that lean-to. The whole town's uneasy. Will you speak for us?
+veteran_mentor	elder	local	You there, captain. I've fought in more lines than your whole company. Want to learn a trick that'll save their necks?
+glanders_outbreak	soldier	own man	Captain, look at his head, swollen like that, and the blood at his nose. If it's the glanders, it'll take them all.
+colicky_horses	soldier	own man	He just went down in the road, captain. Rolling and groaning. I can walk him out of it, if you'll let me.
+solider_is_wanted_criminal	headman	local	That man rides with you. He killed one of ours and ran. The village wants him given up to us.
+soldier_in_debt	merchant	local	Your man borrowed from me and never paid. I have it here, written and sealed. Someone owes me that silver.
+hunters_paradise	villager_man	local	See the deer there, at the edge of the fields? Our hunters won't go out with bandits about. They're yours, if you'll hunt them.
+local_hero	headman	local	My nephew is wed today, and the whole village is gathered. Your blessing would honour them, if you'd give it.
+false_money	merchant	local	Your men paid me in this! Look at it, rust under the silver. I want honest coin.
+singing_for_supper	minstrel	local	I've heard of your deeds on the road, captain. Shall I make a song of them? For a little silver it'll be sung in every hall.
+deadly_reputation	merchant	local	Here comes the one who's slain their tens of thousands! Tell me, is it all true, what they say of you?
+intriguing_rumors	servant	local	A quiet word, if you please. I serve in a certain lord's house, and I know things he'd pay to keep hidden.
+charitable_acts_recognition	townsman	local	Alms, my lord, alms! There's more of us at the gate than ever. Spare something for the poor?
+charitable_acts_recognition_lady	townsman	local	Alms, my lady, alms! There's more of us at the gate than ever. Spare something for the poor?
+the_pavillon	townswoman	local	Music, wine and spiced meat in the painted tents, just past the walls. Your men look like they've earned a night of it.
+abundance_of_troublemakers	headman	local	I've four lads who'd sooner brawl than plough. Take them into your company and you'd do us all a kindness.
+family_claims_bandit	villager_woman	local	My son! You have my son among your prisoners. He's young and foolish. Let him go, I beg you.
+back_taxes	townsman	local	Market fees, captain, all owed and written out. Gate toll, stall money, and what's behind. Pay here, if you please.
+third_party_arbitration	merchant	local	You have a fair name. We have a contract for wine, and we can't agree what it says. Will you judge between us?
+tipping_the_scales	merchant	local	Grain, fresh-milled, best in the market! Weighed true, I swear it.
+injury_accident	townswoman	local	Your horse threw him down and trampled him! My husband can't stand, and his goods are ruined. Who pays for this?
+respect_for_the_slain	veteran	own man	Look at that stall. Helmets off the battlefield, captain, our dead lads' helmets, sold like pots. I won't stand for it.
+feeling_the_bite	villager_man	local	Mind the ponds past the village, the biters are thick there this time of year. I've an ointment that keeps them off.
+nearly_a_gift_horse	young_man	local	Look at this horse! Finest you'll see. Found him wandering, I did. Five hundred and he's yours.
+trade_proposal	merchant	local	Good day! I'll pay well for some of what you carry, more than it's worth, I'll be honest. Shall we deal?
+sorrows_of_war	villager_woman	local	Stop! Stop your horse! My husband went to war and never came home. Is there no one who'll answer for it?
+riddles_on_the_road	elder	local	Hold, soldier. Before you pass, tell an old man this. What is a sword for, truly?
+boar_in_a_thicket	villager_man	local	There's a boar in that thicket killed two of my dogs. I'll lead you to him, if you've the stomach for it.
+broken_wagon	merchant	local	My wagon's stuck fast and the horse is lame. My goods will spoil before I get to market. Can you help me?
+apples_from_heaven	soldier	own man	Captain, there's wild apple trees by the stream, loaded with fruit. Shall we help ourselves?
+tempting_berries	soldier	own man	These bushes are heavy with berries, captain. Never seen the kind, but they smell sweet.
+the_deer_departed	elder	local	Your man has shot the deer that's sacred to us. Please, do not eat it. Let us give it to the earth.
+sleeping_sentry	soldier	own man	This one slept on watch, captain. We could all have had our throats cut. The lads want him run through the gauntlet.
+cries_in_the_mist	sergeant	own man	Did you hear that, captain? A shriek, out in the woods, in this fog. The men are muttering about spirits.
+swaggering_shield_brothers	soldier	local	Need two good swords? We've fought from the frozen north to here. Hire us for a token, and see what we're worth.
+ill_conceived_plans	soldier	own man	Captain, the lads have a plan. Hide in a wagon, see, and when the bandits come for it, out we jump.
+dodgy_spice	soldier	own man	Captain, I know a trick with spices. Buy the cheap stuff, dress it up, sell it dear. Want to see?
+haunted_dreams	townsman	local	You slept poorly, didn't you? Cried out in the night. Something about blood. What troubles you?
+gnostic_boys	sergeant	own man	Captain, two of our riders are preaching to the men that the world is only an illusion. They're spreading it fast.
+speculative_investment	merchant	local	A village up the road was looted, grain will be dear. Put your coin with mine now, and we'll both do well.
+ice_march	sergeant	own man	This wind cuts to the bone, captain. The stragglers are falling back. We'll lose men if we keep this pace.
+sandstorm_warning	sergeant	own man	There's a wall of dust coming over the road, captain. We shelter, or we march through it?
+heat_and_dust	soldier	own man	Captain, that herder has camels for sale. In this heat, the men say they'd be worth every coin.
+hammer_of_the_sun	soldier	own man	Captain, the men are drinking wine instead of water in this heat. In my country that kills people.
+kannic_splendors	soldier	own man	Captain, look! A pedlar sold me this map. There's treasure buried in these hills, I'm sure of it.
+vedmaks_treasure	soldier	own man	Captain, the villagers say the old vedmak hoards silver, and they'd see him robbed. They'd share it with us.
+purebred_horse	soldier	own man	Captain, look what I bought! Spirited, the man said. Finest blood. What do you think of him?
+arrow_proofing	soldier	own man	Captain, look at this. Arrow-proof oil! The pedlar swore by it. Rub it on and no shaft will touch you.
+horsefly_plague	sergeant	own man	The horses are sick, captain, flies all over them, bellies swollen. If it spreads we'll be on foot.
+camp_fever	surgeon	own man	Two men down with fever, captain, and one has the pox on him. We can't leave them, and we can't stay.
+lice_and_fleas	sergeant	own man	The whole company's crawling with lice, captain. They scratch more than they march.
+spoiled_food_supplies	soldier	own man	Captain, look at this bread. Maggots. The quartermaster's been sitting on rotten stores.
+veterans_demand_privileges	soldier	own man	Captain, the old hands take the best of the pot and leave us scraps. It's not fair, and the new lads say so.
+an_affair_of_honor	sergeant	own man	Captain, two of the riders want to settle a quarrel with steel. They've asked you to judge it.
+troops_fight_over_insult	sergeant	own man	Captain, a footman and a rider are at each other's throats over an insult. Say the word before blood's drawn.
+wedding_celebration	veteran	own man	Captain, our comrade's to be wed, sudden like. Could you spare us a little wine for the feast?
+mad_dog	soldier	own man	Captain, the men tell such tales of you in battle. They call you the mad dog. Shall I tell them to hush?
+donative_demand	soldier	own man	Captain, the men have a request. Under the old emperors, a victory meant a gift to the soldiers. Your chest is full.
+job_offer	soldier	own man	Captain, the arena master has offered me work, good money. I wanted to ask you first.
+love_marriage	veteran	own man	Captain, a word. My daughter means to run off with a worthless layabout. I need your help to stop her.
+coin_clipping	sergeant	own man	Captain, I caught the men scraping silver off their pay. Clipping coins, on a rock by the fire.
+failed_inspection	sergeant	own man	Morning muster, captain, and it's a disgrace. Frayed straps, rotten bridles, half the kit wants mending.
+ennoble_a_fighter	soldier	own man	Captain, I fought well today, you saw it. I'd ride with the knights, if you'd have me.
+just_rewards	veteran	own man	That was hard won, captain. The men look to you now, and they're waiting to hear what it's worth.
+the_quiet_life	veteran	own man	Captain, we've been talking, the three of us. This is good land. We'd settle here, if you'd let us go.
+honor_the_slain_foe	soldier	own man	Captain, some of those we fought were our own people, kin of ours. Let us give them a proper burial.
+no_time_to_mourn	sergeant	own man	The ground's frozen, captain, and the wood's too wet to burn. We can't give the dead a proper burial here.
+no_mood_for_mercy	soldier	own man	They killed one of our best, captain. And now their wounded lie here at our feet. The lads want blood.
+misplaced_vengeance	sergeant	own man	The men are turning on the prisoners, captain. They blame them for the burned village. It'll be murder.
+vintage_of_victory	soldier	own man	Captain, there's a vat of fine wine in the loot. The men are looking at it, and then at you.
+souvenirs	sergeant	own man	Captain, some of the men are wearing trophies off the dead. Ears, teeth. It's not right.
+right_of_pillage	sergeant	own man	Captain, the men are blocking the road out. They say the town is theirs to sack, by right of war.
+saint_of_the_woods	hermit	local	Peace upon you. The saint of these woods watched over your fight today. The saint should have a share of what you took.
+servants_of_mercy	sister	local	We are sisters of mercy. Let us tend your wounded. We ask nothing for it.
+turn_pike	steward	own man	My lord, the footpath across your estate is well used. Make it a toll road, and it would pay for itself.
+turn_pike_lady	steward	own man	My lady, the footpath across your estate is well used. Make it a toll road, and it would pay for itself.
+endebted_farmers	villager_man	local	My lord, the free farmers are deep in debt this year. We beg a little time on the taxes.
+endebted_farmers_lady	villager_man	local	My lady, the free farmers are deep in debt this year. We beg a little time on the taxes.
+fertility_festival	villager_woman	local	My lord, we'd keep the old festival for our saint this spring, with your leave. The priest won't like it.
+fertility_festival_lady	villager_woman	local	My lady, we'd keep the old festival for our saint this spring, with your leave. The priest won't like it.
+migrant_influx	villager_man	local	My lord, we lost our fields to the war. We're camped outside your village. Let us stay and work the land.
+migrant_influx_lady	villager_man	local	My lady, we lost our fields to the war. We're camped outside your village. Let us stay and work the land.
+nomads_wish_to_settle	elder	local	Our herds are dead, my lord. We would settle by your village and farm, if you will have us.
+nomads_wish_to_settle_lady	elder	local	Our herds are dead, my lady. We would settle by your village and farm, if you will have us.
+conflict_over_commons_both_yours	headman	local	My lord, my village has grazed that heath since my grandfather's day. They say it's theirs. You must judge it.
+conflict_over_commons_both_yours_lady	headman	local	My lady, my village has grazed that heath since my grandfather's day. They say it's theirs. You must judge it.
+conflict_over_commons	headman	local	My lord, a neighbour lord's hunters drove our reed-cutters off the marsh. Will you stand for our rights?
+conflict_over_commons_lady	headman	local	My lady, a neighbour lord's hunters drove our reed-cutters off the marsh. Will you stand for our rights?
+educational_advancements	villager_man	local	My lord, a wandering scholar has been teaching our children to read. Some say it's good, some say it's trouble.
+educational_advancements_lady	villager_man	local	My lady, a wandering scholar has been teaching our children to read. Some say it's good, some say it's trouble.
+gold_rush	villager_man	local	My lord, a quiet word. There's gold in the stream. Flakes of it, in the net. No one else knows yet.
+gold_rush_lady	villager_man	local	My lady, a quiet word. There's gold in the stream. Flakes of it, in the net. No one else knows yet.
+wages_of_war_and_diseases	steward	own man	My lord, half the fields lie fallow. The war and the sickness took the men who worked them.
+wages_of_war_and_diseases_lady	steward	own man	My lady, half the fields lie fallow. The war and the sickness took the men who worked them.
+successful_harvest	villager_man	local	My lord, the best harvest in living memory! The barns are full. How shall we mark it?
+successful_harvest_lady	villager_man	local	My lady, the best harvest in living memory! The barns are full. How shall we mark it?
+preemptive_work	villager_man	local	My lord, we've drained the marsh by the river and made a field of it. We'd ask to keep it.
+preemptive_work_lady	villager_man	local	My lady, we've drained the marsh by the river and made a field of it. We'd ask to keep it.
+through_proper_channels	villager_man	local	My lord, I'd dig a water channel into the hillside, for the fields. With your leave.
+through_proper_channels_lady	villager_man	local	My lady, I'd dig a water channel into the hillside, for the fields. With your leave.
+tiller_and_wanderer	villager_man	local	My lord, nomads have driven their herds into our crops! Half the barley's trampled.
+tiller_and_wanderer_lady	villager_man	local	My lady, nomads have driven their herds into our crops! Half the barley's trampled.
+secession_of_the_plebs	townsman	local	The hands have downed their tools, my lord. They won't work another day without better pay.
+secession_of_the_plebs_lady	townsman	local	The hands have downed their tools, my lady. They won't work another day without better pay.
+occupational_safety	townsman	local	My lord, I lost my hand at your workshop. I can't work now. What becomes of my family?
+occupational_safety_lady	townsman	local	My lady, I lost my hand at your workshop. I can't work now. What becomes of my family?
+hand_in_the_strongbox	townsman	local	My lord, I've caught the foreman with his hand in the strongbox. What would you have me do?
+hand_in_the_strongbox_lady	townsman	local	My lady, I've caught the foreman with his hand in the strongbox. What would you have me do?
+jobs_for_the_lads	merchant	local	Your workshop hires outsiders while local lads go hungry. Turn them off, and the guild will remember it.
+letter_of_reference	merchant	local	A favour, if I may. My cousin needs a letter of reference, and your name carries weight.
+market_manipulation	merchant	local	A quiet word. Swear one of my caravans was lost to bandits, and prices rise. There's a share in it for you.
+besiegers_blues	sergeant	own man	The siege drags on, captain. Dice and gossip all day. The men are going sour.
+water_supplies	soldier	own man	Captain, I watched their men slip out at night. There's a hidden spring outside the walls.
+mining	soldier	own man	Captain, the ground here is right for a mine under the wall. Give the order and we'll dig.
+at_the_breach	sergeant	own man	Captain, there's a crack in the wall our engines can't reach. Someone has to go up and work at it.
+bloody_flux	surgeon	own man	Captain, it's the bloody flux. Three men down this morning. If it runs through the camp, we'll lose more than to the walls.

@@ -1,0 +1,23 @@
+# The sameness score's pass marks (sameness.py, R-138). what: a kind of sameness_kinds.tsv, 'ride', 'place:<kind>' or 'place:*';
+# measure: a row of the score (alike_50 = the share of copies among pairs within 50 m); a mark missed is a U1 / U2 / U3 finding.
+# Native settlement pieces have no mark (settlements keep their native look, the user 11-16).
+# what	measure	min|max	value	why
+building	alike_50	max	0.2	five different buildings among those that stand together
+building	alike_200	max	0.15	seven among those in one view
+building	alike_1000	max	0.1	ten along a kilometre
+own asset	alike_1000	max	0.15	our own buildings: seven different along a kilometre
+fence and wall	alike_50	max	0.35	a fence line repeats its panel by nature: three panels mixed
+fence and wall	alike_pose_50	max	0.15	no run of one panel at one turn
+yard goods	alike_50	max	0.15	seven different goods in a yard
+fallen wood	alike_50	max	0.15	seven different logs and branches on one wood floor
+rock	alike_50	max	0.12	eight different stones together
+tree	alike_50	max	0.1	ten different trees (shape and size) in one stand
+bush	alike_50	max	0.1	ten different bushes together
+ground plant	alike_50	max	0.2	five different plants in one patch
+reed	alike_50	max	0.25	a reed bed of four reeds
+vine and crop	alike_50	max	0.45	a field is one crop by nature: two shapes of it at least
+ride	different_per_km	min	2	two different kits a kilometre of the R1 ride
+ride	repeat	max	0.3	at most three kits in ten are repeats on the ride
+ride	longest_gap_m	max	1080	no more than 90 s at 12 m/s with no kit (CLAUDE.md section 0)
+place:*	identical	max	0.15	at most one place in seven has an identical neighbour
+place:*	like	max	0.5	a place shares at most half its pieces with its neighbours

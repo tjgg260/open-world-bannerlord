@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lore for the discoverable places (Gameplay/Alive/Places.cs, ALIVE_WORLD 5.4a): one line is read when a place is found,
+     chosen by the place's template and its id. Written lore-neutral and short enough for a message line. -->
+<cwe_lore>
+  <!-- qasr: a desert fort of the clans -->
+  <entry template="qasr">A desert fort of the old clans. Its well is dry, but the gate still faces the caravan road.</entry>
+  <entry template="qasr">Men say the governor held this qasr for a summer against a legion, then walked out one night and was never seen again.</entry>
+  <entry template="qasr">The walls are mud brick the colour of the hills, and the sand has climbed halfway up them.</entry>
+  <entry template="qasr">A cistern under the courtyard still holds a hand's depth of green water. Do not drink it.</entry>
+  <entry template="qasr">Scratched into the gatepost: tallies of camels, and one name repeated forty times.</entry>
+  <entry template="qasr">Its watchtower fell in a quake before anyone living was born. The rest was left to the wind.</entry>
+  <entry template="qasr">Herders shelter here from the midday sun, and leave a little dung-fire ash behind for the next.</entry>
+  <!-- longhouse_ruin: a northern hall -->
+  <entry template="longhouse_ruin">The posts of a longhouse, burnt to the stumps. Whoever lived here ate well: the midden is full of bones.</entry>
+  <entry template="longhouse_ruin">A northern hall. The hearth stones are still in their ring, black from fires a hundred winters cold.</entry>
+  <entry template="longhouse_ruin">The roof-tree lies where it fell, silvered by the weather. Carved on it, a ship with a dragon's neck.</entry>
+  <entry template="longhouse_ruin">A byre at one end, a sleeping bench at the other. A family lived here, and their cattle with them.</entry>
+  <entry template="longhouse_ruin">Charred barley in the ash. Whatever happened here, it happened in autumn, just after the harvest.</entry>
+  <entry template="longhouse_ruin">Someone has set a ring of white stones round the hearth since. A grave, perhaps, or a grudge forgiven.</entry>
+  <entry template="longhouse_ruin">The old men say the hall burned over a quarrel about a stolen ewe. The old men say a great many things.</entry>
+  <!-- old_fort: a legion's marching fort -->
+  <entry template="old_fort">A legion's marching fort from the old Empire, its ditch half-filled. The camp was laid out to the rule: gates on all four sides.</entry>
+  <entry template="old_fort">The fort was built when one Emperor held the whole land. It was abandoned when the frontier moved, and never needed again.</entry>
+  <entry template="old_fort">The rampart is only a grassy bank now, but the corners are still square. The Empire did not build crooked.</entry>
+  <entry template="old_fort">Tile shards litter the barrack lines. Somewhere under the turf a bathhouse is waiting for a plough to find it.</entry>
+  <entry template="old_fort">A paved road runs up to the east gate and stops. The rest was carried off for the nearest village's walls.</entry>
+  <entry template="old_fort">A cohort wintered here once, the gate-stone says. The stone does not say how many went home in spring.</entry>
+  <entry template="old_fort">Shepherds fold their flocks inside the old walls, and call it a good fort because no wolf has ever got over the ditch.</entry>
+  <!-- kurgan: a barrow of the steppe -->
+  <entry template="kurgan">A barrow of the steppe. The Khuzaits leave it alone; whoever lies under it was a great man to someone, once.</entry>
+  <entry template="kurgan">Grass over stone. The herders say the dead under kurgans ride out on the longest night.</entry>
+  <entry template="kurgan">A standing stone with a face worn smooth, looking east. Mares are never grazed on this side of the mound.</entry>
+  <entry template="kurgan">Robbers dug into the side long ago and gave up. Their spoil heap is older than any tribe's memory.</entry>
+  <entry template="kurgan">Skulls of horses ring the foot of the mound, bleached by a hundred summers. Fresh ribbons hang from the nearest.</entry>
+  <entry template="kurgan">Larks nest in the grass on top. They are the only ones who have ever been welcome here.</entry>
+  <!-- cairn: a hilltop watch-cairn -->
+  <entry template="cairn">A heap of stones on the hilltop, higher than a man. Every traveller who climbs here adds one.</entry>
+  <entry template="cairn">From up here the land opens out: roads, rivers, and the smoke of farms for leagues.</entry>
+  <entry template="cairn">Signal fires were lit on this cairn when the old kingdoms fought. The ground under it is still black.</entry>
+  <entry template="cairn">The wind never stops here. Carved on the biggest stone: an arrow, pointing north, and no word of why.</entry>
+  <entry template="cairn">A shepherd's cairn, they say, built stone by stone to keep a lost flock company. The flock did not come back.</entry>
+  <entry template="cairn">You can see three roads from here, and a fourth that is only a line in the grass where one used to be.</entry>
+  <entry template="cairn">Eagles roost on the cairn. The herders say they keep it better than any watchman.</entry>
+  <!-- burgus_tower, shore_tower, timber_tower: watch posts -->
+  <entry template="burgus_tower">A watch-post high over the valleys. Whoever stood here first wanted to see trouble coming.</entry>
+  <entry template="burgus_tower">A square tower of dressed stone, roofless. A stair of forty steps still climbs inside, if you trust it.</entry>
+  <entry template="burgus_tower">The beacon basket is rusted to the rail. It last burned for a raid nobody now remembers.</entry>
+  <entry template="burgus_tower">Arrow-slits on every side. The garrison were meant to see far and to be hard to reach.</entry>
+  <entry template="burgus_tower">From the platform you can count the villages in the valley by their chimneys. Seven, today.</entry>
+  <entry template="burgus_tower">Graffiti from a dozen generations of bored sentries: names, dice-boards, a cow, a very rude king.</entry>
+  <entry template="burgus_tower">The tower's door was walled up from the inside. No one ever said why.</entry>
+  <entry template="shore_tower">A tower on the shore, built to watch for sails. The sea has taken half the rock under it.</entry>
+  <entry template="shore_tower">Raiders came from the water, so someone built a tower to see them first. It saw them. It could not stop them.</entry>
+  <entry template="shore_tower">Salt has eaten the mortar. The tower leans, a little more each winter, like a tired old man.</entry>
+  <entry template="shore_tower">Gulls nest in the beacon pit. At low tide you can walk to the stump of a jetty that no ship has touched in years.</entry>
+  <entry template="shore_tower">From the top, the whole bay: fishing boats, a merchant at anchor, and nothing that looks like an enemy. Today.</entry>
+  <entry template="timber_tower">A watchtower of whole pine trunks, lashed and pegged. It sways a little in the wind, and the sentries say you stop noticing.</entry>
+  <entry template="timber_tower">Built in a week, by the tales, when a war came sooner than the stonemasons. It has outlasted the war by a century.</entry>
+  <entry template="timber_tower">A rope ladder hangs from the platform. Someone, recently, has been sleeping up there.</entry>
+  <entry template="timber_tower">The forest stretches to the sky in every direction from this height. Somewhere in it, a line of smoke.</entry>
+  <!-- rune_stone, old_shrine, ovoo, wooden_idol, wayside_cross, zawiya: holy places -->
+  <entry template="rune_stone">A tall stone cut with runes, raised for some man by his sons. The runes say who. You cannot read them.</entry>
+  <entry template="rune_stone">Red paint still fills a few of the cuts. Someone repaints them every few years, and nobody admits to it.</entry>
+  <entry template="rune_stone">The stone leans like a drunk. Travellers touch it and are said to be lucky for a day.</entry>
+  <entry template="rune_stone">An old boundary, they say, between two halls that hated one another. The stone outlasted the quarrel and both halls.</entry>
+  <entry template="rune_stone">Fresh offerings at its foot: a mug of ale, a braid of hair, a child's whittled horse.</entry>
+  <entry template="old_shrine">A holy place of the countryside: travellers leave a coin or a ribbon and go on lighter.</entry>
+  <entry template="old_shrine">The stones are worn smooth where hands have touched them for prayers.</entry>
+  <entry template="old_shrine">Herders and carters stop here; even soldiers bare their heads.</entry>
+  <entry template="old_shrine">A niche in the wall, a few candle-ends, a dried flower. Whoever keeps it never shows their face.</entry>
+  <entry template="old_shrine">The saint of the place is forgotten. The custom of leaving bread is not.</entry>
+  <entry template="old_shrine">A spring runs beside the shrine, clear and cold. The old women say it cures sore eyes and bad marriages.</entry>
+  <entry template="ovoo">A cairn of stones and sticks hung with blue cloth, where the steppe folk ask the spirits for a good road. Walk round it sunwise.</entry>
+  <entry template="ovoo">The ribbons are new this season. The herders pass here twice a year, going up and coming down.</entry>
+  <entry template="ovoo">Skulls and horns are piled at its foot. Spit once on the stones, they say, and the sky will forgive you whatever you have done.</entry>
+  <entry template="ovoo">Wind rattles the sticks. To the Khuzaits it is a voice; to everyone else, merely wind.</entry>
+  <entry template="ovoo">Add a stone, and it will be remembered that you passed this way.</entry>
+  <entry template="wooden_idol">A wooden idol, weathered grey, with a face carved in many knife-strokes. The roots of the old religion run very deep.</entry>
+  <entry template="wooden_idol">Offerings of oats and honey have been left at its feet. Birds have taken most of them.</entry>
+  <entry template="wooden_idol">The idol is older than the church in the next village, and wiser, the villagers will tell you quietly.</entry>
+  <entry template="wooden_idol">Someone cut a cross into its brow once. Someone else, in the night, filled the cut with moss.</entry>
+  <entry template="wayside_cross">A cross at the crossroads, set up to keep travellers from their sins. Or at least to give them a place to stop and think.</entry>
+  <entry template="wayside_cross">The arms are carved with a vine. A pilgrim's scallop is cut into the base, and a name nobody now speaks.</entry>
+  <entry template="wayside_cross">Candle wax runs down the stone in white tears. The widows of the district come here on feast days.</entry>
+  <entry template="wayside_cross">A man was murdered here, they say, and the cross was raised by his killer in penance. The killer lies under it.</entry>
+  <entry template="zawiya">A hermitage of the desert, a low house with a courtyard and a dry well. A holy man lived here, and may still.</entry>
+  <entry template="zawiya">The door is always open, in the old way, and always a jar of water stands beside it for whoever comes.</entry>
+  <entry template="zawiya">Pilgrims have left white pebbles along the sill. Each is a prayer; none was answered quickly.</entry>
+  <entry template="zawiya">The walls are scratched with verses in a fine hand. They say the hermit wrote one for every man who thanked him.</entry>
+  <entry template="zawiya">A single date palm grows in the courtyard. Nobody planted it. It is the only green thing for a day's walk.</entry>
+</cwe_lore>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The 360-degree swings (COMBAT.md 9.4; Gameplay/Combat/CombatDirections, names in cwe_combat_clips.txt): their action types.
+     Generated from tools/anim/swing_previews/swing_actions.xml; the clips are in AssetPackages/pack0.tpac (the editor import). -->
+<action_types>
+  <action
+    name="act_ready_swing_045a_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_right"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_045a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_right"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_045a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_right"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_045a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_right" />
+  <action
+    name="act_quick_blocked_swing_045a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_right" />
+  <action
+    name="act_ready_swing_045b_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_up"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_045b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_up"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_045b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_up"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_045b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_up" />
+  <action
+    name="act_quick_blocked_swing_045b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_up" />
+  <action
+    name="act_ready_swing_135a_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_up"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_135a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_up"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_135a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_up"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_135a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_up" />
+  <action
+    name="act_quick_blocked_swing_135a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_up" />
+  <action
+    name="act_ready_swing_135b_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_left"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_135b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_left"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_135b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_left"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_135b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_left" />
+  <action
+    name="act_quick_blocked_swing_135b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_left" />
+  <action
+    name="act_ready_swing_225a_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_left"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_225a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_left"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_225a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_left"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_225a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_left" />
+  <action
+    name="act_quick_blocked_swing_225a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_left" />
+  <action
+    name="act_ready_swing_225b_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_down"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_225b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_down"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_225b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_down"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_225b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_down" />
+  <action
+    name="act_quick_blocked_swing_225b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_down" />
+  <action
+    name="act_ready_swing_315a_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_down"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_315a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_down"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_315a_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_down"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_315a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_down" />
+  <action
+    name="act_quick_blocked_swing_315a_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_down" />
+  <action
+    name="act_ready_swing_315b_1h"
+    type="actt_ready_melee"
+    usage_direction="ud_attack_right"
+    action_stage="as_attack_ready" />
+  <action
+    name="act_release_swing_315b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_right"
+    action_stage="as_attack_release" />
+  <action
+    name="act_quick_release_swing_315b_1h"
+    type="actt_release_melee"
+    usage_direction="ud_attack_right"
+    action_stage="as_attack_release" />
+  <action
+    name="act_blocked_swing_315b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_right" />
+  <action
+    name="act_quick_blocked_swing_315b_1h"
+    type="actt_blocked_melee"
+    usage_direction="ud_attack_right" />
+  <!-- Town idles (town_idles, R-94; Gameplay/Alive/TownIdles.cs): native clips that native gives only to lords and dancers,
+       as Persistent Bannerlord's animation menu does (pb_action_sets.xml, with their permission). No new clip. -->
+  <action
+    name="act_cwe_idle_m_1" />
+  <action
+    name="act_cwe_idle_m_2" />
+  <action
+    name="act_cwe_idle_m_3" />
+  <action
+    name="act_cwe_idle_m_4" />
+  <action
+    name="act_cwe_idle_m_5" />
+  <action
+    name="act_cwe_idle_m_6" />
+  <action
+    name="act_cwe_dance_norse" />
+  <!-- The player's axe (anim_player_axe, R-144): native's anim_npc_villager_lumberjack in the player's sets. -->
+  <action
+    name="act_cwe_player_lumberjack" />
+  <!-- R-145 farm cows (livestock_cow_idles; Gameplay/Wildlife/WildlifeLogic.Farms.cs): two of native's cattle-farm clips that no
+       native action set maps (R-144 found them in Native/AssetPackages/animation_clips.tpac). No new clip. -->
+  <action
+    name="act_cwe_cow_idle_2"
+    type="actt_idle" />
+  <action
+    name="act_cwe_cow_idle_3"
+    type="actt_idle" />
+</action_types>

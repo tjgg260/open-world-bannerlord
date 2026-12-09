@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Our actions (tools/anim/make_action_xml.py writes this file; Gameplay/Combat/CombatAnims.cs plays them).
+     Merged into native's action types by name. No action type (actt_*): they are played from code. -->
+<action_types>
+	<action name="act_cwe_shield_punch" />
+	<action name="act_cwe_dodge_sidestep_right" />
+	<action name="act_cwe_dodge_sidestep_left" />
+	<action name="act_cwe_limp_walk_forward" />
+	<action name="act_cwe_limp_walk_forward_right" />
+	<action name="act_cwe_limp_walk_severe" />
+	<action name="act_cwe_limp_walk_severe_right" />
+	<action name="act_cwe_limp_run" />
+	<action name="act_cwe_limp_run_right" />
+	<action name="act_cwe_jog_forward" />
+	<action name="act_cwe_sprint_forward" />
+	<action name="act_cwe_strafe_run_right" />
+	<action name="act_cwe_strafe_run_left" />
+	<action name="act_cwe_run_start" />
+	<action name="act_cwe_run_stop" />
+	<action name="act_cwe_turn_in_place_left" />
+	<action name="act_cwe_turn_in_place_right" />
+	<action name="act_cwe_walk_to_jog" />
+	<action name="act_cwe_jog_to_walk" />
+	<action name="act_cwe_jog_to_sprint" />
+	<action name="act_cwe_sprint_to_jog" />
+	<action name="act_cwe_sprint_stop" />
+	<action name="act_cwe_jog_forward_onehand" />
+	<action name="act_cwe_jog_forward_shield" />
+	<action name="act_cwe_jog_forward_twohand" />
+	<action name="act_cwe_jog_forward_ranged" />
+	<action name="act_cwe_sprint_forward_onehand" />
+	<action name="act_cwe_sprint_forward_shield" />
+	<action name="act_cwe_sprint_forward_twohand" />
+	<action name="act_cwe_sprint_forward_ranged" />
+	<action name="act_cwe_jog_lean_left" />
+	<action name="act_cwe_jog_lean_left_onehand" />
+	<action name="act_cwe_jog_lean_left_shield" />
+	<action name="act_cwe_jog_lean_left_twohand" />
+	<action name="act_cwe_jog_lean_left_ranged" />
+	<action name="act_cwe_jog_lean_right" />
+	<action name="act_cwe_jog_lean_right_onehand" />
+	<action name="act_cwe_jog_lean_right_shield" />
+	<action name="act_cwe_jog_lean_right_twohand" />
+	<action name="act_cwe_jog_lean_right_ranged" />
+	<action name="act_cwe_sprint_lean_left" />
+	<action name="act_cwe_sprint_lean_left_onehand" />
+	<action name="act_cwe_sprint_lean_left_shield" />
+	<action name="act_cwe_sprint_lean_left_twohand" />
+	<action name="act_cwe_sprint_lean_left_ranged" />
+	<action name="act_cwe_sprint_lean_right" />
+	<action name="act_cwe_sprint_lean_right_onehand" />
+	<action name="act_cwe_sprint_lean_right_shield" />
+	<action name="act_cwe_sprint_lean_right_twohand" />
+	<action name="act_cwe_sprint_lean_right_ranged" />
+</action_types>

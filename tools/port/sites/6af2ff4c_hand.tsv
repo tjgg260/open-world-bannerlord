@@ -1,0 +1,7 @@
+# canon (6ac88eb2)  v1.5.7 (6af2ff4c)  # port lane 2026-11-14: how found and checked
+380bfc	38138c	# EnvmapPatch movss xmm1,[rip+disp] -> 50000.0: 6aeb01c6 0x38136c + 0x20; disassembly identical (disp differs), float checked
+5bc40c	5bd2ec	# agent pool: sub rax,[rsi+0x10448b8]; leaf code; fresh gen_agentpool scan of 6af2ff4c finds it, same bytes
+633901	635b9c	# agent pool: movsxd rax,[rcx+0x10448c0]; same
+633910	635bab	# agent pool: sub rax,[rcx+0x10448b8]; same
+6deb2b	6e041b	# agent pool: sub rax,[r14+0x10448b8]; same
+6f8532	6f9e32	# agent pool: mov dword [rcx+0x1044ec0],0x45610000; same

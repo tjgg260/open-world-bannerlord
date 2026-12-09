@@ -1,0 +1,31 @@
+<Prefab>
+  <!-- The arm-wrestling bars (src/Gameplay/Alive/ArmWrestle.cs): the balance of the contest, and the power gauge to release in the green. -->
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+      <Children>
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="460" HorizontalAlignment="Center" VerticalAlignment="Top"
+                MarginTop="130" IsVisible="@IsShown" DoNotAcceptEvents="true">
+          <Children>
+            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="CweCombat.Small" Text="@Hint" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18" MarginTop="6" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.6">
+                  <Children>
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@BalanceWidth" Sprite="BlankWhiteSquare_9" Color="#E8D9A0FF" />
+                  </Children>
+                </Widget>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" MarginTop="6" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.6">
+                  <Children>
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@PowerWidth" Sprite="BlankWhiteSquare_9" Color="#7A9A60FF" IsVisible="@IsSweet" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@PowerWidth" Sprite="BlankWhiteSquare_9" Color="#D08A30FF" IsVisible="@IsGood" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@PowerWidth" Sprite="BlankWhiteSquare_9" Color="#808080FF" IsVisible="@IsPlain" />
+                  </Children>
+                </Widget>
+              </Children>
+            </ListPanel>
+          </Children>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

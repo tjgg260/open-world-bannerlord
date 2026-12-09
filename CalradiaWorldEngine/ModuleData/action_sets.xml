@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The 360-degree swings in as_human_warrior (merged by the engine into native's, as other modules do; native's
+     as_human_female_warrior and the other sets based on it inherit them). Each
+     animation is an editor clip entry cwe_<stage>_swing_<anchor><a|b>_1h in AssetPackages/pack0.tpac. -->
+<action_sets>
+  <action_set id="as_human_warrior" skeleton="human_skeleton" movement_system="bipedal">
+    <action
+      type="act_ready_swing_045a_1h"
+      animation="cwe_ready_swing_045a_1h" />
+    <action
+      type="act_release_swing_045a_1h"
+      animation="cwe_release_swing_045a_1h" />
+    <action
+      type="act_quick_release_swing_045a_1h"
+      animation="cwe_release_swing_045a_1h" />
+    <action
+      type="act_blocked_swing_045a_1h"
+      animation="cwe_blocked_swing_045a_1h" />
+    <action
+      type="act_quick_blocked_swing_045a_1h"
+      animation="cwe_blocked_swing_045a_1h" />
+    <action
+      type="act_ready_swing_045b_1h"
+      animation="cwe_ready_swing_045b_1h" />
+    <action
+      type="act_release_swing_045b_1h"
+      animation="cwe_release_swing_045b_1h" />
+    <action
+      type="act_quick_release_swing_045b_1h"
+      animation="cwe_release_swing_045b_1h" />
+    <action
+      type="act_blocked_swing_045b_1h"
+      animation="cwe_blocked_swing_045b_1h" />
+    <action
+      type="act_quick_blocked_swing_045b_1h"
+      animation="cwe_blocked_swing_045b_1h" />
+    <action
+      type="act_ready_swing_135a_1h"
+      animation="cwe_ready_swing_135a_1h" />
+    <action
+      type="act_release_swing_135a_1h"
+      animation="cwe_release_swing_135a_1h" />
+    <action
+      type="act_quick_release_swing_135a_1h"
+      animation="cwe_release_swing_135a_1h" />
+    <action
+      type="act_blocked_swing_135a_1h"
+      animation="cwe_blocked_swing_135a_1h" />
+    <action
+      type="act_quick_blocked_swing_135a_1h"
+      animation="cwe_blocked_swing_135a_1h" />
+    <action
+      type="act_ready_swing_135b_1h"
+      animation="cwe_ready_swing_135b_1h" />
+    <action
+      type="act_release_swing_135b_1h"
+      animation="cwe_release_swing_135b_1h" />
+    <action
+      type="act_quick_release_swing_135b_1h"
+      animation="cwe_release_swing_135b_1h" />
+    <action
+      type="act_blocked_swing_135b_1h"
+      animation="cwe_blocked_swing_135b_1h" />
+    <action
+      type="act_quick_blocked_swing_135b_1h"
+      animation="cwe_blocked_swing_135b_1h" />
+    <action
+      type="act_ready_swing_225a_1h"
+      animation="cwe_ready_swing_225a_1h" />
+    <action
+      type="act_release_swing_225a_1h"
+      animation="cwe_release_swing_225a_1h" />
+    <action
+      type="act_quick_release_swing_225a_1h"
+      animation="cwe_release_swing_225a_1h" />
+    <action
+      type="act_blocked_swing_225a_1h"
+      animation="cwe_blocked_swing_225a_1h" />
+    <action
+      type="act_quick_blocked_swing_225a_1h"
+      animation="cwe_blocked_swing_225a_1h" />
+    <action
+      type="act_ready_swing_225b_1h"
+      animation="cwe_ready_swing_225b_1h" />
+    <action
+      type="act_release_swing_225b_1h"
+      animation="cwe_release_swing_225b_1h" />
+    <action
+      type="act_quick_release_swing_225b_1h"
+      animation="cwe_release_swing_225b_1h" />
+    <action
+      type="act_blocked_swing_225b_1h"
+      animation="cwe_blocked_swing_225b_1h" />
+    <action
+      type="act_quick_blocked_swing_225b_1h"
+      animation="cwe_blocked_swing_225b_1h" />
+    <action
+      type="act_ready_swing_315a_1h"
+      animation="cwe_ready_swing_315a_1h" />
+    <action
+      type="act_release_swing_315a_1h"
+      animation="cwe_release_swing_315a_1h" />
+    <action
+      type="act_quick_release_swing_315a_1h"
+      animation="cwe_release_swing_315a_1h" />
+    <action
+      type="act_blocked_swing_315a_1h"
+      animation="cwe_blocked_swing_315a_1h" />
+    <action
+      type="act_quick_blocked_swing_315a_1h"
+      animation="cwe_blocked_swing_315a_1h" />
+    <action
+      type="act_ready_swing_315b_1h"
+      animation="cwe_ready_swing_315b_1h" />
+    <action
+      type="act_release_swing_315b_1h"
+      animation="cwe_release_swing_315b_1h" />
+    <action
+      type="act_quick_release_swing_315b_1h"
+      animation="cwe_release_swing_315b_1h" />
+    <action
+      type="act_blocked_swing_315b_1h"
+      animation="cwe_blocked_swing_315b_1h" />
+    <action
+      type="act_quick_blocked_swing_315b_1h"
+      animation="cwe_blocked_swing_315b_1h" />
+  </action_set>
+  <!-- Town idles (town_idles, R-94; Gameplay/Alive/TownIdles.cs): native clips only, in as_human_warrior so that every town
+       set (villager, guard, beggar, tavern: all based on it through as_human_hideout_bandit) inherits them. The lord's
+       standing idles (native: as_human_lord's act_stand_1-6) and the tavern's Norse dance (native: dancers and musicians
+       only), as Persistent Bannerlord's pb_action_sets.xml maps them. Women keep native's own act_stand_5-10 instead. -->
+  <action_set id="as_human_warrior" skeleton="human_skeleton" movement_system="bipedal">
+    <action
+      type="act_cwe_idle_m_1"
+      animation="anim_lord_idle_1" />
+    <action
+      type="act_cwe_idle_m_2"
+      animation="anim_lord_idle_2" />
+    <action
+      type="act_cwe_idle_m_3"
+      animation="anim_lord_idle_3" />
+    <action
+      type="act_cwe_idle_m_4"
+      animation="anim_lord_idle_4" />
+    <action
+      type="act_cwe_idle_m_5"
+      animation="anim_lord_idle_5" />
+    <action
+      type="act_cwe_idle_m_6"
+      animation="anim_lord_idle_6" />
+    <action
+      type="act_cwe_dance_norse"
+      animation="anim_tavern_dance_norse" />
+  <!-- The player's axe (anim_player_axe, R-144; Gameplay/Animation/PlayerAxe.cs): native's lumberjack swing, which native maps
+       only in as_human_hideout_bandit, under our own action name in as_human_warrior (native's as_human_female_warrior is based on it).
+       Native clip; no native action changes. -->
+    <action
+      type="act_cwe_player_lumberjack"
+      animation="anim_npc_villager_lumberjack" />
+  </action_set>
+  <!-- R-145 farm cows (livestock_cow_idles): native's cattle-farm cow clips, unmapped in native, as idles of native's as_cow
+       (merged into it by the engine, as the as_human_warrior blocks above). Unproven: that they sit on cow_skeleton and loop. -->
+  <action_set id="as_cow" skeleton="cow_skeleton" movement_system="quadrupedal">
+    <action
+      type="act_cwe_cow_idle_2"
+      animation="cattle_farm_cow_anim_02" />
+    <action
+      type="act_cwe_cow_idle_3"
+      animation="cattle_farm_cow_anim_03" />
+  </action_set>
+</action_sets>

@@ -1,0 +1,25 @@
+{
+ "world_size_m": 52096.0,
+ "image_size": [
+  3600,
+  3600
+ ],
+ "map_rect": [
+  150,
+  150,
+  3300,
+  3300
+ ],
+ "metres_per_pixel": 15.786666666666667,
+ "north_up": true,
+ "formula": "px = map_rect.x + x / world_size_m * map_rect.w ; py = map_rect.y + (1 - y / world_size_m) * map_rect.h",
+ "scene": "cwe_naval_full",
+ "map_scale": 50.0,
+ "map_origin": [
+  0.0,
+  0.0
+ ],
+ "sea_level_m": 27.199999809265137,
+ "league_m": 4828.0,
+ "note": "scene = campaign_map * map_scale - map_origin (LivingWorld.MapToScene)"
+}

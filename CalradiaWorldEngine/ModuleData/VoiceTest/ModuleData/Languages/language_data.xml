@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Test only (Gameplay/Conversation/VoiceProbe.cs, tools/design/VOICE_LIPSYNC.md). Native's start-up scan reads <module>/ModuleData/Languages,
+     so this file, under ModuleData/VoiceTest, is read only when the switch voice_test_mapping asks for it. -->
+<LanguageData id="English">
+  <VoiceFile xml_path="VoicedLines/voice_test_en.xml" />
+</LanguageData>

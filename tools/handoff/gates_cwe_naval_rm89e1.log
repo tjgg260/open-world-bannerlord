@@ -1,0 +1,43 @@
+reading cwe_naval_rm89e1 navmesh ...
+605415 faces, 631473 vertices
+ok     town_EW1 gate 502: 1 passage faces at (8114,4092), axis out (-0.95,0.33); walks through for 20 m: 14 m, 30 m: 23 m, 50 m: 49 m
+ok     town_EW1 gate 521: 1 passage faces at (8127,4087), axis out (-0.93,0.37); walks through for 20 m: 20 m, 30 m: 22 m, 50 m: 49 m
+ok     town_EW4 gate 502: 1 passage faces at (8365,1069), axis out (0.92,0.38); walks through for 20 m: 17 m, 30 m: 29 m, 50 m: 53 m
+ok     town_EW4 gate 521: 1 passage faces at (8358,1067), axis out (0.93,0.37); walks through for 20 m: 15 m, 30 m: 27 m, 50 m: 55 m
+ok     town_V1 gate 502: 1 passage faces at (4287,4524), axis out (-0.35,0.94); walks through for 20 m: 17 m, 30 m: 40 m, 50 m: 57 m
+ok     town_V1 gate 521: 1 passage faces at (4294,4519), axis out (-0.40,0.92); walks through for 20 m: 20 m, 30 m: 28 m, 50 m: 57 m
+ok     town_V2 gate 502: 1 passage faces at (3108,9401), axis out (-0.63,-0.77); walks through for 20 m: 13 m, 30 m: 23 m, 50 m: 46 m
+ok     town_V2 gate 521: 1 passage faces at (3114,9408), axis out (-0.68,-0.74); walks through for 20 m: 14 m, 30 m: 26 m, 50 m: 42 m
+ok     town_V3 gate 502: 1 passage faces at (670,9446), axis out (-0.87,0.50); walks through for 20 m: 20 m, 30 m: 29 m, 50 m: 48 m
+ok     town_V3 gate 521: 1 passage faces at (676,9442), axis out (-0.84,0.55); walks through for 20 m: 15 m, 30 m: 29 m, 50 m: 50 m
+ok     town_V6 gate 502: 1 passage faces at (891,5110), axis out (0.83,-0.56); walks through for 20 m: 12 m, 30 m: 30 m, 50 m: 66 m
+ok     town_V6 gate 521: 1 passage faces at (894,5117), axis out (0.80,-0.59); walks through for 20 m: 29 m, 30 m: 35 m, 50 m: 66 m
+ok     town_V7 gate 502: 1 passage faces at (4130,2590), axis out (-0.13,-0.99); walks through for 20 m: 30 m, 30 m: 32 m, 50 m: 56 m
+ok     town_V7 gate 521: 1 passage faces at (4121,2591), axis out (-0.13,-0.99); walks through for 20 m: 19 m, 30 m: 34 m, 50 m: 54 m
+ok     town_B1 gate 502: 1 passage faces at (8231,7114), axis out (0.19,0.98); walks through for 20 m: 17 m, 30 m: 26 m, 50 m: 50 m
+ok     town_B1 gate 521: 1 passage faces at (8230,7105), axis out (0.12,0.99); walks through for 20 m: 18 m, 30 m: 29 m, 50 m: 50 m
+ok     town_B2 gate 501: 1 passage faces at (7054,9568), axis out (-0.61,0.79); walks through for 20 m: 22 m, 30 m: 40 m, 50 m: 49 m
+ok     town_B2 gate 521: 1 passage faces at (7053,9559), axis out (-0.57,0.82); walks through for 20 m: 30 m, 30 m: 36 m, 50 m: 51 m
+ok     town_B5 gate 502: 1 passage faces at (5664,8243), axis out (0.36,-0.93); walks through for 20 m: 19 m, 30 m: 29 m, 50 m: 85 m
+ok     town_B5 gate 521: 1 passage faces at (5656,8243), axis out (0.36,-0.93); walks through for 20 m: 31 m, 30 m: 38 m, 50 m: 65 m
+ok     castle_EW1 gate 502: 1 passage faces at (6129,197), axis out (0.83,0.56); walks through for 20 m: 16 m, 30 m: 26 m, 50 m: 45 m
+ok     castle_EW1 gate 521: 1 passage faces at (6120,192), axis out (0.83,0.56); walks through for 20 m: 15 m, 30 m: 27 m, 50 m: 47 m
+ok     castle_EW4 gate 502: 1 passage faces at (6244,2647), axis out (-0.38,-0.92); walks through for 20 m: 94 m, 30 m: 90 m, 50 m: 84 m
+ok     castle_EW4 gate 521: 1 passage faces at (6255,2636), axis out (-0.38,-0.92); walks through for 20 m: 73 m, 30 m: 89 m, 50 m: 75 m
+ok     castle_EW5 gate 502: 1 passage faces at (6246,4960), axis out (0.98,0.19); walks through for 20 m: 48 m, 30 m: 64 m, 50 m: 57 m
+ok     castle_EW5 gate 521: 1 passage faces at (6244,4967), axis out (0.97,0.23); walks through for 20 m: 25 m, 30 m: 27 m, 50 m: 49 m
+ok     castle_V1 gate 502: 1 passage faces at (2703,3810), axis out (0.57,0.82); walks through for 20 m: 17 m, 30 m: 33 m, 50 m: 101 m
+ok     castle_V1 gate 521: 1 passage faces at (2699,3800), axis out (0.57,0.82); walks through for 20 m: 18 m, 30 m: 26 m, 50 m: 80 m
+ok     castle_V2 gate 502: 1 passage faces at (202,6551), axis out (-0.34,-0.94); walks through for 20 m: 50 m, 30 m: 70 m, 50 m: 88 m
+ok     castle_V2 gate 521: 1 passage faces at (193,6558), axis out (-0.38,-0.93); walks through for 20 m: 24 m, 30 m: 42 m, 50 m: 110 m
+ok     castle_V7 gate 502: 1 passage faces at (3177,5857), axis out (0.72,0.69); walks through for 20 m: 45 m, 30 m: 45 m, 50 m: 74 m
+ok     castle_V7 gate 521: 1 passage faces at (3179,5845), axis out (0.21,0.98); walks through for 20 m: 19 m, 30 m: 32 m, 50 m: 51 m
+ok     castle_V8 gate 502: 1 passage faces at (3697,8079), axis out (-0.96,0.30); walks through for 20 m: 14 m, 30 m: 32 m, 50 m: 46 m
+ok     castle_V8 gate 521: 1 passage faces at (3704,8076), axis out (-0.94,0.35); walks through for 20 m: 15 m, 30 m: 20 m, 50 m: 47 m
+ok     castle_B1 gate 502: 1 passage faces at (5289,6198), axis out (-0.70,0.72); walks through for 20 m: 15 m, 30 m: 21 m, 50 m: no ground inside
+ok     castle_B1 gate 521: 1 passage faces at (5293,6203), axis out (-0.67,0.75); walks through for 20 m: 9 m, 30 m: 47 m, 50 m: 53 m
+ok     castle_B2 gate 502: 1 passage faces at (6477,6874), axis out (-0.30,0.95); walks through for 20 m: 16 m, 30 m: 27 m, 50 m: 78 m
+ok     castle_B2 gate 521: 1 passage faces at (6471,6869), axis out (0.25,-0.97); walks through for 20 m: 48 m, 30 m: 39 m, 50 m: no ground outside
+38 gates, 0 broken
+navmesh islands: 0 towns / castles / villages / ports cut off from their land; 0 hideouts
+navmesh: every edge on at most two faces

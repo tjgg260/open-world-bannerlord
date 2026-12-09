@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	R-125 (tools/design/LIVING_LAND.md section 11): what can happen at the places the land simulation says exist. The format is the wayside tales'
+	(cwe_wayside_tales.xml, src/Gameplay/Alive/Tales.cs) with these added:
+	  find="lurk,cross,..."   the kinds of place (land_places_<scene>.tsv, S5's); "robbery" is a real robbery's own place by the nearest road, while it is fresh
+	  place="flow>=10;..."    what the place's row must say now (Logic/PlaceCondition): its columns, and age (years since it began) and
+	                          robbed (days since the last REAL robbery within 1,500 m: a campaign battle, never a roll). What the row doesn't
+	                          know is never true. A place with a building asks built>=1: no meeting at a house that isn't there.
+	  hours="5-21"            the hours it can be met
+	  share="0.2"             the share of the time somebody is there, from its cause (Logic/LandPresence: one draw a place and a three-hour watch, by a
+	                          stable hash); share_robbed: the same with a real robbery near in the last three days
+	  stage kind "seek"       to="house|mill|lurk|cross|smithy|robbery": pencilled on the map, done when the player is there; then="end:outcome" ends
+	  stage kind "follow"     to="far": through the stretch, not to a settlement
+	  choice if               near:house:4000  robbed:5:3000  norobbed:5:3000  camp:6000
+	  choice pencil           the lead pencilled on the map
+	  tokens in what is READ  {STRETCH} {HOUSE} {CROSS} {MILL} {ROBBED_WHO} {ROBBED_WHEN} {ROBBED_WHERE} {PASSERS} {YEARS}
+	Nobody says a god's, a realm's or a people's name: the same event serves every land. python tools/check_tales.py checks it all.
+-->
+<tales>
+
+	<!-- A lonely stretch worth robbing: someone who won't go through it alone. -->
+	<tale id="land_company" find="lurk" place="flow&gt;=10" hours="5-21" share="0.2" share_robbed="0.5" days="6" title="Company through the wood" hook="A woman with a pack is standing where the trees close in, and not going on. Get down and talk to her.">
+		<form male="1" hook="A man with a pack is standing where the trees close in, looking at them. Get down and talk to him." text="Two went in ahead of me this morning, and I never heard them come out. Are you going through?" />
+		<person id="pedlar" male="0" />
+		<stage id="start" kind="talk" person="pedlar" text="I'll not go through there alone, not with what I'm carrying. Are you going on?">
+			<choice id="walk" text="I am. Walk by my horse." say="Slowly, then. If you see a man standing still in there, say so." log="You're seeing a pedlar through the wood." go="walk" />
+			<choice id="ask" if="near:house:4000" text="Who's in there?" say="Most days, nobody. The house down the road hears more than I do." pencil="house" end="told" />
+			<choice id="no" text="You'll be all right." say="So was the last one." />
+		</stage>
+		<stage id="walk" kind="follow" person="pedlar" to="far" then="through" fail="lost" />
+		<stage id="through" kind="talk" person="pedlar" text="That's the worst of it behind us. What would you have? I've little enough.">
+			<choice id="camp" if="camp:6000" text="What do you know of them?" say="More than I'd say in there. They've a camp, and I know where." reveal="1" relation="village:1" trait="Valor:10" end="camp" />
+			<choice id="house" if="near:house:4000" text="Where does the talk go round?" say="At the house by the road. Buy a cup and say I sent you." pencil="house" relation="village:1" end="house" />
+			<choice id="nothing" text="Nothing. Go safe." say="There's not many say that." renown="1" trait="Generosity:10" end="seen_through" />
+		</stage>
+		<stage id="lost" kind="meet" person="pedlar" days="1" text="You rode off and left me in it. I ran the rest, and I've no breath for you." log="You lost the pedlar in the wood.">
+			<choice id="sorry" text="I lost you in the trees. I'm sorry." say="You were on a horse." trait="Honor:-10" end="left" />
+			<choice id="coin" if="gold:20" text="Here. For the fright." say="It was a good fright." gold="-20" trait="Generosity:5" end="paid" />
+		</stage>
+	</tale>
+
+	<!-- A real robbery in the last three days: at its own place by the nearest road ("robbery", made from the campaign's battle, no row of the land's), or
+	     at a lonely stretch near it. -->
+	<tale id="land_robbed" find="lurk,robbery" place="robbed&lt;=3" hours="5-21" share="0.5" days="14" title="Robbed on the road to {VILLAGE}" hook="A man's standing by the road with his hands hanging and no cart. Get down and talk to him.">
+		<form male="0" hook="A woman's standing by the road in one shoe, and nobody with her. Get down and talk to her." text="They took all of it, and the beasts. They'd have had the shoe. You didn't pass them?" />
+		<person id="robbed" male="1" />
+		<stage id="start" kind="talk" person="robbed" text="They were on us before the dogs knew. It's gone, all of it, and the beasts. You didn't pass them?">
+			<choice id="camp" if="camp:6000" text="No. Which way did they go?" say="Up. There's a camp. Everyone knows it, and nobody goes." reveal="1" log="You said you'd look for the men who robbed {ROBBED_WHO}, {ROBBED_WHEN}." go="camp" />
+			<choice id="house" if="near:house:4000" text="Where would they sell it?" say="Not at market. Ask at the house. They'll know, and they'll want paying." log="Someone at the house by the road may know who robbed {ROBBED_WHO}: {HOUSE}." go="house" />
+			<choice id="coat" if="gold:20" text="Get yourself home. Take this." say="I'd forgotten there was that sort." gold="-20" relation="village:2" trait="Generosity:20" fact="paid a robbed traveller's way home" end="paid" />
+			<choice id="no" text="I saw nobody." say="No. Nobody does." />
+		</stage>
+		<stage id="camp" kind="hideout" then="back" />
+		<stage id="back" kind="hero" who="village_headman" line="The camp that robbed your carts is gone." text="Gone? There's seed corn went up that hill. What do we owe you?" log="Tell {HERO} at {VILLAGE} that the camp is gone.">
+			<choice id="nothing" text="Nothing. Sow what's left." say="We'll not forget who said so." relation="hero:5" hearth="village:15" trait="Generosity:20" fact="cleared the camp that robbed the carts" end="avenged" />
+			<choice id="paid" text="What the work's worth." say="It's worth this, and this is what we have." gold="80" relation="hero:2" end="hired" />
+		</stage>
+		<stage id="house" kind="seek" to="house" then="asked" />
+		<stage id="asked" kind="object" text="The talk stops as you come up. There's a sack by the bench with a village's mark on it, and nobody's looking at it.">
+			<choice id="pay" if="gold:30,camp:6000" text="Put down thirty, and ask who sold it." say="Someone tells you, watching the road. You mark where they're camped." gold="-30" reveal="1" xp="Roguery:20" go="camp" />
+			<choice id="name" if="skill:Roguery:30" text="Say aloud whose mark that is, and wait. (Roguery 30)" say="Someone goes out by the back. You carry the sack home to them." relation="village:2" xp="Roguery:30" fact="brought home a village's stolen sack" end="returned" />
+			<choice id="leave" text="Leave it." say="The talk starts again behind you." end="left_it" />
+		</stage>
+	</tale>
+
+	<!-- A cross where a cart went over, within memory: the dead man's people. -->
+	<tale id="land_cross_kin" find="cross" place="cause=cart_over;age&lt;=40;built&gt;=1" hours="6-20" share="0.15" days="14" title="The cross on the hill near {VILLAGE}" hook="A woman's standing at the cross by the road, and she hasn't looked round. Get down and talk to her.">
+		<form male="1" hook="An old man's standing at the cross by the road, and he hasn't looked round. Get down and talk to him." text="My boy had the reins. Good reins, I made them. They never found what broke. Did you know him?" />
+		<person id="kin" male="0" />
+		<stage id="start" kind="talk" person="kin" text="He was taking the load down, and the drag broke. You'd think a hill would look like something. Did you know him?">
+			<choice id="listen" text="No. Tell me about him." say="He sang on the road, badly. You'd hear him before you saw him." morale="1" relation="village:1" trait="Mercy:10" end="listened" />
+			<choice id="word" text="Should anyone know you came?" say="They should, at home. It's a long walk for old legs. Say it's been swept." log="Tell {HERO} at {VILLAGE} that the cross has been swept." go="word" />
+			<choice id="coin" if="gold:5" text="For the stone." say="I'll have the name cut deeper." gold="-5" relation="village:1" trait="Generosity:10" end="gave" />
+			<choice id="no" text="I'm sorry for it." say="So's the hill, for all I know." />
+		</stage>
+		<stage id="word" kind="hero" who="village_headman" line="I passed the cross on the hill. It's been swept." text="Still going up there? Every year. I'll tell them. Sit down, will you?" log="Tell {HERO} at {VILLAGE} that the cross has been swept.">
+			<choice id="rest" text="Gladly." say="Then you'll eat, and you'll say it again, so they can hear it." relation="hero:3" morale="1" trait="Honor:10" fact="carried word down from the cross on the hill" end="word" />
+			<choice id="ride" text="I can't stay." say="Nobody can. Thank you." relation="hero:2" end="word_only" />
+		</stage>
+	</tale>
+
+	<!-- The same cross, past memory: a custom of the road. -->
+	<tale id="land_cross_old" find="cross" place="cause=cart_over;age&gt;40;built&gt;=1" hours="6-20" share="0.1" days="6" title="The old cross near {VILLAGE}" hook="An old man's standing at the cross, looking down the hill. Get down and talk to him.">
+		<form male="0" hook="An old woman's standing at the cross, with a hand on it. Get down and talk to her." text="Mind the hill. It's had one already, and it's not a hill to stop at one. You'll lead down, will you?" />
+		<person id="elder" male="1" />
+		<stage id="start" kind="talk" person="elder" text="Before my grandfather's day, a cart went over here. Folk still get down and lead. Will you?">
+			<choice id="lead" text="I'm down, aren't I?" say="Then the hill knows you. That's what they say." morale="1" renown="1" end="led" />
+			<choice id="ahead" if="near:lurk:3000" text="What's the road like ahead?" say="Quiet, where the trees close in. I'd be through it before dusk." pencil="lurk" end="warned" />
+			<choice id="who" text="Who was it?" say="There was a name. The frost has had it. A carter, anyhow, and late." relation="village:1" trait="Mercy:5" end="asked" />
+			<choice id="ruin" if="near:ruin:2500" text="Is there an old house near, that nobody went back to?" say="There's one up the slope. They left in a hard year. Some say it's why this stone was put up." pencil="ruin" end="shown_ruin" />
+			<choice id="no" text="I'll ride it." say="So did he." />
+		</stage>
+	</tale>
+
+	<!-- A cross at the water. -->
+	<tale id="land_cross_water" find="cross" place="cause=drowned;built&gt;=1" hours="6-20" share="0.1" days="6" title="The cross by the water near {VILLAGE}" hook="A man's standing at the cross by the water, watching it. Get down and talk to him.">
+		<form male="0" hook="A woman's standing at the cross by the water, and hasn't gone in. Get down and talk to her." text="I've crossed here all my life, and I still stop first. You'll have seen who it took?" />
+		<person id="crosser" male="1" />
+		<stage id="start" kind="talk" person="crosser" text="It took a man and a mule here. I put a stone in each time I cross. You needn't. Most do.">
+			<choice id="stone" text="Give me one." say="Flat side down. There. Now it knows you're coming." morale="1" renown="1" end="stone" />
+			<choice id="ask" text="Is it safe now?" say="Where the stones show, to the knee. Above them, I'd not." xp="Scouting:20" relation="village:1" end="asked" />
+			<choice id="ahead" if="near:house:3000" text="Where's the nearest dry floor?" say="The house by the road. They've a fire, and they'll ask about the water." pencil="house" end="house" />
+			<choice id="no" text="I'll take my chances." say="So did he. So did the mule." />
+		</stage>
+	</tale>
+
+	<!-- A cross for someone nobody knew. -->
+	<tale id="land_cross_road" find="cross" place="cause=died_road;built&gt;=1" hours="6-20" share="0.1" days="14" title="The stranger's cross near {VILLAGE}" hook="A woman's standing at the cross by the road, reading what isn't there. Get down and talk to her.">
+		<form male="1" hook="A man's standing at the cross by the road, with his back to the wind. Get down and talk to him." text="Found here one morning, and nobody's. You come from a way off. Is there anyone missing, where you're from?" />
+		<person id="asker" male="0" />
+		<stage id="start" kind="talk" person="asker" text="Found here one morning, and nobody's. The road put the cross up. You come from a way off. Is there anyone missing?">
+			<choice id="what" text="What was found with them?" say="A child's shoe, in the coat. It's still in the village. Ask, if you'd know it." log="Ask {HERO} at {VILLAGE} what was found on whoever died on the road." go="shoe" />
+			<choice id="stand" text="No. I'll stand a moment." say="That's more than most. They ride round it." morale="1" renown="1" end="stood" />
+			<choice id="no" text="There's always someone missing." say="That's so. It's just this one's here." />
+		</stage>
+		<stage id="shoe" kind="hero" who="village_headman" line="Something was found on whoever died on the road." text="That shoe. It's been on the shelf since my father's time. Take it, if you think you know whose." log="Ask {HERO} at {VILLAGE} what was found on whoever died on the road.">
+			<choice id="take" text="I'll ask along the road." say="Then it's more than we did." relation="hero:2" trait="Mercy:10" fact="took up the question of who died on the road" end="took" />
+			<choice id="leave" text="Put it by the cross." say="Aye. That's where it should have been." relation="hero:3" trait="Mercy:10" end="laid" />
+		</stage>
+	</tale>
+
+	<!-- A cross for someone killed in the wood. -->
+	<tale id="land_cross_wood" find="cross" place="cause=robbed_wood;built&gt;=1" hours="6-20" share="0.1" share_robbed="0.4" days="10" title="The cross at the wood near {VILLAGE}" hook="A man's standing at the cross by the trees, and he's watching them, not you. Get down and talk to him.">
+		<form male="0" hook="A woman's standing at the cross by the trees, counting who goes in. Get down and talk to her." text="I count who goes in, and I count who comes out. It's a thing to do. You're going in?" />
+		<person id="watcher" male="1" />
+		<stage id="start" kind="talk" person="watcher" text="They killed him for a mule, and left the purse. Never caught. There's men pass me who know who it was.">
+			<choice id="where" if="near:lurk:3000" text="Was it done here?" say="Not here. In there, where the trees close in. Here's as far as he got." pencil="lurk" end="shown" />
+			<choice id="camp" if="camp:6000" text="There's a camp near. The same men?" say="Not the same. The same wood, and the same trade. I can show you where they sit." reveal="1" end="camp" />
+			<choice id="stand" text="I'll stand a moment." say="Stand as long as you like. It's a good place to see from." morale="1" renown="1" end="stood" />
+			<choice id="no" text="I've a road to make." say="So had he." />
+		</stage>
+	</tale>
+
+	<!-- A mill that many households must use. -->
+	<tale id="land_mill" find="mill,windmill" place="households&gt;=150;built&gt;=1" hours="6-19" share="0.6" days="6" title="The measure at the mill near {VILLAGE}" hook="A woman's standing at the mill with her arms folded, and a sack at her feet. Get down and talk to her." props="bd_sack_a">
+		<form male="1" hook="A man's standing at the mill with a sack at his feet, and he isn't going in. Get down and talk to him." text="He says it's a twelfth. I can count, and it's a sixth. There's nowhere else to go, and he knows it." />
+		<person id="waiting" male="0" />
+		<stage id="start" kind="talk" person="waiting" text="Two days I've waited, and he's had a sixth off me, not the twelfth. You'd know a false measure if you saw it?">
+			<choice id="measure" if="skill:Trade:20" text="I would. Let's see his. (Trade 20)" say="Hollow at the bottom. He went white as the sacks. I've my flour, and so has she behind." xp="Trade:30" relation="village:2" trait="Honor:10" fact="caught a miller's false measure" end="caught" />
+			<choice id="coin" if="gold:10" text="Here's the difference." say="It's not the corn. It's that he smiled. But I'll take it." gold="-10" relation="village:1" trait="Generosity:10" end="paid" />
+			<choice id="other" if="near:mill:4000" text="There's another mill, isn't there?" say="There is, and it's a walk. I've never asked what it takes." pencil="mill" end="other" />
+			<choice id="no" text="Millers are millers." say="That's what he says." />
+		</stage>
+	</tale>
+
+	<!-- A smithy that the road keeps. -->
+	<tale id="land_smithy" find="smithy" place="households&gt;=20;built&gt;=1" hours="6-19" share="0.6" days="6" title="The smith by the road near {VILLAGE}" hook="The smith's out at the road, looking at your horse's feet. Get down and talk.">
+		<form hook="The smith's at the road's edge with an apron on, listening to how your horse goes. Get down and talk." text="Hear that? Every fourth step. That's a shoe thinking of leaving. I'd sooner it left here." />
+		<person id="smith" male="1" />
+		<stage id="start" kind="talk" person="smith" text="Near fore's going. He'll be lame by dark, and it's stones from here. Eight for the shoe.">
+			<choice id="shoe" if="gold:8" text="Do it, then." say="There. You'll thank me on the hill. Mind who you stop for." gold="-8" xp="Riding:20" relation="village:1" end="shod" />
+			<choice id="ahead" if="near:lurk:4000" text="You see who goes by. What's ahead?" say="Trees close in. I've shod horses that came out of there without their riders." pencil="lurk" end="warned" />
+			<choice id="no" text="He'll do." say="He'll do till he doesn't." />
+		</stage>
+	</tale>
+
+	<!-- A holder's farm at the harvest: the corn stands and the hands are few. (Who holds it, and that it is lived in, are the run's.) -->
+	<tale id="land_holder_harvest" find="farmstead" place="cause=holder;fate=lived_in;built&gt;=1" season="summer,autumn" hours="6-20" share="0.35" days="8" title="Corn standing at a farm near {VILLAGE}" hook="A man's standing in the corn at the farm's edge with a sickle, looking at how much there is. Get down and talk to him.">
+		<form male="0" hook="A woman's standing in the corn at the farm's edge, looking at the sky. Get down and talk to her." text="It'll rain before it's in. You'll have seen that. We're three, with one that can walk, and it's all standing." />
+		<person id="holder" male="1" />
+		<stage id="start" kind="talk" person="holder" text="It's ready, and it's two of us to bring it in. The man we pay has gone to pay his own. Are you any hand with a sickle?">
+			<choice id="reap" if="skill:Athletics:20" text="Give it here. (Athletics 20)" say="Mind your knees. That's half the field by noon. We'll not forget it." xp="Athletics:40" hearth="village:15" relation="village:2" trait="Generosity:20" fact="brought in a farm's harvest by hand" end="reaped" />
+			<choice id="hire" if="gold:30" text="Here's for two more hands from the village." say="They'll come for that. I'd sooner have had you, but it'll do." gold="-30" hearth="village:10" trait="Generosity:10" relation="village:1" end="hired" />
+			<choice id="market" text="What's it fetching?" say="Enough, if it's in before the rain. Nothing at all, if it isn't." relation="village:1" end="asked" />
+			<choice id="no" text="I've a road of my own." say="Then don't look at it. It'll follow you." />
+		</stage>
+	</tale>
+
+	<!-- The same farm in spring: seed is the year. -->
+	<tale id="land_holder_seed" find="farmstead" place="cause=holder;fate=lived_in;built&gt;=1" season="spring" hours="6-19" share="0.25" days="10" title="Seed for a farm near {VILLAGE}" hook="A man's standing at the farm's gate with his hand in an empty sack. Get down and talk to him.">
+		<form male="0" hook="A woman's standing at the farm's gate with a measure in her hand, and nothing in it. Get down and talk to her." text="There's the ground, and there's the plough, and there's the measure. It's what goes in the measure I'm short." />
+		<person id="holder" male="1" />
+		<stage id="start" kind="talk" person="holder" text="We ate the seed in the cold. Not all. Near enough. What's left wouldn't sow the garden. You've nothing in that pack for a plough?">
+			<choice id="grain" if="item:grain:4" text="Four measures of grain. Put it in the ground, not the pot." say="Into the ground. You've my word, and the ground knows when it's lied to." item="grain:-4" hearth="village:20" relation="village:3" trait="Generosity:30" fact="gave seed to a farm that had eaten its own" end="sown" />
+			<choice id="lend" if="gold:25" text="Here's twenty-five. Seed's cheaper at the market." say="I'll have it back to you with the corn, if the corn comes up." gold="-25" hearth="village:10" relation="village:2" end="lent" />
+			<choice id="no" text="I carry what I carry." say="That's what everybody carries." />
+		</stage>
+	</tale>
+
+	<!-- A cottager: a garden and a pair of hands, and the village has no ground to give. -->
+	<tale id="land_cottager" find="cottage" place="cause=cottager;fate=lived_in;built&gt;=1" hours="6-19" share="0.3" days="10" title="A cottager near {VILLAGE}" hook="A young man's standing at his gate, watching the road more than the garden. Get down and talk to him.">
+		<form male="0" hook="A young woman's standing at her gate, watching the road more than the garden. Get down and talk to her." text="There's a garden, and there's my back. The fields are theirs and have been since before I was born. What's your work?" />
+		<person id="cottager" male="1" />
+		<stage id="start" kind="talk" person="cottager" text="I've the garden, and the days when they want me. The rest's theirs. I'd go with anyone who'd feed me and not ask why.">
+			<choice id="hire" if="gold:20" text="I'd feed you, and pay you. Come on." say="I'll tell nobody. They'll see the gate. They'll know." gold="-20" troop="1" hearth="village:-3" trait="Generosity:10" end="went" />
+			<choice id="house" if="near:house:4000" text="They want hands at the house by the road." say="They want hands that'll work for a bed. I can do that. I'll try it." pencil="house" relation="village:1" end="sent" />
+			<choice id="no" text="Keep the garden." say="It keeps me. That's the trouble with it." />
+		</stage>
+	</tale>
+
+	<!-- A house left in the hard century: nobody has come back to it, and the ground is going over. -->
+	<tale id="land_left" find="deserted,deserted_hamlet" place="fate=deserted;built&gt;=1" hours="8-19" share="0.12" days="10" title="The house that was left near {VILLAGE}" hook="An old woman's standing in the grass where a house was, with her back to the road. Get down and talk to her.">
+		<form male="1" hook="An old man's standing in the grass where a house was, turning a stone over with his foot. Get down and talk to him." text="This was a wall. You'd not think so. They were the last to come and the first to go, as you'd expect." />
+		<person id="comer" male="0" />
+		<stage id="start" kind="talk" person="comer" text="There was a house here, and nobody in it since my mother's mother's day. You'd not see it. I do, because I was told where to look.">
+			<choice id="who" text="Who left it?" say="Those who came last. They'd no ground of their own, and it was the year there was no ground of anyone's." relation="village:1" trait="Mercy:10" end="listened" />
+			<choice id="stone" text="Help me set that stone up straight." say="There. That's the doorstep. They'd be pleased it's a step again." morale="1" relation="village:2" trait="Mercy:10" end="stood_up" />
+			<choice id="no" text="The grass has it now." say="Grass is all it ever had." />
+		</stage>
+	</tale>
+
+	<!-- A hamlet: households that went out from their village when it had no more ground for them (S5's cause "neighbours"). -->
+	<tale id="land_hamlet" find="hamlet" place="fate=lived_in;households&gt;=3;built&gt;=1" hours="7-19" share="0.3" days="10" title="A hamlet that went out from {VILLAGE}" hook="An old man's sitting on the wall at the hamlet's edge, watching who comes along. Get down and talk to him.">
+		<form male="0" hook="An old woman's standing at the hamlet's gate with her hands in her apron, watching the road. Get down and talk to her." text="We went out from the village when there was no ground left there for the young ones. They still call us the new houses, after all this time." />
+		<person id="elder" male="1" />
+		<stage id="start" kind="talk" person="elder" text="My father went out from the village with a cart and two brothers. There's houses here now. Do they still talk of us there, or have they forgotten?">
+			<choice id="word" text="Shall I tell them you asked?" say="Tell them the new houses still stand. They'll laugh. Tell them anyway." log="Tell {HERO} at {VILLAGE} that the hamlet still stands." go="word" />
+			<choice id="ahead" if="near:house:3000" text="Where's the nearest ale?" say="The house by the road. We go there for the news, and to be away from each other." pencil="house" relation="village:1" end="house" />
+			<choice id="sit" text="Tell me about the going out." say="It was a dry year. The ground went to the eldest. The rest of us went to the wood with axes." morale="1" renown="1" end="listened" />
+			<choice id="ruin" if="near:ruin:2500" text="Is there an old house about? One nobody went back to?" say="There's one. Up the slope. The grass has it, but the doorstep's there if you know where to look." pencil="ruin" end="shown_ruin" />
+			<choice id="no" text="I've a road to make." say="So did my father. This is where it went." />
+		</stage>
+		<stage id="word" kind="hero" who="village_headman" line="The hamlet that went out from here asks if you still talk of it." text="The new houses? They're older than I am. Tell them we do, and that the mill still takes their corn first." log="Tell {HERO} at {VILLAGE} that the hamlet still stands.">
+			<choice id="told" text="I'll tell them." say="Do. And tell them the old quarrel's done with, if they ask." relation="hero:3" hearth="village:5" trait="Honor:10" fact="carried word between a village and its hamlet" end="word" />
+			<choice id="leave" text="Tell them yourself." say="Aye. One day I might." relation="hero:1" end="word_only" />
+		</stage>
+	</tale>
+
+	<!-- A carter's cottage: a living from the road's carrying, not from the ground (S5's cause "carter"). -->
+	<tale id="land_carter" find="cottage" place="cause=carter;fate=lived_in;built&gt;=1" hours="6-19" share="0.3" days="8" title="A carter near {VILLAGE}" hook="A man's greasing a cart's wheel by his cottage door, and he's looked at your horse twice. Get down and talk to him.">
+		<form male="0" hook="A woman's loading a cart by her cottage door, and she's stopped to look at the road. Get down and talk to her." text="I carry for whoever pays, and the road tells me things. You'll want to know which of them, I expect." />
+		<person id="carter" male="1" />
+		<stage id="start" kind="talk" person="carter" text="I carry for the market and anyone else who pays. Three days in four I'm on that road. Is it carrying you want, or what I've seen on it?">
+			<choice id="robbed" if="robbed:5:4000" text="What have you seen on it?" say="Carts robbed, and not far. I can show you where it was. I go round it now, and I lose half a day." pencil="robbery" relation="village:1" end="told" />
+			<choice id="ahead" if="near:lurk:4000" text="Where should a man not stop?" say="Where the trees close in. Not to drink, not to piss, not to mend a wheel. Ride it through." pencil="lurk" end="warned" />
+			<choice id="hire" if="gold:15" text="Carry for us to the next market." say="That's my day and my mule's. I'll be at your camp before light." gold="-15" morale="1" relation="village:1" end="hired" />
+			<choice id="no" text="Neither. Good road to you." say="There isn't one. There's the road." />
+		</stage>
+	</tale>
+
+	<!-- A gardener's cottage: a market garden by the town (S5's cause "gardener"). -->
+	<tale id="land_gardener" find="cottage" place="cause=gardener;fate=lived_in;built&gt;=1" season="spring,summer,autumn" hours="6-19" share="0.35" days="6" title="A garden for the market near {VILLAGE}" hook="A woman's on her knees in a garden by the road, with baskets lined up at the gate. Get down and talk to her.">
+		<form male="1" hook="A man's on his knees in a garden by the road, with baskets at the gate. Get down and talk to him." text="It's the town that eats this. They don't know whose hands, and they don't care, as long as it's there by the bell." />
+		<person id="gardener" male="0" />
+		<stage id="start" kind="talk" person="gardener" text="Beans, onions, whatever the town will eat. It goes in at first light and comes out as coin. You'll be wanting some?">
+			<choice id="buy" if="gold:6" text="Fill a basket for my men." say="There. Fresh this morning. They'll eat better tonight than they have since the market." gold="-6" morale="1" relation="village:1" end="bought" />
+			<choice id="ask" text="Who buys it?" say="The cooks in the town, and the inn on market days. They pay late and they pay low." relation="village:1" trait="Mercy:5" end="asked" />
+			<choice id="no" text="Not today." say="It'll be gone tomorrow, then." />
+		</stage>
+	</tale>
+
+	<!-- A hunter, who lives near the woods (S5's cottages and farms; the world's painted woods, wildlife_valley_woods). -->
+	<tale id="land_hunter" find="cottage,farmstead,hamlet" place="woods&lt;=900;fate=lived_in;built&gt;=1" hours="5-21" share="0.3" days="6" title="A hunter near {VILLAGE}" hook="A man's on his doorstep with a hound at his knee, looking at the sky over the trees. Get down and talk to him.">
+		<form male="0" hook="A woman's on her doorstep with a hound at her heel, watching the tree line. Get down and talk to her." text="Dusk's the time. Deer come down to the edge, and boar after them. You've the look of someone who could use the meat." />
+		<person id="hunter" male="1" />
+		<stage id="start" kind="talk" person="hunter" text="Deer at dawn and at dusk, boar in the thick of it, wolves when it's hard weather. Are you after meat, or after the wood?">
+			<choice id="where" if="near:wood:3000" text="Where's the good ground?" say="That way. Keep the wind in your face and the hound behind you. Boar will turn on a man." pencil="wood" xp="Scouting:10" end="shown_wood" />
+			<choice id="buy" if="gold:8" text="Sell me a haunch." say="That's a fair price. It'll keep two days. Smoke it if you can." gold="-8" item="meat:4" relation="village:1" end="bought" />
+			<choice id="law" text="Whose wood is it?" say="The edge is the village's. Past the stones it's his lordship's, and his keepers aren't kind to a man with a bow." xp="Scouting:5" end="asked" />
+			<choice id="no" text="I've a road to ride." say="Dusk'll find you either way." />
+		</stage>
+	</tale>
+
+	<!-- A fisher, who lives near water (the module's own water tables). -->
+	<tale id="land_fisher" find="cottage,hamlet" place="water&lt;=350;fate=lived_in;built&gt;=1" hours="5-20" share="0.3" days="6" title="A fisher near {VILLAGE}" hook="A woman's mending a net by her door, and a basket of silver stands at her feet. Get down and talk to her.">
+		<form male="1" hook="A man's mending a net by his door, with a string of fish hung to dry. Get down and talk to him." text="Early's best, and the evening. Dead calm and a fly on the water. They'll take anything at dawn." />
+		<person id="fisher" male="0" />
+		<stage id="start" kind="talk" person="fisher" text="The water's good after rain. Pike in the slow reaches, trout where it runs. Do you fish, or do you buy?">
+			<choice id="where" if="near:water:3000" text="Where do you fish?" say="Down there, where the bank's low. Go quiet and stand still. They know boots." pencil="water" xp="Scouting:10" end="shown_water" />
+			<choice id="buy" if="gold:5" text="A string of fish for my men." say="Fresh this morning. You'll eat well tonight." gold="-5" item="meat:3" morale="1" relation="village:1" end="bought" />
+			<choice id="no" text="Neither today." say="They'll bite tomorrow too." />
+		</stage>
+	</tale>
+
+	<!-- A wayside house that its road keeps: what its keeper knows of the road. -->
+	<tale id="land_house" find="inn,alehouse" place="built&gt;=1" hours="7-23" share="0.6" days="6" title="News from a house by the road" hook="The keeper of the house is at the door, looking you over. Get down and talk.">
+		<form hook="The keeper of the house has come out to see who's on the road. Get down and talk." text="You've come through the trees, or you're going to. Which? It's ale either way." />
+		<person id="keeper" male="0" />
+		<stage id="start" kind="talk" person="keeper" text="The ale's fresh. So's the news, if you've coin for both.">
+			<choice id="robbed" if="gold:2,robbed:5:3000" text="A cup. Who's been robbed?" say="More carts, and not far. I'll show you where. Mind how you go." gold="-2" log="The keeper says {ROBBED_WHO} were robbed {ROBBED_WHEN}: {ROBBED_WHERE}." go="look" />
+			<choice id="quiet" if="gold:2,norobbed:5:3000" text="A cup. What's the news?" say="None. Nobody robbed in five days, and I'll not say it louder." gold="-2" morale="1" end="drank" />
+			<choice id="ahead" if="near:lurk:4000" text="What's the road like ahead?" say="Quiet, where the trees close in. Too quiet, for what goes through it." pencil="lurk" end="warned" />
+			<choice id="no" text="Another time." say="It'll be staler." />
+		</stage>
+		<stage id="look" kind="seek" to="robbery" then="found" />
+		<stage id="found" kind="object" text="The ground's cut up here, and the tracks go off together, and they weren't hurrying.">
+			<choice id="track" if="camp:6000" text="See which way they went." say="They make for a camp. You mark where it must be." reveal="1" xp="Scouting:20" end="tracked" />
+			<choice id="tell" text="Nothing to be done here. Go back and say so." say="You mark the place, and the day. Someone will want to know." relation="village:1" xp="Scouting:10" end="told" />
+			<choice id="leave" text="Ride on." say="It's not your cart." end="left_it" />
+		</stage>
+	</tale>
+
+</tales>

@@ -1,0 +1,44 @@
+culture	rank	role	piece	src	native_analogue	spacing	where
+empire	main	paving	empire_road_floor_a	native		continuous	within 1000 m of a town gate
+empire	main	paving	empire_road_floor_a_small	native		continuous	within 1000 m of a town gate
+empire	main	milestone	cwe_milestone_empire	own		1500 m
+empire	main,lane	milestone_reused	cwe_milestone_empire_worn	new	cwe_milestone_empire	1 in 4 milestones	fallen, tilted, half-sunk, moss
+empire	main,lane	junction_marker	empire_statue_bust_place_a	native		every junction
+empire	main,lane	bridge	empire_bridge_a_part_a	native		spot	stream crossing
+empire	main,lane	bridge	stone_bridge_wide	native		spot	stream crossing
+empire	lane	shrine	empire_house_shrine_a	native		1 in 3 junctions
+empire	main	culvert_kerb	empire_road_sidewalk_a_damaged	native		spot	stream crossing
+empire	lane	shrine	cwe_chapel_empire	own		1 per region
+vlandia	lane	hedge	hedge_kit	kit		continuous	both sides near villages, one side elsewhere
+vlandia	main,lane	junction_marker	cwe_wayside_cross_vlandia	own		every junction
+vlandia	lane,track	field_gate	barn_fence_a	native		each field gate
+vlandia	lane,track	field_gate	fence_a	native		each field gate
+vlandia	main	hitching	cwe_fence_hitching	own		spot	at inns
+vlandia	lane,track	bridge	bd_village_bridge	native		spot	stream crossing
+vlandia	footpath	stile	cwe_stile_vlandia	new	barn_fence_a	each field edge	stepped logs (log_beech_d) beside the fence
+battania	main,lane	junction_marker	cwe_standing_stone_battania	own		every junction
+battania	main,lane	junction_marker	battania_stone_a	native		every junction	alternate with the standing stone
+battania	lane,footpath	waymark	stone_pile_a	native		350 m	open ground and forest
+battania	lane,footpath	waymark	nord_rock_pile_06	native		350 m	open ground and forest
+battania	main	landmark	bd_battania_landmark_statue_b_moss	native		1 per region	at a pass or ford
+battania	track,footpath	causeway	cwe_causeway_battania	new	log_beech_group_a	spot	wet ground; 4 m segments, log_beech_* across, bd_pole_3m edge stakes
+sturgia	lane,track	corduroy	cwe_corduroy_sturgia	new	log_beech_group_a	spot	wet ground and forest; 4 m segments in mud decals
+sturgia	main,lane	junction_marker	cwe_idol_sturgia	own		every junction
+sturgia	track,footpath	waymark	cwe_waymark_post_sturgia	new	bd_pole_3m	400 m	forest; carved head on a post
+sturgia	main	marker	sturgia_stone_b	native		1000 m
+sturgia	main	lamp	nord_street_lamp_aa	native		60 m	last 300 m to a town gate
+nord	main,lane	junction_marker	cwe_runestone_nord	own		every junction
+nord	track,footpath	waymark	nord_rock_pile_03	native		300 m
+aserai	main,lane	junction_marker	stone_pile_desert_a	native		every junction
+aserai	main,lane	marker	arabian_stone_a	native		1000 m
+aserai	main	well	arabian_waterwell_a	native		25000 m	caravan halt
+aserai	main	well	cwe_well_station_aserai	own		25000 m	caravan halt, alternate
+aserai	main	shrine	cwe_qubba_aserai	own		1 per region
+aserai	main	shrine	cwe_zawiya_aserai	own		1 per region
+khuzait	main,lane	junction_marker	cwe_ovoo_khuzait	own		every junction	also on rises
+khuzait	track	waymark	stone_pile_b	native		500 m
+khuzait	main	hitching	cwe_fence_hitching	own		spot	at a halt
+all	main,lane,track	signpost	cwe_signpost	own		every junction of 3+ ways and gate	runtime Signposts.cs, not baked
+all	track,footpath	ford	river_crossing_brown	native		spot	stream crossing
+all	track,footpath	ford	river_crossing_grey	native		spot	stream crossing
+all	lane	trough	bd_trough_a	native		1 in 4 junctions	near villages

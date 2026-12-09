@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline check of every Harmony patch in CalradiaWorldEngine against the installed game (see Program.cs). Build it
+       outside the repo: dotnet build tools/harmonycheck -c Release -o <scratch>\harmonycheck -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <BannerlordDir Condition="'$(BannerlordDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord</BannerlordDir>
+    <HarmonyBin>$(BannerlordDir)\Modules\Bannerlord.Harmony\bin\Win64_Shipping_Client</HarmonyBin>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Not copied: loaded at run time from the game's Bannerlord.Harmony module, the same files the game loads. -->
+    <Reference Include="$(HarmonyBin)\0Harmony.dll" Private="false" />
+    <Reference Include="$(HarmonyBin)\Mono.Cecil.dll" Private="false" />
+  </ItemGroup>
+</Project>

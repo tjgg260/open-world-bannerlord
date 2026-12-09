@@ -1,0 +1,34 @@
+group	text	spoken	who and where
+ask	Ask away.		anyone asked "I have some questions..." (Knowledge/AskDialogue.cs OpenCondition): townsfolk, merchants, the tavern keeper, guards
+ask	What would you know?		the same, neutral
+ask	If I can help.		the same, neutral
+ask	For you, gladly. Ask.		the same, a friend (relation over 10)
+ask	Of course, friend. What is it?		the same, a friend
+ask	Be quick about it.		the same, hostile
+ask	What do you want?		the same, hostile
+ask	Ask, and be gone.		the same, hostile
+ask	What else?		after "Never mind." in a list (cwe_ask_again)
+ask	Anything else?		"That's all." back to the native hub (cwe_ask_back)
+ask	Fare you well.		"That's all." with no hub to go back to (cwe_ask_bye)
+ask	Nothing worth the telling.		"What news is there?" with no news (AskDialogue.News)
+ask	Quiet times, thank the heavens.		the same
+ask	I hear nothing new. Ask at the tavern.		the same
+ask	Vlandians came over the sea as hired swords and stayed as lords. They hold to their crossbows, their heavy horse and their oaths, in that order. Sargot has stood behind its walls longer than anyone remembers.		"Tell me about this land." in Sargot (AskDialogue.Lore)
+ask	The weather has been fair. The roads are dry and hard.		"How are the roads? And the weather?" on a clear day (AskDialogue.Weather_)
+ask	Dry and clear, thank the heavens. The roads are dry and hard.		the same
+guard	Yes? What do you want?		a door guard at the lord's hall or the prison (Interiors/DoorGuardTalk.cs)
+guard	Of course, my lord.		the guard lets a man in
+guard	Of course, my lady.		the guard lets a woman in
+guard	Sorry, but we don't know you. We can't just let anyone in. (Not enough renown)	Sorry, but we don't know you. We can't just let anyone in.	the hall's guard, a bribe he would take (the hint in brackets is not spoken)
+guard	Yeah... Now I remember you.		the hall's guard, bribed
+guard	There is nobody inside to receive you right now.		the guard's refusal, nobody inside
+guard	You can't go in there.		the guard's refusal (the hall)
+guard	Nobody goes down there without leave.		the guard's refusal (the prison)
+guard	No enemy of ours goes in there. Move along.		the guard's refusal, at war
+patron	Eh? What d'you want?		a patron in the tavern (Alive/TavernBrawl.cs greeting)
+patron	You're in my light, friend.		the same
+patron	Another one for the road... what?		the same
+patron	Mind the bench, it wobbles.		the same
+patron	Nothing but the price of ale, friend.		a patron asked for gossip (Alive/TavernExtras.cs Rumour)
+patron	Nothing new, friend. Same old gossip.		the same
+patron	Ha! A gentleman. Your health!		a patron you buy a drink (Alive/TavernBrawl.cs, cwe_brawl_thanks)

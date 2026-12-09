@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- CalradiaWorldEngine.Compat: the load-time 1.5.7 rewriter for allowlisted mods (relay GO 12-06). Its own module, so it
+       loads before other authors' mods; our main module loads last. Build: dotnet build -p:ModuleName=<scratch module>. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>10.0</LangVersion>
+    <AssemblyName>CalradiaWorldEngine.Compat</AssemblyName>
+    <RootNamespace>CalradiaWorldEngine.Compat</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <PathMap>$(MSBuildProjectDirectory)=CalradiaWorldEngine.Compat</PathMap>
+    <BannerlordDir Condition="'$(BannerlordDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord</BannerlordDir>
+    <GameBin>$(BannerlordDir)\bin\Win64_Shipping_Client</GameBin>
+    <HarmonyBin>$(BannerlordDir)\Modules\Bannerlord.Harmony\bin\Win64_Shipping_Client</HarmonyBin>
+    <ModuleName Condition="'$(ModuleName)' == ''">CalradiaWorldEngine.Compat</ModuleName>
+    <ModuleDir>$(BannerlordDir)\Modules\$(ModuleName)</ModuleDir>
+    <OutputPath>$(ModuleDir)\bin\Win64_Shipping_Client</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GameBin)\TaleWorlds.Core.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Library.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Localization.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.ObjectSystem.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.MountAndBlade.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.CampaignSystem.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.ModuleManager.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Engine.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.DotNet.dll" Private="false" />
+    <!-- Not copied: the Bannerlord.Harmony module ships and loads these (Mono.Cecil 0.11.6). -->
+    <Reference Include="$(HarmonyBin)\0Harmony.dll" Private="false" />
+    <Reference Include="$(HarmonyBin)\Mono.Cecil.dll" Private="false" />
+  </ItemGroup>
+
+  <Target Name="CopyModuleFiles" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\SubModule.xml" DestinationFolder="$(ModuleDir)" />
+  </Target>
+</Project>

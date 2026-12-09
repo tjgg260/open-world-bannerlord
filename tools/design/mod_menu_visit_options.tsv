@@ -1,0 +1,868 @@
+mod	menu	option	speaker	text	leads_to	note
+AgricultureEstate	village	village_land	notable	{=agricultureestate_gamemenu_land_management}Land Management		no settlement-type test in its condition
+ArenaOverhaulRedux	menu_town_tournament_join	participate_as_team	notable	{=xRkr497KP}Join as a team		no settlement-type test in its condition
+ArenaOverhaulRedux	menu_town_tournament_join	participate_as_team	notable	{=xRkr497KP}Join as a team		no settlement-type test in its condition
+ArenaOverhaulRedux	menu_town_tournament_join	participate_as_team	notable	{=xRkr497KP}Join as a team		no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_leave	guard	{=fakGolQMf}Back to arena	town_arena	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_leave	guard	{=fakGolQMf}Back to arena	town_arena	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_leave	guard	{=fakGolQMf}Back to arena	town_arena	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_nextpage	notable	{=uBC62Jdh1}Next page...		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_nextpage	notable	{=uBC62Jdh1}Next page...		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_nextpage	notable	{=uBC62Jdh1}Next page...		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_previouspage	notable	{=De0boqLm0}Previous page...	nearby_tournaments_list	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_previouspage	notable	{=De0boqLm0}Previous page...	nearby_tournaments_list	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	nearby_tournaments_list	nearby_tournaments_list_previouspage	notable	{=De0boqLm0}Previous page...	nearby_tournaments_list	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_expansive_practice_fight	guard	{=a3uuVmMKR}Expansive practice fight		
+ArenaOverhaulRedux	town_arena	town_arena_enter_expansive_practice_fight	guard	{=a3uuVmMKR}Expansive practice fight		
+ArenaOverhaulRedux	town_arena	town_arena_enter_expansive_practice_fight	guard	{=a3uuVmMKR}Expansive practice fight		
+ArenaOverhaulRedux	town_arena	town_arena_enter_parry_practice_fight	guard	{=QI6a1mxh9}Parry practice fight		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_parry_practice_fight	guard	{=QI6a1mxh9}Parry practice fight		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_parry_practice_fight	guard	{=QI6a1mxh9}Parry practice fight		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_team_practice_fight	guard	{=wWZ82hgqV}Team practice fight		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_team_practice_fight	guard	{=wWZ82hgqV}Team practice fight		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_team_practice_fight	guard	{=wWZ82hgqV}Team practice fight		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_host_tournament	guard	{=AOthMenu01}Host a tournament		
+ArenaOverhaulRedux	town_arena	town_arena_host_tournament	guard	{=AOthMenu01}Host a tournament		
+ArenaOverhaulRedux	town_arena	town_arena_host_tournament	guard	{=AOthMenu01}Host a tournament		
+ArenaOverhaulRedux	town_arena	town_arena_nearby_tournaments	guard	{=aiDNBFQ4U}Nearby Tournaments		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_nearby_tournaments	guard	{=aiDNBFQ4U}Nearby Tournaments		no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_nearby_tournaments	guard	{=aiDNBFQ4U}Nearby Tournaments		no settlement-type test in its condition
+ArrangeMarriageForFamily	town_backstreet	marry_family	lord	{=AM001}Arrange a marriage for family clan member		no settlement-type test in its condition
+ArtemsHunts	hog_encounter	hog_encounter_attack	notable	{=AHM019}Go hunting.		
+ArtemsHunts	hog_encounter	hog_encounter_leave	notable	{=3sRdGQou}Leave.		no settlement-type test in its condition
+ArtemsHunts	wolf_encounter	wolf_encounter_attack	notable	{=AHM019}Go hunting.		
+ArtemsHunts	wolf_encounter	wolf_encounter_leave	notable	{=3sRdGQou}Leave.		no settlement-type test in its condition
+ArtemsHunts	wolf_encounter_aggro	wolf_encounter_aggro_attack	notable	{=AHM029}Defend yourself.		
+ArtemsHunts	wolf_encounter_aggro	wolf_encounter_leave	notable	Try to get away!	wolf_encounter_leave_explanation	no settlement-type test in its condition
+ArtemsHunts	wolf_encounter_aggro	wolf_encounter_leave	notable	{=3sRdGQou}Leave.		no settlement-type test in its condition
+ArtemsHunts	wolf_encounter_leave_explanation	wolf_encounter_leave	notable	{=3sRdGQou}Leave.		no settlement-type test in its condition
+AutoTrader	port_menu	autotrade_port	merchant	{=ATTrade}Automatically trade wares		
+AutoTrader	town	autotrader_town	merchant	{=ATTrade}Automatically trade wares		
+AutoTrader	village	autotrader_village	merchant	{=ATTrade}Automatically trade wares		
+BannerKings	bannerkings	bannerkings_action	lord	{=NtkWYD54}Take an action	bannerkings_actions	no settlement-type test in its condition
+BannerKings	bannerkings	bannerkings_leave	lord	{=1kJ3hNWg}Leave	village	no settlement-type test in its condition
+BannerKings	bannerkings	bannerkings_trade	lord	{=GmcgoiGy}Trade		
+BannerKings	bannerkings	castle_recruit_volunteers	lord	{=nRm78XAk}Recruit troops		no settlement-type test in its condition
+BannerKings	bannerkings	manage_demesne	lord	{=agYwzCm1}Demesne management		no settlement-type test in its condition
+BannerKings	bannerkings	manage_demesne	lord	{=mVPtsCXS}Estates		no settlement-type test in its condition
+BannerKings	bannerkings	manage_guild	lord	{=sywChwxo}{GUILD_NAME}		condition tests another thing
+BannerKings	bannerkings	manage_projects	lord	{=fsNhEwHz}Village Projects		no settlement-type test in its condition
+BannerKings	bannerkings	manage_titles	lord	{=sSyB0ovj}Demesne hierarchy		
+BannerKings	bannerkings	manage_titles	lord	{=ZODUL0v2}Cultural information		no settlement-type test in its condition
+BannerKings	bannerkings_actions	action_guard	guard	{=UyQA2wzu}Serve as guard		no settlement-type test in its condition
+BannerKings	bannerkings_actions	action_hunt	lord	{=PQSzdrkg}Go hunting		no settlement-type test in its condition
+BannerKings	bannerkings_actions	action_local_connections	innkeeper	{=B0KoTpr4}Recruit local mercenaries		condition tests another thing
+BannerKings	bannerkings_actions	action_meet_nobility	lord	{=EFoATzkQ}Meet nobility		no settlement-type test in its condition
+BannerKings	bannerkings_actions	action_recruit_custom_levy	lord	{=32rn9nkn}Recruit {CUSTOM_TROOP}		condition tests another thing
+BannerKings	bannerkings_actions	action_recruit_custom_professional	lord	{=32rn9nkn}Recruit {CUSTOM_TROOP}		condition tests another thing
+BannerKings	bannerkings_actions	action_ship	lord	{=v4RfkZ9Q}Take a Ship		condition tests another thing
+BannerKings	bannerkings_actions	action_slave_transfer	lord	{=WbqhDh40}Transfer slaves		no settlement-type test in its condition
+BannerKings	bannerkings_actions	action_study	lord	{=91WqQDR9}Research		condition tests another thing
+BannerKings	bannerkings_actions	action_study	lord	{=rThJzFpn}Study scholarship		no settlement-type test in its condition
+BannerKings	bannerkings_actions	action_train_guards	guard	{=6OJTPxY0}Train guards		no settlement-type test in its condition
+BannerKings	bannerkings_actions	bannerkings_leave	lord	{=1kJ3hNWg}Leave	bannerkings	no settlement-type test in its condition
+BannerKings	bannerkings_wait_hunt	wait_leave	lord	{=1kJ3hNWg}Leave	town	no settlement-type test in its condition
+BannerKings	castle	bannerkings_castle_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings	town	bannerkings_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings	village	bannerkings_village_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings-AD1259	bannerkings	bannerkings_action	lord	{=NtkWYD54}Take an action	bannerkings_actions	no settlement-type test in its condition
+BannerKings-AD1259	bannerkings	bannerkings_leave	lord	{=1kJ3hNWg}Leave	village	no settlement-type test in its condition
+BannerKings-AD1259	bannerkings	bannerkings_trade	lord	{=GmcgoiGy}Trade		
+BannerKings-AD1259	bannerkings	bk_demobilize	lord	{=bk_demobilize}Demobilize troops ({TROOP_COUNT})	bk_demobilize_menu	condition tests another thing
+BannerKings-AD1259	bannerkings	bk_enlist_camp_option	lord	Service Record		
+BannerKings-AD1259	bannerkings	castle_recruit_volunteers	lord	{=nRm78XAk}Recruit troops		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings	manage_demesne	lord	{=agYwzCm1}Demesne management		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings	manage_demesne	lord	{=mVPtsCXS}Estates		condition tests another thing
+BannerKings-AD1259	bannerkings	manage_guild	lord	{=sywChwxo}{GUILD_NAME}		condition tests another thing
+BannerKings-AD1259	bannerkings	manage_projects	lord	{=fsNhEwHz}Village Projects		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings	manage_titles	lord	{=sSyB0ovj}Demesne hierarchy		
+BannerKings-AD1259	bannerkings	manage_titles	lord	{=ZODUL0v2}Cultural information		condition tests another thing
+BannerKings-AD1259	bannerkings_actions	action_donate_food	lord	{=bk_donate_food}Donate food to settlement	bannerkings_wait_hunt	condition tests another thing
+BannerKings-AD1259	bannerkings_actions	action_guard	guard	{=UyQA2wzu}Serve as guard		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	action_hunt	lord	{=PQSzdrkg}Go hunting		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	action_local_connections	innkeeper	{=B0KoTpr4}Recruit local mercenaries		condition tests another thing
+BannerKings-AD1259	bannerkings_actions	action_meet_nobility	lord	{=EFoATzkQ}Meet nobility		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	action_recruit_custom_levy	lord	{=32rn9nkn}Recruit {CUSTOM_TROOP}		condition tests another thing
+BannerKings-AD1259	bannerkings_actions	action_recruit_custom_professional	lord	{=32rn9nkn}Recruit {CUSTOM_TROOP}		condition tests another thing
+BannerKings-AD1259	bannerkings_actions	action_ship	lord	{=v4RfkZ9Q}Take a Ship		condition tests another thing
+BannerKings-AD1259	bannerkings_actions	action_slave_transfer	lord	{=WbqhDh40}Transfer slaves		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	action_study	lord	{=91WqQDR9}Research	bannerkings	
+BannerKings-AD1259	bannerkings_actions	action_study	lord	{=rThJzFpn}Study scholarship		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	action_train_guards	guard	{=6OJTPxY0}Train guards		no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	bannerkings_leave	lord	{=1kJ3hNWg}Leave	bannerkings	no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	bk_negotiate_release	guard	{=!}Negotiate the release of a prisoner	bk_ransom_select	no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_actions	bk_talk_prisoner_dungeon	guard	{=!}Interrogate a prisoner	bk_prisoner_select	
+BannerKings-AD1259	bannerkings_actions	bk_talk_prisoner_party	guard	{=!}Speak with a prisoner in your party	bk_prisoner_select	no settlement-type test in its condition
+BannerKings-AD1259	bannerkings_wait_hunt	wait_leave	lord	{=1kJ3hNWg}Leave	town	no settlement-type test in its condition
+BannerKings-AD1259	bk_armory_submenu	bk_armory_back	notable	{=1kJ3hNWg}Leave	town,castle	no settlement-type test in its condition
+BannerKings-AD1259	bk_armory_submenu	bk_armory_sell	merchant	{=bk_armory_sell}Sell excess equipment		no settlement-type test in its condition
+BannerKings-AD1259	bk_armory_submenu	bk_armory_sell_all	merchant	{=bk_armory_sell_all}Sell all armory contents		no settlement-type test in its condition
+BannerKings-AD1259	bk_armory_submenu	bk_armory_view	notable	{=bk_armory_view}View Armory ({ITEM_COUNT} items)		no settlement-type test in its condition
+BannerKings-AD1259	bk_demobilize_menu	bk_demob_all	notable	{=bk_demob_all}Demobilize all troops ({TROOP_COUNT} soldiers)		no settlement-type test in its condition
+BannerKings-AD1259	bk_demobilize_menu	bk_demob_back	notable	{=1kJ3hNWg}Leave	bannerkings	no settlement-type test in its condition
+BannerKings-AD1259	bk_demobilize_menu	bk_demob_levies	notable	{=bk_demob_levies}Demobilize levies only (T1-T3, {LEVY_COUNT} soldiers)		condition tests another thing
+BannerKings-AD1259	bk_hold_court	bk_court_end	lord	End court session		submenu found by its name; the link from a visit menu was not resolved; condition tests another thing
+BannerKings-AD1259	bk_hold_court	bk_court_hear_petitions	lord	Hear petitions ({COUNT})		submenu found by its name; the link from a visit menu was not resolved; condition tests another thing
+BannerKings-AD1259	bk_hold_court_option_	Hold Court	lord	?	bk_hold_court	submenu found by its name; the link from a visit menu was not resolved; text built at run time; condition tests another thing
+BannerKings-AD1259	bk_prisoner_select	bk_prisoner_select_back	guard	{=1kJ3hNWg}Leave	bannerkings_actions	no settlement-type test in its condition
+BannerKings-AD1259	bk_prisoner_select	bk_prisoner_slot_{0}	guard	{=!}...		no settlement-type test in its condition
+BannerKings-AD1259	bk_ransom_select	bk_ransom_select_back	notable	{=1kJ3hNWg}Leave	bannerkings_actions	no settlement-type test in its condition
+BannerKings-AD1259	bk_ransom_select	bk_ransom_slot_{0}	notable	{=!}...		no settlement-type test in its condition
+BannerKings-AD1259	bk_supply_menu	bk_supply_back	notable	{=!}Back	bannerkings	no settlement-type test in its condition
+BannerKings-AD1259	bk_supply_menu	bk_supply_request	notable	{=!}Request food supply ({AMOUNT} food)		condition tests another thing
+BannerKings-AD1259	bk_supply_menu	bk_supply_send	notable	{=!}Send food supply ({AMOUNT} food)		
+BannerKings-AD1259	bk_supply_menu	bk_supply_toggle_ai	notable	{=!}Toggle AI management of your fiefs		no settlement-type test in its condition
+BannerKings-AD1259	bk_town_bank_menu	bk_leave_bank	merchant	{=bk_bank_leave}Leave the bank		condition tests another thing
+BannerKings-AD1259	castle	bannerkings_castle_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings-AD1259	castle	bk_army_armory	lord	{=bk_armory_menu}Army Armory		no settlement-type test in its condition
+BannerKings-AD1259	castle	bk_inspect_vault	lord	{=bk_vault_inspect}Inspect Castle Vault		no settlement-type test in its condition
+BannerKings-AD1259	castle	bk_newslog_castle	lord	{=!}Review latest news		no settlement-type test in its condition
+BannerKings-AD1259	town	bannerkings_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings-AD1259	town	bk_army_armory	notable	{=bk_armory_menu}Army Armory	bk_armory_submenu	no settlement-type test in its condition
+BannerKings-AD1259	town	bk_newslog_town	notable	{=!}Review latest news		no settlement-type test in its condition
+BannerKings-AD1259	town	bk_visit_bank	merchant	{=bk_bank_visit}Visit the Bank	bk_town_bank_menu	
+BannerKings-AD1259	village	bannerkings_village_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings-AD1259	village	bk_newslog_village	notable	{=!}Review latest news		no settlement-type test in its condition
+BannerKings-AD1259	village	bk_slave_trader_visit	merchant	{=!}Visit the slave trader		
+BannerKings.Redux	bannerkings	bannerkings_action	lord	{=NtkWYD54}Take an action	bannerkings_actions	no settlement-type test in its condition
+BannerKings.Redux	bannerkings	bannerkings_leave	lord	{=1kJ3hNWg}Leave	village	no settlement-type test in its condition
+BannerKings.Redux	bannerkings	bannerkings_trade	lord	{=GmcgoiGy}Trade		
+BannerKings.Redux	bannerkings	buy_land_vassal	lord	{=BK_BuyLandMenu}Buy land here ({COST}{GOLD_ICON})		condition tests another thing
+BannerKings.Redux	bannerkings	buy_village_labor	lord	{=BK_BuyLaborMenu}Buy labor from village (S:{S_AVAIL} Sf:{SF_AVAIL} available)		condition tests another thing
+BannerKings.Redux	bannerkings	castle_recruit_volunteers	lord	{=nRm78XAk}Recruit troops		no settlement-type test in its condition
+BannerKings.Redux	bannerkings	configure_quotas	guard	{=BK_QuotasMenu}Configure lands quotas (slaves: {SLAVE_Q} / guards: {GUARD_Q})		condition tests another thing
+BannerKings.Redux	bannerkings	conscript_slaves	lord	{=BK_ConscriptSlavesMenu}Conscript slaves to lands ({TRANSFER} available)	bannerkings	condition tests another thing
+BannerKings.Redux	bannerkings	cultural_information	lord	{=ZODUL0v2}Cultural information		condition tests another thing
+BannerKings.Redux	bannerkings	manage_demesne	lord	{=agYwzCm1}Demesne management		no settlement-type test in its condition
+BannerKings.Redux	bannerkings	manage_estates	lord	{=mVPtsCXS}Estates		condition tests another thing
+BannerKings.Redux	bannerkings	manage_grant_lands	lord	{=BK_GrantLandsMenu}Grant lands to vassal knight		
+BannerKings.Redux	bannerkings	manage_guild	lord	{=sywChwxo}{GUILD_NAME}		condition tests another thing
+BannerKings.Redux	bannerkings	manage_projects	lord	{=fsNhEwHz}Village Projects		no settlement-type test in its condition
+BannerKings.Redux	bannerkings	manage_titles	lord	{=sSyB0ovj}Demesne hierarchy		
+BannerKings.Redux	bannerkings	sell_land_vassal	lord	{=BK_SellLandMenu}Sell my land here back to the lord		condition tests another thing
+BannerKings.Redux	bannerkings	toggle_auto_supply	lord	{=BK_AutoSupplyMenu}Toggle land auto-supply ({STATE})		condition tests another thing
+BannerKings.Redux	bannerkings_actions	action_guard	guard	{=UyQA2wzu}Serve as guard		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	action_hunt	lord	{=PQSzdrkg}Go hunting		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	action_local_connections	innkeeper	{=B0KoTpr4}Recruit local mercenaries		condition tests another thing
+BannerKings.Redux	bannerkings_actions	action_meet_nobility	lord	{=EFoATzkQ}Meet nobility		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	action_realm_politics	lord	{=BKrealmMenuOption}Realm politics		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	action_recruit_custom_levy	lord	{=32rn9nkn}Recruit {CUSTOM_TROOP}		condition tests another thing
+BannerKings.Redux	bannerkings_actions	action_recruit_custom_professional	lord	{=32rn9nkn}Recruit {CUSTOM_TROOP}		condition tests another thing
+BannerKings.Redux	bannerkings_actions	action_ship	lord	{=v4RfkZ9Q}Take a Ship		condition tests another thing
+BannerKings.Redux	bannerkings_actions	action_slave_transfer	lord	{=WbqhDh40}Transfer slaves		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	action_study	lord	{=91WqQDR9}Research	bannerkings	
+BannerKings.Redux	bannerkings_actions	action_study	lord	{=rThJzFpn}Study scholarship		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	action_train_guards	guard	{=6OJTPxY0}Train guards		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	bannerkings_leave	lord	{=1kJ3hNWg}Leave	bannerkings	no settlement-type test in its condition
+BannerKings.Redux	bannerkings_actions	bannerkings_telepathy	lord	{=BKtele_open}Reach out with a thought		no settlement-type test in its condition
+BannerKings.Redux	bannerkings_wait_hunt	wait_leave	lord	{=1kJ3hNWg}Leave	town	no settlement-type test in its condition
+BannerKings.Redux	castle	bannerkings_castle_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings.Redux	town	bannerkings_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerKings.Redux	village	bannerkings_village_submenu	lord	{=WaBMVVH9}Banner Kings	bannerkings	
+BannerLord.Banks	town	town_bank	merchant	Visit the bank	town_bank	
+BannerLord.Banks	town_bank	town_bank_back	merchant	Back to town center		no settlement-type test in its condition
+BannerLord.Banks	town_bank	town_bank_deposit	merchant	Make a deposit		no settlement-type test in its condition
+BannerLord.Banks	town_bank	town_bank_withdraw	merchant	Make a withdrawl		no settlement-type test in its condition
+BannerLord.Banks	town_bank_deposit	town_bank_deposit_back	merchant	Back to bank		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerLord.Banks	town_bank_deposit	town_bank_deposit_custom	merchant	Deposit custom amount		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerLord.Banks	town_bank_withdraw	town_bank_withdraw_all_denar	merchant	Withdraw all denars		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerLord.Banks	town_bank_withdraw	town_bank_withdraw_back	merchant	Back to bank		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerLord.Banks	town_bank_withdraw	town_bank_withdraw_custom	merchant	Withdraw custom amount		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Bannerlord.EconomyOverhaul	port_menu	call_fleet	notable	{=GsDF9PJb}Call fleet	town	no settlement-type test in its condition
+Bannerlord.EconomyOverhaul	port_menu	enter_port	notable	{=PwV5gaLa}Take a walk around the port		
+Bannerlord.EconomyOverhaul	port_menu	inspect_fleet	notable	{=KoV93aYE}Inspect shipyard		
+Bannerlord.EconomyOverhaul	port_menu	leave_option	notable	{=VJ4CUSE9}Go to the town center		
+Bannerlord.EconomyOverhaul	port_menu	manage_fleet	notable	{=rQp1JolW}Manage fleet		
+Bannerlord.EconomyOverhaul	port_menu	port_wait	notable	{=zEoHYEUS}Wait here for some time		
+Bannerlord.EconomyOverhaul	port_menu	repair_ships	notable	{=hqGD0o4E}Repair ships ({TOTAL_AMOUNT}{GOLD_ICON})		
+Bannerlord.EconomyOverhaul	port_menu	sail_option	notable	{=fbCbFqyj}Set sail	port_wait_menu	
+Bannerlord.EconomyOverhaul	port_menu	trade	merchant	{=GmcgoiGy}Trade	port_menu	
+Bannerlord.EconomyOverhaul	port_wait_menu	wait_leave	notable	{=UqDNAZqM}Stop waiting		no settlement-type test in its condition
+Bannerlord.EconomyOverhaul	town	port	notable	{=JTZ3L8gS}Go to the port	port_menu	
+Bannerlord.Procedural.Troops	clan_troop_forge_submenu	clan_troop_forge_back	lord	Back	troop_tree_forge_main_hub	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	clan_troop_forge_submenu	disable_all_clan_troops	lord	Disable Custom Troops for ALL Clans		no settlement-type test in its condition
+Bannerlord.Procedural.Troops	clan_troop_forge_submenu	enable_all_clan_troops	lord	Enable Custom Troops for ALL Clans		no settlement-type test in its condition
+Bannerlord.Procedural.Troops	clan_troop_forge_submenu	generate_clan_troops	lord	Design Your Clan's Troop Line		no settlement-type test in its condition
+Bannerlord.Procedural.Troops	town	open_troop_tree_forge_hub	merchant	TroopTree Forge	troop_tree_forge_main_hub	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_ai_kingdoms	back_to_main_hub_2	lord	Back	troop_tree_forge_main_hub	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_ai_kingdoms	regenerate_all_kingdoms	lord	(Re-)Generate troops for all non-Player Kingdoms		no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_ai_kingdoms	regenerate_specific_ai_kingdom	lord	Re-Generate Troops for a Specific Kingdom		no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_ai_kingdoms	reset_other_kingdoms_to_native	lord	Reset non-player Kingdoms to Native		no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_main_hub	open_ai_kingdoms_submenu	lord	Manage AI Kingdom Troops	troop_tree_forge_ai_kingdoms	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_main_hub	open_clan_troops_submenu	lord	Manage Clan Troops	clan_troop_forge_submenu	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_main_hub	open_your_kingdom_submenu	lord	Manage Your Kingdom Troops	troop_tree_forge_your_kingdom	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_main_hub	troop_tree_forge_leave	merchant	Leave	town	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_your_kingdom	back_to_main_hub_1	lord	Back	troop_tree_forge_main_hub	no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_your_kingdom	expand_edit_kingdom_troop_tree	lord	Expand/Edit Troop Tree		no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_your_kingdom	generate_kingdom_troop_tree	lord	?		text built at run time; no settlement-type test in its condition
+Bannerlord.Procedural.Troops	troop_tree_forge_your_kingdom	reset_current_kingdom_to_native	lord	?		text built at run time; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_companiontraining	besi_castle_companiontraining_back	lord	{=BESI_TrainCompanions_Back}Back		submenu found by its name; the link from a visit menu was not resolved; condition tests another thing
+BannerlordExpanded.SettlementInteractions	besi_castle_companiontraining	besi_castle_companiontraining_start	lord	{=BESI_TrainCompanions_StartTraining}Start Training		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_companiontraining_afterduel	besi_castle_companiontraining_afterduel_leave	lord	{=BESI_TrainCompanions_AfterDuel_Leave}Leave		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_companiontraining_ended	besi_castle_companiontraining_ended_duelstart	lord	{=BESI_TrainCompanions_EndedMenuStartDuel}Head outside the castle to start the duel.		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_companiontraining_ended	besi_castle_companiontraining_ended_skipduel	lord	{=BESI_TrainCompanions_EndedMenuSkipDuel}Reject the idea of the duel.	besi_castle_companiontraining	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_companiontraining_inprogress	besi_castle_companiontraining_inprogress_back	lord	{=BESI_TrainCompanions_Back}Back		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_hostpartyforsoldiers	besi_castle_hostpartyforsoldiers_back	lord	{=BESI_HostPartyForSoldiers_Back}Back	besi_castle_hostpartyforsoldiers_inprogress	no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_hostpartyforsoldiers	besi_castle_hostpartyforsoldiers_start	lord	{=BESI_HostPartyForSoldiers_StartPreparation}Start Preparations		no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_hostpartyforsoldiers_inprogress	besi_castle_hostpartyforsoldiers_inprogress_back	lord	{=BESI_HostPartyForSoldiers_Back}Back		no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	besi_castle_hostpartyforsoldiers_preparationfinished	besi_castle_hostpartyforsoldiers_joinparty	lord	{=BESI_HostPartyForSoldiers_JoinParty}Join the party!		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	castle	besi_castle_hostpartyforsoldiers	lord	{=BESI_HostPartyForSoldiers}Host party for soldiers	besi_castle_hostpartyforsoldiers	
+BannerlordExpanded.SettlementInteractions	castle	besi_castle_traincompanions	lord	{=BESI_TrainCompanions}Train Clan Members		no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	town_arena	startyourowntournament_GameMenu_Denars	guard	{=BESI_GameMenu_StartYourOwnTournament_Denar}Start a new tournament with denars		
+BannerlordExpanded.SettlementInteractions	town_arena	startyourowntournament_GameMenu_Influence	guard	{=BESI_GameMenu_StartYourOwnTournament_Influence}Start a new tournament with influence		
+BannerlordExpanded.SettlementInteractions	village	village_inn	innkeeper	{=BESI_Inn_GameMenu_GoToInn}Go to the village inn	village_inn	
+BannerlordExpanded.SettlementInteractions	village_inn	village_inn_back	innkeeper	{=BESI_Inn_GameMenu_Back}Back to village		no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	village_inn	village_inn_visit	innkeeper	{=BESI_Inn_GameMenu_VisitTheInn}Visit the inn		condition tests another thing
+BannerlordPlus	bannerlord_plus_universal_shop_categories	bannerlord_plus_universal_shop_	lord	?		text built at run time
+BannerlordPlus	bannerlord_plus_universal_shop_categories	bannerlord_plus_universal_shop_back	lord	str_back	town	no settlement-type test in its condition
+BannerlordPlus	castle	bannerlord_plus_remote_manage_castle	lord	{=BP_REMOTE_MANAGE_OPTION}Manage Town/Castle Remotely		no settlement-type test in its condition
+BannerlordPlus	town	bannerlord_plus_remote_manage_town	lord	{=BP_REMOTE_MANAGE_OPTION}Manage Town/Castle Remotely		no settlement-type test in its condition
+BannerlordPlus	town	bannerlord_plus_universal_shop	lord	{=BP_UNIVERSAL_SHOP_OPTION}Universal Shop		
+BetterBanditsPlus	town_tavern	bb_sell_wanted	innkeeper	{=bb_menu_sell}Sell the captured wanted bandit for the bounty		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BetterEconomy	bee_castle_menu	bee_castle_back	lord	{=bee_btn_back}Back	castle	no settlement-type test in its condition
+BetterEconomy	bee_castle_menu	bee_castle_cancel_training	lord	{=bee_menu_castle_cancel_training}Cancel troop training		
+BetterEconomy	bee_castle_menu	bee_castle_project	lord	{=bee_menu_castle_project}Start castle project		
+BetterEconomy	bee_castle_menu	bee_castle_train_troops	guard	{=bee_menu_castle_train_troops}Train troops		
+BetterEconomy	bee_castle_menu	bee_castle_training_camp	lord	{=bee_menu_castle_training_camp}Build / Upgrade Training Camp		
+BetterEconomy	bee_castle_menu	bee_castle_treasury_contribute	lord	{=bee_menu_castle_treasury_contribute}Contribute to castle treasury		
+BetterEconomy	bee_castle_menu	bee_castle_view	lord	{=bee_menu_castle_view}View castle economy		
+BetterEconomy	bee_town_menu	bee_town_armory	notable	{=bee_menu_town_armory}Build / Upgrade Armory		
+BetterEconomy	bee_town_menu	bee_town_back	notable	{=bee_btn_back}Back	town	no settlement-type test in its condition
+BetterEconomy	bee_town_menu	bee_town_estates	notable	{=bee_menu_town_estates}Manage estates		
+BetterEconomy	bee_town_menu	bee_town_invest_100k	merchant	{=bee_town_action_invest_100k}Invest 100,000		no settlement-type test in its condition
+BetterEconomy	bee_town_menu	bee_town_invest_10k	merchant	{=bee_town_action_invest_10k}Invest 10,000		no settlement-type test in its condition
+BetterEconomy	bee_town_menu	bee_town_invest_50k	merchant	{=bee_town_action_invest_50k}Invest 50,000		no settlement-type test in its condition
+BetterEconomy	bee_town_menu	bee_town_policy	notable	{=bee_menu_town_policy}Change policy		
+BetterEconomy	bee_town_menu	bee_town_project	notable	{=bee_menu_town_project}Start infrastructure project		
+BetterEconomy	bee_town_menu	bee_town_tax_policy	merchant	{=bee_menu_town_tax_policy}Change tax policy		condition tests another thing
+BetterEconomy	bee_town_menu	bee_town_treasury_contribute	notable	{=bee_menu_town_treasury_contribute}Contribute to local treasury		
+BetterEconomy	bee_town_menu	bee_town_view	notable	{=bee_menu_town_view}View town economy		
+BetterEconomy	bee_village_menu	bee_village_back	notable	{=bee_btn_back}Back	village	no settlement-type test in its condition
+BetterEconomy	bee_village_menu	bee_village_invest_15k	merchant	{=bee_village_action_invest_15k}Invest 15,000		no settlement-type test in its condition
+BetterEconomy	bee_village_menu	bee_village_invest_30k	merchant	{=bee_village_action_invest_30k}Invest 30,000		no settlement-type test in its condition
+BetterEconomy	bee_village_menu	bee_village_invest_5k	merchant	{=bee_village_action_invest_5k}Invest 5,000		no settlement-type test in its condition
+BetterEconomy	bee_village_menu	bee_village_market_access	merchant	{=bee_menu_village_market_access}Negotiate market access		condition tests another thing
+BetterEconomy	bee_village_menu	bee_village_view	notable	{=bee_menu_village_view}View village economy		
+BetterEconomy	castle	bee_castle_root	lord	{=bee_menu_root}Living Economy	bee_castle_menu	
+BetterEconomy	town	bee_town_root	notable	{=bee_menu_root}Living Economy	bee_town_menu	
+BetterEconomy	village	bee_village_root	notable	{=bee_menu_root}Living Economy	bee_village_menu	
+BrigandBands	village	brigandbands_camp_investigate	guard	{=brigandbands_camp_investigate}Hunt down the brigand camp nearby		no settlement-type test in its condition
+Byzantium1071	b1071_governance_stabilize_menu	b1071_governance_stabilize_amnesty	notable	{B1071_GOV_STABILIZE_AMNESTY_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_governance_stabilize_menu	b1071_governance_stabilize_donative	notable	{B1071_GOV_STABILIZE_DONATIVE_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_governance_stabilize_menu	b1071_governance_stabilize_elites	notable	{B1071_GOV_STABILIZE_ELITES_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_governance_stabilize_menu	b1071_governance_stabilize_leave	notable	{=b1071_ui_leave}Leave		no settlement-type test in its condition
+Byzantium1071	b1071_slave_trade_menu	b1071_enslave_prisoners	guard	{B1071_ENSLAVE_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_slave_trade_menu	b1071_slave_trade_leave	merchant	{=b1071_ui_leave}Leave	town	no settlement-type test in its condition
+Byzantium1071	b1071_town_invest_menu	b1071_town_invest_generous	merchant	{B1071_TOWN_INVEST_GENEROUS_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_town_invest_menu	b1071_town_invest_grand	merchant	{B1071_TOWN_INVEST_GRAND_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_town_invest_menu	b1071_town_invest_leave	merchant	{=b1071_ui_leave}Leave	town	no settlement-type test in its condition
+Byzantium1071	b1071_town_invest_menu	b1071_town_invest_modest	merchant	{B1071_TOWN_INVEST_MODEST_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_village_invest_menu	b1071_invest_generous	merchant	{B1071_INVEST_GENEROUS_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_village_invest_menu	b1071_invest_grand	merchant	{B1071_INVEST_GRAND_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_village_invest_menu	b1071_invest_modest	merchant	{B1071_INVEST_MODEST_TEXT}		no settlement-type test in its condition
+Byzantium1071	b1071_village_invest_menu	b1071_village_invest_leave	merchant	{=b1071_ui_leave}Leave	village	no settlement-type test in its condition
+Byzantium1071	castle	b1071_castle_recruit	lord	{B1071_CASTLE_RECRUIT_TEXT}		
+Byzantium1071	castle	b1071_governance_stabilize_castle	lord	{B1071_GOV_STABILIZE_TEXT}		no settlement-type test in its condition
+Byzantium1071	castle_dungeon	b1071_castle_deposit_prisoners	guard	{B1071_CASTLE_DEPOSIT_TEXT}		
+Byzantium1071	town	b1071_governance_stabilize_town	notable	{B1071_GOV_STABILIZE_TEXT}	b1071_governance_stabilize_menu	
+Byzantium1071	town	b1071_slave_trade_enter	merchant	{B1071_SLAVE_ENTER_TEXT}	b1071_slave_trade_menu	
+Byzantium1071	town	b1071_town_invest_enter	merchant	{B1071_TOWN_INVEST_TEXT}	b1071_town_invest_menu	
+Byzantium1071	village	b1071_demob_manage_	notable	{=b1071_demob_menu}Manage troop service		no settlement-type test in its condition
+Byzantium1071	village	b1071_village_invest_enter	merchant	{B1071_VILLAGE_INVEST_TEXT}	b1071_village_invest_menu	
+Carrier	castle	recruit_banner_carrier_mercenaries	innkeeper	{=NwO0CVzn}Recruit {MEN_COUNT} {MERCENARY_NAME} ({TOTAL_AMOUNT}{GOLD_ICON})	castle	no settlement-type test in its condition
+ChampionsRelics	champions_relics_main_menu	relics_back_button	guard	{=CR_Back}Back to Arena	town_arena	no settlement-type test in its condition
+ChampionsRelics	champions_relics_main_menu	relics_cheat_button	notable	{=CR_CheatMenu}Cheat Menu (Testing)		no settlement-type test in its condition
+ChampionsRelics	champions_relics_main_menu	relics_view_active_button	notable	{=CR_ViewActiveRelics}View Active Relics		no settlement-type test in its condition
+ChampionsRelics	champions_relics_main_menu	relics_view_passive_button	notable	{=CR_ViewPassiveRelics}View Passive Relics		no settlement-type test in its condition
+ChampionsRelics	town_arena	relics_menu_button	guard	{=CR_ArenaMenuOption}[Champion's Relics]	champions_relics_main_menu	no settlement-type test in its condition
+CompanionRecruiter	town_backstreet	cr_recruiter_contact	notable	{=CompanionRecruiter_TavernOption}Contact a recruiter		no settlement-type test in its condition
+ConvertYourTroops	castle	convert_troops	lord	{=CYT003}Convert Troops		
+ConvertYourTroops	town_keep	convert_troops	lord	{=CYT003}Convert Troops		no settlement-type test in its condition
+CustomSeries	town	town	notable	custom_series_home		no settlement-type test in its condition
+DonateFoodToSettlement	castle	donate_food	lord	Donate Food to Settlement		
+DonateFoodToSettlement	town	donate_food	notable	Donate Food to Settlement		
+Dynamic Troop Equipment Reupload	army_armory_submenu	debug_clear_invalid_items	notable	?		text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	army_armory_submenu	debug_export_armory	merchant	?		text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	army_armory_submenu	debug_import_armory	merchant	?		text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	army_armory_submenu	debug_rebuild_armory	notable	?		text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	army_armory_submenu	debug_remove_player_crafted_items	merchant	?		text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	army_armory_submenu	return_to_town	notable	?	town	text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	army_armory_submenu	sell_for_throwing	merchant	?		text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	army_armory_submenu	view_armory	notable	?		text built at run time; no settlement-type test in its condition
+Dynamic Troop Equipment Reupload	town	army_armory_manage	notable	?	army_armory_submenu	text built at run time; no settlement-type test in its condition
+DynamicWarBanks	castle	dwb_visit_vault	lord	{=dwb_vault}Inspect Castle Vault		
+DynamicWarBanks	dwb_town_bank_menu	dwb_leave_bank_failsafe	merchant	{=dwb_leave}Leave the bank		no settlement-type test in its condition
+DynamicWarBanks	town	dwb_visit_bank	merchant	{=dwb_visit}Visit the Dynamic War Bank	dwb_town_bank_menu	
+Education	castle	education_menu	lord	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	castle	education_menu	lord	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	castle	education_menu	lord	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	education_learn_read_menu_castle	leave	lord	{=EDU0000048}Leave		no settlement-type test in its condition
+Education	education_learn_read_menu_castle	leave	lord	{=EDU0000048}Leave		no settlement-type test in its condition
+Education	education_learn_read_menu_castle	leave	lord	{=EDU0000048}Leave		no settlement-type test in its condition
+Education	education_learn_read_menu_town	leave	notable	{LEAVE_MENU_TEXT}	education_learn_read_menu_town_progress	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town	leave	notable	{LEAVE_MENU_TEXT}	education_learn_read_menu_town_progress	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town	leave	notable	{LEAVE_MENU_TEXT}	education_learn_read_menu_town_progress	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town	teach	notable	{=EDU0000047}Let's do this!		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town	teach	notable	{=EDU0000047}Let's do this!		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town	teach	notable	{=EDU0000047}Let's do this!		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town_progress	leave	notable	{=EDU0000053}Stop for now		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town_progress	leave	notable	{=EDU0000053}Stop for now		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_town_progress	leave	notable	{=EDU0000053}Stop for now		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_village	leave	notable	{=EDU0000048}Leave		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_village	leave	notable	{=EDU0000048}Leave		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_learn_read_menu_village	leave	notable	{=EDU0000048}Leave		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	education_menu	book_stash	notable	{=EDU0000113}Book Stash	education_menu	no settlement-type test in its condition
+Education	education_menu	book_stash	notable	{=EDU0000113}Book Stash	education_menu	no settlement-type test in its condition
+Education	education_menu	book_stash	notable	{=EDU0000113}Book Stash	education_menu	no settlement-type test in its condition
+Education	education_menu	education_learn_to_read_menu_option	notable	{=EDU0000044}Learn to read	education_learn_read_menu_castle	no settlement-type test in its condition
+Education	education_menu	education_learn_to_read_menu_option	notable	{=EDU0000044}Learn to read	education_learn_read_menu_castle	no settlement-type test in its condition
+Education	education_menu	education_learn_to_read_menu_option	notable	{=EDU0000044}Learn to read	education_learn_read_menu_castle	no settlement-type test in its condition
+Education	education_menu	leave	notable	{=EDU0000048}Leave	scholar_menu	condition tests another thing
+Education	education_menu	leave	notable	{=EDU0000048}Leave	scholar_menu	condition tests another thing
+Education	education_menu	leave	notable	{=EDU0000048}Leave	scholar_menu	condition tests another thing
+Education	education_menu	scholars_entry	notable	{SCHOLARS_MENU_ENTRY_TEXT}		no settlement-type test in its condition
+Education	education_menu	scholars_entry	notable	{SCHOLARS_MENU_ENTRY_TEXT}		no settlement-type test in its condition
+Education	education_menu	scholars_entry	notable	{SCHOLARS_MENU_ENTRY_TEXT}		no settlement-type test in its condition
+Education	education_menu	select book	notable	{=EDU0000059}Select what to read	education_reading_menu	no settlement-type test in its condition
+Education	education_menu	select book	notable	{=EDU0000059}Select what to read	education_reading_menu	no settlement-type test in its condition
+Education	education_menu	select book	notable	{=EDU0000059}Select what to read	education_reading_menu	no settlement-type test in its condition
+Education	education_menu	start_reading	notable	{=EDU0000076}Start reading		
+Education	education_menu	start_reading	notable	{=EDU0000076}Start reading		
+Education	education_menu	start_reading	notable	{=EDU0000076}Start reading		
+Education	education_menu	stop_reading	notable	{=EDU0000065}Decide not to read anything		no settlement-type test in its condition
+Education	education_menu	stop_reading	notable	{=EDU0000065}Decide not to read anything		no settlement-type test in its condition
+Education	education_menu	stop_reading	notable	{=EDU0000065}Decide not to read anything		no settlement-type test in its condition
+Education	education_reading_menu	stop_reading	notable	{=EDU0000053}Stop for now		no settlement-type test in its condition
+Education	education_reading_menu	stop_reading	notable	{=EDU0000053}Stop for now		no settlement-type test in its condition
+Education	education_reading_menu	stop_reading	notable	{=EDU0000053}Stop for now		no settlement-type test in its condition
+Education	scholar_menu	leave	notable	{=EDU0000049}Maybe next time...		no settlement-type test in its condition
+Education	scholar_menu	leave	notable	{=EDU0000049}Maybe next time...		no settlement-type test in its condition
+Education	scholar_menu	leave	notable	{=EDU0000049}Maybe next time...		no settlement-type test in its condition
+Education	scholar_menu	scholar_proceed	notable	{=EDU0000085}Who will participate?		condition tests another thing
+Education	scholar_menu	scholar_proceed	notable	{=EDU0000085}Who will participate?		condition tests another thing
+Education	scholar_menu	scholar_proceed	notable	{=EDU0000085}Who will participate?		condition tests another thing
+Education	scholar_training_wait	leave	notable	{=EDU0000094}Interrupt		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	scholar_training_wait	leave	notable	{=EDU0000094}Interrupt		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	scholar_training_wait	leave	notable	{=EDU0000094}Interrupt		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+Education	town	education_menu	notable	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	town	education_menu	notable	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	town	education_menu	notable	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	town	test_popup	notable	Test popup		no settlement-type test in its condition
+Education	town	test_popup	notable	Test popup		no settlement-type test in its condition
+Education	town	test_popup	notable	Test popup		no settlement-type test in its condition
+Education	village	education_menu	notable	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	village	education_menu	notable	{=EDU0000056}Manage your education		no settlement-type test in its condition
+Education	village	education_menu	notable	{=EDU0000056}Manage your education		no settlement-type test in its condition
+EnhancedTournaments	et_tournament_list	et_list_back	notable	{=ET_Close}Return	town_arena	no settlement-type test in its condition
+EnhancedTournaments	town_arena	EnhancedTournaments_check_tournaments	guard	{=ET_Menu_View}View Active Tournaments	et_tournament_list	no settlement-type test in its condition
+EnhancedTournaments	town_arena	EnhancedTournaments_reroll_prize	guard	{=ET_Menu_Reroll}Negotiate for a different prize		no settlement-type test in its condition
+Enlisted	castle	enlisted_return_to_camp	lord	{=Enlisted_Menu_ReturnToCamp}Return to camp		no settlement-type test in its condition
+Enlisted	castle_outside	enlisted_return_to_camp	lord	{=Enlisted_Menu_ReturnToCamp}Return to camp		no settlement-type test in its condition
+Enlisted	town	enlisted_return_to_camp	notable	{=Enlisted_Menu_ReturnToCamp}Return to camp		no settlement-type test in its condition
+Enlisted	town_guard	enlisted_return_to_camp	guard	{=Enlisted_Menu_ReturnToCamp}Return to camp		no settlement-type test in its condition
+Enlisted	town_outside	enlisted_return_to_camp	notable	{=Enlisted_Menu_ReturnToCamp}Return to camp		no settlement-type test in its condition
+FaithsOfCalradia	faiths_absolution	{=faiths_seek_absolution}Seek absolution ({FAITHS_ABSOLUTION} denars)	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_dedicate	{=!}{FAITHS_DEDICATE}	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_fervor	faiths_fervor_companion	notable	{=!}{FAITHS_FERVOR_COMPANION}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_fervor	faiths_fervor_doctrine	notable	{=!}{FAITHS_FERVOR_DOCTRINE}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_fervor	faiths_fervor_leave	notable	{=faiths_back}Back		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_fervor	faiths_fervor_relic	notable	{=!}{FAITHS_FERVOR_RELIC}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_fervor_rite	{=!}{FAITHS_FERVOR_RITE}	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_found_holy	{=faiths_found_holy}Found a holy place here ({FAITHS_FOUND_GOLD} denars)	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_offering	{=faiths_offering}Make an offering ({FAITHS_OFFERING} denars)	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_pilgrimage	{=faiths_pray_pilgrim}Pray as a pilgrim	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_place	faiths_artifact_forge	merchant	{=!}{FAITHS_ARTIFACT_FORGE}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_place	faiths_artifact_seek	notable	{=!}{FAITHS_ARTIFACT_SEEK}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_place	faiths_convert	notable	{=faiths_convert_to}Convert to {FAITHS_CONVERT}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_place	faiths_fervor_open	notable	{=!}{FAITHS_FERVOR_OPEN}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_place	faiths_place_leave	notable	{=faiths_back}Back		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_place	faiths_relic_return	notable	{=!}{FAITHS_RELIC_RETURN}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_place	faiths_relic_steal	notable	{=!}{FAITHS_RELIC_STEAL}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_policy	{=!}{FAITHS_POLICY}	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; condition tests another thing
+FaithsOfCalradia	faiths_pray	{=faiths_pray}Pray	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_pray_away_	{=!}{FAITHS_PRAY_AWAY}	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_pray_week_	{=faiths_pray_week}Keep to prayer this week	lord	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_praying	faiths_praying_stop	notable	{=faiths_praying_stop}Stop		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_preacher	{=!}{FAITHS_PREACHER}	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_priest_	{=!}{FAITHS_PRIEST_	notable	}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_sacrifice	{=!}{FAITHS_SACRIFICE}	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+FaithsOfCalradia	faiths_spread	faiths_spread_leave	notable	{=faiths_back}Back		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_spread	faiths_spread_party	notable	{=!}{FAITHS_SPREAD_PARTY}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_spread	faiths_spread_preach	notable	{=!}{FAITHS_SPREAD_PREACH}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+FaithsOfCalradia	faiths_visit_	{=faiths_visit}Visit the {FAITHS_PLACE_NAME}	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; condition tests another thing
+FaithsOfCalradia	town	faiths_spread_open	notable	{=!}{FAITHS_SPREAD_OPEN}		no settlement-type test in its condition
+FamilyControl	castle	fc_castle_family	lord	{=fc_m_family}Family Control		no settlement-type test in its condition
+FamilyControl	castle	fc_castle_news	lord	{=fc_m_news}{FC_NEWS_NAME} wants to talk to you		
+FamilyControl	castle	fc_castle_rest	lord	{=fc_m_rest}Leave a pregnant woman here until the birth		
+FamilyControl	fc_fam_care	fc_fc_back	notable	{=fc_mo_back}Back	fc_family	no settlement-type test in its condition
+FamilyControl	fc_fam_care	fc_fc_midwife	innkeeper	{=fc_m_midwife}Hire a midwife ({FC_MIDWIFE_COST} denars)		no settlement-type test in its condition
+FamilyControl	fc_fam_care	fc_fc_rejoin	notable	{=fc_mo_rejoin}Take back into the party		no settlement-type test in its condition
+FamilyControl	fc_fam_care	fc_fc_rest	notable	{=fc_mo_rest}Leave until the birth		no settlement-type test in its condition
+FamilyControl	fc_fam_educate	fc_fe_back	notable	{=fc_mo_back}Back	fc_family	no settlement-type test in its condition
+FamilyControl	fc_fam_educate	fc_fe_guardian	guard	{=fc_mo_guardian}Appoint a guardian		no settlement-type test in its condition
+FamilyControl	fc_fam_educate	fc_fe_path	notable	{=fc_mo_path}Choose an education path		no settlement-type test in its condition
+FamilyControl	fc_fam_educate	fc_fe_ward_accept	notable	{=fc_mo_ward_accept}Accept a ward ({FC_WARD_COST} denars)		no settlement-type test in its condition
+FamilyControl	fc_fam_educate	fc_fe_ward_return	notable	{=fc_mo_ward_return}Return a ward		no settlement-type test in its condition
+FamilyControl	fc_fam_educate	fc_fe_ward_send	notable	{=fc_mo_ward_send}Send as a ward ({FC_WARD_COST} denars)		no settlement-type test in its condition
+FamilyControl	fc_fam_feasts	fc_ff_ann	lord	{=fc_mo_ann}Wedding anniversary ({FC_ANN_COST} denars)	fc_fam_feasts	no settlement-type test in its condition
+FamilyControl	fc_fam_feasts	fc_ff_back	lord	{=fc_mo_back}Back	fc_family	no settlement-type test in its condition
+FamilyControl	fc_fam_feasts	fc_ff_court	lord	{=fc_mo_court}Present at court	fc_fam_feasts	no settlement-type test in its condition
+FamilyControl	fc_fam_feasts	fc_ff_feast	lord	{=fc_mo_feast}Noble feast ({FC_FEAST_COST} denars)		no settlement-type test in its condition
+FamilyControl	fc_fam_feasts	fc_ff_love	lord	{=fc_mo_love}Hold the Tournament in the Name of Love		
+FamilyControl	fc_fam_feasts	fc_ff_mem	lord	{FC_MEM_LINE}		no settlement-type test in its condition
+FamilyControl	fc_fam_feasts	fc_ff_nameday	lord	{=fc_mo_nameday}Name day ({FC_NAMEDAY_COST} denars)	fc_fam_feasts	
+FamilyControl	fc_fam_feasts	fc_ff_palace	lord	{=fc_mo_palace}Your Lady awaits you in the palace		no settlement-type test in its condition
+FamilyControl	fc_fam_feasts	fc_ff_party	innkeeper	{=fc_mo_party}Tavern party ({FC_PARTY_COST} denars)	fc_fam_feasts	no settlement-type test in its condition
+FamilyControl	fc_fam_kin	fc_fk_back	notable	{=fc_mo_back}Back	fc_family	no settlement-type test in its condition
+FamilyControl	fc_fam_kin	fc_fk_grown	notable	{=fc_mo_grown}Your own child as a companion		no settlement-type test in its condition
+FamilyControl	fc_fam_kin	fc_fk_legit	notable	{=fc_mo_legit}Acknowledge a child born out of wedlock ({FC_LEGIT_COST} denars)		
+FamilyControl	fc_fam_kin	fc_fk_orphan	notable	{=fc_mo_orphan}Take an orphan into the family ({FC_ORPHAN_COST} denars)		no settlement-type test in its condition
+FamilyControl	fc_fam_kin	fc_fk_redress	notable	{=fc_mo_redress}New name and clothes for a grown child		no settlement-type test in its condition
+FamilyControl	fc_fam_letters	fc_fl_back	notable	{=fc_mo_back}Back	fc_family	no settlement-type test in its condition
+FamilyControl	fc_fam_letters	fc_fl_cgift	notable	{=fc_mo_cgift}Send a gift by courier		no settlement-type test in its condition
+FamilyControl	fc_fam_letters	fc_fl_heart	notable	{=fc_mo_heart}Heart-to-heart talk		no settlement-type test in its condition
+FamilyControl	fc_fam_letters	fc_fl_letter	notable	{=fc_mo_letter}Send a letter ({FC_COURIER_COST} denars)		no settlement-type test in its condition
+FamilyControl	fc_fam_letters	fc_fl_spouse	notable	{FC_SPOUSE_LETTER}		no settlement-type test in its condition
+FamilyControl	fc_fam_letters	fc_fl_upkeep	lord	{FC_UPKEEP_LINE}	fc_fam_letters	no settlement-type test in its condition
+FamilyControl	fc_fam_letters	fc_fl_visit	notable	{=fc_mo_visit}Visit your family		no settlement-type test in its condition
+FamilyControl	fc_fam_overview	fc_fo_back	notable	{=fc_mo_back}Back	fc_family	no settlement-type test in its condition
+FamilyControl	fc_fam_overview	fc_fo_council	lord	{=fc_mo_council}Family council		no settlement-type test in its condition
+FamilyControl	fc_fam_overview	fc_fo_heir	notable	{=fc_mo_heir}Name an heir		no settlement-type test in its condition
+FamilyControl	fc_fam_overview	fc_fo_journal	notable	{=fc_mo_journal}Family journal		no settlement-type test in its condition
+FamilyControl	fc_fam_overview	fc_fo_preg	notable	{=fc_mo_preg}Who is expecting a child		no settlement-type test in its condition
+FamilyControl	fc_family	fc_fam_back	notable	{=fc_mo_back}Back		no settlement-type test in its condition
+FamilyControl	fc_family	fc_fam_s1	notable	{=fc_ms_overview}Overview	fc_fam_overview	no settlement-type test in its condition
+FamilyControl	fc_family	fc_fam_s2	notable	{=fc_ms_letters}Letters and talks	fc_fam_letters	no settlement-type test in its condition
+FamilyControl	fc_family	fc_fam_s3	notable	{=fc_ms_care}Care	fc_fam_care	no settlement-type test in its condition
+FamilyControl	fc_family	fc_fam_s4	notable	{=fc_ms_educate}Education	fc_fam_educate	no settlement-type test in its condition
+FamilyControl	fc_family	fc_fam_s5	notable	{=fc_ms_feasts}Celebrations	fc_fam_feasts	no settlement-type test in its condition
+FamilyControl	fc_family	fc_fam_s6	notable	{=fc_ms_kin}Into the family	fc_fam_kin	no settlement-type test in its condition
+FamilyControl	town	fc_town_family	notable	{=fc_m_family}Family Control	fc_family	no settlement-type test in its condition
+FamilyControl	town	fc_town_feast	lord	{=fc_m_feast}Hold a feast in honor of the heir ({FC_FEAST_COST} denars)	town	no settlement-type test in its condition
+FamilyControl	town	fc_town_midwife	innkeeper	{=fc_m_midwife}Hire a midwife ({FC_MIDWIFE_COST} denars)	town	no settlement-type test in its condition
+FamilyControl	town	fc_town_news	notable	{=fc_m_news}{FC_NEWS_NAME} wants to talk to you		no settlement-type test in its condition
+FamilyControl	town	fc_town_orphanage	notable	{=fc_m_orphanage}Visit the orphanage ({FC_ORPHAN_COST} denars)		no settlement-type test in its condition
+FamilyControl	town	fc_town_palace	notable	{=fc_mo_palace}Your Lady awaits you in the palace		no settlement-type test in its condition
+FamilyControl	town	fc_town_rest	notable	{=fc_m_rest}Leave a pregnant woman here until the birth		no settlement-type test in its condition
+FeudalLevies	town	feudallevies_reform_government	notable	{=FeudalLevies_reformopt}Reform the realm's government		no settlement-type test in its condition
+FeudalLevies	town	feudallevies_retain_levies	notable	{=FeudalLevies_retainopt}Retain your mustered levies for continued service		no settlement-type test in its condition
+Fourberie	castle	castleschemeroom	lord	{=FoCrimEnt71}Scheme Room		no settlement-type test in its condition
+Fourberie	castle_outside	castle_sneak	lord	{=Fov1311x034}From the shadows		
+Fourberie	castle_outside	town_visitcamp	lord	{=Fov123x67}Sabotage tactics		no settlement-type test in its condition
+Fourberie	sabotage_fourberie	castle_foodsabotage	lord	{=FoSabo01}Foodstock sabotage		condition tests another thing
+Fourberie	sabotage_fourberie	castle_poiswater	lord	{=FoSabo05}Poison the water		condition tests another thing
+Fourberie	sabotage_fourberie	castle_sapwall	lord	{=FoSabo04}Sap the wall		condition tests another thing
+Fourberie	sabotage_fourberie	castle_sendraid	lord	{=FoSabo12}Send raiders		condition tests another thing
+Fourberie	sabotage_fourberie	sabo_fb_back	notable	{=FoCom13}Go back		no settlement-type test in its condition
+Fourberie	sabotage_fourberie	sabo_fb_leave	notable	{=FoCom09}Leave		
+Fourberie	town	town_pit	notable	{=Fov123x105}Go to the pit area	town_fightclub	
+Fourberie	town	town_visitfourberie	notable	{=FoMa01}Fourberie		
+Fourberie	town_backstreet	town_blackmarket	merchant	{=FoOutlaw16}Black market		no settlement-type test in its condition
+Fourberie	town_backstreet	town_fortune	notable	{=FoMa03}Reveal your good fortune		
+Fourberie	town_backstreet	town_recruitable	notable	{=FoMa09}Recruit minor faction troops		
+Fourberie	town_backstreet	town_visitwound	notable	{=FoMa04}Heal your wounds		
+Fourberie	town_fightclub	pit_about	notable	{=Fov123x92}About the pit fights...		no settlement-type test in its condition
+Fourberie	town_fightclub	pit_career	notable	{=Fov123x108}Your career		condition tests another thing
+Fourberie	town_fightclub	pit_fight	notable	{=Fov123x106}Pit Fights		condition tests another thing
+Fourberie	town_fightclub	pit_patron	notable	{=Fov123x110}Patronage		condition tests another thing
+Fourberie	town_fightclub	pit_patrontrial	notable	{=Fov123x109}Patronage Trial		condition tests another thing
+Fourberie	town_fightclub	pit_training	notable	{=Fov123x107}Training		no settlement-type test in its condition
+Fourberie	town_fightclub	pit_visit	notable	{=Fov11xx54}Walk around		no settlement-type test in its condition
+Fourberie	town_fightclub	pit_yourstable	merchant	{=Fov123x111}Your stable		no settlement-type test in its condition
+Fourberie	town_fightclub	town_fb_back	notable	{=FoCom13}Go back		no settlement-type test in its condition
+Fourberie	town_keep	townschemeroom	lord	{=FoCrimEnt71}Scheme Room		
+Fourberie	town_outside	town_visitcamp	notable	{=Fov123x67}Sabotage tactics	sabotage_fourberie	
+Fourberie	village	town_visitscam	notable	{=FoSca01}Scam		no settlement-type test in its condition
+Fourberie	village	village_visitcamp	notable	{=FoSabo08}Go to your camp	sabotage_fourberie	
+SmugglerEmpire	goc_mercenary_guild_hall	goc_mercenary_guild_bounty_work	innkeeper	{=goc_mercenary_guild_bounty_work}Do bounty work		no settlement-type test in its condition
+SmugglerEmpire	goc_mercenary_guild_hall	goc_mercenary_guild_hire_hunters	innkeeper	{=goc_mercenary_guild_hire_hunters}Hire bounty hunters		no settlement-type test in its condition
+SmugglerEmpire	goc_mercenary_guild_hall	goc_mercenary_guild_hire_mercenaries	innkeeper	{=goc_mercenary_guild_hire_mercenaries}Hire mercenaries ({MERC_COUNT} for {MERC_COST}{GOLD_ICON})		no settlement-type test in its condition
+SmugglerEmpire	goc_mercenary_guild_hall	goc_mercenary_guild_leave	innkeeper	{=goc_mercenary_guild_leave}Leave the Mercenary Guild		no settlement-type test in its condition
+SmugglerEmpire	goc_mercenary_guild_hall	goc_mercenary_guild_reparations	innkeeper	{=goc_mercenary_guild_reparations_v2}Pay reparations to the Mercenary Guild ({MERC_REPARATIONS_COST}{GOLD_ICON})		no settlement-type test in its condition
+SmugglerEmpire	goc_slave_market	goc_slave_market_buy	merchant	{=goc_slave_market_buy}Buy slaves		no settlement-type test in its condition
+SmugglerEmpire	goc_slave_market	goc_slave_market_leave	merchant	{=goc_slave_market_leave}Leave the slave market		no settlement-type test in its condition
+SmugglerEmpire	goc_slave_market	goc_slave_market_reparations	merchant	{=goc_slave_market_reparations}Pay reparations to the Slaver Guild (5000{GOLD_ICON})		no settlement-type test in its condition
+SmugglerEmpire	goc_slave_market	goc_slave_market_sell	merchant	{=goc_slave_market_sell}Sell slaves ({SMUG_SLAVER_SALE_COUNT} for {SMUG_SLAVER_SALE_GOLD}{GOLD_ICON})		no settlement-type test in its condition
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_bounty	merchant	{=goc_trade_guild_bounty}Ask for bounty work	goc_trade_guild_office	
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_deposit	merchant	{=goc_trade_guild_deposit}Deposit denars	goc_trade_guild_office	condition tests another thing
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_leave	merchant	{=goc_trade_guild_leave}Leave the Trade Guild office	town	no settlement-type test in its condition
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_reparations	merchant	{=goc_trade_guild_reparations}Pay reparations to the Trade Guild ({GOC_TRADE_GUILD_REPARATION_COST}{GOLD_ICON})		no settlement-type test in its condition
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_repay_loan	merchant	{=goc_trade_guild_repay_loan}Repay trade loan		no settlement-type test in its condition
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_take_loan	merchant	{=goc_trade_guild_take_loan}Take out a trade loan		no settlement-type test in its condition
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_tax	merchant	{=goc_trade_guild_tax}Tax the Guild		no settlement-type test in its condition
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_transport	merchant	{=goc_trade_guild_transport}Transport goods	goc_trade_guild_office	no settlement-type test in its condition
+SmugglerEmpire	goc_trade_guild_office	goc_trade_guild_withdraw	merchant	{=goc_trade_guild_withdraw}Withdraw denars		no settlement-type test in its condition
+SmugglerEmpire	town	goc_visit_slave_market	merchant	{=goc_slave_market_visit}Slave market	goc_slave_market	
+SmugglerEmpire	town	goc_visit_trade_guild	merchant	{=goc_trade_guild_visit}Visit the Trade Guild	goc_trade_guild_office	
+SmugglerEmpire	town_backstreet	goc_visit_mercenary_guild	innkeeper	{=goc_mercenary_guild_visit}Visit the Mercenary Guild	goc_mercenary_guild_hall	
+SmugglerEmpire	town_backstreet	smug_black_market_open_backstreet	merchant	{=smug_blackmarket_entry}Visit the black market		
+HarvestAndProduction	castle	castle_army_resupply_hap	lord	{=HAP_ARMY_RESUPPLY_OPTION}Resupply army from stores	castle	
+HarvestAndProduction	castle	castle_resupply_hap	lord	{=HAP_RESUPPLY_OPTION}Resupply from stores	castle	
+HarvestAndProduction	sack_aftermath_summary	sack_aftermath_continue	notable	{=veWOovVv}Continue...		
+HotButter	castle	pompa_castle	lord	{=pompacastle}Stay at the castle with your partner {POMPA_PRICE_FIELD}	castle,town_backstreet,village	no settlement-type test in its condition
+HotButter	town_backstreet	pompa_ama_tersten	merchant	{=pompasellyourbody}Sell your body for {SELL_BODY_GOLD_AMOUNT}{GOLD_ICON}		no settlement-type test in its condition
+HotButter	town_backstreet	pompa_town	innkeeper	{=pompatown}Rent a room with your partner {POMPA_PRICE_FIELD}		no settlement-type test in its condition
+HotButter	town_backstreet	pompa_ucuz_eh_gucu	notable	{=pompafinep}Get a fine prostitute ({GOLD_AMOUNT_EH}{GOLD_ICON})	castle,town_backstreet,village	no settlement-type test in its condition
+HotButter	town_backstreet	pompa_ucuz_is_gucu	notable	{=pompacheapp}Get a cheap prostitute ({GOLD_AMOUNT_CHEAP}{GOLD_ICON})	castle,town_backstreet,village	no settlement-type test in its condition
+HotButter	town_backstreet	pompa_zamani_geldi	notable	{=pompagrup}Get prostitutes for your troops ({GOLD_AMOUNT_GRUP}{GOLD_ICON})	castle,town_backstreet,village	no settlement-type test in its condition
+HotButter	village	pompa_village	merchant	{=pompavillage}Find a quiet place with your partner {POMPA_PRICE_FIELD}		no settlement-type test in its condition
+I_Swear_Fealty	castle	isf_hold_court_castle	lord	{=isf_hold_court}Hold court		no settlement-type test in its condition
+I_Swear_Fealty	castle	isf_set_main_court_castle	lord	{=isf_set_main_court}Set as Main Court		no settlement-type test in its condition
+I_Swear_Fealty	isf_court_petitions_menu	isf_court_petitions_back	lord	{=isf_back}Back	isf_court_session	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_court_session	isf_court_end	lord	{=isf_court_end}End court	town,castle	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_court_session	isf_court_petitions	lord	{=isf_hear_petitions}Hear petitions	isf_court_petitions_menu	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_citizen_choice_a	lord	{ISF_CITIZEN_A_TEXT}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_citizen_choice_b	lord	{ISF_CITIZEN_B_TEXT}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_citizen_choice_c	lord	{ISF_CITIZEN_C_TEXT}		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_petition_accept	lord	{=isf_accept_fealty_cost}Accept (Welcoming Gift: {ISF_FEALTY_COST} denars)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_petition_accept_need_kingdom	lord	{=isf_accept}Accept (requires a kingdom)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_petition_accept_need_ruler	lord	{=isf_accept}Accept (requires you be the ruler)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_petition_back	lord	{=isf_back}Back	isf_court_petitions_menu	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_detail	isf_petition_reject	lord	{=isf_reject}Reject		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	isf_petition_entry_	{ISF_PET_ENTRY_	lord	}	isf_court_petitions_menu,isf_petition_detail	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+I_Swear_Fealty	town	isf_hold_court_town	lord	{=isf_hold_court}Hold court		no settlement-type test in its condition
+I_Swear_Fealty	town	isf_set_main_court_town	lord	{=isf_set_main_court}Set as Main Court		no settlement-type test in its condition
+ImprovedGarrisons	castle	town_garrison_options	lord	{=menu_start}Improved Garrison		
+ImprovedGarrisons	castle	town_garrison_options	lord	{=menu_manage}Manage your Improved Garrisons		
+ImprovedGarrisons	town_keep	town_garrison_options	lord	{=menu_start}Improved Garrison		
+ImprovedGarrisons	town_keep	town_garrison_options	lord	{=menu_manage}Manage your Improved Garrisons		
+ImprovedHireMercenaries	routiers_hire_	Improved Hire Mercenaries	innkeeper	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+ImprovedHireMercenaries	routiers_hire_menu	routiers_available	innkeeper	{=RS_AvailableMercs}Available Mercenaries:		no settlement-type test in its condition
+ImprovedHireMercenaries	routiers_hire_menu	routiers_exit	innkeeper	{=RS_Back}Back		no settlement-type test in its condition
+ImprovedHireMercenaries	routiers_hire_menu	{0} (Tier {1})	innkeeper	?		text built at run time
+ImprovedHireMercenaries	town	routiers_minor_town	innkeeper	{=RS_MinorButton}Minor Faction Mercenaries		no settlement-type test in its condition
+IronAndBlood	castle	iab_castle_overview	lord	{=iab_castle_overview}Iron and Blood: Castle Overview		no settlement-type test in its condition
+IronAndBlood	iab_council	iab_appoint_{0}	lord	{{=IaB_Appt{0}}}Appoint {1} ({2})		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+IronAndBlood	iab_council	iab_council_back	lord	{=IaB_CouncilBack}Dismiss the council. Return.		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_ban_foreign	notable	{=IaB_DBnF}Ban foreign culture influence		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_companions	notable	{=IaB_DRcC}Recruit companions from the populace		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_culture	notable	{=IaB_DCul}Promote your culture		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_dignitaries	guard	{=IaB_DDig}Delegate relations with local dignitaries		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_expand_land	notable	{=IaB_DExL}Expand settlement acreage		
+IronAndBlood	iab_hub	iab_dec_faith	notable	{=IaB_DFth}Promote your faith		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_guest	lord	{=IaB_DGst}Invite a guest to your court		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_militarism	notable	{=IaB_DMil}Encourage militarism in the populace		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_militia	notable	{=IaB_DMlt}Subsidize the local militia		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_move_court	lord	{=IaB_DMvC}Move your court to this settlement		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_patrol	guard	{=IaB_DPat}Send a patrol to secure the roads		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_production	notable	{=IaB_DPrd}Organize production methods		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_ration	notable	{=IaB_DRat}Ration food supplies		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_research	notable	{=IaB_DRes}Fund research into innovations		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_sanitation	notable	{=IaB_DSan}Promote sanitation standards		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_dec_slaves	merchant	{=IaB_DSlv}Allow slaves to be exported		condition tests another thing
+IronAndBlood	iab_hub	iab_dec_tax_slaves	merchant	{=IaB_DTxS}Tax private slaves		condition tests another thing
+IronAndBlood	iab_hub	iab_dec_tournament	notable	{=IaB_DTrn}Sponsor a tournament		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_civil_wars	notable	{=IaB_HubCW}Review civil wars and threats		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_court	lord	{=IaB_HubCourt}Manage your court		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_demesne	lord	{=IaB_HubDemesne}Review your demesne and titles		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_education	notable	{=IaB_HubEdu}Review your education and learning		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_faith_leader	notable	{=IaB_HubFaithLdr}Claim leadership of your faith		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_feast	lord	{=IaB_HubFeast}Organize a feast		
+IronAndBlood	iab_hub	iab_hub_groups	notable	{=IaB_HubGroups}Survey the interest groups		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_join_group	notable	{=IaB_HubJoinGrp}Join an interest group		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_leave	notable	{=IaB_HubLeave}Enough. Return to other matters.		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_military	notable	{=IaB_HubMil}Review military affairs		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_population	notable	{=IaB_HubPop}Examine the population		condition tests another thing
+IronAndBlood	iab_hub	iab_hub_religion	notable	{=IaB_HubRel}Contemplate matters of faith		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_settlement_mgmt	notable	{=IaB_HubSetMgmt}Manage this settlement		condition tests another thing
+IronAndBlood	iab_hub	iab_hub_to_council	lord	{=IaB_HubCouncil}Convene your council		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_to_factions	notable	{=IaB_HubFactions}Survey the factions of the realm		no settlement-type test in its condition
+IronAndBlood	iab_hub	iab_hub_to_settlement	notable	{=IaB_HubLedger}Examine the rolls and ledgers		no settlement-type test in its condition
+IronAndBlood	town	iab_town_overview	notable	{=iab_town_overview}Iron and Blood: Settlement Overview		no settlement-type test in its condition
+IronAndBlood	town	iab_trade_agent	innkeeper	{=iab_trade_agent}Hire a Trade Agent		
+IronAndBlood	town_keep	iab_court	lord	{=iab_court}Iron and Blood: Hold Court		
+IronAndBlood	town_keep	iab_education	lord	{=iab_education}Iron and Blood: Library & Education		no settlement-type test in its condition
+IronAndBlood	town_keep	iab_kingdom	lord	{=iab_kingdom}Iron and Blood: Kingdom Overview		no settlement-type test in its condition
+IronAndBlood	town_keep	iab_religion	lord	{=iab_religion}Iron and Blood: Temple & Faith		no settlement-type test in its condition
+LessMenusMoreImmersion	lmmi_hired_beaten	lmmi_hired_beaten_continue	innkeeper	{=lmmi_hired_continue}Continue...		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LessMenusMoreImmersion	lmmi_hired_delivered	lmmi_hired_delivered_face	innkeeper	{=lmmi_hired_delivered_face}Face them.		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LessMenusMoreImmersion	lmmi_hired_dumped	lmmi_hired_dumped_continue	innkeeper	{=lmmi_hired_continue}Continue...		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LessMenusMoreImmersion	lmmi_hired_ko_beaten	lmmi_hired_ko_beaten_continue	innkeeper	{=lmmi_hired_continue}Continue...		submenu found by its name; the link from a visit menu was not resolved; condition tests another thing
+LessMenusMoreImmersion	lmmi_hired_taken	lmmi_hired_taken_continue	innkeeper	{=lmmi_hired_continue}Continue...		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LessMenusMoreImmersion	village	trade_custom	merchant	{=VN4ctHIU}Buy products		
+LipottyTroops	lrm_mercenary_broker	lrm_broker_leave	innkeeper	{=LRM_BRK_LEAVE}Leave		no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker	lrm_broker_size_	innkeeper	?		text built at run time; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_arrival	lrm_broker_arrival_hire	innkeeper	{=LRM_BRK_HIRE}Confirm hire ({COST}{GOLD_ICON})		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_arrival	lrm_broker_arrival_reconsider	innkeeper	{=LRM_BRK_RECONSIDER}Let me think about it		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_confirm	lrm_broker_confirm_cancel	innkeeper	{=LRM_BRK_CANCEL}Cancel	town_backstreet	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_confirm	lrm_broker_confirm_ok	innkeeper	{=LRM_BRK_CONFIRM}Confirm		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_severance	lrm_broker_severance_hire	innkeeper	{=LRM_BRK_CHANGE_MIND}I've changed my mind, I'll hire you	lrm_mercenary_broker_threat	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_severance	lrm_broker_severance_pay	innkeeper	{=LRM_BRK_PAY_SEVERANCE}Pay {AMOUNT}{GOLD_ICON} as severance		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_severance	lrm_broker_severance_refuse	innkeeper	{=LRM_BRK_REFUSE}Refuse to pay		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_threat	lrm_broker_threat_fight	innkeeper	{=LRM_BRK_FIGHT}Come at me!		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_mercenary_broker_threat	lrm_broker_threat_hire	innkeeper	{=LRM_BRK_CHANGE_MIND2}Wait, I've changed my mind		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+LipottyTroops	lrm_training_ground	{=RMCC_PT_MENU}Training Ground	notable	?		text built at run time
+LipottyTroops	town_backstreet	lrm_mercenary_broker_option	innkeeper	{=LRM_BRK_VISIT}Visit the mercenary broker	lrm_mercenary_broker	
+LipottyTroops	village	lrm_fief_pool_nominal	notable	{=LRM_FP_MENU}Fief Recruit		
+LivingArmies	town_backstreet	la_war_council	lord	{=la_council_menu}Hear what your spies know of the enemy's plans		no settlement-type test in its condition
+LongerMercenaryContracts	town	town_hire_mercenaries	innkeeper	HIM_HireMercs		
+LongerMercenaryContracts	town	town_hire_mercenary_clans	innkeeper	HIM_HireClansMenu		no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_debt	innkeeper	HIM_DebtMenu		no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_end_early	innkeeper	HIM_EndEarlyMenu		no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_objectives	innkeeper	HIM_ObjectivesMenu		no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_offers	innkeeper	HIM_ReviewContracts		no settlement-type test in its condition
+MLWReforged	castle	mlw_manage_entry	lord	{=MLW_menu_manage}Manage custom troops		
+MLWReforged	town_backstreet	mlw_delete_units_save	notable	Delete Units Save		no settlement-type test in its condition
+MLWReforged	town_backstreet	mlw_export_units	merchant	Export Custom Units		no settlement-type test in its condition
+MLWReforged	town_backstreet	mlw_import_units	merchant	Import Custom Units		no settlement-type test in its condition
+MLWReforged	town_backstreet	mlw_switch_recruitment	notable	Switch Recruitment Type		no settlement-type test in its condition
+RebellionsAndDemographics	castle	castle_headquarters	lord	{=CD_01}Go to Headquarters	castle_headquarters_menu	
+RebellionsAndDemographics	castle_headquarters_menu	castle_change_doctrine	lord	{=CD_05}Set Doctrine		condition tests another thing
+RebellionsAndDemographics	castle_headquarters_menu	castle_headquarters_leave	lord	{=CD_06}Go Back		no settlement-type test in its condition
+RebellionsAndDemographics	castle_headquarters_menu	castle_headquarters_open_treasury	lord	{=CD_TREAS_OPEN}Treasury Management	castle_headquarters_treasury_menu	no settlement-type test in its condition
+RebellionsAndDemographics	castle_headquarters_treasury_menu	castle_headquarters_treasury_back	lord	{=CD_06}Go Back	castle_headquarters_menu	no settlement-type test in its condition
+RebellionsAndDemographics	castle_headquarters_treasury_menu	castle_headquarters_treasury_invest	lord	{=CD_27}Invest 10,000 Denars		condition tests another thing
+RebellionsAndDemographics	castle_headquarters_treasury_menu	castle_headquarters_treasury_strategy	lord	{=CD_TREAS_STRAT}Change Strategy		condition tests another thing
+RebellionsAndDemographics	castle_headquarters_treasury_menu	castle_headquarters_treasury_toggle_labor	lord	{=CD_29}Toggle Soldier Labor		no settlement-type test in its condition
+RebellionsAndDemographics	castle_headquarters_treasury_menu	castle_headquarters_treasury_withdraw	lord	{=CD_28}Withdraw 10,000 Denars	castle_headquarters_treasury_menu	no settlement-type test in its condition
+RebellionsAndDemographics	council_gathering_wait	council_enter	lord	Enter the Council		no settlement-type test in its condition
+RebellionsAndDemographics	council_gathering_wait	council_leave	lord	leave	town	no settlement-type test in its condition
+RebellionsAndDemographics	council_judgment_enter	enter_council	lord	{=rad_menu_enter}Enter the Council Hall		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RebellionsAndDemographics	divan_gathering_wait	divan_enter	notable	Enter the Divan		no settlement-type test in its condition
+RebellionsAndDemographics	divan_gathering_wait	divan_leave	notable	leave	town	no settlement-type test in its condition
+RebellionsAndDemographics	festival_gathering_wait	festival_enter	notable	Join the Assembly		no settlement-type test in its condition
+RebellionsAndDemographics	festival_gathering_wait	festival_leave	notable	leave	town	no settlement-type test in its condition
+RebellionsAndDemographics	senate_gathering_wait	senate_enter	notable	Enter the Senate		no settlement-type test in its condition
+RebellionsAndDemographics	senate_gathering_wait	senate_leave	notable	leave	town	no settlement-type test in its condition
+RebellionsAndDemographics	town	peace_conference_enter	notable	{=rad_auto_240}Join the Peace Negotiation		
+RebellionsAndDemographics	town	reclaim_confiscated_workshop	merchant	{=rad_auto_118}Recover Confiscated Property		
+RebellionsAndDemographics	town	town_council	lord	Join the Council	council_gathering_wait	
+RebellionsAndDemographics	town	town_divan	notable	Join the Divan-ı Hümayun	divan_gathering_wait	
+RebellionsAndDemographics	town	town_festival	notable	Go to the Festival Area	festival_gathering_wait	
+RebellionsAndDemographics	town	town_incognito	notable	{=inc_menu_option}Walk Incognito		
+RebellionsAndDemographics	town	town_senate	notable	Join the Senate	senate_gathering_wait	
+RebellionsAndDemographics	town	town_strike_confront	notable	{=str_strike_confront}Confront Strikers		
+RebellionsAndDemographics	town	town_workshop_actions	merchant	{=rad_wk_07}Workshop Operations	town_workshop_menu	
+RebellionsAndDemographics	town	town_workshop_complain	lord	{=rad_wk_02}Complain about the Commander to the Lord		
+RebellionsAndDemographics	town	town_workshop_crisis	merchant	{=rad_wk_03}Intervene in the Workshop Crisis		
+RebellionsAndDemographics	town	town_workshop_evacuation	merchant	{=rad_wk_01}Smuggle the Sealed Goods (Evacuation Operation)		
+RebellionsAndDemographics	town	yenimod_entry	notable	{=YeniMod_Menu}Demographics	town_demography_management	
+RebellionsAndDemographics	town_demography_debug	debug_back	notable	{=str_back}Back	town_demography_menu	no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_debug	debug_force_culture	notable	Force Culture Change (Cheat)		no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_debug	debug_set_pop	notable	Set Exact Population (Input)		no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_management	demography_assimilation_select	notable	{=YeniMod_Assimilation}Assimilation Target: {STATUS}		no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_management	demography_back	notable	{=YeniMod_Back}Back	village,town	no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_management	demography_conscription	notable	{=YeniMod_Draft}Draft Conscripts		condition tests another thing
+RebellionsAndDemographics	town_demography_management	demography_rapor	notable	{=YeniMod_Rapor}Detailed Report		no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_menu	town_assimilation	notable	{=str_turmoil_assimilate}Assimilation: {STATUS}		no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_menu	town_back	notable	{=str_back}Back	town	no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_menu	town_debug_tools	notable	{=str_debug_entry}DEBUG	town_demography_debug	no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_menu	town_draft	notable	{=str_turmoil_draft}Draft Conscripts		no settlement-type test in its condition
+RebellionsAndDemographics	town_demography_menu	town_report	notable	{=str_turmoil_report}Detailed Report		condition tests another thing
+RebellionsAndDemographics	town_demography_menu	town_rural_policy	notable	{=str_turmoil_rural_pol}Rural Policies (Migration)		no settlement-type test in its condition
+RebellionsAndDemographics	town_keep	inspect_ledger	lord	{=cor_ledger}Inspect Financial Ledger		
+RebellionsAndDemographics	town_keep	local_council_meet	lord	{=loc_meet}Convene Town Council		
+RebellionsAndDemographics	town_keep	town_grand_council_summon	lord	{=str_council_summon}Summon Council ({COST} Gold, {INF} Influence)	town_wait_menus	
+RebellionsAndDemographics	town_keep	town_headquarters	lord	{=CD_01}Go to Headquarters	castle_headquarters_menu	
+RebellionsAndDemographics	town_keep	town_keep_advisor	lord	{=rad_adv_03}Enter the Seclusion Room (Speak with the Wise Man)		no settlement-type test in its condition
+RebellionsAndDemographics	town_keep	war_council_start_gathering	lord	{=wc_btn_call}Convene War Council		no settlement-type test in its condition
+RebellionsAndDemographics	town_keep	yenimod_town_entry	lord	{=str_turmoil_entry}Demographics	town_demography_menu	
+RebellionsAndDemographics	town_wait_menus	town_grand_council_status	lord	{=str_council_status}Lords Gathering... ({ARRIVED}/{TOTAL})	town_wait_menus	
+RebellionsAndDemographics	town_wait_menus	workshop_rendezvous	innkeeper	Meet the stranger at the inn (Intelligence)		
+RebellionsAndDemographics	town_workshop_menu	embargo_council_join	lord	Join the Assembly (Embargo Permission)		no settlement-type test in its condition
+RebellionsAndDemographics	town_workshop_menu	embargo_wait	merchant	Kral / Vezir bekleniyor...		
+RebellionsAndDemographics	town_workshop_menu	price_policy	merchant	{=rad_auto_338}Set Price Policy		
+RebellionsAndDemographics	town_workshop_menu	town_workshop_back	merchant	{=rad_wmb_01}Go back	town	no settlement-type test in its condition
+RebellionsAndDemographics	town_workshop_menu	workshop_extortion_raid	merchant	Attack the Extortion Gang		
+RebellionsAndDemographics	town_workshop_menu	workshop_hostile_takeover	merchant	Smash (Forcibly Seize) the Rival Workshop		
+RebellionsAndDemographics	town_workshop_menu	workshop_kingdom_manage	lord	{=rad_wk_09}Workshop Share & Trade Management		
+RebellionsAndDemographics	town_workshop_menu	workshop_riot_control	merchant	Suppress Workers' Revolt		
+RebellionsAndDemographics	town_workshop_menu	workshop_sabotage	merchant	{=rad_auto_131}Sabotage Opponent (1,000 Denars)		
+RebellionsAndDemographics	town_workshop_menu	workshop_smuggle_assets	merchant	Evacuate the Workshop at Night (Smuggle Goods)		
+RebellionsAndDemographics	town_workshop_menu	workshop_tender	merchant	{=rad_wm_05}See Workshop Tenders		no settlement-type test in its condition
+RebellionsAndDemographics	village	training_battle_action	notable	{=str_training_opt}Start Training Exercise ({COST} Denars)		
+RebellionsAndDemographics	village	village_shadow_garrison	guard	{=str_shadow_garr}Manage Guards (Shadow Garrison)		
+RebellionsAndDemographics	village	yenimod_village_entry	notable	{=str_turmoil_entry}Demographics	village_demography_menu	
+RebellionsAndDemographics	village_demography_menu	village_back	notable	{=str_back}Back	village	no settlement-type test in its condition
+RebellionsAndDemographics	village_demography_menu	village_inspect	notable	{=str_turmoil_inspect}Inspect Militia Troops (3D)		condition tests another thing
+RebellionsAndDemographics	village_demography_menu	village_mig_toggle	notable	{=str_turmoil_local_mig}Migration to City: {STATUS}		no settlement-type test in its condition
+RebellionsAndDemographics	village_demography_menu	village_militia	notable	{=str_turmoil_militia_boost}Boost Militia Defense		condition tests another thing
+RebellionsAndDemographics	village_demography_menu	village_report	notable	{=str_turmoil_report}Population Report		no settlement-type test in its condition
+RebellionsAndDemographics	war_council_gathering_wait	war_council_cancel	lord	{=wc_cancel}Cancel		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RebellionsAndDemographics	war_council_gathering_wait	war_council_early_start	lord	{=wc_start_early}Start Council		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+MagnumOpus	castle	kmo_castle_recruit_troops	lord	{=kmo_castle_recruit_troops}Recruit troops		no settlement-type test in its condition
+MagnumOpus	castle	kmo_construction_storage_castle	lord	{=kmo_construction_storage_castle}Building stores		no settlement-type test in its condition
+MagnumOpus	castle	mo182_bf_deliver_feud_captives	lord	{=mo182_bf_deliver_option}Hand over feud captives		
+MagnumOpus	town	kmo_bc_intelligence_report_town	notable	{=kmo_root_remaining_024}Intelligence Report		no settlement-type test in its condition
+MagnumOpus	town	kmo_bc_intrigue_town	notable	{=kmo_root_remaining_021}Intrigue & Sabotage		no settlement-type test in its condition
+MagnumOpus	town	kmo_construction_storage_town	merchant	{=kmo_construction_storage_town}Building stores		no settlement-type test in its condition
+MagnumOpus	town_keep	mo182_bf_deliver_feud_captives	lord	{=mo182_bf_deliver_option}Hand over feud captives		
+MalfoyCollection	town_backstreet	HweShik	notable	{HweShikCost}		
+ManYourBattleStations	castle	castle_manage_ship_crews	lord	{=!}Manage Ships Crew		no settlement-type test in its condition
+ManYourBattleStations	port_menu	manage_ship_crews	notable	Manage ships crew		no settlement-type test in its condition
+ManYourBattleStations	port_menu	manage_ship_crews	notable	{=!}Manage ships crew		no settlement-type test in its condition
+ManYourBattleStations	port_menu	port_manage_ship_crews	notable	{=!}Manage ships crew		no settlement-type test in its condition
+ManYourBattleStations	town	town_manage_ship_crews	notable	{=!}Manage Ships Crew		no settlement-type test in its condition
+ManYourBattleStations	town_keep	town_keep_manage_ship_crews	lord	{=!}Manage Ships Crew		no settlement-type test in its condition
+ManYourBattleStations	village	village_manage_ship_crews	notable	{=!}Manage Ships Crew		no settlement-type test in its condition
+MoreArenaEvents	mae_prisoner_tournament_join	mae_prisoner_tournament_join_confirm	guard	{=mae_join}Join		condition tests another thing
+MoreArenaEvents	mae_prisoner_tournament_join	mae_prisoner_tournament_leave	guard	{=mae_leave}Leave		
+MoreArenaEvents	town_arena	mae_prisoner_tournament	guard	Prisoner Tournament		no settlement-type test in its condition
+MoreArenaEvents	town_arena	mae_train_party	guard	Train Party		no settlement-type test in its condition
+NightmareSailsUltimate	castle	cla_fief_culture_castle	lord	{=cla_fc_open}Decide the settlement's culture	cla_fief_culture	no settlement-type test in its condition
+NightmareSailsUltimate	castle	mm_hall_enter	lord	{=!}Seek an audience with the guildmasters		no settlement-type test in its condition
+NightmareSailsUltimate	cla_fief_culture	cla_fc_adopt	notable	{=!}{CLA_FC_ADOPT}		no settlement-type test in its condition
+NightmareSailsUltimate	cla_fief_culture	cla_fc_back	notable	{=cla_fc_back}Go back		no settlement-type test in its condition
+NightmareSailsUltimate	cla_fief_culture	cla_fc_keep	lord	{=!}{CLA_FC_KEEP}		no settlement-type test in its condition
+NightmareSailsUltimate	cla_fief_culture	cla_fc_own	notable	{=!}{CLA_FC_OWN}		no settlement-type test in its condition
+NightmareSailsUltimate	mm_guildhall	mm_hall_back	merchant	{=!}Take your leave.	castle	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_guildhall	mm_hall_found	innkeeper	{=!}Pick a location for your mercenary camp. ({MM_FOUND_PRICE}{GOLD_ICON})	mm_guildhall_found	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_guildhall	mm_hall_owncamp	merchant	{=!}{MM_TRACK_TEXT}	mm_guildhall	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_guildhall	mm_hall_rename	merchant	{=!}Have the book amended: rename your company.		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_guildhall_found	mm_found_cancel	merchant	{=!}Not yet.	mm_guildhall	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_hire_menu	mm_hire_1	innkeeper	{=!}Take one ({MM_PRICE_1}{GOLD_ICON})		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_hire_menu	mm_hire_5	innkeeper	{=!}Take five ({MM_PRICE_5}{GOLD_ICON})		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_hire_menu	mm_hire_all	innkeeper	{=!}Take {MM_ALL_COUNT} of them ({MM_PRICE_ALL}{GOLD_ICON})		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	mm_hire_menu	mm_hire_back	innkeeper	{=!}Back	hideout_place	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+NightmareSailsUltimate	town	cla_fief_culture_town	notable	{=cla_fc_open}Decide the settlement's culture	cla_fief_culture	no settlement-type test in its condition
+PlayerSettlement	castle	leave_rebuild	lord	{=player_settlement_41}Rebuild Settlement		no settlement-type test in its condition
+PlayerSettlement	player_settlement_construction	town_leave	notable	{=3sRdGQou}Leave		
+PlayerSettlement	town	leave_rebuild	notable	{=player_settlement_41}Rebuild Settlement		no settlement-type test in its condition
+PlayerSettlement	village	leave_rebuild	notable	{=player_settlement_41}Rebuild Settlement		no settlement-type test in its condition
+PowerWordKill	town_backstreet	pwk_hire_assassin	innkeeper	{=PWK_MenuOption}Hire an assassin		no settlement-type test in its condition
+RaidedVillageRebuildSystem	rebuild_guard_sub_menu	rebuild_guard_back	guard	{=v_rebuild_m03}Back	village	no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_management_menu	elder_dispute	notable	Resolve Village Disputes		submenu found by its name; the link from a visit menu was not resolved; condition tests another thing
+RaidedVillageRebuildSystem	rvrs_management_menu	elder_grain	notable	Distribute Grain (Win Favor - 2,000 Denars)	rvrs_management_menu	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_management_menu	rvrs_farm_support	notable	Support Agriculture (8,000 Denars - 2 Days)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_management_menu	rvrs_gold_aid	notable	Large Relief Package (25,000 Denars - 3 Days)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_management_menu	rvrs_militia_support	notable	Establish Militia (6,000 Denars - 6 Days)		submenu found by its name; the link from a visit menu was not resolved; condition tests another thing
+RaidedVillageRebuildSystem	rvrs_management_menu	rvrs_mng_back	notable	Back	village	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_management_menu	rvrs_trade_boost	merchant	Trade Incentive (10,000 Denars - 2 Days)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_mng_submenu	Manage and Support Village...	notable	?	rvrs_management_menu	submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_rebuild_village	Rebuild Village (15,000 Denars - 5 Days)	notable	?		submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_training_menu	rvrs_trn_back	notable	Back	village	submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_training_menu	train_tier_1	guard	Train Recruit Guards (15 Men - 1,500 Denars)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_training_menu	train_tier_2	guard	Train Veteran Guards (10 Men - 3,000 Denars)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_training_menu	train_tier_3	notable	Train Elite Squad (5 Men - 5,000 Denars)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RaidedVillageRebuildSystem	rvrs_trn_submenu	Strengthen Village Defense (Train Troops)...	guard	?	rvrs_training_menu	submenu found by its name; the link from a visit menu was not resolved; text built at run time; no settlement-type test in its condition
+RaidedVillageRebuildSystem	village	rebuild_guard_main_option	guard	{=v_rebuild_m01}Train Village Guard Units	rebuild_guard_sub_menu	
+RaiseRelationWithTownAndVillage	castle	donate_menu	lord	{=donate_menu}Enter Donate Menu	donate_menu_display	no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	donate_menu_display	donate_menu_display_donation	notable	{=donate_menu_display_donation}I would like to know someone here [Relation]		no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	donate_menu_display	donate_menu_display_donation_power	notable	{=donate_menu_display_donation_power}Spending gold for the notables to expand [Power]		no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	donate_menu_display	donate_menu_display_donation_settlement	notable	{=donate_menu_display_donation_settlement}This place need some economic development [Prosperity / Hearth]		no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	donate_menu_display	donate_menu_display_donation_settlement	notable	{=donate_menu_display_donation_settlement}This place need some economic development [Prosperity / Hearth]		no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	donate_menu_display	donate_menu_display_donation_settlement_food	notable	{=donate_menu_display_donation_settlement_food}This is place need some food for storage [Food]		no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	donate_menu_display	donate_menu_display_drink	innkeeper	{=donate_menu_display_drink}Let my men have a drink [Morale / Companion Relation]		no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	donate_menu_display	donate_menu_display_leave	notable	{=donate_menu_display_leave}Leave		no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	town_backstreet	donate_menu	notable	{=donate_menu}Enter Donate Menu	donate_menu_display	no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	village	donate_menu	notable	{=donate_menu}Enter Donate Menu	donate_menu_display	no settlement-type test in its condition
+RandomLettersDiplomatic	town	rl_view_all_letters	notable	Check the Letter Bag		no settlement-type test in its condition
+RandomLettersDiplomatic	town_keep	rl_kingdom_letters	lord	Kingdom Diplomatic Records		no settlement-type test in its condition
+RestartPlus	retirement_after_player_knockedout	retirement_place_restart_plus	notable	{=restart_plus_n_01}Restart+		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RestartPlus	retirement_after_player_knockedout	retirement_place_restart_plus_retire	notable	{=restart_plus_n_08}Retire (Restart+)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RestartPlus	retirement_place	retirement_place_restart_plus	notable	{=restart_plus_n_01}Restart+		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+RestartPlus	retirement_place	retirement_place_restart_plus_retire	notable	{=restart_plus_n_08}Retire (Restart+)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_ask_assignment	notable	{=FLT0000037}Ask for a different assignment		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_ask_assignment	notable	{=FLT0000037}Ask for a different assignment		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_ask_assignment	notable	{=FLT0000037}Ask for a different assignment		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_ask_leave	notable	{=FLT0000036}Ask commander for leave		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_ask_leave	notable	{=FLT0000036}Ask commander for leave		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_ask_leave	notable	{=FLT0000036}Ask commander for leave		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_bandit_attack	notable	{=FLT0000038}Ride out as bait for bandits		
+ServeAsSoldier	party_wait	party_wait_bandit_attack	notable	{=FLT0000038}Ride out as bait for bandits		
+ServeAsSoldier	party_wait	party_wait_bandit_attack	notable	{=FLT0000038}Ride out as bait for bandits		
+ServeAsSoldier	party_wait	party_wait_caravan_attack	merchant	{=FLT0000188}Attack the enemy caravan		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_caravan_attack	merchant	{=FLT0000188}Attack the enemy caravan		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_caravan_attack	merchant	{=FLT0000188}Attack the enemy caravan		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_change_equipment	merchant	{=FLT0000027}Visit Weaponsmith		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_change_equipment	merchant	{=FLT0000027}Visit Weaponsmith		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_change_equipment	merchant	{=FLT0000027}Visit Weaponsmith		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_give_prisoners	guard	{=FLT0000280}Hand over prisoners		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_give_prisoners	guard	{=FLT0000280}Hand over prisoners		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_give_prisoners	guard	{=FLT0000280}Hand over prisoners		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_leave	notable	{=FLT0000044}Abandon Party		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_leave	notable	{=FLT0000044}Abandon Party		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_leave	notable	{=FLT0000044}Abandon Party		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_service_record	notable	{=FLT0000549}Service record	sas_service_record	no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_service_record	notable	{=FLT0000549}Service record	sas_service_record	no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_service_record	notable	{=FLT0000549}Service record	sas_service_record	no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_talk_to	notable	{=yYTotiqW}Talk to...	party_wait_talk_to_other_members	no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_talk_to	notable	{=yYTotiqW}Talk to...	party_wait_talk_to_other_members	no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_talk_to	notable	{=yYTotiqW}Talk to...	party_wait_talk_to_other_members	no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_time_pause	notable	{=!}{SAS_PAUSE_LABEL}{SAS_PAUSE_VALUE}		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_time_pause	notable	{=!}{SAS_PAUSE_LABEL}{SAS_PAUSE_VALUE}		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_time_pause	notable	{=!}{SAS_PAUSE_LABEL}{SAS_PAUSE_VALUE}		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_tournament	notable	{=FLT0000034}Participate in tournament	party_wait	
+ServeAsSoldier	party_wait	party_wait_tournament	notable	{=FLT0000034}Participate in tournament	party_wait	
+ServeAsSoldier	party_wait	party_wait_tournament	notable	{=FLT0000034}Participate in tournament	party_wait	
+ServeAsSoldier	party_wait	party_wait_train	guard	{=FLT0000028}Train with the troops		
+ServeAsSoldier	party_wait	party_wait_train	guard	{=FLT0000028}Train with the troops		
+ServeAsSoldier	party_wait	party_wait_train	guard	{=FLT0000028}Train with the troops		
+ServeAsSoldier	party_wait	party_wait_villager_attack	notable	{=FLT0000184}Attack enemy villagers		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_villager_attack	notable	{=FLT0000184}Attack enemy villagers		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_villager_attack	notable	{=FLT0000184}Attack enemy villagers		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_visit_settlement	notable	{=FLT0000427}Visit {SAS_SETTLEMENT}		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_visit_settlement	notable	{=FLT0000427}Visit {SAS_SETTLEMENT}		no settlement-type test in its condition
+ServeAsSoldier	party_wait	party_wait_visit_settlement	notable	{=FLT0000427}Visit {SAS_SETTLEMENT}		no settlement-type test in its condition
+ServeAsSoldier	party_wait_talk_to_other_members	party_wait_talk_to_other_members_back	notable	str_back	party_wait	no settlement-type test in its condition
+ServeAsSoldier	party_wait_talk_to_other_members	party_wait_talk_to_other_members_back	notable	str_back	party_wait	no settlement-type test in its condition
+ServeAsSoldier	party_wait_talk_to_other_members	party_wait_talk_to_other_members_back	notable	str_back	party_wait	no settlement-type test in its condition
+ServeAsSoldier	party_wait_talk_to_other_members	party_wait_talk_to_other_members_item	notable	{=!}{CHAR_NAME}		no settlement-type test in its condition
+ServeAsSoldier	party_wait_talk_to_other_members	party_wait_talk_to_other_members_item	notable	{=!}{CHAR_NAME}		no settlement-type test in its condition
+ServeAsSoldier	party_wait_talk_to_other_members	party_wait_talk_to_other_members_item	notable	{=!}{CHAR_NAME}		no settlement-type test in its condition
+ServeAsSoldier	sas_service_record	sas_service_record_back	notable	{=FLT0000049}Back	party_wait	no settlement-type test in its condition
+ServeAsSoldier	sas_service_record	sas_service_record_back	notable	{=FLT0000049}Back	party_wait	no settlement-type test in its condition
+ServeAsSoldier	sas_service_record	sas_service_record_back	notable	{=FLT0000049}Back	party_wait	no settlement-type test in its condition
+ServeAsSoldier	town_arena	sas_town_arena_train_troops	guard	{=FLT0000686}Train your troops ({SAS_TRAINING_FEE}{SAS_COIN})		
+ServeAsSoldier	town_arena	sas_town_arena_train_troops	guard	{=FLT0000686}Train your troops ({SAS_TRAINING_FEE}{SAS_COIN})		
+ServeAsSoldier	town_arena	sas_town_arena_train_troops	guard	{=FLT0000686}Train your troops ({SAS_TRAINING_FEE}{SAS_COIN})		
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	notable	{=tourn002}Select Prize	menu_town_tournament_join	
+TroopDesigner	town	town_collect_troops	notable	{=TD_Tavn_Menu_Collect}Collect commissioned troops		no settlement-type test in its condition
+TroopDesigner	town_backstreet	tavern_commission_troops	innkeeper	{=TD_Tavn_Menu_Commission}Commission troops		no settlement-type test in its condition
+TroopDesigner	town_backstreet	tavern_hire_mercenaries	innkeeper	{=TD_Tavn_Menu_Hire}Look for mercenaries		
+TroopTrainingExpanded	{=ttx_training_fight}Training fight	town_arena	guard	ttx_arena_menu		submenu found by its name; the link from a visit menu was not resolved; condition tests another thing
+WalkWithMe	castle	scene_guests_walk_castle_with	lord	{=scene_guests_walk_castle_with}Take a walk around the castle with...		
+WalkWithMe	town	scene_guests_walk_town_with	notable	{=scene_guests_walk_town_with}Take a walk around the town center with...		
+WalkWithMe	village	scene_guests_walk_village_with	notable	{=scene_guests_walk_village_with}Take a walk around the village center with...		
+WarSails_AD1259_Patch	ad1259_port_menu	ad1259_back_to_town	notable	{=ad1259_back}Go to the town center		no settlement-type test in its condition
+WarSails_AD1259_Patch	ad1259_port_menu	ad1259_manage_fleet	notable	{=ad1259_fleet}Manage fleet		no settlement-type test in its condition
+WarSails_AD1259_Patch	town	ad1259_port	notable	{=ad1259_port}Go to the port	ad1259_port_menu	
+WarSails_EU1100_Patch	ad1259_port_menu	ad1259_back_to_town	notable	{=ad1259_back}Go to the town center		no settlement-type test in its condition
+WarSails_EU1100_Patch	ad1259_port_menu	ad1259_manage_fleet	notable	{=ad1259_fleet}Manage fleet		no settlement-type test in its condition
+WarSails_EU1100_Patch	town	ad1259_port	notable	{=ad1259_port}Go to the port	ad1259_port_menu	
+WeeklyQuests	town	wq_guild_services	merchant	{=WQ_MENU_GUILD}Visit the Guild [Points: {PTS}]	wq_guild_services_menu	no settlement-type test in its condition
+WeeklyQuests	wq_guild_services_menu	wq_cancel_quest	merchant	{=WQ_CANCEL_QUEST}Cancel Ongoing Quests		condition tests another thing
+WeeklyQuests	wq_guild_services_menu	wq_check_info	merchant	{=WQ_CHECK_INFO}Check Guild Information		no settlement-type test in its condition
+WeeklyQuests	wq_guild_services_menu	wq_leave	merchant	{=WQ_LEAVE}Leave	town	no settlement-type test in its condition
+WeeklyQuests	wq_guild_services_menu	wq_open_shop	merchant	{=WQ_OPEN_SHOP}Visit Guild Shop		no settlement-type test in its condition
+WeeklyQuests	wq_guild_services_menu	wq_take_quest	merchant	{=WQ_TAKE_QUEST}Check the Quest Board		no settlement-type test in its condition
+WorkingInTheArmoury	cla_armoury_wait	cla_armoury_wait_leave	notable	Stop and Leave	town	no settlement-type test in its condition
+WorkingInTheArmoury	cla_armoury_wait	cla_armoury_wait_reroll	merchant	Take a different forge order (Rerolls target item being forged)		no settlement-type test in its condition
+WorkingInTheArmoury	town	cla_armoury_work	notable	Work in the armoury	cla_armoury_wait	no settlement-type test in its condition
+WorkshopsAdvanced	adjust_workforce	adjust_workforce_go_back	notable	{=4F2F5E1D6E}Go Back		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+WorkshopsAdvanced	adjust_workforce	adjust_workforce_high	notable	{=655D20C1CA}High		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+WorkshopsAdvanced	adjust_workforce	adjust_workforce_low	notable	{=DA35F5B05D}Lowered		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+WorkshopsAdvanced	adjust_workforce	adjust_workforce_max	notable	{=6A061313D2}Max		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+WorkshopsAdvanced	adjust_workforce	adjust_workforce_normal	notable	{=1C490DD392}Normal (Default)		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+WorkshopsAdvanced	workshop_upgrades	workshop_upgrades_go_back	merchant	{=4F2F5E1D6E}Go Back		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+XorberaxLegacy	bank_account	bank_account_close_account	merchant	{=boc_CloseAccountOption}Close Account		condition tests another thing
+XorberaxLegacy	bank_account	bank_account_deposit	merchant	{=boc_DepositOption}Deposit		condition tests another thing
+XorberaxLegacy	bank_account	bank_account_leave	merchant	{=boc_LeaveBankOption}Leave bank	town	no settlement-type test in its condition
+XorberaxLegacy	bank_account	bank_account_open_account	merchant	{=boc_OpenAccountOption}Open Account ({XORBERAX_BANKS_BANK_ACCOUNT_OPENING_COST}{GOLD_ICON})		no settlement-type test in its condition
+XorberaxLegacy	bank_account	bank_account_repay_loan	merchant	{=boc_RepayLoanOption}Repay loan ({XORBERAX_BANKS_REMAINING_UNPAID_LOAN}{GOLD_ICON})		condition tests another thing
+XorberaxLegacy	bank_account	bank_account_take_out_loan	merchant	{=boc_TakeOutLoanOption}Take out a loan		condition tests another thing
+XorberaxLegacy	bank_account	bank_account_view_accounts	merchant	{=boc_ViewAccountsOption}View Accounts		condition tests another thing
+XorberaxLegacy	bank_account	bank_account_withdraw	merchant	{=boc_WithdrawOption}Withdraw		condition tests another thing
+XorberaxLegacy	scholar	scholar_attend_lecture	notable	{=soc_AttendLecture}Attend Lecture		no settlement-type test in its condition
+XorberaxLegacy	scholar	scholar_attend_lecture_all	notable	{=soc_AttendLectureAll}Attend Lecture (All)		no settlement-type test in its condition
+XorberaxLegacy	scholar	scholar_leave	notable	{=soc_Leave}Leave	town	no settlement-type test in its condition
+XorberaxLegacy	town	town_go_to_bank	merchant	{=boc_GoToBankOption}Go to the bank	bank_account	
+XorberaxLegacy	town	town_go_to_scholar	notable	{=soc_GoToScholar}Go to the scholar	scholar	
+XorberaxLegacy	town_arena	town_arena_train_troops	guard	{=tf_TrainTroops}Train your troops ({COST}{GOLD_ICON})		
+XorberaxLegacy	town_arena_train_troops_wait	town_arena_train_troops_wait_end_training	guard	{=tf_EndTraining}End training early.		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+XorberaxLegacy	training_field_menu	training_field_train_troops	guard	{=tf_TrainTroops}Train your troops ({COST}{GOLD_ICON}).		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+XorberaxLegacy	training_field_train_troops_wait	training_field_train_troops_wait_end_training	guard	{=tf_EndTraining}End training early.		submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+XorberaxLegacy	village	village_work	notable	{=hw_Work}Work		

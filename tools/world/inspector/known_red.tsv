@@ -1,0 +1,13 @@
+# The inspector's known-red list (R-132 M2, findings.py): findings that are red on purpose for now, each with an owner and an end
+# date. rule ('' or * for any); match: a regex searched in the finding's stable id (rule:object@x,y); owner; since; until (after
+# it the finding fails the run again); what it needs. Rows mirror the builder's tools/world/known_red.tsv (S5, audit 11-27),
+# same owners and dates. Keep it short: a row leaves when its finding goes, or on its date. Every row names its defect
+# (D and three digits, look_qa DEFECTS.md): a row with none accepts nothing (the gate, relay 11-30). One row per finding
+# for a big accepted set goes in a sibling known_red_<defect>.tsv (findings.known_files).
+# rule	match	owner	since	until	what it needs
+S7b	^S7b:(bridges \d+ and \d+|\d+ bridges)@	S5	2026-11-28	2026-12-03	D040 (B12): one bridge per crossing at the 7-bridge tangle north-west of Sargot, and the 16 m bridge at the 518 m span's end (bridges.choose, build B)
+W12	^W12:bridge [012] \(stone, (518|278|207) m\)	S5	2026-11-28	2026-12-03	D041 (B12): spans of 518, 278 and 207 m over the cap (the bridge rule in bridges.choose, build B)
+W9	^W9:	S5	2026-11-23	2026-12-03	D114 (B5): 2,847 wild texels of flora over fine water (622 trees): the final weights' tree roles off water (build B)
+W11	^W11:town_V7_port@	unassigned (relay: ports)	2026-11-22	2026-12-06	D115 (B9): Charas joins the open sea only at +6 m: a sea channel from its quay (audit land finding 6)
+S5	^S5:\d+ x a cliff rock on flat ground	S5	2026-11-28	2026-12-03	D131 (B13): native cliff rocks on flat ground outside the hideouts (--boulder-rule 12, build B)
+T1	^T1:Gameplay/(Naval/CoastWrecks\.cs Place|Survival/Gathering\.cs (Build|Clump)|Naval/FishingFleets\.cs Show) #1	things-todo-town	2026-11-28	2026-12-12	D132 (M7 fixed_gap): a reader for the navmesh (CoastWrecks) and for the campaign map's terrain and naval navigation (Gathering, FishingFleets), then their ports

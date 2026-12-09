@@ -1,0 +1,27 @@
+piece	variant	part	dx	dy	dz	yaw	pitch	roll	scale	note
+cwe_milestone_empire_worn	fallen	cwe_milestone_empire	0.0	0.0	-0.10	12	84	0	1.0	lies on its face by the road, sunk 0.1 m in the verge
+cwe_milestone_empire_worn	tilted	cwe_milestone_empire	0.0	0.0	-0.12	0	11	4	1.0	leans away from the road
+cwe_milestone_empire_worn	sunk	cwe_milestone_empire	0.0	0.0	-0.45	0	3	0	1.0	half its plinth under the ground (S2: ours set in, deepest quarter judged)
+cwe_stile_vlandia	a	log_beech_d	0.0	-0.50	-0.03	90	0	0	0.6	lower step, field side (long axis along the fence)
+cwe_stile_vlandia	a	log_beech_d	0.0	-0.40	0.24	90	0	0	0.6	upper step, half on the lower one
+cwe_stile_vlandia	a	log_beech_d	0.0	0.50	-0.03	90	0	0	0.6	lower step, lane side
+cwe_stile_vlandia	a	log_beech_d	0.0	0.40	0.24	90	0	0	0.6	upper step, half on the lower one
+cwe_causeway_battania	a	log_beech_d	-1.75	0.0	-0.05	0	0	0	1.0	logs across the way (3.1 m, the log's long axis y), 0.5 m apart; segment 4 m along +x
+cwe_causeway_battania	a	log_beech_d	-1.25	0.0	-0.05	2	0	0	1.0
+cwe_causeway_battania	a	log_beech_d	-0.75	0.0	-0.05	-2	0	0	1.0
+cwe_causeway_battania	a	log_beech_d	-0.25	0.0	-0.05	1	0	0	1.0
+cwe_causeway_battania	a	log_beech_d	0.25	0.0	-0.05	-1	0	0	1.0
+cwe_causeway_battania	a	log_beech_d	0.75	0.0	-0.05	0	0	0	1.0
+cwe_causeway_battania	a	log_beech_d	1.25	0.0	-0.05	3	0	0	1.0
+cwe_causeway_battania	a	log_beech_d	1.75	0.0	-0.05	-3	0	0	1.0
+cwe_causeway_battania	a	bd_pole_3m	1.90	1.75	0.0	0	0	0	1.0	a marker pole at the segment's end, sides alternating by segment (S5 flips dy); planted as authored
+cwe_corduroy_sturgia	a	log_pine_a	-1.75	0.0	-0.05	0	0	0	0.6	pine logs across a 3.6 m way, 0.5 m apart, flush in the mud decals; segment 4 m along +x
+cwe_corduroy_sturgia	a	log_pine_b	-1.25	0.0	-0.05	1	0	0	0.6
+cwe_corduroy_sturgia	a	log_pine_a	-0.75	0.0	-0.05	-1	0	0	0.6
+cwe_corduroy_sturgia	a	log_pine_b	-0.25	0.0	-0.05	2	0	0	0.6
+cwe_corduroy_sturgia	a	log_pine_a	0.25	0.0	-0.05	-2	0	0	0.6
+cwe_corduroy_sturgia	a	log_pine_b	0.75	0.0	-0.05	0	0	0	0.6
+cwe_corduroy_sturgia	a	log_pine_a	1.25	0.0	-0.05	1	0	0	0.6
+cwe_corduroy_sturgia	a	log_pine_b	1.75	0.0	-0.05	-1	0	0	0.6
+cwe_waymark_post_sturgia	a	bd_pole_3m	0.0	0.0	0.0	0	0	0	1.0	the post, planted as authored (3.0 m above ground)
+cwe_waymark_post_sturgia	a	bd_sturgia_statue	0.0	0.0	3.0	0	0	0	1.6	the carved head on the post's top (0.5 m)

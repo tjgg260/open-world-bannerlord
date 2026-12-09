@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filled in by package.py into dist/<version>/workshop/WorkshopUpdate.xml. Upload with:
+     "<game>\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.SteamWorkshop.exe" dist\<version>\workshop\WorkshopUpdate.xml
+     Replace WORKSHOP_ITEM_ID after WorkshopCreate.xml has made the item (DISTRIBUTION.md). Check the element names
+     against TaleWorlds' current Workshop uploader documentation before the first upload. -->
+<Tasks>
+  <GetItem>
+    <ItemId Value="WORKSHOP_ITEM_ID"/>
+  </GetItem>
+  <UpdateItem>
+    <ModuleFolder Value="{MODULE_FOLDER}"/>
+    <ChangeNotes Value="v{VERSION}: see the changelog on the item page."/>
+    <Tags>
+      <Tag Value="Singleplayer"/>
+      <Tag Value="Map"/>
+      <Tag Value="Gameplay"/>
+      <Tag Value="Scene"/>
+      <Tag Value="v1.5.5"/>
+    </Tags>
+    <ItemDescription Value="{DESCRIPTION}"/>
+    <Image Value="{IMAGE}"/>
+    <Visibility Value="Private"/>
+  </UpdateItem>
+</Tasks>

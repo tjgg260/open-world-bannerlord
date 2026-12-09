@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wayside tales (src/Gameplay/Alive/Tales.cs, alive_wayside_tales): small human stories hanging off the finds beside the road.
+     Read directly, not through SubModule.xml; tools/check_tales.py checks this file offline. To add a tale, add it here.
+
+     Lines may be voiced. What someone says (a stage's text, a choice's say) holds no names and no tokens, and stays under 160 letters:
+     the journal line, the player's own lines and the nameplate carry the names. Things read rather than said may name places.
+
+     tale:   id; find (cart, camp, trough, berries, shrine; comma list); title (the journal's); hook (what a rider is told); days (until it lapses).
+             When it comes up: needs (hideout:<metres>: an occupied camp that near), culture (of the nearest village, comma list), season
+             (comma list), war (1: the nearest town's realm is at war), raided (1: a looted village within 5 km, which becomes its {VILLAGE}).
+             props: what the find looks like while it's on offer, instead of its own.
+     form:   the tale told another way when it comes round again: hook, the opening text, male (1 or 0) if the first person changes.
+             Later lines must fit either.
+     person: id; male (1 or 0). The name that shows on them is drawn from the find.
+     stage:  id; kind, one of:
+             talk     a person at the find (person) says text; the player picks a choice.
+             object   nobody: narration (text, may be longer) and the choices; the use key at the find, or at once mid-tale.
+             hero     talk to a notable (who): town_merchant, town_gang, village_headman, town2_, village2_ for the next one along.
+                      The player says line, the notable says text.
+             reach    get to `to`: town, village, town2, village2; then the stage in then.
+             follow   the person walks with the player to `to`; then, or fail if left behind.
+             shrines  pause or pray at count shrines of the world; then.
+             hideout  the camp named by needs is cleared, by anyone; then.
+             wait     days pass; then.
+             meet     after days, the person is met again, says text, choices. where: the next find passed (default), or town, town2,
+                      village, village2, at its gate.
+             log is the line in the journal (it may name people).
+     choice: id; text (the player's line); say (the answer); if (skill:Name:n, gold:n, item:id:n, flag:name; comma list).
+             go (next stage) or end (an outcome: it's over); neither: they've said no, and the tale waits as it was.
+             Effects: gold, item (id:n), morale, renown, relation (town, village, town2, village2, hero:n), crime, trait (Name:n),
+             xp (Skill:n), flag, fact (a deed people repeat), reveal (1: the nearest camp marked), troop (n of the culture's basic men),
+             and what changes a place: hearth (village or village2:n), prosperity, security, loyalty (town or town2:n).
+             A second of the same effect is written with a 2: relation2, hearth2.
+     leave:  what a find shows after an outcome: props replaces its own (empty: nothing stands there), until another tale comes to it.
+     rumour: said in {RUMOUR} when flag is set.
+     Tokens, in what's read: {TOWN}, {VILLAGE}, {TOWN2}, {VILLAGE2}; {PERSON} and {HERO} in logs only. Lines get stable ids from tale, stage and choice. -->
+<tales>
+
+	<!-- ============================================================ anywhere -->
+
+	<tale id="axle" find="cart" days="20" title="A carter stuck near {TOWN}" hook="A carter's down on the road, up to the hubs in mud. Get down and talk to him.">
+		<form hook="A wagon sits across the road, and its driver's swearing at it. Get down and talk to him." text="Wheel's off and the pin's gone. The market won't wait for me, will it?" />
+		<person id="carter" male="1" />
+		<stage id="start" kind="talk" person="carter" text="Axle's gone. Three days from market, and it's going sour in the mud. You're no wheelwright, are you?">
+			<choice id="mend" if="skill:Engineering:15" text="Get the load off. I've mended worse. (Engineering 15)" say="That'll hold to town. I won't forget it." xp="Engineering:30" relation="town:1" trait="Generosity:20" fact="stopped to mend a carter's axle" flag="mended" log="You mended the carter's axle. He went on to {TOWN}." go="thanks" />
+			<choice id="haul" text="Load what matters on my animals. I'm bound for {TOWN}." say="Give it to the merchant there. He'll pay you for the trouble." log="You took the carter's load for {HERO}, the merchant at {TOWN}." go="haul" />
+			<choice id="buy" if="gold:60" text="I'll take the lot off your hands. Sixty." say="It's worth three times that. But here? Take it." gold="-60" item="grain:6" trait="Calculating:10" end="bought" />
+			<choice id="rob" text="Get out from under it. The load's mine." say="May you never see a good road." item="grain:8" crime="5" trait="Mercy:-30" fact="robbed a carter stuck in the mud" flag="robbed" log="You took the carter's load. He saw your face." go="robbed" />
+			<choice id="no" text="Not my road. Good luck with it." say="Aye. It never is." />
+		</stage>
+		<stage id="haul" kind="hero" who="town_merchant" line="I've a load from a carter stuck on the road." text="Late, but here. He said he'd pay carriage, did he?" log="Hand the load to {HERO}, the merchant at {TOWN}.">
+			<choice id="honest" text="All of it, as he asked." say="Then here's your carriage, and my thanks." gold="60" relation="hero:3" prosperity="town:30" trait="Honor:20" fact="carried a stranded carter's load to market" flag="honest" go="thanks" />
+			<choice id="sell" text="He sold it to me on the road. What'll you give?" say="Did he now. Well, goods are goods." gold="180" trait="Honor:-30" flag="cheated" log="You sold the carter's load as your own." go="cheated" />
+		</stage>
+		<stage id="thanks" kind="meet" person="carter" days="2" text="There you are! Wheel's sound and I've been paid. And I passed smoke in the hills you'll want to know of." log="You may meet the carter again on the road.">
+			<choice id="ok" text="Good to see you on your way." say="Mind how you go." reveal="1" item="grain:2" end="friend" />
+		</stage>
+		<stage id="cheated" kind="meet" person="carter" days="2" text="You. The merchant says you sold him my load. I've told every carter from here to the coast." log="Word may catch up with you on the road.">
+			<choice id="pay" if="gold:150" text="You're right. Here's what it fetched." say="I didn't think you'd do that." gold="-150" relation="town:1" trait="Honor:20" end="repaid" />
+			<choice id="ride" text="Tell them, then." say="I will." relation="town:-3" fact="sold a stranded carter's load as their own" end="grudge" />
+		</stage>
+		<stage id="robbed" kind="meet" person="carter" days="2" text="That's the one! You took my load. I've been to the watch, and they know your face." log="The carter you robbed may be looking for you.">
+			<choice id="pay" if="gold:120" text="Here. More than it was worth. Forget my face." say="I'll forget it." gold="-120" crime="-3" end="repaid" />
+			<choice id="threat" if="skill:Roguery:30" text="Do you know what happens to men who talk? (Roguery 30)" say="No. No. I saw nothing." xp="Roguery:30" trait="Mercy:-20" end="cowed" />
+			<choice id="ride" text="Let them come." say="They will." crime="5" end="grudge" />
+		</stage>
+		<leave outcome="friend" props="" />
+		<leave outcome="repaid" props="" />
+		<leave outcome="bought" props="bd_cartbroken_a" />
+		<leave outcome="grudge" props="bd_cartbroken_b,bd_empty_sack" />
+		<leave outcome="cowed" props="bd_cartbroken_b,bd_empty_sack" />
+	</tale>
+
+	<tale id="courier" find="camp" days="25" props="dead_body,bd_sack_a,bd_empty_sack" title="A dead rider's letters" hook="There's a saddle off the road, and a man lying still. Get down and look.">
+		<form hook="Crows on something by the road. Get down and look." text="A rider, some days gone, the crows at him. His bag's still strapped on: three letters under one seal, for the merchant at {TOWN}. The wax would lift with a hot knife." />
+		<person id="teller" male="1" />
+		<stage id="start" kind="object" text="A rider, a day dead, an arrow in his back. Whoever did it left his satchel: three letters under one seal, for the merchant at {TOWN}. The seal would lift with a hot knife.">
+			<choice id="deliver" text="Take them to {TOWN}, as they are." say="You take the satchel." log="Three sealed letters for {HERO} at {TOWN}, from a dead rider." go="hand" />
+			<choice id="read" if="skill:Roguery:20" text="Lift the seal first. (Roguery 20)" say="Debts, mostly. And a marriage promised that can't now go ahead. You press the seal back." xp="Roguery:30" flag="read" log="You read the letters. Now, what to do at {TOWN}." go="hand" />
+			<choice id="gang" text="There are people in {TOWN} who pay for letters." say="You take the satchel, and think about who." log="Letters someone in {TOWN} would pay for: {HERO}." go="sell" />
+			<choice id="bury" text="Leave the letters. Bury the man." say="You pile stones over him and say what you remember of the words." morale="2" trait="Mercy:20" fact="buried a dead rider by the road" end="buried" />
+			<choice id="no" text="Leave him." say="You leave him where he lies." />
+		</stage>
+		<stage id="hand" kind="hero" who="town_merchant" line="A rider died on the road carrying these for you." text="Dead? They said he'd run off with my money. Unopened?" log="Bring the letters to {HERO} at {TOWN}.">
+			<choice id="give" text="As I found them." say="Then you're the first honest thing off that road this year." gold="50" relation="hero:4" prosperity="town:20" trait="Honor:20" fact="brought a dead courier's letters to {TOWN}" flag="gave" go="told" />
+			<choice id="press" if="flag:read" text="As I found them. Though that marriage could cost you, if it got about." say="How much?" gold="150" relation="hero:-4" trait="Honor:-30" flag="pressed" go="told" />
+		</stage>
+		<stage id="sell" kind="hero" who="town_gang" line="I've a dead rider's satchel. Letters to a merchant. Sealed." text="Have you. A fair price, and you never had them." log="Someone in {TOWN} buys letters: {HERO}.">
+			<choice id="yes" text="Take them." say="Pleasure." gold="120" relation="hero:3" security="town:-3" trait="Honor:-20" flag="sold" go="told" />
+			<choice id="back" text="On second thoughts." say="Please yourself." log="Bring the letters to the merchant at {TOWN} instead." go="hand" />
+		</stage>
+		<stage id="told" kind="meet" person="teller" days="3" text="You've come from town? Then you've heard. {RUMOUR}" log="Letters like that have a way of getting about.">
+			<choice id="ok" text="Is that so." say="So they say. Mind how you go." end="delivered" />
+		</stage>
+		<leave outcome="delivered" props="" />
+		<leave outcome="buried" props="nord_rock_pile_01" />
+		<rumour flag="gave" text="A stranger brought in a dead courier's letters. Now the merchant's paying debts nobody knew he had." />
+		<rumour flag="pressed" text="The merchant's paying someone, they say. His daughter's marriage is off." />
+		<rumour flag="sold" text="Half the town owes that gang now, and nobody knows how they found out. Letters, they say." />
+	</tale>
+
+	<tale id="traveller" find="trough" days="15" title="An old traveller, bound for {VILLAGE}" hook="An old woman's sitting by the trough with her bundle. Get down and talk to her.">
+		<form male="1" hook="An old man's resting at the trough, a bundle at his feet. Get down and talk to him." text="They say the road's watched past the rise. My daughter's in the next village. I'm slow, and I've little to give. See me there?" />
+		<person id="widow" male="0" />
+		<stage id="start" kind="talk" person="widow" text="Sit, there's water enough. My son's in the next village, and they say the road's watched past the rise. See me there?">
+			<choice id="walk" text="I'll see you to {VILLAGE}. Keep close." say="I'll not hold you long." log="See them safely to {VILLAGE}." go="walk" />
+			<choice id="coin" if="gold:10" text="I can't stop. Take this for the road." say="That's kind." gold="-10" trait="Generosity:10" end="helped" />
+			<choice id="purse" text="What's in the bundle?" say="Nothing! Nothing but my... take it, then." gold="25" crime="3" trait="Mercy:-40" fact="robbed an old traveller at a wayside trough" end="robbed" />
+			<choice id="no" text="I've my own road." say="So you have." />
+		</stage>
+		<stage id="walk" kind="follow" person="widow" to="village" then="home" fail="lost" log="They walk behind you, to {VILLAGE}." />
+		<stage id="home" kind="talk" person="widow" text="There's the roof! Wait, I've this. It was my mother's." log="You've brought them to {VILLAGE}.">
+			<choice id="take" text="Keep it. Go in." say="They'll hear of this here, I'll see to it." relation="village:3" trait="Mercy:20" renown="1" fact="walked an old traveller to {VILLAGE} past the watched road" end="home" />
+			<choice id="keep" text="I'll take it, and thank you." say="Good. It's better used." relation="village:2" gold="30" end="home" />
+		</stage>
+		<stage id="lost" kind="hero" who="village_headman" line="Someone was walking here with me. I left them on the road." text="Left them? Family's been down that road twice looking." log="You left them behind. Tell {HERO} at {VILLAGE}.">
+			<choice id="say" text="Send someone. I couldn't wait." say="We'll go." relation="village:-1" end="left" />
+		</stage>
+		<leave outcome="robbed" props="nord_rock_pile_01" />
+	</tale>
+
+	<tale id="poachers" find="camp" days="25" needs="hideout:6000" title="Tracks from a cold camp" hook="Someone's left a camp by the road in a hurry. Get down and look.">
+		<form hook="There's blood on the grass by the road, and a cut snare. Get down and look." text="A butchered deer, a cold fire, and a boy's shoe. Boots going off together toward the hills. Near {VILLAGE}, this." />
+		<person id="headman" male="1" />
+		<stage id="start" kind="object" text="A cold fire, a snare, and more boots than a poacher needs. The tracks go off together, toward the hills. Near {VILLAGE}, this.">
+			<choice id="follow" text="Follow them. See where they sleep." say="Half an hour on, you see their smoke, and mark it." reveal="1" xp="Scouting:40" log="You've found the camp the tracks lead to. It's marked on your map." go="clear" />
+			<choice id="tell" text="Go and tell them at {VILLAGE}." say="You note the way they run, and turn toward {VILLAGE}." xp="Scouting:20" log="Tell {HERO} at {VILLAGE} about the tracks." go="tell" />
+			<choice id="take" text="See what they left, and be gone." say="Meat in a sack, some hides. They'll know someone's been." item="meat:3" flag="took" log="You took their meat. They may come looking." go="traced" />
+			<choice id="no" text="Leave it." say="You leave it." />
+		</stage>
+		<stage id="tell" kind="hero" who="village_headman" line="There's a band camped toward the hills. I've seen the tracks." text="We know. We've lost sheep, and a boy since the thaw. Break them, and we'd not forget it." log="{HERO} at {VILLAGE} knows now. The camp is marked for you.">
+			<choice id="will" text="I'll see to it." say="Then I'll tell them you said so." reveal="1" relation="hero:2" go="clear" />
+			<choice id="send" text="That's for your lord's men. I've told you." say="Aye. They'll come when they come." relation="hero:1" end="told" />
+		</stage>
+		<stage id="clear" kind="hideout" then="thanks" log="Clear the band out of their camp. If anyone does, {VILLAGE} will know." />
+		<stage id="thanks" kind="hero" who="village_headman" line="That camp in the hills won't trouble you any more." text="We saw the smoke stop. The boy's come home. You'll not pay for a meal here." log="The camp is gone. They'll want to thank you at {VILLAGE}.">
+			<choice id="take" text="I'll take the meal." say="Then sit." gold="60" relation="hero:5" renown="2" hearth="village:15" trait="Valor:20" fact="broke the band in the hills above {VILLAGE}" end="cleared" />
+			<choice id="give" text="Keep it. Feed the boy." say="We'll not forget this." relation="hero:8" renown="2" hearth="village:15" trait="Generosity:30" fact="broke the band above {VILLAGE} and took nothing for it" end="cleared" />
+		</stage>
+		<stage id="traced" kind="meet" person="headman" days="2" text="Men came asking who'd been at their camp, and took it out on my village. If that was you, you owe us." log="Someone may come asking who took that meat.">
+			<choice id="pay" if="gold:50" text="It was. Here." say="It won't bring back the cow. It's something." gold="-50" relation="village:2" trait="Honor:10" end="paid" />
+			<choice id="deny" text="Not me." say="No. Of course not." relation="village:-2" hearth="village:-5" end="denied" />
+		</stage>
+		<leave outcome="cleared" props="" />
+		<leave outcome="told" props="" />
+		<leave outcome="paid" props="" />
+		<leave outcome="denied" props="" />
+	</tale>
+
+	<tale id="shrines" find="shrine" days="30" title="Three prayers owed" hook="An old man's kneeling at the shrine, and he isn't praying. Get down and talk to him.">
+		<form hook="Someone's sitting by the shrine with a bag of small things to sell. Get down and talk to him." text="My knees won't take the road now. Three prayers I've promised, at three shrines. Say them for me. There's silver in it." />
+		<person id="oldman" male="1" />
+		<stage id="start" kind="talk" person="oldman" text="My knees are done, friend, and I've three prayers owed. Say them at three shrines on your road. Here's silver for it.">
+			<choice id="yes" text="I'll say them." say="Good. You've an honest face. You'll hear from me." gold="40" log="Pause or pray at three shrines for the old man." go="pray" />
+			<choice id="ask" if="skill:Charm:20" text="You've good boots for a beggar. Who's the silver from? (Charm 20)" say="Ha. Quick. I sell a little to the dying. Bones and cloth. Your prayers make it true, near enough." xp="Charm:20" flag="knew" go="start2" />
+			<choice id="no" text="Say them yourself." say="Ah, well." />
+		</stage>
+		<stage id="start2" kind="talk" person="oldman" text="Three shrines. Silver now. What you've worked out stays between us.">
+			<choice id="yes" text="All right." say="There's a good fellow." gold="60" log="Pause or pray at three shrines for the old man." go="pray" />
+			<choice id="no" text="Find someone else." say="I will. I always do." end="refused" />
+		</stage>
+		<stage id="pray" kind="shrines" count="3" then="selling" log="Pause or pray at three shrines for the old man." />
+		<stage id="selling" kind="meet" person="oldman" days="0" text="My friend of the three prayers! See this? A saint's finger, prayed over. A dying woman gave me her burial money for it. You've a share." log="You should see the old man again. His last sale was at {VILLAGE}.">
+			<choice id="cut" text="I'll take my share." say="Knew it. Same again next season?" gold="80" trait="Honor:-30" flag="cut" end="partner" />
+			<choice id="silent" text="Keep your silver. Did it comfort her?" say="She died smiling. More than you'll do." trait="Mercy:10" relation="village:1" end="silent" />
+			<choice id="expose" text="I'll tell them at {VILLAGE} what you are." say="Tell them, then. See who thanks you." log="Tell {HERO} at {VILLAGE} about the old man." go="expose" />
+		</stage>
+		<stage id="expose" kind="hero" who="village_headman" line="That old man selling relics. They're chicken bones and my prayers." text="We buried her with it in her hand. Do you want me to tell the family?" log="Tell {HERO} at {VILLAGE} about the old man.">
+			<choice id="tell" text="Tell them. And find him." say="They'll find him." relation="hero:3" trait="Honor:20" fact="exposed a seller of false relics near {VILLAGE}" end="exposed" />
+			<choice id="not" text="No. Just don't buy from him again." say="I'll see he's not welcome. That's all." relation="hero:1" trait="Mercy:20" end="silent" />
+		</stage>
+	</tale>
+
+	<tale id="runaway" find="trough" days="30" title="A girl with one bag, bound for {TOWN2}" hook="A young woman's filling a skin at the trough, and watching the road behind her. Get down and talk to her.">
+		<form hook="A young woman's washing at the trough in her one good dress, and watching the road behind her. Get down and talk to her." text="They've promised me to the miller back home. I'd sooner starve in the city. You'll not say you saw me?" />
+		<person id="girl" male="0" />
+		<stage id="start" kind="talk" person="girl" text="They've matched me to a man older than my father. I'm for the city, the far one. You'll not say you saw me?">
+			<choice id="silent" text="I saw nobody. {TOWN2}, is it? Go on." say="Thank you. Truly." trait="Mercy:20" flag="kept" log="You let her go. She said she was bound for {TOWN2}." go="town" />
+			<choice id="coin" if="gold:40" text="Take this. It's a long way to {TOWN2}." say="I'll pay it back. I will." gold="-40" trait="Generosity:20" flag="backed" log="You paid her way. She said she was bound for {TOWN2}." go="town" />
+			<choice id="back" text="Go home. They'll be looking for you." say="You don't know what you're sending me to." log="Tell {HERO} at {VILLAGE} which way she went." go="hand_back" />
+			<choice id="no" text="None of my business." say="No. It isn't." />
+		</stage>
+		<stage id="hand_back" kind="hero" who="village_headman" line="There's a runaway on the road. A girl, from here." text="We've been out all night. Which way?" log="Tell {HERO} at {VILLAGE} which way she went.">
+			<choice id="tell" text="Toward {TOWN2}. They'll catch her at the ford." say="Her family will thank you. She won't." relation="hero:3" trait="Mercy:-20" flag="told" end="returned" />
+			<choice id="lie" text="The other way. Up the valley." say="Up the valley. Right." relation="hero:-1" trait="Mercy:20" flag="kept" log="You sent them the wrong way. She was bound for {TOWN2}." go="town" />
+		</stage>
+		<stage id="town" kind="meet" person="girl" days="4" where="town2" text="It's you! From the trough. I've work at a dyer's now. Look at my hands." log="If you pass through {TOWN2}, you may see her.">
+			<choice id="glad" text="They look like your own." say="They are. Tell nobody back there." morale="1" relation="town2:1" end="free" />
+			<choice id="repay" if="flag:backed" text="I'd not expected to see that coin again." say="Here. Every piece, and thanks." gold="40" relation="town2:1" prosperity="town2:10" trait="Generosity:10" end="free" />
+		</stage>
+	</tale>
+
+	<tale id="boundary" find="berries" days="30" season="spring,summer,autumn" title="A quarrel over a bank of brambles" hook="Two women are shouting across a bank of brambles. Get down and see.">
+		<form male="1" hook="Two men are shouting over a row of bushes by the road. Get down and see." text="Our fathers picked this bank. Theirs moved the marker in the night. Ask anyone!" />
+		<person id="picker" male="0" />
+		<stage id="start" kind="talk" person="picker" text="This bank's been ours since my grandmother. They say it's theirs, from over the rise. You've eyes. Whose is it?">
+			<choice id="ours" text="It's {VILLAGE}'s. Anyone can see." say="You hear that? You hear?" relation="village:1" relation2="village2:-1" flag="ours" log="You sided with {VILLAGE} against {VILLAGE2}. It may not end there." go="grows" />
+			<choice id="theirs" text="The marker says {VILLAGE2}." say="The marker! Who moved it, then?" relation="village:-1" relation2="village2:1" flag="theirs" log="You sided with {VILLAGE2} against {VILLAGE}. It may not end there." go="grows" />
+			<choice id="share" text="Pick from both ends and meet in the middle." say="Share? With them?" trait="Calculating:10" log="You told {VILLAGE} and {VILLAGE2} to share. Nobody looked pleased." go="grows" />
+			<choice id="no" text="I've enough quarrels of my own." say="Then ride on." />
+		</stage>
+		<stage id="grows" kind="meet" person="picker" days="3" text="You. It's past berries now. Someone's cut our fence, and someone's broken their cart. They'll want men next." log="The quarrel over the bank may have grown.">
+			<choice id="speak" if="skill:Charm:30" text="Bring both headmen to the bank. I'll speak. (Charm 30)" say="They'll come, for you. I don't know why." xp="Charm:40" hearth="village:5" hearth2="village2:5" fact="made peace between {VILLAGE} and {VILLAGE2} over a bank of brambles" end="peace" />
+			<choice id="headman" text="I'll speak to your headman." say="He won't hear it from me." log="Speak to {HERO} at {VILLAGE}." go="settle" />
+			<choice id="leave" text="You've brought this on yourselves." say="We have. And the winter will hear of it." hearth="village:-10" hearth2="village2:-10" end="feud" />
+		</stage>
+		<stage id="settle" kind="hero" who="village_headman" line="That bank isn't worth a cart. Or a winter of this." text="I know it isn't. But who goes first?" log="Speak to {HERO} at {VILLAGE}.">
+			<choice id="first" text="You do. Then it's your name they remember." say="Well. There's that." relation="hero:2" log="Take word to {HERO} at {VILLAGE2}." go="other" />
+			<choice id="fine" text="Then let it burn." say="It may." hearth="village:-10" hearth2="village2:-10" end="feud" />
+		</stage>
+		<stage id="other" kind="hero" who="village2_headman" line="{VILLAGE} will talk about the bank, if you will." text="They said that? They said it first?" log="Take word to {HERO} at {VILLAGE2}.">
+			<choice id="yes" text="They said it first." say="Then let's have it done." relation="hero:2" hearth="village:5" hearth2="village2:5" fact="made peace between {VILLAGE} and {VILLAGE2} over a bank of brambles" end="peace" />
+		</stage>
+	</tale>
+
+	<tale id="letter" find="berries" days="14" title="A letter to read" hook="An old woman's picking by the road, a folded paper in her apron. Get down and talk to her.">
+		<form male="1" hook="An old man's sitting among the bushes, turning a paper over and over. Get down and talk to him." text="A soldier brought this, for me. My boy's hand, I think. I can't read it. Can you?" />
+		<person id="mother" male="0" />
+		<stage id="start" kind="talk" person="mother" text="A soldier brought this. From my boy, he said. I can't read it. Would you?">
+			<choice id="read" text="Give it here." say="Go on, then." go="read" />
+			<choice id="fetch" text="I read badly. Someone at {VILLAGE} reads better." say="The headman reads. I'd not thought to ask." log="Tell {HERO} at {VILLAGE} about the letter." go="fetch" />
+			<choice id="no" text="I can't stop." say="No. No, of course." />
+		</stage>
+		<stage id="read" kind="object" text="It isn't his hand. His captain's: fever, at the winter camp, three months since. His boots and his pay are enclosed. There are no boots. There is no pay.">
+			<choice id="truth" text="Tell the truth." say="There's a long quiet. Then a nod, and the picking goes on." trait="Honor:20" flag="truth" log="You told the truth. You may be seen again at {VILLAGE}." go="told" />
+			<choice id="lie" text="Say he's well. Say he's coming home." say="The paper's held close, and folded small. You don't look." trait="Mercy:20" flag="lied" log="You said he was well. You may be seen again at {VILLAGE}." go="kept" />
+		</stage>
+		<stage id="fetch" kind="hero" who="village_headman" line="Someone out picking has a letter they can't read." text="I know what it'll be. I'll go. You needn't." log="Tell {HERO} at {VILLAGE} about the letter.">
+			<choice id="ok" text="I'd rather not know." say="Nobody would." relation="hero:1" end="passed" />
+		</stage>
+		<stage id="told" kind="meet" person="mother" days="4" where="village" text="You told me true. I've given his coat away. It's on a boy who needed it." log="You may see them again at {VILLAGE}.">
+			<choice id="ok" text="Do you need anything?" say="No. Only the reading." relation="village:2" fact="read a hard letter out, straight, near {VILLAGE}" end="told" />
+		</stage>
+		<stage id="kept" kind="meet" person="mother" days="4" where="village" text="He's coming home, you said. I've kept his place at the table. Would you sit?" log="You may see them again at {VILLAGE}.">
+			<choice id="sit" text="I'll sit." say="There's little. But sit." relation="village:2" fact="sat down at an empty place at {VILLAGE}" end="kept" />
+			<choice id="truth" text="There's a thing about that letter." say="I know what's in it. I've known since harvest. Sit anyway." trait="Honor:10" relation="village:1" end="told" />
+		</stage>
+	</tale>
+
+	<tale id="bell" find="camp" days="20" title="A bell in the ditch" hook="Something's half-buried in the ditch, and it isn't a stone. Get down and look.">
+		<form hook="Something green and heavy lies by the road, with a cart's ruts leading off. Get down and look." text="A cracked bell, thrown off a cart by someone who got tired. {VILLAGE}'s mark on the rim. Nobody's come back for it." />
+		<stage id="start" kind="object" text="A chapel bell in the ditch, stolen and dropped when it got heavy. {VILLAGE}'s mark on the rim. It would break a mule.">
+			<choice id="carry" text="Carry it to {VILLAGE}." say="It takes four men and a rope." morale="-1" log="Bring the bell back to {VILLAGE}: {HERO} will want to know." go="hang" />
+			<choice id="tell" text="Tell them where it is." say="You mark the place." log="Tell {HERO} at {VILLAGE} where their bell is." go="say" />
+			<choice id="no" text="Leave it for the frogs." say="It's lain here this long." />
+		</stage>
+		<stage id="hang" kind="hero" who="village_headman" line="I think this is yours." text="We'd stopped listening for it. The old ones wouldn't marry without it." log="Bring the bell back to {HERO} at {VILLAGE}.">
+			<choice id="ok" text="Hang it well." say="You'll hear it from the road." relation="hero:5" hearth="village:10" renown="1" trait="Generosity:20" fact="hauled {VILLAGE}'s stolen bell home" end="rung" />
+		</stage>
+		<stage id="say" kind="hero" who="village_headman" line="Your bell's in a ditch, half a morning down the road." text="Is it? God. We'll send the boys." log="Tell {HERO} at {VILLAGE} where their bell is.">
+			<choice id="ok" text="Take a rope." say="We will. Thank you." relation="hero:2" hearth="village:5" end="found" />
+		</stage>
+		<leave outcome="rung" props="" />
+		<leave outcome="found" props="" />
+	</tale>
+
+	<tale id="sick" find="cart" days="14" title="A family with the fever" hook="A cart's stopped by the road, and someone in it is coughing. Get down and talk to him.">
+		<form hook="A family's sitting by a cart, not moving on. Someone's lying under it for the shade. Get down and talk to him." text="They won't have us in the village. There's fever in the cart. Don't come close. Have you anyone who knows such things?" />
+		<person id="father" male="1" />
+		<stage id="start" kind="talk" person="father" text="Don't come closer. Fever in the cart. They turned us off at the village. They're right, maybe.">
+			<choice id="tend" if="skill:Medicine:20" text="Stand back. Let me see them. (Medicine 20)" say="She's cooler. God keep you. You'll want to wash." xp="Medicine:60" trait="Mercy:30" fact="tended a fevered family turned off the road at {VILLAGE}" flag="tended" log="You tended the family. They're camped near {VILLAGE}." go="after" />
+			<choice id="food" if="item:grain:3" text="Here's grain. Camp downwind, and wait it out." say="That's more than they gave us." item="grain:-3" trait="Mercy:10" log="You left them grain, near {VILLAGE}." go="after" />
+			<choice id="speak" text="I'll speak to them at {VILLAGE}." say="They'll not listen. But speak." log="Speak to {HERO} at {VILLAGE} for them." go="speak" />
+			<choice id="no" text="I've men to think of." say="So you have." />
+		</stage>
+		<stage id="speak" kind="hero" who="village_headman" line="A family with fever, on your road. You turned them off." text="I've two hundred souls. Would you bring it to them?" log="Speak to {HERO} at {VILLAGE} for the family.">
+			<choice id="barn" text="The far barn. Food left at the door." say="The far barn. All right. On your word." relation="hero:-1" trait="Mercy:20" fact="spoke for a fevered family at {VILLAGE}" log="They're in the far barn at {VILLAGE}." go="after" />
+			<choice id="right" text="You're right." say="I wish I weren't." relation="hero:1" end="turned" />
+		</stage>
+		<stage id="after" kind="meet" person="father" days="3" text="You. We buried one. The rest are on their feet. I'd not have said so, that day." log="Perhaps you'll hear what became of them.">
+			<choice id="good" text="Go carefully." say="We will. The village's let us mend their fences for bread." hearth="village:3" relation="village:1" end="lived" />
+		</stage>
+		<leave outcome="lived" props="" />
+		<leave outcome="turned" props="bd_cartbroken_c" />
+	</tale>
+
+	<tale id="vow" find="shrine" days="20" title="Barefoot to the shrine" hook="A young man's crawling the last of the way to the shrine, his feet in rags. Get down and talk to him.">
+		<form male="0" hook="A woman's kneeling at the shrine with her feet in rags, and blood on the stones behind her. Get down and talk to her." text="I swore I'd walk it barefoot, from the coast, if the child lived. It lived. I can't walk back." />
+		<person id="pilgrim" male="1" />
+		<stage id="start" kind="talk" person="pilgrim" text="I swore I'd walk it barefoot, from the coast, if my wife lived. She lived. I can't walk back.">
+			<choice id="bind" if="skill:Medicine:15" text="Sit. Let me see those feet. (Medicine 15)" say="You've gentle hands, for a soldier." xp="Medicine:30" trait="Mercy:20" fact="bound a pilgrim's feet at a wayside shrine" log="You bound the pilgrim's feet. They'll rest at {VILLAGE}." go="home" />
+			<choice id="cart" text="I'll tell them at {VILLAGE} to send a mule." say="You'd do that? For a stranger?" log="Tell {HERO} at {VILLAGE} there's a pilgrim who can't walk." go="cart" />
+			<choice id="hard" text="You swore it. You'll walk it." say="I know. Go on, then." trait="Mercy:-10" end="left" />
+			<choice id="no" text="God go with you." say="And with you." />
+		</stage>
+		<stage id="cart" kind="hero" who="village_headman" line="There's a pilgrim at the shrine who can't walk." text="Another of those. We'll send the boy with the mule." log="Tell {HERO} at {VILLAGE} there's a pilgrim who can't walk.">
+			<choice id="ok" text="Thank you." say="They bring luck, some say. And lice." relation="hero:1" log="They'll rest at {VILLAGE}." go="home" />
+		</stage>
+		<stage id="home" kind="meet" person="pilgrim" days="4" where="village" text="Look, I'm walking. Shoes and all. Will you take a drink?" log="You may see the pilgrim again at {VILLAGE}.">
+			<choice id="drink" text="I'll take a drink." say="To feet." relation="village:2" morale="1" fact="drank with a barefoot pilgrim at {VILLAGE}" end="walked" />
+			<choice id="on" text="Another time." say="There's always another time." relation="village:1" end="walked" />
+		</stage>
+	</tale>
+
+	<tale id="foundling" find="shrine" days="20" title="A basket at the shrine" hook="There's a basket at the foot of the shrine, and it moved. Get down and look.">
+		<form hook="Something's crying at the shrine, thin and steady. Get down and look." text="A child, a few weeks old, in good wool with the mark cut out of it. No note. {VILLAGE} is the nearest roof." />
+		<person id="mother" male="0" />
+		<stage id="start" kind="object" text="A child in a basket, a few weeks old, wrapped in good wool with the mark cut out of it. {VILLAGE} is the nearest roof.">
+			<choice id="carry" text="Take it to {VILLAGE}." say="It sleeps against your coat the whole way." log="Bring the child to {HERO} at {VILLAGE}." go="hand" />
+			<choice id="pass" text="Give it to the next woman on the road." say="A carter's wife takes it, and doesn't ask." trait="Calculating:10" relation="village:1" end="passed" />
+			<choice id="no" text="Someone will come for it." say="You don't look back." />
+		</stage>
+		<stage id="hand" kind="hero" who="village_headman" line="This was left at the shrine." text="Another. We've fed two already, and the winter's long. Who's to take it?" log="Bring the child to {HERO} at {VILLAGE}.">
+			<choice id="feed" if="item:grain:4" text="Here's grain for it." say="Then it has a house by nightfall." item="grain:-4" hearth="village:5" relation="hero:4" trait="Generosity:20" fact="carried a foundling from the shrine to {VILLAGE}" go="mother" />
+			<choice id="word" text="You'll find a place. I carried it this far." say="We will. We always do." relation="hero:2" hearth="village:2" fact="carried a foundling from the shrine to {VILLAGE}" go="mother" />
+		</stage>
+		<stage id="mother" kind="meet" person="mother" days="3" text="You took it from the stones. Is it fed? Don't tell me where." log="Someone may ask after the child.">
+			<choice id="fed" text="It's fed. It has a house." say="Then I was never there." relation="village:1" morale="1" end="housed" />
+			<choice id="go" text="Go and see for yourself." say="I can't. You know I can't." trait="Mercy:-10" end="housed" />
+		</stage>
+	</tale>
+
+	<!-- ============================================================ war, raids, seasons -->
+
+	<tale id="deserter" find="camp" days="20" war="1" title="A boy in a soldier's coat" hook="There's a boy by the road, in a coat too big for him, and he's seen you. Get down and talk to him.">
+		<form hook="Someone's sleeping in the hedge in a levy coat with the badge torn off. Get down and talk to him." text="I walked off after the last fight. I'm not going back. My mother's in town. Are you going to tell them?" />
+		<person id="boy" male="1" />
+		<person id="ma" male="0" />
+		<stage id="start" kind="talk" person="boy" text="I can't go back. I've not slept since the fight at the river. My mother's in town. Are you going to hand me in?">
+			<choice id="home" text="Get that coat off. Go home, to {TOWN}." say="I'll... yes. Yes." trait="Mercy:20" flag="home" log="You let the deserter go home to {TOWN}." go="mother" />
+			<choice id="hire" text="I could use a lad who's seen a fight." say="With you? Not them? Yes." troop="1" trait="Calculating:10" relation="town:-1" end="hired" />
+			<choice id="hand" text="They hang boys for this. Come with me." say="Please. Please don't." log="Take the deserter to {HERO} at {TOWN}, who knows the captain." go="hand" />
+			<choice id="no" text="I never saw you." say="No." />
+		</stage>
+		<stage id="hand" kind="hero" who="town_gang" line="I've a deserter from the levy. What's that worth to the watch?" text="Worth? Nothing to me. There's a captain at the gate who'd pay. It'll get about, mind." log="Hand the boy over at {TOWN}.">
+			<choice id="yes" text="Fetch him." say="Your choice." gold="30" security="town:2" relation="town:-1" trait="Mercy:-30" fact="handed a boy deserter to the watch at {TOWN}" end="hanged" />
+			<choice id="no" text="No. He can go." say="Soft, are you?" trait="Mercy:20" flag="home" log="You let the deserter go home to {TOWN}." go="mother" />
+		</stage>
+		<stage id="mother" kind="meet" person="ma" days="4" where="town" text="You're the one on the road. He told me. He's digging ditches where nobody knows his face. Here. It's not much." log="You may meet his mother in {TOWN}.">
+			<choice id="take" text="Keep it. Keep him fed." say="I'll remember you." relation="town:2" loyalty="town:1" fact="sent a deserter boy home to his mother in {TOWN}" end="home" />
+			<choice id="accept" text="Thank you." say="It was his father's." gold="20" relation="town:1" end="home" />
+		</stage>
+		<leave outcome="hanged" props="" />
+		<leave outcome="hired" props="" />
+		<leave outcome="home" props="" />
+	</tale>
+
+	<tale id="ashes" find="camp" days="20" raided="1" props="burned_wood_a,ashes_a,burned_wood_c,burned_smoke_a" title="What's left of a farm near {VILLAGE}" hook="There's a man raking through ash where a barn stood. Get down and talk to him.">
+		<form male="0" hook="A woman and two children are sitting on what was a doorstep. Get down and talk to her." text="They came at dawn. They took the beasts and burned the rest. The village has nothing to spare, and I've nowhere to go." />
+		<person id="farmer" male="1" />
+		<stage id="start" kind="talk" person="farmer" text="They were through at dawn. Took the beasts. Burned the rest. I'm looking for the plough-iron.">
+			<choice id="grain" if="item:grain:4" text="Here's seed grain. There's still time." say="Seed. I'd eaten mine. You don't know what this is." item="grain:-4" hearth="village:15" relation="village:3" trait="Generosity:30" fact="gave seed grain to the burned farms at {VILLAGE}" flag="seed" log="You left seed grain at a burned farm near {VILLAGE}." go="again" />
+			<choice id="men" text="My men have backs. Show us what needs lifting." say="You'd do that? They've swords." morale="-1" hearth="village:10" relation="village:2" trait="Mercy:20" fact="set their men to rebuild a burned farm at {VILLAGE}" flag="built" log="Your men raised a frame at a burned farm near {VILLAGE}." go="again" />
+			<choice id="join" text="There's nothing here. Come with us." say="There's nothing here. You're right." troop="2" hearth="village:-5" trait="Calculating:10" end="joined" />
+			<choice id="ask" text="Which way did they go?" say="Toward the hills. Laughing." reveal="1" />
+			<choice id="no" text="I'm sorry for it." say="Aye. Everybody is." />
+		</stage>
+		<stage id="again" kind="meet" person="farmer" days="5" where="village" text="You. Look. There's a roof. It's a poor one. There's a roof." log="See what's become of the farm at {VILLAGE}, if you pass.">
+			<choice id="good" text="It's a good roof." say="It's a poor one. Sit under it anyway." morale="2" hearth="village:5" end="rebuilt" />
+		</stage>
+		<leave outcome="rebuilt" props="bd_log_and_axe,bd_sack_a" />
+		<leave outcome="joined" props="burned_wood_b,ashes_b" />
+	</tale>
+
+	<tale id="reapers" find="camp" days="6" season="autumn" title="A field going over" hook="A family's reaping by the road, far too few for the field. Get down and talk to them.">
+		<form hook="Sheaves are lying wet by the road, and an old man's trying to stook them alone. Get down and talk to him." text="Rain by the week's end, and half of it still standing. My sons went with the levy. It'll rot where it is." />
+		<person id="reaper" male="1" />
+		<stage id="start" kind="talk" person="reaper" text="Rain by the week's end, and half still standing. My sons are off with the levy. It'll rot.">
+			<choice id="help" text="Men! Down off the road. Sickles." say="They grumble. They reap. By dark it's in." morale="-2" hearth="village:10" relation="village:3" item="grain:2" trait="Generosity:20" fact="stopped their column to bring in a harvest at {VILLAGE}" end="reaped" />
+			<choice id="buy" if="gold:30" text="I'll buy what's standing, and my men will take it." say="It's that or the crows." gold="-30" item="grain:8" hearth="village:3" trait="Calculating:10" end="bought" />
+			<choice id="tell" text="There are idle hands at {VILLAGE}." say="They've their own fields. But I'll send word you said so." relation="village:1" end="waved" />
+			<choice id="no" text="Rain comes to us all." say="It does." />
+		</stage>
+		<leave outcome="reaped" props="bd_sack_heap_a" />
+	</tale>
+
+	<tale id="lambing" find="berries" days="5" season="spring" title="A ewe in trouble" hook="A girl's kneeling over a ewe by the road, and she's crying. Get down and talk to her.">
+		<form male="1" hook="An old shepherd's kneeling by the road with his arm in a ewe. Get down and talk to him." text="Two lambs and they're crossed. My hands are too old for it, and the rest of the flock's on the hill." />
+		<person id="shepherd" male="0" />
+		<stage id="start" kind="talk" person="shepherd" text="She's been at it since dawn. They're crossed. My father's hands would know. Mine don't.">
+			<choice id="hands" if="skill:Medicine:10" text="Hold her head. I've done this. (Medicine 10)" say="Two! Two, and both breathing!" xp="Medicine:40" relation="village:2" trait="Mercy:20" fact="pulled a pair of lambs for a shepherd near {VILLAGE}" end="lambs" />
+			<choice id="try" text="Show me. I've steady hands, if nothing else." say="One's breathing. One's breathing. That's more than I'd have had." xp="Medicine:15" relation="village:1" trait="Mercy:10" end="lamb" />
+			<choice id="no" text="You'll have to manage." say="Yes." />
+		</stage>
+		<leave outcome="lambs" props="" />
+		<leave outcome="lamb" props="" />
+	</tale>
+
+	<!-- ============================================================ the land's own -->
+
+	<tale id="water" find="trough" days="10" culture="aserai" title="A dispute at the water" hook="Herders are shouting across the trough, and hands are near knives. Get down and talk to the elder.">
+		<form hook="A woman's holding a trough against three men with camels. Get down and talk to the elder." text="Her people drink at dawn. Ours at noon. It's been so since the wells were dug. Now she says the noon water's hers." />
+		<person id="elder" male="1" />
+		<stage id="start" kind="talk" person="elder" text="By the old count we water at noon. Their beasts were here at dawn, and again now. Let a stranger say: who's in the wrong?">
+			<choice id="count" text="Water's counted by the old count. Let them wait." say="You hear? A stranger knows the law." relation="village:2" trait="Honor:20" flag="law" log="You judged by the old count, near {VILLAGE}." go="after" />
+			<choice id="thirst" text="Thirst has no count. Their beasts are dying." say="And next year, when ours are?" trait="Mercy:20" relation="village:-1" flag="mercy" log="You judged for the thirsty, near {VILLAGE}." go="after" />
+			<choice id="cut" if="skill:Charm:30" text="Dig the seep below the trough. Two waters, no quarrel. (Charm 30)" say="Dig? With what? ...With what your men carry, I suppose." xp="Charm:40" hearth="village:10" relation="village:3" fact="set their men to dig a second water at {VILLAGE}" end="dug" />
+			<choice id="no" text="Your water, your quarrel." say="Yes. It is." />
+		</stage>
+		<stage id="after" kind="meet" person="elder" days="3" text="They say you judged at the trough. They're singing it now. Not kindly, in every verse." log="Word of your judgement may travel.">
+			<choice id="ok" text="Let them sing." say="They will. Water is long remembered." fact="judged a water quarrel near {VILLAGE}" end="judged" />
+		</stage>
+	</tale>
+
+	<tale id="rag" find="shrine" days="30" culture="battania" title="A rag for a standing stone" hook="A woman's tying a strip of cloth to the stone. Get down and talk to her.">
+		<form male="1" hook="An old man's pressing his forehead to the stone. A rag's in his fist. Get down and talk to him." text="My brother's over the hills, dying. This should hang on the stone there. I've not the legs." />
+		<person id="tier" male="0" />
+		<stage id="start" kind="talk" person="tier" text="My sister's dying, over the hills. This should hang on the old stone there. I've not the legs. Would you carry it?">
+			<choice id="carry" text="Give it here. {VILLAGE2}, is it?" say="Tie it high. Say nothing. It knows." morale="1" log="Carry the rag to {VILLAGE2}, and tell {HERO} who it's from." go="carry" />
+			<choice id="here" text="Tie it here. One stone hears for the others." say="Some say so. Some." morale="1" relation="village:1" end="here" />
+			<choice id="ask" text="Does it do any good?" say="Does your sword?" />
+			<choice id="no" text="I've no time for rags." say="No. Few have." />
+		</stage>
+		<stage id="carry" kind="hero" who="village2_headman" line="I've carried something for the old stone. From over the hills." text="Have you. They've been asking for it, every day. Go on up. We'll not forget a stranger who brought it." log="Carry the rag to {HERO} at {VILLAGE2}.">
+			<choice id="ok" text="It's a long way to bring a rag." say="It's not the rag." relation="hero:4" morale="2" trait="Mercy:10" fact="carried a rag across the hills to a sickbed at {VILLAGE2}" go="back" />
+		</stage>
+		<stage id="back" kind="meet" person="tier" days="4" text="I know. I heard, the day it ended. It was hung. That's all anyone can ask." log="You may meet them again by the stones.">
+			<choice id="sorry" text="I'm sorry." say="Don't be. You walked it." relation="village:2" end="carried" />
+		</stage>
+	</tale>
+
+	<tale id="sled" find="cart" days="8" season="winter" culture="sturgia,nord" title="A sled in the snow" hook="A sled's stopped on the road, and the man on it isn't moving much. Get down and look.">
+		<form hook="Dogs are howling round a stopped sled. Get down and look." text="Furs for market, a split runner, and two fingers I can't feel. The dogs won't leave. I may have to." />
+		<person id="trapper" male="1" />
+		<stage id="start" kind="talk" person="trapper" text="Runner split. Furs for market. I sat down to mend it. That was... I don't know when. Can't feel my hands.">
+			<choice id="fire" text="Get a fire going! Rub his hands." say="Fingers... there they are. Hurts. God, it hurts." xp="Medicine:30" trait="Mercy:30" relation="town:1" fact="pulled a trapper out of the snow on the {TOWN} road" flag="saved" log="You got the trapper on his feet. He's bound for {TOWN}." go="after" />
+			<choice id="furs" text="Those furs won't be needed where you're going." say="You'd... take..." item="fur:3" trait="Mercy:-40" crime="2" fact="stripped furs from a freezing man on the {TOWN} road" end="left" />
+			<choice id="town" text="Sit tight. I'll send word from {TOWN}." say="Sit. Yes. I can do that." log="Send word to {HERO} at {TOWN}. He hasn't long." go="send" />
+		</stage>
+		<stage id="send" kind="hero" who="town_merchant" line="There's a trapper freezing on your road, with your furs." text="Freezing? I'll send the boys with the sledge. Did he live, you think?" log="Send word to {HERO} at {TOWN}.">
+			<choice id="hope" text="He was sitting up." say="Then we'll be in time, or we won't." relation="hero:2" end="sent" />
+		</stage>
+		<stage id="after" kind="meet" person="trapper" days="3" where="town" text="Eight fingers. I can count them, thanks to you. Take a pelt. Take two." log="You may see the trapper again at {TOWN}.">
+			<choice id="take" text="I'll take one." say="And a drink, when you're next through." item="fur:1" prosperity="town:20" end="saved" />
+		</stage>
+		<leave outcome="left" props="bd_empty_sack" />
+		<leave outcome="saved" props="" />
+		<leave outcome="sent" props="" />
+	</tale>
+
+	<tale id="mare" find="trough,camp,cart" days="12" culture="khuzait" title="A mare gone from the herd" hook="A herder's reading the mud by the road, on his knees. Get down and talk to him.">
+		<form male="0" hook="A woman on a tired pony's casting along the road for tracks. Get down and talk to her." text="She's gone, the grey. My grandfather's line. Two nights. If you've seen a grey with a torn ear, you've seen the only good thing we own." />
+		<person id="herder" male="1" />
+		<person id="seller" male="1" />
+		<stage id="start" kind="talk" person="herder" text="My grey's gone. Two nights. My grandfather's line, the only good thing we own. Keep your eyes open on the road?">
+			<choice id="look" text="I'll watch for her." say="A torn ear. You'll know her. She bites." xp="Scouting:20" log="Watch for a grey mare with a torn ear. The herder's from near {VILLAGE}." go="found" />
+			<choice id="buy" if="gold:50" text="Take this. Buy another." say="There is no other. But I'll take it." gold="-50" trait="Generosity:10" relation="village:1" end="paid" />
+			<choice id="no" text="Horses wander." say="Not this one." />
+		</stage>
+		<stage id="found" kind="meet" person="seller" days="2" text="Fine mare, this. Grey. Torn ear. Bites. Got her from a man who'd got her from a man. A hundred, and she's yours." log="Keep your eyes open on the road.">
+			<choice id="buy" if="gold:100" text="A hundred, then. She's going back to her owner." say="Whatever you say." gold="-100" trait="Generosity:30" relation="village:4" renown="1" fact="bought back a stolen mare for a herder near {VILLAGE}" end="returned" />
+			<choice id="press" if="skill:Roguery:30" text="That's a stolen mare. Hand her over. (Roguery 30)" say="All right! All right. Take her." xp="Roguery:40" relation="village:3" fact="took back a stolen mare near {VILLAGE}" end="returned" />
+			<choice id="tell" text="They'll hear at {VILLAGE} who's got her." say="That's a long way to ride for a horse." relation="village:1" end="told" />
+		</stage>
+	</tale>
+
+	<tale id="tithe" find="cart,camp" days="12" culture="vlandia" props="bd_cartbroken_d,bd_sack_a,bd_sack_b" title="A tithe cart off the road" hook="A cart's been run off the road, and two men are unloading it in a hurry. Get down and talk to them.">
+		<form hook="There's grain being carried off a cart, and it isn't going toward the barn. Get down and talk to them." text="It's the abbot's share, or the reeve's, or whoever's it is this year. It was ours when we grew it. You're not with them?" />
+		<person id="tenant" male="1" />
+		<person id="reeve" male="1" />
+		<stage id="start" kind="talk" person="tenant" text="It's the tithe. Ours, till the reeve took it. Our children haven't had bread since harvest. You're not with him?">
+			<choice id="help" text="I saw nothing. Get on with it." say="God bless you." hearth="village:5" relation="village:3" trait="Mercy:20" fact="looked away while {VILLAGE} took back its tithe" flag="helped" log="You looked away near {VILLAGE}. Someone may ask." go="reeve" />
+			<choice id="inform" text="That's theft, and you'll hang for it." say="You'd tell? Then tell. We'll be hungry either way." log="Tell {HERO} at {TOWN}, who holds the tithe, about the cart." go="tell" />
+			<choice id="share" text="A fifth for my silence." say="A fifth! ...A fifth, then." item="grain:4" trait="Honor:-20" relation="village:-1" log="You took a fifth. Someone may ask." go="reeve" />
+			<choice id="no" text="None of my concern." say="Good." />
+		</stage>
+		<stage id="tell" kind="hero" who="town_merchant" line="Your tithe cart's being stripped on the road, near {VILLAGE}." text="Is it! Then we'll send men, and they'll remember who told." log="Tell {HERO} at {TOWN} about the tithe cart.">
+			<choice id="yes" text="Send them." say="There's your thanks." gold="40" security="town:2" relation="hero:3" hearth="village:-10" relation2="village:-4" trait="Mercy:-20" fact="told the tithe men about the hungry at {VILLAGE}" end="reported" />
+		</stage>
+		<stage id="reeve" kind="meet" person="reeve" days="3" text="Tithe cart robbed, on your road, the day you passed. Saw anything?" log="Someone may ask what you saw on the road.">
+			<choice id="no" text="Not a thing." say="Funny. Nobody has." end="silent" />
+			<choice id="yes" text="Tenants from {VILLAGE}, and they had reason." say="They always do." relation="village:-3" hearth="village:-5" security="town:1" end="reported" />
+		</stage>
+		<leave outcome="silent" props="bd_cartbroken_d,bd_empty_sack" />
+		<leave outcome="reported" props="bd_cartbroken_d" />
+	</tale>
+
+	<tale id="veteran" find="shrine" days="25" culture="empire" title="A name for the stone" hook="An old soldier's standing at the shrine with his back very straight. Get down and talk to him.">
+		<form male="0" hook="An old woman's cleaning a stone by the road with a wet cloth. Get down and talk to her." text="My husband's cohort. Forty years, and the names are going. I'd like them cut again before I go. The mason laughed at me." />
+		<person id="veteran" male="1" />
+		<stage id="start" kind="talk" person="veteran" text="Forty of us, this stone says. Weather's had the names. I'd like them cut again. The mason in town laughed at me.">
+			<choice id="pay" if="gold:80" text="He won't laugh at me." say="You'd do that? For old men you never saw?" gold="-80" log="See the mason's paid: {HERO} at {TOWN} will arrange it." go="mason" />
+			<choice id="speak" if="skill:Charm:40" text="I'll have a word with him. (Charm 40)" say="A word. Well. They all say that." xp="Charm:30" log="Have a word through {HERO} at {TOWN}." go="mason" />
+			<choice id="sit" text="Tell me their names, then." say="It takes an hour. You stay for all of it." morale="1" trait="Mercy:20" relation="village:1" end="heard" />
+			<choice id="no" text="Stone wears. So do we." say="So we do." />
+		</stage>
+		<stage id="mason" kind="hero" who="town_merchant" line="There's a stone on the road that wants its names cut again." text="Those old names? It's not the work, it's the walk. Well. If you've asked. It'll be done." log="See about the stone with {HERO} at {TOWN}.">
+			<choice id="ok" text="Forty names. Spell them right." say="Forty names." relation="hero:1" loyalty="town:2" renown="1" fact="paid to have forty old soldiers' names recut near {TOWN}" go="cut" />
+		</stage>
+		<stage id="cut" kind="meet" person="veteran" days="5" text="Come and look. They've spelled one wrong. Come and look, though." log="You may hear how the stone turned out.">
+			<choice id="ok" text="It looks well." say="It does. It does." morale="2" trait="Generosity:20" end="cut" />
+		</stage>
+	</tale>
+
+</tales>

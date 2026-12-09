@@ -1,0 +1,57 @@
+# The defect log replayed (R-132 M3, plan 8.3 step 2): each look_qa/DEFECTS.md row (and audit finding) a rule can catch, with
+# the world it was seen in, the rule expected, a regex the finding's stable id or text must match, and its place in SCENE
+# metres (the row's map metres less the window's corner: rm89vc11 11396, 16280). replay.py reads a run's findings.tsv per
+# world and prints caught / missed / outside per row. status: replay (a built world is on disk), outside (why).
+# row	world	rule	match	x	y	radius	status	what
+D040	cwe_naval_rm89vc11	S7b	tangle	2094	7025	250	replay	four (seven) small bridges in a tangle north-west of Sargot
+D041	cwe_naval_rm89vc11	W12	span	672	7345	300	replay	the 518 m bridge
+D041	cwe_naval_rm89vc11	W12	ramp	641	7087	60	replay	the 518 m bridge's 38.8 m south ramp
+D047	cwe_naval_rm89vc11	W3	pinch	2414	7033	60	replay	the line 23 bend's crease: inner edges 2.3 m apart, centres 10.3 m
+D042	cwe_naval_rm89vc11	W4|W5	hang|wall|straight	2350	7070	200	replay	line 23's rapid and bend: stepped waterline, bare banks
+D114	cwe_naval_rm89vc11	W9	node	322	3982	600	replay	trees in water by the coast south of Sargot (622 tree texels in all)
+D115	cwe_naval_rm89vc11	W11	town_V7_port	-	-	0	replay	Charas port cut off from the sea
+D078	cwe_naval_rm89vc11	S1	town_V1	4382	4425	300	replay	Sargot's houses float on its hill
+D050	cwe_naval_rm89vc11	S1	hut_b_fishing	3328	4406	20	replay	a hut on stilts hangs in the air west of Sargot (the R1 hut, 12.3 m in M1)
+D031	cwe_naval_rm89vc11	S2|W8	rock_cliff	-	-	0	outside	Lochana is not in the rm89 window (shipped world hyw only; its tables are not on disk)
+D032	cwe_naval_rm89vc11	W6	buried	-	-	0	outside	Inveth's pond: shipped world hyw only
+D049	cwe_naval_rm89vc11	W10	plane	-	-	0	outside	shipped world hyw only; sloped sheets and falls left out on purpose (not a defect)
+D021	cwe_naval_rm89vc11@d021_released	T2	tavern	4336	4378	40	replay	Sargot's tavern room through its roof, the row as released in 0.1 (rules --rooms replay_rooms/d021_released.tsv)
+D021	cwe_naval_rm89vc11@d021_corrected	T2	tavern	4336	4378	40	replay	the corrected row (2.785 m lower): its plank wall still through the lower roof (rules --rooms replay_rooms/d021_corrected.tsv)
+D061	cwe_naval_rm89vc11@wild_hitch_fence=0	S5	horse_barrier|street-end	3243	3243	30	replay	the pale boulder by the alehouse: WildernessLife's horse_barrier_a at lp_alehouse_4 (spawned layer with the switch's off path)
+D068	cwe_naval_rm89vc11	C4	vine	-	-	0	outside	vine plots missing in rm89vc7 (that world's tables are not kept); C4 counts against the last world
+D001	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at hideout_mountain_1 (shipped world hyw: a whole-map kit is not run yet)
+D002	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at Rodetan (hyw)
+D004	cwe_naval_hyw	W5|W6	straight|hang	-	-	0	pending	shore and water surface at hideout_mountain_1 (hyw)
+D005	cwe_naval_hyw	W5|W6	straight|hang	-	-	0	pending	shore and water surface at Payam (hyw)
+D006	cwe_naval_hyw	S1	rock	-	-	0	gap	a native rock floating at Rodetan: S1 judges whole buildings and our pieces, not native rocks. Rule filed: S1n (native rocks and props against the baseline)
+D007	cwe_naval_hyw	G1	seam	-	-	0	gap	ground seams at Sargot's south-east bank: no seam rule. Rule filed: G1 (height steps across fine-node and settlement-ground edges)
+D014	cwe_naval_hyw	S1	rock	-	-	0	gap	a native boulder hanging at Sargot's bend ring: rule filed S1n
+D015	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at Morenia (hyw)
+D016	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at Makeb (hyw)
+D017	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at Lochana (hyw)
+D018	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at Onira (hyw)
+D019	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at hideout_steppe_18 (hyw)
+D020	cwe_naval_hyw	W6|W10	plane|level	-	-	0	pending	water levels at hideout_mountain_14 (hyw)
+D023	cwe_naval_hyw	G1	seam	-	-	0	gap	seams at Tirby: rule filed G1
+D024	cwe_naval_hyw	G1	seam	-	-	0	gap	seams at Ocs Hall: rule filed G1
+D025	cwe_naval_hyw	G1	seam	-	-	0	gap	seams at Aster Castle: rule filed G1
+D026	cwe_naval_hyw	G1	seam	-	-	0	gap	seams at Drapand Castle: rule filed G1
+D027	cwe_naval_hyw	W5|W6	straight|hang	-	-	0	pending	shore at Lagshofn (hyw)
+D029	cwe_naval_hyw	W5|W6	straight|hang	-	-	0	pending	shore at Ocs Hall and Drapand (hyw)
+D030	cwe_naval_hyw	G1	seam	-	-	0	gap	seams at Yangutum: rule filed G1
+D031	cwe_naval_hyw	S2|W8	rock_cliff	-	-	0	pending	Lochana's rock cliff under the sea (hyw)
+D032	cwe_naval_hyw	W6	buried	-	-	0	pending	Inveth's pond buried under its banks (hyw)
+D035	cwe_naval_rm89d1	-	-	-	-	0	outside	backdrop baked into the far view: a picture (M4), not a rule on shapes
+D037	cwe_naval_rm89d1	W7|S3	-	-	-	0	pending	a sand spit at Pravend port (rm89d1 on disk: kit not run)
+D049	cwe_naval_hyw	W10	plane	-	-	0	outside	not a defect: sloped sheets and falls left out of the field on purpose
+D051	cwe_naval_rm89e1	R2	tree	-	-	0	gap	trunks on Sargot's streets: R2 does not judge roads inside a settlement's disc. Rule filed: R2t (streets: trees and props on street faces)
+D059	cwe_naval_rm89v4x	-	-	-	-	0	outside	people clipping: run time (people), not a placed thing
+D062	cwe_naval_rm89vc2	-	-	-	-	0	outside	far-view popping: run time (streaming), not a placed thing
+D066	cwe_naval_rm89vc6	V1	camera	-	-	0	outside	a look-shot camera inside a piece: V1 (M4)
+D111	cwe_naval_rm89vc11	P5	fog	-	-	0	outside	fog banks: P5 (M6)
+S1s-camp	cwe_naval_rm89vc11	S1s	native terrain stands	-	-	0	replay	audit (R-132 M3, 28 Nov): siege camps float where the native terrain stands over our ground (745 pieces over 0.5 m; castle_B2 21 m, town_EW4 17 m, castle_B1 and castle_V2 10 m)
+D033	cwe_naval_rm89c3	P1	terrain:splat	-	-	0	replay	the black ground west of Sargot: cwe_t98aa2f19b7 (ground_forest_b) in the splatting branch; replay with --materials CalradiaWorldEngineMiniHy/ModuleData/terrain_materials.xml (the as-built material: the module file was rewritten by --palette-splat-mean on 11-22)
+D033	cwe_naval_rm89c3	P4	cwe_t98aa2f19b7	3078	4553	400	replay	the same band as a colour outlier (P4 draws the proven-bad class black: it follows P1)
+D067	cwe_naval_rm89vc6	R3	read as road	-	-	0	replay	roads and paths unreadable: 8 % of centre samples read as road on vc6 (68 % on vc11)
+D079	cwe_naval_rm89vc10	P1	deferred_decal	-	-	0	replay	the road ruts as planks and black boxes: the deferred mesh decal class
+D028	cwe_naval_hyw	P3	village_V6_2	-	-	0	outside	Mot's ochre disc: in the shipped world hyw, whose package carries no settlement table

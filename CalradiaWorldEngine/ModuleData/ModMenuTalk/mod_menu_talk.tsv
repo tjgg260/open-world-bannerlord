@@ -1,0 +1,214 @@
+# Other mods' visit-menu options, offered in talk (mod compatibility workstream 2; switch mod_menus_as_talk; tools/design/MOD_MENUS_AS_TALK.md).
+# One row per option that a mod adds to a settlement menu our world never shows (town, castle, village, the arena, back streets, keep, dungeon, tavern).
+# Columns, tab-separated:
+#   mod      the mod's module id (SubModule.xml Id), for the log and the README; the row is offered only if its option exists in the game
+#   menu     the menu id the option was added to (AddGameMenuOption's menuId)
+#   option   the option id
+#   speaker  who offers it: merchant | notable | innkeeper | lord | guard | arena (several joined by |)
+#   line     what the player says (blank: the option's own text)
+#   answer   what the person answers (blank: a stock answer by kind)
+#   how      run (default: its code runs when the talk ends) | menu (its menu opens over the world and the player picks it there:
+#            for options whose code needs their own menu; never on town, castle or village themselves)
+#   note     anything odd, and where the row came from
+# Made by tools/menus/import_visit_options.py from aii-wave1's scan (tools/design/mod_menu_visit_options.tsv on claude/mod-menus-scan).
+# A row not yet checked by hand says "scan" in its note; xUnit ModMenuTalkRulesTests reads this file: every row must parse.
+mod	menu	option	speaker	line	answer	how	note
+AgricultureEstate	village	village_land	notable			run	scan; no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_expansive_practice_fight	arena			run	scan
+ArenaOverhaulRedux	town_arena	town_arena_enter_parry_practice_fight	arena			run	scan; no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_enter_team_practice_fight	arena			run	scan; no settlement-type test in its condition
+ArenaOverhaulRedux	town_arena	town_arena_host_tournament	arena			run	scan
+ArenaOverhaulRedux	town_arena	town_arena_nearby_tournaments	arena			run	scan; no settlement-type test in its condition
+ArrangeMarriageForFamily	town_backstreet	marry_family	notable			run	scan; no settlement-type test in its condition
+AutoTrader	town	autotrader_town	merchant			run	scan
+AutoTrader	village	autotrader_village	notable			run	scan
+BannerKings	castle	bannerkings_castle_submenu	lord			run	scan; leads to bannerkings
+BannerKings	town	bannerkings_submenu	lord			run	scan; leads to bannerkings
+BannerKings	village	bannerkings_village_submenu	notable			run	scan; leads to bannerkings
+BannerKings-AD1259	castle	bannerkings_castle_submenu	lord			run	scan; leads to bannerkings
+BannerKings-AD1259	castle	bk_army_armory	lord			run	scan; no settlement-type test in its condition
+BannerKings-AD1259	castle	bk_inspect_vault	lord			run	scan; no settlement-type test in its condition
+BannerKings-AD1259	castle	bk_newslog_castle	lord			run	scan; no settlement-type test in its condition
+BannerKings-AD1259	town	bannerkings_submenu	lord			run	scan; leads to bannerkings
+BannerKings-AD1259	town	bk_army_armory	notable			run	scan; leads to bk_armory_submenu; no settlement-type test in its condition
+BannerKings-AD1259	town	bk_newslog_town	notable			run	scan; no settlement-type test in its condition
+BannerKings-AD1259	town	bk_visit_bank	mod_moneychanger		Of course. The ledger is right here.	run	scan; leads to bk_town_bank_menu (R-163 B3: the money-changer, shown_money_changer; with it off, any merchant)
+BannerKings-AD1259	village	bannerkings_village_submenu	notable			run	scan; leads to bannerkings
+BannerKings-AD1259	village	bk_newslog_village	notable			run	scan; no settlement-type test in its condition
+BannerKings-AD1259	village	bk_slave_trader_visit	notable			run	scan
+BannerKings.Redux	castle	bannerkings_castle_submenu	lord			run	scan; leads to bannerkings
+BannerKings.Redux	town	bannerkings_submenu	lord			run	scan; leads to bannerkings
+BannerKings.Redux	village	bannerkings_village_submenu	notable			run	scan; leads to bannerkings
+BannerLord.Banks	town	town_bank	mod_moneychanger		Of course. The ledger is right here.	run	scan; leads to town_bank (R-163 B3: the money-changer, shown_money_changer; with it off, any merchant)
+Bannerlord.EconomyOverhaul	town	port	notable			run	scan; leads to port_menu
+Bannerlord.Procedural.Troops	town	open_troop_tree_forge_hub	merchant			run	scan; leads to troop_tree_forge_main_hub; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	castle	besi_castle_hostpartyforsoldiers	lord			run	scan; leads to besi_castle_hostpartyforsoldiers
+BannerlordExpanded.SettlementInteractions	castle	besi_castle_traincompanions	lord			run	scan; no settlement-type test in its condition
+BannerlordExpanded.SettlementInteractions	town_arena	startyourowntournament_GameMenu_Denars	arena			run	scan
+BannerlordExpanded.SettlementInteractions	town_arena	startyourowntournament_GameMenu_Influence	arena			run	scan
+BannerlordExpanded.SettlementInteractions	village	village_inn	notable			run	scan; leads to village_inn
+BannerlordPlus	castle	bannerlord_plus_remote_manage_castle	lord			run	scan; no settlement-type test in its condition
+BannerlordPlus	town	bannerlord_plus_remote_manage_town	lord			run	scan; no settlement-type test in its condition
+BannerlordPlus	town	bannerlord_plus_universal_shop	lord			run	scan
+BetterBanditsPlus	town_tavern	bb_sell_wanted	innkeeper			run	scan; submenu found by its name; the link from a visit menu was not resolved; no settlement-type test in its condition
+BetterEconomy	castle	bee_castle_root	lord			run	scan; leads to bee_castle_menu
+BetterEconomy	town	bee_town_root	notable			run	scan; leads to bee_town_menu
+BetterEconomy	village	bee_village_root	notable			run	scan; leads to bee_village_menu
+BrigandBands	village	brigandbands_camp_investigate	notable			run	scan; no settlement-type test in its condition
+Byzantium1071	castle	b1071_castle_recruit	lord			run	scan
+Byzantium1071	castle	b1071_governance_stabilize_castle	lord			run	scan; no settlement-type test in its condition
+Byzantium1071	castle_dungeon	b1071_castle_deposit_prisoners	guard			run	scan
+Byzantium1071	town	b1071_governance_stabilize_town	notable			run	scan; leads to b1071_governance_stabilize_menu
+Byzantium1071	town	b1071_slave_trade_enter	merchant			run	scan; leads to b1071_slave_trade_menu
+Byzantium1071	town	b1071_town_invest_enter	merchant			run	scan; leads to b1071_town_invest_menu
+Byzantium1071	village	b1071_demob_manage_	notable			run	scan; no settlement-type test in its condition
+Byzantium1071	village	b1071_village_invest_enter	notable			run	scan; leads to b1071_village_invest_menu
+Carrier	castle	recruit_banner_carrier_mercenaries	lord|guard			run	scan; leads to castle; no settlement-type test in its condition
+ChampionsRelics	town_arena	relics_menu_button	arena			run	scan; leads to champions_relics_main_menu; no settlement-type test in its condition
+CompanionRecruiter	town_backstreet	cr_recruiter_contact	notable			run	scan; no settlement-type test in its condition
+ConvertYourTroops	castle	convert_troops	lord			run	scan
+ConvertYourTroops	town_keep	convert_troops	lord|guard			run	scan; no settlement-type test in its condition
+DonateFoodToSettlement	castle	donate_food	lord			run	scan
+DonateFoodToSettlement	town	donate_food	notable			run	scan
+Dynamic Troop Equipment Reupload	town	army_armory_manage	notable			run	scan; leads to army_armory_submenu; text built at run time; no settlement-type test in its condition
+DynamicWarBanks	castle	dwb_visit_vault	lord			run	scan
+DynamicWarBanks	town	dwb_visit_bank	mod_moneychanger		Of course. The ledger is right here.	run	scan; leads to dwb_town_bank_menu (R-163 B3: the money-changer, shown_money_changer; with it off, any merchant)
+Education	castle	education_menu	lord			run	scan; no settlement-type test in its condition
+Education	town	education_menu	notable			run	scan; no settlement-type test in its condition
+Education	village	education_menu	notable			run	scan; no settlement-type test in its condition
+EnhancedTournaments	town_arena	EnhancedTournaments_check_tournaments	arena			run	scan; leads to et_tournament_list; no settlement-type test in its condition
+EnhancedTournaments	town_arena	EnhancedTournaments_reroll_prize	arena			run	scan; no settlement-type test in its condition
+Enlisted	castle	enlisted_return_to_camp	lord			run	scan; no settlement-type test in its condition
+Enlisted	town	enlisted_return_to_camp	notable			run	scan; no settlement-type test in its condition
+Enlisted	town_guard	enlisted_return_to_camp	guard			run	scan; no settlement-type test in its condition
+FaithsOfCalradia	town	faiths_spread_open	notable			run	scan; no settlement-type test in its condition
+FamilyControl	castle	fc_castle_family	lord			run	scan; no settlement-type test in its condition
+FamilyControl	castle	fc_castle_news	lord			run	scan
+FamilyControl	castle	fc_castle_rest	lord			run	scan
+FamilyControl	town	fc_town_family	notable			run	scan; leads to fc_family; no settlement-type test in its condition
+FamilyControl	town	fc_town_feast	lord			run	scan; leads to town; no settlement-type test in its condition
+FamilyControl	town	fc_town_midwife	innkeeper			run	scan; leads to town; no settlement-type test in its condition
+FamilyControl	town	fc_town_news	notable			run	scan; no settlement-type test in its condition
+FamilyControl	town	fc_town_orphanage	notable			run	scan; no settlement-type test in its condition
+FamilyControl	town	fc_town_palace	notable			run	scan; no settlement-type test in its condition
+FamilyControl	town	fc_town_rest	notable			run	scan; no settlement-type test in its condition
+FeudalLevies	town	feudallevies_reform_government	notable			run	scan; no settlement-type test in its condition
+FeudalLevies	town	feudallevies_retain_levies	notable			run	scan; no settlement-type test in its condition
+Fourberie	castle	castleschemeroom	lord			run	scan; no settlement-type test in its condition
+Fourberie	town	town_pit	notable			run	scan; leads to town_fightclub
+Fourberie	town	town_visitfourberie	notable			run	scan
+Fourberie	town_backstreet	town_blackmarket	notable			run	scan; no settlement-type test in its condition
+Fourberie	town_backstreet	town_fortune	notable			run	scan
+Fourberie	town_backstreet	town_recruitable	notable			run	scan
+Fourberie	town_backstreet	town_visitwound	notable			run	scan
+Fourberie	town_keep	townschemeroom	lord|guard			run	scan
+Fourberie	village	town_visitscam	notable			run	scan; no settlement-type test in its condition
+Fourberie	village	village_visitcamp	notable			run	scan; leads to sabotage_fourberie
+HarvestAndProduction	castle	castle_army_resupply_hap	lord			run	scan; leads to castle
+HarvestAndProduction	castle	castle_resupply_hap	lord			run	scan; leads to castle
+HotButter	castle	pompa_castle	lord			run	scan; leads to castle,town_backstreet,village; no settlement-type test in its condition
+HotButter	town_backstreet	pompa_ama_tersten	notable			run	scan; no settlement-type test in its condition
+HotButter	town_backstreet	pompa_town	notable			run	scan; no settlement-type test in its condition
+HotButter	town_backstreet	pompa_ucuz_eh_gucu	notable			run	scan; leads to castle,town_backstreet,village; no settlement-type test in its condition
+HotButter	town_backstreet	pompa_ucuz_is_gucu	notable			run	scan; leads to castle,town_backstreet,village; no settlement-type test in its condition
+HotButter	town_backstreet	pompa_zamani_geldi	notable			run	scan; leads to castle,town_backstreet,village; no settlement-type test in its condition
+HotButter	village	pompa_village	notable			run	scan; no settlement-type test in its condition
+I_Swear_Fealty	castle	isf_hold_court_castle	lord			run	scan; no settlement-type test in its condition
+I_Swear_Fealty	castle	isf_set_main_court_castle	lord			run	scan; no settlement-type test in its condition
+I_Swear_Fealty	town	isf_hold_court_town	lord			run	scan; no settlement-type test in its condition
+I_Swear_Fealty	town	isf_set_main_court_town	lord			run	scan; no settlement-type test in its condition
+ImprovedGarrisons	castle	town_garrison_options	lord			run	scan
+ImprovedGarrisons	town_keep	town_garrison_options	lord|guard			run	scan
+ImprovedHireMercenaries	town	routiers_minor_town	innkeeper			run	scan; no settlement-type test in its condition
+IronAndBlood	castle	iab_castle_overview	lord			run	scan; no settlement-type test in its condition
+IronAndBlood	town	iab_town_overview	notable			run	scan; no settlement-type test in its condition
+IronAndBlood	town	iab_trade_agent	innkeeper			run	scan
+IronAndBlood	town_keep	iab_court	lord|guard			run	scan
+IronAndBlood	town_keep	iab_education	lord|guard			run	scan; no settlement-type test in its condition
+IronAndBlood	town_keep	iab_kingdom	lord|guard			run	scan; no settlement-type test in its condition
+IronAndBlood	town_keep	iab_religion	lord|guard			run	scan; no settlement-type test in its condition
+LessMenusMoreImmersion	village	trade_custom	notable			run	scan
+LipottyTroops	town_backstreet	lrm_mercenary_broker_option	notable			run	scan; leads to lrm_mercenary_broker
+LipottyTroops	village	lrm_fief_pool_nominal	notable			run	scan
+LivingArmies	town_backstreet	la_war_council	notable			run	scan; no settlement-type test in its condition
+LongerMercenaryContracts	town	town_hire_mercenaries	innkeeper			run	scan
+LongerMercenaryContracts	town	town_hire_mercenary_clans	innkeeper			run	scan; no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_debt	innkeeper			run	scan; no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_end_early	innkeeper			run	scan; no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_objectives	innkeeper			run	scan; no settlement-type test in its condition
+LongerMercenaryContracts	town	town_mercenary_offers	innkeeper			run	scan; no settlement-type test in its condition
+MagnumOpus	castle	kmo_castle_recruit_troops	lord			run	scan; no settlement-type test in its condition
+MagnumOpus	castle	kmo_construction_storage_castle	lord			run	scan; no settlement-type test in its condition
+MagnumOpus	castle	mo182_bf_deliver_feud_captives	lord			run	scan
+MagnumOpus	town	kmo_bc_intelligence_report_town	notable			run	scan; no settlement-type test in its condition
+MagnumOpus	town	kmo_bc_intrigue_town	notable			run	scan; no settlement-type test in its condition
+MagnumOpus	town	kmo_construction_storage_town	merchant			run	scan; no settlement-type test in its condition
+MagnumOpus	town_keep	mo182_bf_deliver_feud_captives	lord|guard			run	scan
+MalfoyCollection	town_backstreet	HweShik	notable			run	scan
+ManYourBattleStations	castle	castle_manage_ship_crews	lord			run	scan; no settlement-type test in its condition
+ManYourBattleStations	town	town_manage_ship_crews	notable			run	scan; no settlement-type test in its condition
+ManYourBattleStations	town_keep	town_keep_manage_ship_crews	lord|guard			run	scan; no settlement-type test in its condition
+ManYourBattleStations	village	village_manage_ship_crews	notable			run	scan; no settlement-type test in its condition
+MLWReforged	castle	mlw_manage_entry	lord			run	scan
+MLWReforged	town_backstreet	mlw_delete_units_save	notable			run	scan; no settlement-type test in its condition
+MLWReforged	town_backstreet	mlw_export_units	notable			run	scan; no settlement-type test in its condition
+MLWReforged	town_backstreet	mlw_import_units	notable			run	scan; no settlement-type test in its condition
+MLWReforged	town_backstreet	mlw_switch_recruitment	notable			run	scan; no settlement-type test in its condition
+MoreArenaEvents	town_arena	mae_prisoner_tournament	arena			run	scan; no settlement-type test in its condition
+MoreArenaEvents	town_arena	mae_train_party	arena			run	scan; no settlement-type test in its condition
+NightmareSailsUltimate	castle	cla_fief_culture_castle	lord			run	scan; leads to cla_fief_culture; no settlement-type test in its condition
+NightmareSailsUltimate	castle	mm_hall_enter	lord			run	scan; no settlement-type test in its condition
+NightmareSailsUltimate	town	cla_fief_culture_town	notable			run	scan; leads to cla_fief_culture; no settlement-type test in its condition
+PlayerSettlement	castle	leave_rebuild	lord			run	scan; no settlement-type test in its condition
+PlayerSettlement	town	leave_rebuild	notable			run	scan; no settlement-type test in its condition
+PlayerSettlement	village	leave_rebuild	notable			run	scan; no settlement-type test in its condition
+PowerWordKill	town_backstreet	pwk_hire_assassin	notable			run	scan; no settlement-type test in its condition
+RaidedVillageRebuildSystem	village	rebuild_guard_main_option	notable			run	scan; leads to rebuild_guard_sub_menu
+RaiseRelationWithTownAndVillage	castle	donate_menu	lord			run	scan; leads to donate_menu_display; no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	town_backstreet	donate_menu	notable			run	scan; leads to donate_menu_display; no settlement-type test in its condition
+RaiseRelationWithTownAndVillage	village	donate_menu	notable			run	scan; leads to donate_menu_display; no settlement-type test in its condition
+RandomLettersDiplomatic	town	rl_view_all_letters	notable			run	scan; no settlement-type test in its condition
+RandomLettersDiplomatic	town_keep	rl_kingdom_letters	lord|guard			run	scan; no settlement-type test in its condition
+RebellionsAndDemographics	castle	castle_headquarters	lord			run	scan; leads to castle_headquarters_menu
+RebellionsAndDemographics	town	peace_conference_enter	notable			run	scan
+RebellionsAndDemographics	town	reclaim_confiscated_workshop	merchant			run	scan
+RebellionsAndDemographics	town	town_council	lord			run	scan; leads to council_gathering_wait
+RebellionsAndDemographics	town	town_divan	notable			run	scan; leads to divan_gathering_wait
+RebellionsAndDemographics	town	town_festival	notable			run	scan; leads to festival_gathering_wait
+RebellionsAndDemographics	town	town_incognito	notable			run	scan
+RebellionsAndDemographics	town	town_senate	notable			run	scan; leads to senate_gathering_wait
+RebellionsAndDemographics	town	town_strike_confront	notable			run	scan
+RebellionsAndDemographics	town	town_workshop_actions	merchant			run	scan; leads to town_workshop_menu
+RebellionsAndDemographics	town	town_workshop_complain	lord			run	scan
+RebellionsAndDemographics	town	town_workshop_crisis	merchant			run	scan
+RebellionsAndDemographics	town	town_workshop_evacuation	merchant			run	scan
+RebellionsAndDemographics	town	yenimod_entry	notable			run	scan; leads to town_demography_management
+RebellionsAndDemographics	town_keep	inspect_ledger	lord|guard			run	scan
+RebellionsAndDemographics	town_keep	local_council_meet	lord|guard			run	scan
+RebellionsAndDemographics	town_keep	town_grand_council_summon	lord|guard			run	scan; leads to town_wait_menus
+RebellionsAndDemographics	town_keep	town_headquarters	lord|guard			run	scan; leads to castle_headquarters_menu
+RebellionsAndDemographics	town_keep	town_keep_advisor	lord|guard			run	scan; no settlement-type test in its condition
+RebellionsAndDemographics	town_keep	war_council_start_gathering	lord|guard			run	scan; no settlement-type test in its condition
+RebellionsAndDemographics	town_keep	yenimod_town_entry	lord|guard			run	scan; leads to town_demography_menu
+RebellionsAndDemographics	village	training_battle_action	notable			run	scan
+RebellionsAndDemographics	village	village_shadow_garrison	notable			run	scan
+RebellionsAndDemographics	village	yenimod_village_entry	notable			run	scan; leads to village_demography_menu
+ServeAsSoldier	town_arena	sas_town_arena_train_troops	arena			run	scan
+SmugglerEmpire	town	goc_visit_slave_market	merchant			run	scan; leads to goc_slave_market
+SmugglerEmpire	town	goc_visit_trade_guild	merchant			run	scan; leads to goc_trade_guild_office
+SmugglerEmpire	town_backstreet	goc_visit_mercenary_guild	notable			run	scan; leads to goc_mercenary_guild_hall
+SmugglerEmpire	town_backstreet	smug_black_market_open_backstreet	notable			run	scan
+TroopDesigner	town	town_collect_troops	notable			run	scan; no settlement-type test in its condition
+TroopDesigner	town_backstreet	tavern_commission_troops	notable			run	scan; no settlement-type test in its condition
+TroopDesigner	town_backstreet	tavern_hire_mercenaries	notable			run	scan
+WalkWithMe	castle	scene_guests_walk_castle_with	lord			run	scan
+WalkWithMe	town	scene_guests_walk_town_with	notable			run	scan
+WalkWithMe	village	scene_guests_walk_village_with	notable			run	scan
+WarSails_AD1259_Patch	town	ad1259_port	notable			run	scan; leads to ad1259_port_menu
+WarSails_EU1100_Patch	town	ad1259_port	notable			run	scan; leads to ad1259_port_menu
+WeeklyQuests	town	wq_guild_services	merchant			run	scan; leads to wq_guild_services_menu; no settlement-type test in its condition
+WorkingInTheArmoury	town	cla_armoury_work	notable			run	scan; leads to cla_armoury_wait; no settlement-type test in its condition
+XorberaxLegacy	town	town_go_to_bank	mod_moneychanger		Of course. The ledger is right here.	run	scan; leads to bank_account (R-163 B3: the money-changer, shown_money_changer; with it off, any merchant)
+XorberaxLegacy	town	town_go_to_scholar	notable			run	scan; leads to scholar
+XorberaxLegacy	town_arena	town_arena_train_troops	arena			run	scan
+XorberaxLegacy	village	village_work	notable			run	scan

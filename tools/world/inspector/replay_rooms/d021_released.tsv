@@ -1,0 +1,4 @@
+# D021 replayed (R-132 M7, T2): Sargot's tavern row as released in 0.1 (HyMap interiors_in_buildings_cwe_naval_hyw.tsv.as_released_1112),
+# in rm89vc11 scene metres (map less the window corner 11396, 16280). Seen in game: the plank wall and timber frame through the roof (C01).
+# settlement	location	x	y	z	yaw	scale	scene
+town_V1	tavern	4336.282	4377.680	90.622	4.56582	1.00	vlandia_tavern_interior_a

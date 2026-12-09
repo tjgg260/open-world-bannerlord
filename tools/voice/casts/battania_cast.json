@@ -1,0 +1,82 @@
+{
+ "_about": "R-94 battania town cast (tools/voice/make_casts.py): seven voices designed from descriptions, the same roles and names as sargot_cast.json; accent battanian as the game's model gives it.",
+ "accent": "battanian",
+ "voices": [
+  {
+   "name": "guard1",
+   "gender": "male",
+   "persona": "curt",
+   "role": "guard",
+   "describe": "A man in his thirties, a clan warrior at a chief's hall, proud and terse, low ringing voice, a lilting Celtic-tinged English accent",
+   "seed": "No blades past this door. The chief's hospitality has its rules."
+  },
+  {
+   "name": "keeper1",
+   "gender": "male",
+   "persona": "earnest",
+   "role": "keeper",
+   "describe": "A stout middle-aged man, a hall keeper and brewer, merry and loud, warm voice, a lilting Celtic-tinged English accent",
+   "seed": "Ale from our own barley, and a song if you've the throat for it."
+  },
+  {
+   "name": "merchant1",
+   "gender": "male",
+   "persona": "ironic",
+   "role": "merchant",
+   "describe": "A man in his forties, a drover and trader, canny and cheerful, quick lilting voice, a lilting Celtic-tinged English accent",
+   "seed": "Fine cattle, fine wool. I'll not cheat you, not much anyway."
+  },
+  {
+   "name": "towns1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A young man in his twenties, a herdsman, easy and teasing, light lilting voice, a lilting Celtic-tinged English accent",
+   "seed": "The rain came over the hill at dawn and hasn't stopped since."
+  },
+  {
+   "name": "townsold1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old man in his sixties, a former fian, slow and storied, deep weathered voice, a lilting Celtic-tinged English accent",
+   "seed": "My father's father held the lowlands. We'll have them back one day."
+  },
+  {
+   "name": "towns2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A woman in her thirties, a farm wife at market, quick and warm, clear lilting voice, a lilting Celtic-tinged English accent",
+   "seed": "The oats are thin this year, but the children are fat, thank the gods."
+  },
+  {
+   "name": "townsold2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old woman in her sixties, a wise woman of the clan, wry and soft, thin musical voice, a lilting Celtic-tinged English accent",
+   "seed": "Every feud is a fire. Somebody always has to sit in the ashes."
+  }
+ ],
+ "groups": {
+  "ask": [
+   "guard1",
+   "keeper1",
+   "merchant1",
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ],
+  "guard": [
+   "guard1"
+  ],
+  "patron": [
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ]
+ }
+}

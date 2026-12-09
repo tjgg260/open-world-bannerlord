@@ -1,0 +1,20 @@
+# The natural pilot's rocks for the editor import (tools/assets/natural, Poly Haven CC0), staged from
+# C:\Users\tjgg2\cwe_asset_sources\processed with stage_assets.ps1 -List rocks_import.txt -Folder cwe_rocks -Src <that>.
+# Order in the editor: the ten textures, the five materials (makemat.ps1 -Name <base>_mat -Diffuse <base>_d -Normal <base>_n),
+# then the eleven FBX (unit m, Z-up off, physics shapes on).
+tex cwe_rock_lichen_boulder
+tex cwe_rock_moss
+tex cwe_rock_stone
+tex cwe_rock_dry_boulder_a
+tex cwe_rock_dry_boulder_b
+cwe_rock_lichen_boulder
+cwe_rock_moss_1
+cwe_rock_moss_2
+cwe_rock_moss_3
+cwe_rock_moss_4
+cwe_rock_moss_5
+cwe_rock_moss_6
+cwe_rock_moss_7
+cwe_rock_stone
+cwe_rock_dry_boulder_a
+cwe_rock_dry_boulder_b

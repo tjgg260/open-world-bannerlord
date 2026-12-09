@@ -1,0 +1,11 @@
+# S5's habitat rows (R-132 M2, geometry.s5): name family (regex), whose pieces (ours, native, all), test (slope_min, slope_max,
+# water_max, dry), value (degrees or metres), owners exempt (regex), why (the finding's label). The first matching row wins.
+# family	who	test	value	exempt	why
+rock_cliff|cliff_rock|crag|mountain_rock|rock_big	all	slope_min	12	hideout|cave	a cliff rock on flat ground (B13)
+fishing|fisherman|net_rack|fish_drying	all	water_max	40		a fishing piece away from the water
+boat|rowboat|canoe	all	water_max	15		a boat away from the water
+cwe_crop|crop_|wheat_field|field_crop	ours	slope_max	15		crops on a slope
+vineyard|cwe_vine	ours	slope_max	28		a vineyard on a cliff
+waterwell|water_well|well_a	all	dry	0		a well standing in water
+terrain_rock_small|stone_pile|rock_new|green_rock	ours	dry	0		a field stone in water
+horse_barrier	all	town_max	0	toll	a town's street-end stone block out in the country (D061)

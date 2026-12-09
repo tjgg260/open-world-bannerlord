@@ -1,0 +1,9 @@
+# Rooms the builder's own rooms table lacks, in MAP metres (D166, 2026-12-02). window_tables.finish() writes each window's
+# interiors_in_buildings_extra_<scene>.tsv from this file (scene metres, rows of the window's settlements only, and only where the world's own
+# table has no row for that room); window_tables.check() fails a build whose world is missing one. Until D166 the extra file was hand-placed
+# per world and existed only for vc8-vc11, so from vc12 Sargot's tavern was shut (interiors_closed) and its drinkers sat in the yard.
+# Sargot's tavern, back in its house (D021 took the first row out: it crossed the house's collision, up to 0.61 m, R-98 run A 20261116_030718).
+# The v3 fit (tools/world/interiors_rows.py on claude/r-6-tavern-rows): the door-on-door row 1.5 m inward; offline: nearest wall 0.78 m,
+# roof 2.81 m over, enclosed 16/16, nothing in the room, step -0.06 m. Read only with interiors_extra_rows=1.
+# settlement	location	x	y	z	yaw	scale	scene
+town_V1	tavern	15737.824	20650.604	87.837	1.43406	1.00	vlandia_tavern_interior_a

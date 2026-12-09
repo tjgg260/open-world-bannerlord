@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- STAGED, not loaded: the hare's monster, for CalradiaWorldEngine/ModuleData/cwe_monsters.xml with the clips (README.md).
+     Every bone attribute native's hog monster gives (the full quadruped set) on hare_skeleton's 22 bones
+     (tools/assets/models/skeletons_dump.json), so no bone index is left at -1. Heights in metres at agent scale 1
+     (the item's body_length 100): pelvis 0.30 m, head 0.40 m, ears 0.50 m, tail to head 0.53 m. -->
+<Monsters>
+	<Monster
+		id="cwe_hare"
+		action_set="cwe_hare"
+		monster_usage="animals"
+		weight="4"
+		hit_points="12"
+		num_paces="6"
+		jump_acceleration="4"
+		sound_and_collision_info_class="dog"
+		standing_chest_height="0.30"
+		standing_pelvis_height="0.30"
+		standing_eye_height="0.42"
+		eye_offset_wrt_head="0.03, -0.02, 0.0"
+		jump_speed_limit="6"
+		family_type="12"
+		ragdoll_bone_to_check_for_corpses_0="pelvis"
+		ragdoll_bone_to_check_for_corpses_1="spine1"
+		ragdoll_bone_to_check_for_corpses_2="spine2"
+		ragdoll_bone_to_check_for_corpses_3="neck"
+		ragdoll_bone_to_check_for_corpses_4="head"
+		ragdoll_bone_to_check_for_corpses_5="fore_upperarm_l"
+		ragdoll_bone_to_check_for_corpses_6="fore_lowerarm_l"
+		ragdoll_bone_to_check_for_corpses_7="fore_upperarm_r"
+		ragdoll_bone_to_check_for_corpses_8="fore_lowerarm_r"
+		ragdoll_bone_to_check_for_corpses_9="hind_thigh_l"
+		ragdoll_bone_to_check_for_corpses_10="hind_thigh_r"
+		ragdoll_fall_sound_bone_0="pelvis"
+		ragdoll_fall_sound_bone_1="spine2"
+		ragdoll_fall_sound_bone_2="neck"
+		ragdoll_fall_sound_bone_3="head"
+		head_look_direction_bone="head"
+		thorax_look_direction_bone="spine2"
+		neck_root_bone="neck"
+		pelvis_bone="pelvis"
+		right_upper_arm_bone="fore_upperarm_r"
+		left_upper_arm_bone="fore_upperarm_l"
+		fall_blow_damage_bone="fore_upperarm_l"
+		terrain_decal_bone_0="hind_toe_r"
+		terrain_decal_bone_1="fore_paw_r"
+		front_bone_to_detect_ground_slope_index="2"
+		back_bone_to_detect_ground_slope_index="4"
+		bones_to_modify_on_sloping_ground_0="neck"
+		bones_to_modify_on_sloping_ground_1="fore_upperarm_l"
+		bones_to_modify_on_sloping_ground_2="fore_upperarm_r"
+		bones_to_modify_on_sloping_ground_3="hind_thigh_l"
+		bones_to_modify_on_sloping_ground_4="hind_thigh_r"
+		body_rotation_reference_bone="spine2">
+		<Capsules>
+			<body_capsule
+				radius="0.09"
+				pos1="0, 0.14, 0.28"
+				pos2="0, -0.24, 0.28" />
+		</Capsules>
+		<Flags
+			RunsAwayWhenHit="true"
+			CanWander="true"
+			MoveForwardOnly="true"
+			CanGetScared="true" />
+	</Monster>
+</Monsters>

@@ -1,0 +1,82 @@
+{
+ "_about": "R-94 nord town cast (tools/voice/make_casts.py): seven voices designed from descriptions, the same roles and names as sargot_cast.json; accent nord as the game's model gives it.",
+ "accent": "nord",
+ "voices": [
+  {
+   "name": "guard1",
+   "gender": "male",
+   "persona": "curt",
+   "role": "guard",
+   "describe": "A man in his thirties, a jarl's housecarl at the hall door, blunt and grim, deep rough voice, a weathered Norse-tinged English accent",
+   "seed": "The jarl drinks with his own tonight. Come back when the horn sounds."
+  },
+  {
+   "name": "keeper1",
+   "gender": "male",
+   "persona": "earnest",
+   "role": "keeper",
+   "describe": "A big middle-aged man, a mead hall keeper, booming and cheerful, gravelly voice, a weathered Norse-tinged English accent",
+   "seed": "Mead for the living, and a cup poured out for the drowned."
+  },
+  {
+   "name": "merchant1",
+   "gender": "male",
+   "persona": "ironic",
+   "role": "merchant",
+   "describe": "A man in his forties, a trader off the ships, dry and calculating, steady low voice, a weathered Norse-tinged English accent",
+   "seed": "Walrus ivory, seal oil and amber. Good goods, sea-tested."
+  },
+  {
+   "name": "towns1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A young man in his twenties, a fisherman, cocky and salty, light rough voice, a weathered Norse-tinged English accent",
+   "seed": "The herring came in thick this morning. The gods are in a good mood."
+  },
+  {
+   "name": "townsold1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old man in his sixties, an old sea raider, slow and grim, deep cracked voice, a weathered Norse-tinged English accent",
+   "seed": "I rowed a longship before your father was born. The sea took the rest."
+  },
+  {
+   "name": "towns2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A woman in her thirties, a fisherman's wife mending nets, blunt and strong, firm voice, a weathered Norse-tinged English accent",
+   "seed": "Nets don't mend themselves, and the men are all in the hall again."
+  },
+  {
+   "name": "townsold2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old woman in her sixties, a widow who has buried sons at sea, dry and fatalistic, thin raw voice, a weathered Norse-tinged English accent",
+   "seed": "The sea gives and the sea takes. Mostly it takes."
+  }
+ ],
+ "groups": {
+  "ask": [
+   "guard1",
+   "keeper1",
+   "merchant1",
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ],
+  "guard": [
+   "guard1"
+  ],
+  "patron": [
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ]
+ }
+}

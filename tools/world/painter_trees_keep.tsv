@@ -1,0 +1,15 @@
+# painter_trees keep factors (density), from cwe_naval_rm89vc11: the engine's Placed tree count (run 20261128_191715, rgl_log_77728.txt) over the scatter at keep 1. Regenerate: python -I painter_trees.py calibrate ...
+kind	keep	engine	scatter_keep1
+flora_tree_spruce_mix	1.0123	373033	364023
+flora_tree_spruce_forest	0.8158	29049	43650
+flora_tree_aspen_field	0.8044	19172	29626
+flora_tree_pines_mix	0.8538	16510	22649
+flora_tree_spruce_young_01	0.7953	5158	8154
+flora_tree_olive_mix	0.8522	11340	15616
+tree_olive__mix	0.7910	2438	3897
+tree_high__mix	1.0514	60441	54677
+tree_forest_beech___mix	0.9643	90064	96856
+tree_high__mix_poplar	0.9368	65260	74363
+flora_tree_birch_mix	0.8501	27531	38097
+flora_tree_aspen_mix	0.7909	8548	13666
+tree_high__mix_poplar_sprout	0.6967	2944	6065

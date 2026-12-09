@@ -1,0 +1,21 @@
+# The sameness score's kinds (sameness.py, R-138). class: the kind a piece is scored in ('-' leaves it out, with why);
+# where: regex on 'kind|src' of the kit's row; name: regex on the piece's name. The first row that matches wins; a piece no row
+# matches is an 'other prop'.
+# class	where	name	why
+-	farshell|cwe_far	.	far stand-ins
+-	^siege|\|siege	.	the siege layer (hidden in peace)
+-	.	^cwe_crop_(spring|ripe)$	a crop's other seasons (one shows at a time)
+-	.	^-+$	no mesh name
+settlement piece	^(town|castle|village|hideout)	.	
+fence and wall	^ours_asset	fence|palisade|stonewall|drystone	our fences and palisades are walls (a fort's ring of 32 sections is one wall), judged with native fences
+own asset	^ours_asset	.	
+fallen wood	.	(^|_)log_|brushwood|broken|cutted|burned_wood|ruinous_(tree|pine)	
+vine and crop	.	vineyard|agriculture_|cwe_crop|wheat	
+reed	.	reed	
+bush	.	shrub|bush	
+tree	.	(^|_)tree_|^tree	
+rock	.	rock|stone_pile|stone_heap|boulder|cliff	
+fence and wall	.	fence|stonewall|garden_wall|palisade|castle_wall|hedge	
+building	.	house|^hut_|barn|storage|shed|mill|tower|chapel|church|shrine|tent|platform|bridge	
+ground plant	^flora\|	.	
+yard goods	.	^bd_|sack|basket|barrel|crate|bucket|cart|straw|merchandise|shop_prop_merchant|foods_|kitchen|pot|bench|table|fishnet|chair|bed_|stand_	

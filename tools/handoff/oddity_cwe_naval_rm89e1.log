@@ -1,0 +1,31 @@
+PASS  A1 gates: 38 gates, 0 broken
+PASS  A2 settlement navmesh joined: no NOT JOINED line
+PASS  A3 navmesh islands:  0 towns / castles / villages / ports cut off from their land; 0 hideouts
+PASS  A4 open water edges: 0 planes, 0.00 km open
+PASS  A5 dry bridges: 0 of 9 dry, not over sea-level ground
+PASS  A6 ports on their water: 4 of 4 ports levelled onto the sea
+PASS  A7 ridge passes: 5 ridge lines, 0 CLOSED (0 accepted)
+PASS  A8 shelf off settlements and roads: lowered settlement / road vertices 0 / 0
+FAIL  A9 switches that ran: 31 of 146 flags have a known line; 1 silent
+        --flora-side-masks: on, but no line of its in any stage log (e.g. build_native_scene.py:3584 "native ground: --land-growth without --flora-side-masks: the corn stri")
+PASS  A10 port road grades: 2 ports, steepest 0.0 deg
+INFO  A11 falls: 1 fall sheets
+PASS  A12 ship lanes: old 0.0 km -> new 0.0 km
+FAIL  A13 stage exits: doors: exit 1
+PASS  B7 ground gate: 0/20 gated regions pass
+FAIL  B9 ports joined to open water: 3 of 4 ports' water joins the open sea within +2 m of the sea and a ship's 2 m under it (0 s)
+        town_V7_port (Charas port): joins the open sea only once the water rises 6 m
+PASS  B1 ships on their water: 0 ports with their hulls off the water (1 s for 142273 entities)
+INFO  B2 floating props: 3 top-level props over 4 m above the ground or sea with nothing under them (no baseline yet)
+        80.3 m: ruinous_battania_castle_wall_a in tile_c29_46 at (14957,23708) z 142.1 near town_B2 (Dunglanys) 16288 m
+        80.3 m: stone_pile_e in tile_c29_46 at (14952,23715) z 142.1 near town_B2 (Dunglanys) 16292 m
+        79.1 m: stone_pile_c in tile_c29_46 at (14953,23702) z 142.1 near town_B2 (Dunglanys) 16281 m
+INFO  B4 buried water planes: 0 planes over half under the drawn ground
+PASS  B3 perched water planes: perched planes: 0 of 0 (want 0)
+PASS  B6 ridge beds: ridge passes: 0 closed of 5 (0 not held by a settlement)
+        ridge passes: 0 closed of 5 (0 not held by a settlement)
+FAIL  B5 flora over fine water: flora over fine water: wild 327 texels (33 trees), settlement 0 texels (0 trees) (want under 200 / 1000)
+          node (0,5): 63 texels (63 wild) round (11977,24784); nearest town_B2 16090 m
+PASS  B8 written ship lanes: lanes: 0.0 km in 0 nodes, 0 edges; 0 mouths, 0 bridge nodes; 0 edges touch ground over sea - 0.5 m
+FAIL  B10 sloped rivers drawn: 350 ribbon sections; water_ribbons as shipped (profile + module) =0 or unset (the default 0); 350 sections without the field's vertex heights (run water_field.py v2 on this world)
+oddity gate cwe_naval_rm89e1 (4 s; previous: none): 15 pass, 5 FAIL, 3 info: A9 switches that ran, A13 stage exits, B9 ports joined to open water, B5 flora over fine water, B10 sloped rivers drawn

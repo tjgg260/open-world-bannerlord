@@ -1,0 +1,312 @@
+<!-- action_types.xml entries -->
+<action_types>
+	<action
+		name="act_ready_swing_045a_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_right"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_045a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_right"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_045a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_right"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_045a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_right" />
+	<action
+		name="act_quick_blocked_swing_045a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_right" />
+	<action
+		name="act_ready_swing_045b_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_up"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_045b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_up"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_045b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_up"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_045b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_up" />
+	<action
+		name="act_quick_blocked_swing_045b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_up" />
+	<action
+		name="act_ready_swing_135a_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_up"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_135a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_up"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_135a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_up"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_135a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_up" />
+	<action
+		name="act_quick_blocked_swing_135a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_up" />
+	<action
+		name="act_ready_swing_135b_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_left"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_135b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_left"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_135b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_left"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_135b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_left" />
+	<action
+		name="act_quick_blocked_swing_135b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_left" />
+	<action
+		name="act_ready_swing_225a_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_left"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_225a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_left"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_225a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_left"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_225a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_left" />
+	<action
+		name="act_quick_blocked_swing_225a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_left" />
+	<action
+		name="act_ready_swing_225b_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_down"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_225b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_down"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_225b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_down"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_225b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_down" />
+	<action
+		name="act_quick_blocked_swing_225b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_down" />
+	<action
+		name="act_ready_swing_315a_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_down"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_315a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_down"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_315a_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_down"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_315a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_down" />
+	<action
+		name="act_quick_blocked_swing_315a_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_down" />
+	<action
+		name="act_ready_swing_315b_2h"
+		type="actt_ready_melee"
+		usage_direction="ud_attack_right"
+		action_stage="as_attack_ready" />
+	<action
+		name="act_release_swing_315b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_right"
+		action_stage="as_attack_release" />
+	<action
+		name="act_quick_release_swing_315b_2h"
+		type="actt_release_melee"
+		usage_direction="ud_attack_right"
+		action_stage="as_attack_release" />
+	<action
+		name="act_blocked_swing_315b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_right" />
+	<action
+		name="act_quick_blocked_swing_315b_2h"
+		type="actt_blocked_melee"
+		usage_direction="ud_attack_right" />
+</action_types>
+
+<!-- action_sets.xml: into as_human_warrior (the animation names are the editor's clip entries:
+     cwe_<stage>_swing_<anchor><a|b>_2h, two entries per animation, blending with the native anchor below / above) -->
+<actions>
+		<action
+			type="act_ready_swing_045a_2h"
+			animation="cwe_ready_swing_045a_2h" />
+		<action
+			type="act_release_swing_045a_2h"
+			animation="cwe_release_swing_045a_2h" />
+		<action
+			type="act_quick_release_swing_045a_2h"
+			animation="cwe_release_swing_045a_2h" />
+		<action
+			type="act_blocked_swing_045a_2h"
+			animation="cwe_blocked_swing_045a_2h" />
+		<action
+			type="act_quick_blocked_swing_045a_2h"
+			animation="cwe_blocked_swing_045a_2h" />
+		<action
+			type="act_ready_swing_045b_2h"
+			animation="cwe_ready_swing_045b_2h" />
+		<action
+			type="act_release_swing_045b_2h"
+			animation="cwe_release_swing_045b_2h" />
+		<action
+			type="act_quick_release_swing_045b_2h"
+			animation="cwe_release_swing_045b_2h" />
+		<action
+			type="act_blocked_swing_045b_2h"
+			animation="cwe_blocked_swing_045b_2h" />
+		<action
+			type="act_quick_blocked_swing_045b_2h"
+			animation="cwe_blocked_swing_045b_2h" />
+		<action
+			type="act_ready_swing_135a_2h"
+			animation="cwe_ready_swing_135a_2h" />
+		<action
+			type="act_release_swing_135a_2h"
+			animation="cwe_release_swing_135a_2h" />
+		<action
+			type="act_quick_release_swing_135a_2h"
+			animation="cwe_release_swing_135a_2h" />
+		<action
+			type="act_blocked_swing_135a_2h"
+			animation="cwe_blocked_swing_135a_2h" />
+		<action
+			type="act_quick_blocked_swing_135a_2h"
+			animation="cwe_blocked_swing_135a_2h" />
+		<action
+			type="act_ready_swing_135b_2h"
+			animation="cwe_ready_swing_135b_2h" />
+		<action
+			type="act_release_swing_135b_2h"
+			animation="cwe_release_swing_135b_2h" />
+		<action
+			type="act_quick_release_swing_135b_2h"
+			animation="cwe_release_swing_135b_2h" />
+		<action
+			type="act_blocked_swing_135b_2h"
+			animation="cwe_blocked_swing_135b_2h" />
+		<action
+			type="act_quick_blocked_swing_135b_2h"
+			animation="cwe_blocked_swing_135b_2h" />
+		<action
+			type="act_ready_swing_225a_2h"
+			animation="cwe_ready_swing_225a_2h" />
+		<action
+			type="act_release_swing_225a_2h"
+			animation="cwe_release_swing_225a_2h" />
+		<action
+			type="act_quick_release_swing_225a_2h"
+			animation="cwe_release_swing_225a_2h" />
+		<action
+			type="act_blocked_swing_225a_2h"
+			animation="cwe_blocked_swing_225a_2h" />
+		<action
+			type="act_quick_blocked_swing_225a_2h"
+			animation="cwe_blocked_swing_225a_2h" />
+		<action
+			type="act_ready_swing_225b_2h"
+			animation="cwe_ready_swing_225b_2h" />
+		<action
+			type="act_release_swing_225b_2h"
+			animation="cwe_release_swing_225b_2h" />
+		<action
+			type="act_quick_release_swing_225b_2h"
+			animation="cwe_release_swing_225b_2h" />
+		<action
+			type="act_blocked_swing_225b_2h"
+			animation="cwe_blocked_swing_225b_2h" />
+		<action
+			type="act_quick_blocked_swing_225b_2h"
+			animation="cwe_blocked_swing_225b_2h" />
+		<action
+			type="act_ready_swing_315a_2h"
+			animation="cwe_ready_swing_315a_2h" />
+		<action
+			type="act_release_swing_315a_2h"
+			animation="cwe_release_swing_315a_2h" />
+		<action
+			type="act_quick_release_swing_315a_2h"
+			animation="cwe_release_swing_315a_2h" />
+		<action
+			type="act_blocked_swing_315a_2h"
+			animation="cwe_blocked_swing_315a_2h" />
+		<action
+			type="act_quick_blocked_swing_315a_2h"
+			animation="cwe_blocked_swing_315a_2h" />
+		<action
+			type="act_ready_swing_315b_2h"
+			animation="cwe_ready_swing_315b_2h" />
+		<action
+			type="act_release_swing_315b_2h"
+			animation="cwe_release_swing_315b_2h" />
+		<action
+			type="act_quick_release_swing_315b_2h"
+			animation="cwe_release_swing_315b_2h" />
+		<action
+			type="act_blocked_swing_315b_2h"
+			animation="cwe_blocked_swing_315b_2h" />
+		<action
+			type="act_quick_blocked_swing_315b_2h"
+			animation="cwe_blocked_swing_315b_2h" />
+</actions>

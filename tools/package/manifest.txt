@@ -1,0 +1,169 @@
+# Release manifest for tools/package/package.py (see README.md in this folder).
+#
+# Paths are relative to the module folder, '/'-separated. Globs: '*' within a name, '**' across folders.
+# {scene} is replaced by the shipping scene. Sections:
+#   [core]      files from the Release build's staging folder (dotnet build into the stage), small, change every release
+#   [world]     generated world data copied from the source module folder (the laptop's installed module)
+#   [mapbake]   GUI/MapTextures: only the current bake of each style is shipped (resolved by the script)
+#   [required]  must exist in the stage when staging is done, or the package is refused
+#   [exclude]   never shipped, wherever it came from; checked again on the finished stage
+#
+# Anything not matched by [core]/[world] is not copied, so a new dev file in the module folder never leaks into a
+# release by accident: the default is "leave it out".
+
+scene = cwe_naval_rm89vc18
+# Bump when the world data changes (any rebuild that changes a [world] file): VERSIONING.md. The script refuses to
+# package a different world under a world_version it has released before (dist/world_fingerprints.json).
+world_version = 2
+# 0.2 world (world_version 2): cwe_naval_rm89vc18, built from claude/vc18-line 67de51df (the 0.2 candidate).
+# Build status: build pending as of 2026-12-03 (world not yet built or recorded); builder flags: vc17's flag line plus
+# --watch-sight and --watch-site (VC18_PLAN step 3). TODO: set `scene` and record the final flags when the build is done.
+# War Sails is a hard dependency of a release (the scene is the War Sails map): adds NavalDLC to SubModule.xml.
+require_naval = yes
+
+[core]
+SubModule.xml
+bin/Win64_Shipping_Client/CalradiaWorldEngine.dll
+native_agentpool.txt
+GUI/Prefabs/**
+GUI/Brushes/**
+
+[world]
+# The scene itself (scene.xscene, terrain.bin, navmesh.bin, flora.bin and the template's other files).
+SceneObj/{scene}/**
+SceneObj/{scene}__prewarm/**
+# Settlements: 469 packs (~363 MB), unpacked at runtime into SceneObj/{scene}__<piece> folders.
+StreamPacks/{scene}/**
+native_stream_{scene}.tsv
+native_settlements_{scene}.tsv
+native_props_{scene}.tsv
+native_settlement_nav_{scene}.tsv
+native_baked_{scene}.txt
+native_roads_{scene}.tsv
+native_scene_map_{scene}.txt
+native_flora_stream_{scene}.txt
+native_spots_{scene}.tsv
+# Wilderness sites (tools/world/wilderness.py): inns, posts, forts, towers, camps for Gameplay/Wilderness.
+wilderness_sites_{scene}.tsv
+# Ship lanes on the rivers (tools/world/ship_lanes.py) for Gameplay/Naval/RiverLanes.
+native_ship_lanes_{scene}.tsv
+# Sea ports' berths on water joined to the open sea (tools/world/port_berths.py, D102) for PortQuays.Berth (naval_berth_table).
+port_berths_{scene}.tsv
+# Near-tier flora kinds (cwe_near_* copies of vanilla/War Sails kinds).
+ModuleData/flora_kinds.xml
+# Interiors (set interiors2, ~18 MB).
+native_interiors2_{scene}.tsv
+StreamPacks/{scene}_interiors2/**
+NavMeshPrefabs/cwe_in2_*.bin
+# Sieges (~90 MB for 133 settlements).
+SiegeLayers/{scene}/**
+NavMeshPrefabs/cwe_siege_*.bin
+
+[mapbake]
+traveller
+precise
+
+[required]
+SubModule.xml
+bin/Win64_Shipping_Client/CalradiaWorldEngine.dll
+native_agentpool.txt
+GUI/Prefabs/CweWorldMap.xml
+GUI/Brushes/CweWorldMap.xml
+GUI/Prefabs/CweMinimap.xml
+GUI/Prefabs/CweQuestScroll.xml
+GUI/Prefabs/CweQuestScrollStage.xml
+GUI/Brushes/CweQuestScroll.xml
+SceneObj/{scene}/scene.xscene
+SceneObj/{scene}/terrain.bin
+SceneObj/{scene}/navmesh.bin
+SceneObj/{scene}__prewarm/scene.xscene
+StreamPacks/{scene}/*.pack
+native_stream_{scene}.tsv
+native_settlements_{scene}.tsv
+native_props_{scene}.tsv
+native_settlement_nav_{scene}.tsv
+native_baked_{scene}.txt
+native_roads_{scene}.tsv
+native_scene_map_{scene}.txt
+native_flora_stream_{scene}.txt
+native_spots_{scene}.tsv
+ModuleData/flora_kinds.xml
+native_interiors2_{scene}.tsv
+StreamPacks/{scene}_interiors2/*.pack
+GUI/MapTextures/cwe_map_current_traveller.txt
+
+[exclude]
+# Engine caches: rebuilt on the player's first load.
+**/ShaderCache/**
+**/*.baked
+# Runtime piece folders and runtime-written scenes (a crash can leave them behind on the laptop).
+SceneObj/{scene}__*/**
+!SceneObj/{scene}__prewarm/**
+SceneObj/*_rt/**
+SceneObj/{scene}_interiors*__*/**
+# The test navmesh tiles the csproj copies with every build.
+NavMeshPrefabs/cwe_test_*.bin
+# The old runtime-built ground (CellStreamer, F10/tests only) -- not used by {scene}.
+cells/**
+cells_*/**
+world_meta*.txt
+settlements.tsv
+regions*.tsv
+battle_tiles*.tsv
+NavMeshPrefabs/cwe_[0-9]*_[0-9]*.bin
+NavMeshPrefabs/cwe_pool_tile.bin
+NavMeshPrefabs/cwe_s_*.bin
+NavMeshPrefabs/cwe_b_*.bin
+# In-game exports, harvests and test output.
+export/**
+export_naval/**
+harvest/**
+screens/**
+native_boxes_*
+height_probe_*
+terraincheck_*
+private_map_*
+native_memory_*
+native_ground_*
+native_flora_budget_*
+ground_preview_*
+ground_paint_*
+check_*
+native_settlement_shift_*
+_old_pieces_*/**
+# Logs, results, dumps (written by the DLL and the test runner).
+cwe_log*.txt
+cwe_crash.txt
+cwe_profile.txt
+autotest_result*.txt
+*_result.txt
+naval_spawn_profile.txt
+siege_campaign.txt
+siege_spike.txt
+alloc_trace*.txt
+# Dev and test switch files (see README.md, "Dev-only switches"). world_data.txt would point the player's copy at a
+# folder that does not exist; battle_settings.txt is written by the DLL on first run and must never overwrite a
+# player's settings on update.
+autotest.txt
+world_test_waiting.txt
+world_data.txt
+world_scene.txt
+battle_settings.txt
+native_patches.txt
+crash_probe.txt
+disable_behaviors.txt
+no_world_patches.txt
+stream_options.txt
+node_cap.txt
+load_near.txt
+portal.txt
+texarray_trace.txt
+alloc_trace.txt
+flora_kinds_dump.txt
+debug_no_props.txt
+profile.txt
+naval_world.txt
+# Build leftovers.
+**/*.pdb
+**/*.tmp
+**/__pycache__/**

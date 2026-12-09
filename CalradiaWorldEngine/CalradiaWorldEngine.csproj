@@ -1,0 +1,152 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>10.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>CalradiaWorldEngine</AssemblyName>
+    <RootNamespace>CalradiaWorldEngine</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <BannerlordDir Condition="'$(BannerlordDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord</BannerlordDir>
+    <GameBin>$(BannerlordDir)\bin\Win64_Shipping_Client</GameBin>
+    <ModuleName Condition="'$(ModuleName)' == ''">CalradiaWorldEngine</ModuleName>
+    <ModuleDir>$(BannerlordDir)\Modules\$(ModuleName)</ModuleDir>
+    <OutputPath>$(ModuleDir)\bin\Win64_Shipping_Client</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GameBin)\TaleWorlds.Core.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Library.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Engine.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.DotNet.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.InputSystem.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.MountAndBlade.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.ObjectSystem.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Localization.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.CampaignSystem.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.SaveSystem.dll" Private="false" />
+    <Reference Include="$(BannerlordDir)\Modules\Native\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.View.dll" Private="false" />
+    <Reference Include="$(BannerlordDir)\Modules\SandBox\bin\Win64_Shipping_Client\SandBox.dll" Private="false" />
+    <Reference Include="$(BannerlordDir)\Modules\SandBox\bin\Win64_Shipping_Client\SandBox.View.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.ScreenSystem.dll" Private="false" />
+    <Reference Include="$(BannerlordDir)\Modules\SandBox\bin\Win64_Shipping_Client\SandBox.ViewModelCollection.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.MountAndBlade.ViewModelCollection.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Engine.GauntletUI.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.GauntletUI.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.GauntletUI.Data.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.CampaignSystem.ViewModelCollection.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Core.ViewModelCollection.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.ModuleManager.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.PSAI.dll" Private="false" />
+    <!-- The world map (src/Gameplay/WorldMap): Gauntlet 2D drawing types, and the bake's JSON. -->
+    <Reference Include="$(GameBin)\TaleWorlds.TwoDimension.dll" Private="false" />
+    <Reference Include="$(GameBin)\Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="$(GameBin)\System.Numerics.Vectors.dll" Private="false" Aliases="vectors" />
+    <!-- Doorway stills (src/Gameplay/Interiors/DoorwayLooks): PNG read and write. -->
+    <Reference Include="System.Drawing" />
+    <!-- Gameplay hooks (src/Gameplay/Patches): the Bannerlord.Harmony module ships and loads 0Harmony.dll; never copied here. -->
+    <Reference Include="$(BannerlordDir)\Modules\Bannerlord.Harmony\bin\Win64_Shipping_Client\0Harmony.dll" Private="false" />
+    <!-- War Sails: used only behind src/Gameplay/Naval/NavalWorld's guards, so vanilla runs never load it. -->
+    <Reference Include="$(BannerlordDir)\Modules\NavalDLC\bin\Win64_Shipping_Client\NavalDLC.dll" Private="false" />
+    <Reference Include="$(BannerlordDir)\Modules\NavalDLC\bin\Win64_Shipping_Client\NavalDLC.View.dll" Private="false" />
+    <Reference Include="$(BannerlordDir)\Modules\NavalDLC\bin\Win64_Shipping_Client\NavalDLC.ViewModelCollection.dll" Private="false" />
+    <Reference Include="$(BannerlordDir)\Modules\CustomBattle\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.CustomBattle.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The shipping settings profile: the base layer of BattleSettings, written out as battle_settings.txt when missing. -->
+    <EmbeddedResource Include="battle_settings.shipping.txt" LogicalName="battle_settings.shipping.txt" />
+    <EmbeddedResource Include="EngineMaps\*.bin" LogicalName="EngineMaps.%(Filename).bin" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <!-- Optional, for a release package: the name and version the game's launcher shows (a test module keeps
+         "Calradia World Engine (<ModuleName>)" and the SubModule.xml's own version). -->
+    <ModuleShownName Condition="'$(ModuleShownName)' == ''">Calradia World Engine ($(ModuleName))</ModuleShownName>
+    <ModuleVersion Condition="'$(ModuleVersion)' == ''">v0.0.1</ModuleVersion>
+    <!-- (audit B10, 12-03) the launcher parses v<int>.<int>.<int>[.<int>] (tools/package/VERSIONING.md): a pre-release label
+         (v0.2.0-alpha) goes into the assembly's informational version and cwe_version.txt, and SubModule.xml gets v0.2.0. -->
+    <ModuleVersionLauncher>$([System.Text.RegularExpressions.Regex]::Replace('$(ModuleVersion)', '-.*$', ''))</ModuleVersionLauncher>
+  </PropertyGroup>
+  <!-- (audit B10, 12-03) a release build (-p:CweRelease=true) carries no build machine path, and so no user name, in the DLL or the
+       PDB: the source and NuGet folders are mapped to neutral roots, and the build is deterministic. A dev build keeps real paths
+       for its stack traces. tools/package/stage_alpha.py - -verify scans every staged file for the account name. -->
+  <PropertyGroup Condition="'$(CweRelease)' == 'true'">
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/CalradiaWorldEngine/</PathMap>
+    <PathMap Condition="'$(NuGetPackageRoot)' != ''">$(PathMap),$(NuGetPackageRoot)=/_/nuget/</PathMap>
+  </PropertyGroup>
+  <Target Name="CopyModuleFiles" AfterTargets="Build">
+    <!-- A second copy of the module (e.g. /p:ModuleName=CalradiaWorldEngineAgents) gets its own module Id. -->
+    <Copy SourceFiles="SubModule.xml" DestinationFolder="$(ModuleDir)" Condition="'$(ModuleName)' == 'CalradiaWorldEngine'" />
+    <WriteLinesToFile File="$(ModuleDir)\SubModule.xml" Overwrite="true" Condition="'$(ModuleName)' != 'CalradiaWorldEngine'"
+                      Lines="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\SubModule.xml').Replace('&lt;Id value=&quot;CalradiaWorldEngine&quot;/&gt;', '&lt;Id value=&quot;$(ModuleName)&quot;/&gt;').Replace('&lt;Name value=&quot;Calradia World Engine&quot;/&gt;', '&lt;Name value=&quot;$(ModuleShownName)&quot;/&gt;').Replace('&lt;Version value=&quot;v0.0.1&quot;/&gt;', '&lt;Version value=&quot;$(ModuleVersionLauncher)&quot;/&gt;'))" />
+    <Copy SourceFiles="native_agentpool.txt" DestinationFolder="$(ModuleDir)" />
+    <ItemGroup>
+      <NavMeshTiles Include="NavMeshPrefabs\*.bin" />
+    </ItemGroup>
+    <Copy SourceFiles="@(NavMeshTiles)" DestinationFolder="$(ModuleDir)\NavMeshPrefabs" />
+    <ItemGroup>
+      <GuiFiles Include="GUI\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(GuiFiles)" DestinationFolder="$(ModuleDir)\GUI\%(RecursiveDir)" />
+    <ItemGroup>
+      <ModuleDataFiles Include="ModuleData\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(ModuleDataFiles)" DestinationFolder="$(ModuleDir)\ModuleData\%(RecursiveDir)" />
+    <ItemGroup>
+      <DoorStills Include="DoorStills\*.png" />
+    </ItemGroup>
+    <Copy SourceFiles="@(DoorStills)" DestinationFolder="$(ModuleDir)\DoorStills" />
+    <ItemGroup>
+      <RuntimeAssets Include="RuntimeAssets\*.json" />
+    </ItemGroup>
+    <Copy SourceFiles="@(RuntimeAssets)" DestinationFolder="$(ModuleDir)\RuntimeAssets" />
+    <!-- Our own sky panoramas (tools/sky/make_sky.py; Gameplay/World/OwnSky.cs sky_own=2), when made. -->
+    <ItemGroup>
+      <SkyAssets Include="RuntimeAssets\sky\*.dds;RuntimeAssets\sky\*.json" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SkyAssets)" DestinationFolder="$(ModuleDir)\RuntimeAssets\sky" />
+    <!-- Our sky shader's source (tools/sky/shaders; Gameplay/World/SkyShaderHook.cs hands it to the engine's compiler). -->
+    <ItemGroup>
+      <SkyShaders Include="..\tools\sky\shaders\*.rs" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SkyShaders)" DestinationFolder="$(ModuleDir)\Shaders" />
+    <!-- R-133: our river shader, generated from the installed game's water.rs (tools/water/make_river_shader.py: the repo holds
+         only its patches); WaterRiverShader.cs hands it to the engine's compiler. A failed generation (python missing, the game's
+         sources moved) leaves the module without it: water_river_shader then logs "no ...cwe_river_water_surface.rs" and stays native. -->
+    <Exec Condition="Exists('$(BannerlordDir)\Shaders\Sources\water.rs')" ContinueOnError="true"
+          Command="python -I &quot;$(MSBuildThisFileDirectory)..\tools\water\make_river_shader.py&quot; --out &quot;$(ModuleDir)\Shaders&quot;" />
+    <ItemGroup>
+      <ModulePrefabs Include="Prefabs\*.xml" />
+    </ItemGroup>
+    <Copy SourceFiles="@(ModulePrefabs)" DestinationFolder="$(ModuleDir)\Prefabs" />
+    <!-- Sources for the editor's one-time import (tools/assets/EDITOR_IMPORT_GUIDE.md): only the main module. -->
+    <ItemGroup>
+      <AssetSourceFiles Include="AssetSources\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(AssetSourceFiles)" DestinationFolder="$(ModuleDir)\AssetSources\%(RecursiveDir)" Condition="'$(ModuleName)' == 'CalradiaWorldEngine'" />
+    <!-- What the editor import made, published for the client (File > Publish Module, packing "Client"): the module's
+         AssetPackages, which the game loads at start-up (tools/assets/EDITOR_IMPORT_GUIDE.md, "Done without you"). -->
+    <ItemGroup>
+      <ImportedAssets Include="AssetPackages\*.tpac" />
+    </ItemGroup>
+    <Copy SourceFiles="@(ImportedAssets)" DestinationFolder="$(ModuleDir)\AssetPackages" Condition="'$(ModuleName)' == 'CalradiaWorldEngine'" />
+  </Target>
+
+  <!-- R-158 (tools/design/AII_BRIDGE.md): the AI Influence glue, CalradiaWorldEngine.AII.dll, built beside this DLL whenever AI
+       Influence is installed, so every build script (runner, pairs, package) ships both. Without AI Influence it is skipped and this
+       DLL alone runs; stage_alpha's aii_glue_faults then refuses a package. /p:SkipAiiBridge=true skips it. -->
+  <Target Name="BuildAiiBridge" AfterTargets="CopyModuleFiles"
+          Condition="'$(SkipAiiBridge)' != 'true' And Exists('$(BannerlordDir)\Modules\AIInfluence\bin\Win64_Shipping_Client\AIInfluence.Modding.dll')">
+    <Exec Command="dotnet build &quot;$(MSBuildProjectDirectory)\..\CalradiaWorldEngine.AII\CalradiaWorldEngine.AII.csproj&quot; -c $(Configuration) -nologo -v:q &quot;-p:ModuleName=$(ModuleName)&quot; &quot;-p:BannerlordDir=$(BannerlordDir)&quot;" />
+  </Target>
+
+</Project>

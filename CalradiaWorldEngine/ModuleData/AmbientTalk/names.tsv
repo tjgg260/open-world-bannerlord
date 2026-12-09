@@ -1,0 +1,905 @@
+# Names ambient talk may say (R-94): made by tools/voice/ambient_names.py from the game's data; do not edit by hand.
+id	kind	culture	x	y	text	spoken
+castle_EN1	castle	empire	597.7	431.3	Varagos Castle	Varagos Castle.
+castle_village_EN1_1	village	empire	615.1	433.8	Varagos	Varagos.
+castle_EN2	castle	empire	772.4	570.8	Lochana Castle	Lochana Castle.
+castle_village_EN2_1	village	empire	755.5	553.1	Lochana	Lochana.
+castle_EN3	castle	empire	551.2	468.2	Rhesos Castle	Rhesos Castle.
+castle_village_EN3_1	village	empire	556.9	447.8	Rhesos	Rhesos.
+castle_EN4	castle	empire	713.2	472.1	Gaos Castle	Gaos Castle.
+castle_village_EN4_1	village	empire	690.2	468.5	Gaos	Gaos.
+castle_EN5	castle	empire	654.1	505.8	Atrion Castle	Atrion Castle.
+castle_village_EN5_1	village	empire	670.2	517.6	Atrion	Atrion.
+castle_EN6	castle	empire	525.9	430.1	Ataconia Castle	Ataconia Castle.
+castle_village_EN6_1	village	empire	555.1	431.1	Ataconia	Ataconia.
+castle_EN7	castle	empire	805.0	571.1	Epinosa Castle	Epinosa Castle.
+castle_village_EN7_1	village	empire	805.5	591.1	Epinosa	Epinosa.
+castle_village_EN7_2	village	empire	783.9	554.5	Pons	Pons.
+castle_EN8	castle	empire	627.9	402.8	Syratos Castle	Syratos Castle.
+castle_village_EN8_1	village	empire	648.7	399.3	Syratos	Syratos.
+castle_village_EN8_2	village	empire	602.4	388.6	Tememos	Tememos.
+castle_EN9	castle	empire	495.0	492.8	Mecalovea Castle	Mecalovea Castle.
+castle_village_EN9_1	village	empire	474.5	488.7	Mecalovea	Mecalovea.
+castle_village_EN9_2	village	empire	510.1	478.1	Agalmon	Agalmon.
+town_EN1	town	empire	511.6	509.9	Epicrotea	Epicrotea.
+village_EN1_1	village	empire	514.7	487.6	Marathea	Marathea.
+village_EN1_2	village	empire	491.3	518.7	Stathymos	Stathymos.
+village_EN1_3	village	empire	544.7	492.4	Gymos	Gymos.
+castle_village_EN3_2	village	empire	580.5	463.2	Dyopalis	Dyopalis.
+town_EN2	town	empire	571.1	509.8	Diathma	Diathma.
+village_EN2_1	village	empire	601.5	507.0	Alosea	Alosea.
+village_EN2_2	village	empire	588.5	484.1	Jeracos	Jeracos.
+castle_village_EN5_2	village	empire	647.3	508.6	Masangara	Masangara.
+town_EN3	town	empire	637.2	452.3	Saneopa	Saneopa.
+village_EN3_1	village	empire	661.1	465.1	Enoisa	Enoisa.
+castle_village_EN1_2	village	empire	583.8	411.0	Aeoria	Aeoria.
+village_EN3_3	village	empire	634.7	422.7	Crios	Crios.
+town_EN4	town	empire	657.3	543.5	Argoron	Argoron.
+castle_village_EN6_2	village	empire	518.4	412.3	Potamis	Potamis.
+village_EN4_2	village	empire	686.5	545.1	Alatys	Alatys.
+castle_village_EN2_2	village	empire	739.6	566.9	Nortanisa	Nortanisa.
+village_EN4_4	village	empire	625.9	499.7	Hetania	Hetania.
+town_EN5	town	empire	737.1	470.3	Myzea	Myzea.
+village_EN5_1	village	empire	748.0	490.0	Vealos	Vealos.
+village_EN5_2	village	empire	713.1	446.9	Orthra	Orthra.
+castle_village_EN4_2	village	empire	707.9	497.4	Themys	Themys.
+village_EN5_4	village	empire	749.1	456.0	Samatha	Samatha.
+town_EN6	town	empire	749.5	523.0	Amprela	Amprela.
+village_EN6_1	village	empire	757.4	509.7	Avasinton	Avasinton.
+village_EN6_2	village	empire	729.1	521.7	Boreagora	Boreagora.
+castle_EW1	castle	empire	349.7	328.3	Garontor Castle	Garontor Castle.
+castle_village_EW1_1	village	empire	370.5	336.8	Garontor	Garontor.
+castle_EW2	castle	empire	522.4	361.5	Thorios Castle	Thorios Castle.
+castle_village_EW2_1	village	empire	506.7	368.2	Thorios	Thorios.
+castle_village_EW2_2	village	empire	523.7	384.1	Bergum	Bergum.
+castle_EW3	castle	empire	561.3	293.2	Onica Castle	Onica Castle.
+castle_village_EW3_1	village	empire	533.2	335.0	Onica	Onica.
+castle_EW4	castle	empire	353.0	379.1	Thractorae Castle	Thractorae Castle.
+castle_village_EW4_1	village	empire	355.8	355.4	Thractorae	Thractorae.
+castle_EW5	castle	empire	352.4	425.8	Veron Castle	Veron Castle.
+castle_village_EW5_1	village	empire	371.8	410.0	Veron	Veron.
+castle_village_EW5_2	village	empire	379.4	396.3	Goleryn	Goleryn.
+castle_EW6	castle	empire	432.7	407.2	Hertogea Castle	Hertogea Castle.
+castle_village_EW6_1	village	empire	435.6	426.1	Hertogea	Hertogea.
+castle_EW7	castle	empire	447.3	301.4	Oristocorys Castle	Oristocorys Castle.
+castle_village_EW7_1	village	empire	466.5	303.3	Oristocorys	Oristocorys.
+castle_village_EW7_2	village	empire	437.3	346.7	Elvania	Elvania.
+castle_EW8	castle	empire	478.9	467.4	Gersegos Castle	Gersegos Castle.
+castle_village_EW8_1	village	empire	459.9	460.8	Gersegos	Gersegos.
+town_EW1	town	empire	392.0	404.4	Lageta	Lageta.
+village_EW1_1	village	empire	417.6	421.8	Primessos	Primessos.
+village_EW1_2	village	empire	392.7	440.5	Montos	Montos.
+castle_village_EW6_2	village	empire	421.1	388.2	Nideon	Nideon.
+town_EW2	town	empire	512.5	319.4	Zeonica	Zeonica.
+castle_village_EW3_2	village	empire	543.0	312.3	Tarcutis	Tarcutis.
+village_EW2_2	village	empire	521.1	345.0	Neocorys	Neocorys.
+village_EW2_3	village	empire	487.4	338.7	Alsasos	Alsasos.
+village_EW2_4	village	empire	506.5	343.6	Zeocorys	Zeocorys.
+town_EW3	town	empire	470.7	351.6	Jalmarys	Jalmarys.
+castle_village_EW4_2	village	empire	340.5	392.9	Gamardan	Gamardan.
+village_EW3_2	village	empire	478.1	367.7	Aegosca	Aegosca.
+village_EW3_3	village	empire	467.2	383.1	Dradios	Dradios.
+town_EW4	town	empire	393.3	345.5	Ortysia	Ortysia.
+village_EW4_1	village	empire	427.1	359.3	Arpotis	Arpotis.
+castle_village_EW1_2	village	empire	355.6	315.9	Lysia	Lysia.
+village_EW4_3	village	empire	389.8	370.6	Vinela	Vinela.
+village_EW4_4	village	empire	371.7	364.0	Garengolia	Garengolia.
+town_EW5	town	empire	544.5	364.1	Amitatys	Amitatys.
+village_EW5_1	village	empire	569.2	367.3	Elipa	Elipa.
+village_EW5_2	village	empire	547.0	389.5	Phasos	Phasos.
+town_EW6	town	empire	480.8	399.0	Rhotae	Rhotae.
+village_EW6_1	village	empire	499.9	411.5	Carphenion	Carphenion.
+castle_village_EW8_2	village	empire	493.4	453.6	Vathea	Vathea.
+village_EW6_3	village	empire	442.9	398.1	Thersenion	Thersenion.
+village_EW6_4	village	empire	504.3	390.0	Leblenion	Leblenion.
+castle_ES1	castle	empire	803.0	257.1	Odrysa Castle	Odrysa Castle.
+castle_village_ES1_1	village	empire	802.4	234.2	Odrysa	Odrysa.
+castle_ES2	castle	empire	787.3	393.6	Corenia Castle	Corenia Castle.
+castle_village_ES2_1	village	empire	803.5	380.0	Corenia	Corenia.
+castle_village_ES2_2	village	empire	765.4	410.6	Metachia	Metachia.
+castle_ES3	castle	empire	730.0	425.0	Melion Castle	Melion Castle.
+castle_village_ES3_1	village	empire	732.7	445.9	Melion	Melion.
+castle_village_ES3_2	village	empire	746.2	411.9	Sagolina	Sagolina.
+castle_ES4	castle	empire	733.9	276.7	Lavenia Castle	Lavenia Castle.
+castle_village_ES4_1	village	empire	749.4	272.3	Lavenia	Lavenia.
+castle_village_ES4_2	village	empire	743.5	298.8	Ethemisa	Ethemisa.
+castle_ES5	castle	empire	711.9	339.9	Morenia Castle	Morenia Castle.
+castle_village_ES5_1	village	empire	669.0	341.2	Morenia	Morenia.
+castle_ES6	castle	empire	614.6	359.5	Sestadaim Castle	Sestadaim Castle.
+castle_village_ES6_1	village	empire	624.4	377.0	Sestadaim	Sestadaim.
+castle_ES7	castle	empire	788.9	467.9	Jogurys Castle	Jogurys Castle.
+castle_village_ES7_1	village	empire	770.2	464.7	Jogurys	Jogurys.
+castle_ES8	castle	empire	678.8	429.2	Chanopsis Castle	Chanopsis Castle.
+castle_village_ES8_1	village	empire	669.2	385.0	Chanopsis	Chanopsis.
+town_ES1	town	empire	777.2	275.5	Danustica	Danustica.
+castle_village_ES1_2	village	empire	804.9	275.4	Caira	Caira.
+village_ES1_2	village	empire	769.2	296.7	Polisia	Polisia.
+village_ES1_3	village	empire	787.5	293.2	Tegresos	Tegresos.
+village_ES1_4	village	empire	814.8	292.8	Erebulos	Erebulos.
+town_ES2	town	empire	683.7	291.4	Vostrum	Vostrum.
+castle_village_ES5_2	village	empire	727.0	329.0	Atphynia	Atphynia.
+village_ES2_2	village	empire	652.7	308.5	Gorcorys	Gorcorys.
+village_ES2_3	village	empire	714.9	291.1	Avalyps	Avalyps.
+village_ES2_4	village	empire	696.6	321.5	Alision	Alision.
+town_ES3	town	empire	606.8	297.5	Poros	Poros.
+village_ES3_1	village	empire	636.1	292.2	Canoros	Canoros.
+village_ES3_2	village	empire	624.7	319.2	Tevea	Tevea.
+village_ES3_3	village	empire	586.3	288.7	Zestea	Zestea.
+town_ES4	town	empire	635.7	360.9	Lycaron	Lycaron.
+village_ES4_1	village	empire	671.0	374.0	Sagora	Sagora.
+castle_village_ES8_2	village	empire	681.9	411.2	Popsia	Popsia.
+village_ES4_3	village	empire	652.9	318.2	Canterion	Canterion.
+town_ES5	town	empire	799.3	335.9	Onira	Onira.
+village_ES5_1	village	empire	778.1	348.5	Lanthas	Lanthas.
+village_ES5_2	village	empire	825.9	363.2	Lartusys	Lartusys.
+village_ES5_3	village	empire	768.1	309.7	Parasemnos	Parasemnos.
+town_ES6	town	empire	723.0	402.4	Phycaon	Phycaon.
+village_ES6_1	village	empire	712.6	415.6	Saldannis	Saldannis.
+village_ES6_2	village	empire	678.6	375.7	Spotia	Spotia.
+castle_village_ES6_2	village	empire	609.5	335.0	Amycon	Amycon.
+town_ES7	town	empire	792.9	441.6	Syronea	Syronea.
+village_ES7_1	village	empire	766.0	431.1	Psotai	Psotai.
+village_ES7_2	village	empire	779.5	413.0	Vargornis	Vargornis.
+castle_village_ES7_2	village	empire	780.2	484.0	Eunalica	Eunalica.
+castle_S1	castle	sturgia	384.7	663.6	Ustokol Castle	Ustokol Castle.
+castle_village_S1_1	village	sturgia	392.6	671.7	Ustokol	Ustokol.
+castle_S2	castle	sturgia	527.7	559.3	Mazhadan Castle	Mazhadan Castle.
+castle_village_S2_1	village	sturgia	537.4	568.3	Mazhadan	Mazhadan.
+castle_S3	castle	sturgia	470.8	555.3	Nevyansk Castle	Nevyansk Castle.
+castle_village_S3_1	village	sturgia	465.9	541.1	Nevyansk	Nevyansk.
+castle_village_S3_2	village	sturgia	481.3	570.5	Dnin	Dnin.
+castle_S4	castle	sturgia	476.5	611.3	Kranirog Castle	Kranirog Castle.
+castle_village_S4_1	village	sturgia	485.8	623.8	Kranirog	Kranirog.
+castle_village_S4_2	village	sturgia	506.6	582.5	Ismilkorg	Ismilkorg.
+castle_S5	castle	sturgia	598.0	628.7	Ov Castle	Ov Castle.
+castle_village_S5_1	village	sturgia	584.2	627.2	Ov	Ov.
+castle_village_S5_2	village	sturgia	616.3	625.2	Ferkh	Ferkh.
+castle_S6	castle	sturgia	710.5	655.2	Takor Castle	Takor Castle.
+castle_village_S6_1	village	sturgia	694.2	665.5	Takor	Takor.
+castle_S7	castle	sturgia	776.3	598.1	Urikskala Castle	Urikskala Castle.
+castle_village_S7_1	village	sturgia	767.1	607.3	Urikskala	Urikskala.
+castle_S8	castle	sturgia	762.3	666.0	Vladiv Castle	Vladiv Castle.
+castle_village_S8_1	village	sturgia	790.8	657.4	Vladiv	Vladiv.
+town_S1	town	sturgia	518.3	611.0	Varcheg	Varcheg.
+village_S1_1	village	sturgia	496.4	609.2	Rodobas	Rodobas.
+castle_village_S2_2	village	sturgia	500.9	538.5	Forin	Forin.
+village_S1_3	village	sturgia	551.5	630.6	Kargrev	Kargrev.
+town_S2	town	sturgia	724.9	714.1	Balgard	Balgard.
+village_S2_1	village	sturgia	723.4	674.7	Safna	Safna.
+village_S2_2	village	sturgia	706.3	698.0	Marabrot	Marabrot.
+castle_village_S6_2	village	sturgia	692.9	623.4	Dvorusta	Dvorusta.
+town_S3	town	sturgia	560.3	578.7	Omor	Omor.
+village_S3_1	village	sturgia	541.3	591.8	Chornobas	Chornobas.
+village_S3_2	village	sturgia	530.1	582.8	Skorin	Skorin.
+town_S4	town	sturgia	651.9	617.1	Varnovapol	Varnovapol.
+village_S4_1	village	sturgia	626.2	611.9	Borchovagorka	Borchovagorka.
+castle_village_S8_2	village	sturgia	751.4	704.3	Glavstrom	Glavstrom.
+village_S4_3	village	sturgia	659.0	647.0	Omkany	Omkany.
+village_S4_4	village	sturgia	668.9	633.8	Yangutum	Yangutum.
+town_S5	town	sturgia	754.7	637.5	Tyal	Tyal.
+village_S5_1	village	sturgia	794.8	638.0	Visibrot	Visibrot.
+village_S5_2	village	sturgia	780.4	617.9	Bukits	Bukits.
+castle_village_S7_2	village	sturgia	796.2	613.0	Alov	Alov.
+town_S6	town	sturgia	618.7	653.5	Sibir	Sibir.
+village_S6_1	village	sturgia	611.5	660.6	Kvol	Kvol.
+village_S6_2	village	sturgia	592.3	659.2	Radakmed	Radakmed.
+village_S6_3	village	sturgia	653.9	668.7	Alebat	Alebat.
+town_S7	town	sturgia	422.7	653.6	Revyl	Revyl.
+village_S7_1	village	sturgia	436.9	632.0	Korsyas	Korsyas.
+village_S7_2	village	sturgia	450.7	645.2	Karbur	Karbur.
+castle_village_S1_2	village	sturgia	403.7	655.5	Zhemyan	Zhemyan.
+castle_A1	castle	aserai	344.7	220.0	Tubilis Castle	Tubilis Castle.
+castle_village_A1_1	village	aserai	330.0	232.0	Tubilis	Tubilis.
+castle_A2	castle	aserai	758.6	150.5	Sahel Castle	Sahel Castle.
+castle_village_A2_1	village	aserai	727.8	113.5	Sahel	Sahel.
+castle_village_A2_2	village	aserai	767.7	134.1	Asmait	Asmait.
+castle_A3	castle	aserai	463.5	161.5	Ain Baliq Castle	Ain Baliq Castle.
+castle_village_A3_1	village	aserai	418.9	176.5	Ain Baliq	Ain Baliq.
+castle_village_A3_2	village	aserai	457.0	147.9	Deir Hawa	Deir Hawa.
+castle_A4	castle	aserai	550.6	149.9	Medeni Castle	Medeni Castle.
+castle_village_A4_1	village	aserai	524.1	169.3	Medeni	Medeni.
+castle_village_A4_2	village	aserai	541.0	110.4	Qidnar	Qidnar.
+castle_A5	castle	aserai	629.5	125.3	Jamayeh Castle	Jamayeh Castle.
+castle_village_A5_1	village	aserai	654.8	131.7	Jamayeh	Jamayeh.
+castle_A6	castle	aserai	829.2	281.5	Shibal Zumr Castle	Shibal Zumr Castle.
+castle_village_A6_1	village	aserai	846.1	280.5	Shibal Zumr	Shibal Zumr.
+castle_A7	castle	aserai	410.6	214.8	Uqba Castle	Uqba Castle.
+castle_village_A7_1	village	aserai	423.2	198.4	Uqba	Uqba.
+castle_village_A7_2	village	aserai	393.4	212.1	Bunqaz	Bunqaz.
+castle_A8	castle	aserai	804.6	203.3	Tamnuh Castle	Tamnuh Castle.
+castle_village_A8_1	village	aserai	826.3	216.5	Tamnuh	Tamnuh.
+castle_A9	castle	aserai	422.2	155.1	Barihal Castle	Barihal Castle.
+castle_village_A9_1	village	aserai	402.6	190.4	Barihal	Barihal.
+town_A1	town	aserai	372.0	260.2	Quyaz	Quyaz.
+village_A1_1	village	aserai	392.3	243.7	Tasheba	Tasheba.
+village_A1_2	village	aserai	381.8	234.1	Baq	Baq.
+castle_village_A1_2	village	aserai	360.8	229.9	Fanab	Fanab.
+village_A1_4	village	aserai	351.4	250.8	Hiblet	Hiblet.
+town_A2	town	aserai	840.7	242.0	Husn Fulq	Husn Fulq.
+castle_village_A6_2	village	aserai	830.2	308.5	Lamesa	Lamesa.
+village_A2_2	village	aserai	861.9	211.2	Abu Khih	Abu Khih.
+village_A2_3	village	aserai	863.0	265.6	Hoqqa	Hoqqa.
+town_A3	town	aserai	579.7	112.9	Iyakis	Iyakis.
+village_A3_1	village	aserai	551.7	129.9	Abba	Abba.
+castle_village_A5_2	village	aserai	616.3	108.8	Hunab	Hunab.
+village_A3_3	village	aserai	602.5	114.4	Bir Seif	Bir Seif.
+town_A4	town	aserai	743.3	173.3	Razih	Razih.
+village_A4_1	village	aserai	732.7	149.4	Qablab	Qablab.
+village_A4_2	village	aserai	792.1	177.1	Mussum	Mussum.
+castle_village_A8_2	village	aserai	803.6	161.7	Kuqa	Kuqa.
+village_A4_4	village	aserai	762.4	179.6	Doqa	Doqa.
+town_A5	town	aserai	676.2	94.7	Hubyar	Hubyar.
+village_A5_1	village	aserai	655.3	83.0	Mahloul	Mahloul.
+village_A5_2	village	aserai	658.8	114.5	Liwas	Liwas.
+village_A5_3	village	aserai	698.1	111.1	Waltas	Waltas.
+town_A6	town	aserai	478.0	202.6	Sanala	Sanala.
+village_A6_1	village	aserai	476.7	181.5	Mijayit	Mijayit.
+village_A6_2	village	aserai	488.6	157.3	Hamoshawat	Hamoshawat.
+village_A6_3	village	aserai	440.1	214.0	Jahasim	Jahasim.
+village_A6_4	village	aserai	484.6	172.3	Nahlan	Nahlan.
+town_A7	town	aserai	460.4	114.3	Askar	Askar.
+castle_village_A9_2	village	aserai	410.6	134.9	Wadar	Wadar.
+village_A7_2	village	aserai	448.2	137.4	Bait Hatif	Bait Hatif.
+village_A7_3	village	aserai	458.6	86.1	Mabwaz	Mabwaz.
+village_A7_4	village	aserai	491.9	115.3	Zalm	Zalm.
+town_A8	town	aserai	621.1	153.5	Qasira	Qasira.
+village_A8_1	village	aserai	642.2	146.5	Ezbet Nahul	Ezbet Nahul.
+village_A8_2	village	aserai	575.5	158.6	Abghan	Abghan.
+castle_V1	castle	vlandia	280.3	400.6	Usanc Castle	Usanc Castle.
+castle_village_V1_1	village	vlandia	287.7	385.9	Usanc	Usanc.
+castle_V2	castle	vlandia	231.1	456.5	Hongard Castle	Hongard Castle.
+castle_village_V2_1	village	vlandia	252.0	447.9	Hongard	Hongard.
+castle_village_V2_2	village	vlandia	227.3	436.8	Ferton	Ferton.
+castle_V3	castle	vlandia	204.4	541.8	Drapand Castle	Drapand Castle.
+castle_village_V3_1	village	vlandia	228.5	538.0	Drapand	Drapand.
+castle_V4	castle	vlandia	307.3	551.3	Ormanfard Castle	Ormanfard Castle.
+castle_village_V4_1	village	vlandia	289.6	552.4	Ormanfard	Ormanfard.
+castle_V5	castle	vlandia	262.4	601.7	Tirby Castle	Tirby Castle.
+castle_village_V5_1	village	vlandia	250.3	617.3	Tirby	Tirby.
+castle_village_V5_2	village	vlandia	265.7	612.1	Sirindac	Sirindac.
+castle_V6	castle	vlandia	257.1	534.5	Caleus Castle	Caleus Castle.
+castle_village_V6_1	village	vlandia	275.7	529.6	Caleus	Caleus.
+castle_village_V6_2	village	vlandia	266.8	519.8	Deriat	Deriat.
+castle_V7	castle	vlandia	292.3	438.9	Talivel Castle	Talivel Castle.
+castle_village_V7_1	village	vlandia	283.6	456.9	Talivel	Talivel.
+castle_V8	castle	vlandia	301.8	488.8	Verecsand Castle	Verecsand Castle.
+castle_village_V8_1	village	vlandia	254.8	469.6	Verecsand	Verecsand.
+town_V1	town	vlandia	315.6	414.1	Sargot	Sargot.
+village_V1_1	village	vlandia	287.0	419.9	Calioc	Calioc.
+village_V1_2	village	vlandia	301.7	400.4	Echarfurd	Echarfurd.
+castle_village_V7_2	village	vlandia	295.2	430.1	Rodetan	Rodetan.
+town_V2	town	vlandia	290.9	513.7	Ocs Hall	Ocs Hall.
+village_V2_1	village	vlandia	277.8	512.1	Mareiven	Mareiven.
+village_V2_2	village	vlandia	306.4	502.7	Oritan	Oritan.
+village_V2_3	village	vlandia	286.0	496.9	Fregian	Fregian.
+castle_village_V8_2	village	vlandia	286.4	480.1	Marin	Marin.
+town_V3	town	vlandia	241.9	512.8	Pravend	Pravend.
+castle_village_V3_2	village	vlandia	222.3	525.8	Valanby	Valanby.
+village_V3_2	village	vlandia	247.7	533.4	Rulund	Rulund.
+village_V3_3	village	vlandia	243.2	496.5	Larnac	Larnac.
+village_V3_4	village	vlandia	214.2	517.3	Palisont	Palisont.
+town_N1	town	nord	159.8	756.6	Hvalvik	Hvalvik.
+town_N2	town	nord	525.8	767.1	Gretysfjord	Gretysfjord.
+town_N3	town	nord	724.2	801.3	Thronderlag	Thronderlag.
+town_N4	town	nord	886.5	744.8	Hargard	Hargard.
+castle_N1	castle	nord	811.5	686.6	Agilting Castle	Agilting Castle.
+castle_N2	castle	nord	475.1	789.2	Tharklif Castle	Tharklif Castle.
+castle_N3	castle	nord	535.9	882.2	Ykerslund Castle	Ykerslund Castle.
+castle_N4	castle	nord	754.8	877.1	Brunmark Castle	Brunmark Castle.
+castle_N5	castle	nord	636.6	825.9	Fimbulgard Castle	Fimbulgard Castle.
+castle_N6	castle	nord	856.3	829.0	Haugr Castle	Haugr Castle.
+castle_N7	castle	nord	199.1	724.6	Hakarshus Castle	Hakarshus Castle.
+castle_N8	castle	nord	801.7	784.4	Skarthness Castle	Skarthness Castle.
+castle_N9	castle	nord	888.0	694.9	Ulikshorn Castle	Ulikshorn Castle.
+castle_village_N1_1	village	nord	793.6	705.3	Laxahof	Laxahof.
+castle_village_N1_2	village	nord	815.1	722.7	Agilting	Agilting.
+castle_village_N2_1	village	nord	485.9	812.7	Kjarved	Kjarved.
+castle_village_N2_2	village	nord	458.4	785.3	Tharklif	Tharklif.
+castle_village_N3_1	village	nord	525.7	861.4	Ykerslund	Ykerslund.
+castle_village_N3_2	village	nord	549.1	867.7	Hoeksten	Hoeksten.
+castle_village_N4_1	village	nord	792.3	878.0	Ruvenbrek	Ruvenbrek.
+castle_village_N4_2	village	nord	776.5	848.2	Svinstak	Svinstak.
+castle_village_N5_1	village	nord	618.2	820.2	Fimbulgard	Fimbulgard.
+castle_village_N5_2	village	nord	654.7	832.3	Draugmyr	Draugmyr.
+castle_village_N6_1	village	nord	882.7	820.4	Haugr	Haugr.
+castle_village_N6_2	village	nord	829.3	828.9	Nifdal	Nifdal.
+castle_village_N7_1	village	nord	239.8	766.0	Hakarshus	Hakarshus.
+castle_village_N7_2	village	nord	227.3	737.6	Bjorenbyr	Bjorenbyr.
+castle_village_N8_1	village	nord	820.5	774.4	Skarthness	Skarthness.
+castle_village_N8_2	village	nord	840.6	749.6	Troverag	Troverag.
+castle_village_N9_1	village	nord	869.6	706.5	Ulikshorn	Ulikshorn.
+castle_village_N9_2	village	nord	927.2	697.0	Thralathorp	Thralathorp.
+village_N1_1	village	nord	149.9	749.2	Aalgrun	Aalgrun.
+village_N1_2	village	nord	171.7	739.1	Lagshofn	Lagshofn.
+village_N1_3	village	nord	195.3	745.8	Ravikayr	Ravikayr.
+village_N1_4	village	nord	200.2	810.3	Gripsby	Gripsby.
+village_N2_1	village	nord	542.2	777.0	Dagby	Dagby.
+village_N2_2	village	nord	551.3	767.9	Midskag	Midskag.
+village_N2_3	village	nord	501.4	770.9	Dorstrand	Dorstrand.
+village_N2_4	village	nord	503.0	790.8	Mjallagdal	Mjallagdal.
+village_N3_1	village	nord	717.9	834.6	Jalskveg	Jalskveg.
+village_N3_2	village	nord	743.2	811.3	Ostrif	Ostrif.
+village_N3_3	village	nord	757.1	798.6	Holarsver	Holarsver.
+village_N3_4	village	nord	761.3	825.6	Vagnafit	Vagnafit.
+village_N4_1	village	nord	890.2	776.2	Grudhammar	Grudhammar.
+village_N4_2	village	nord	908.8	764.3	Vorfjall	Vorfjall.
+village_N4_3	village	nord	854.9	734.7	Faergap	Faergap.
+village_N4_4	village	nord	878.7	724.8	Gauksdal	Gauksdal.
+town_V5	town	vlandia	198.1	449.0	Galend	Galend.
+village_V5_1	village	vlandia	221.7	423.7	Furbec	Furbec.
+village_V5_2	village	vlandia	211.3	427.4	Meroc	Meroc.
+village_V5_3	village	vlandia	194.7	468.0	Nogrent	Nogrent.
+town_V6	town	vlandia	246.0	428.9	Jaculan	Jaculan.
+village_V6_1	village	vlandia	257.4	409.6	Arromanc	Arromanc.
+village_V6_2	village	vlandia	266.8	400.5	Mot	Mot.
+village_V6_3	village	vlandia	231.1	412.5	Alorstan	Alorstan.
+village_V6_4	village	vlandia	273.0	418.0	Chornad	Chornad.
+town_V7	town	vlandia	307.8	376.3	Charas	Charas.
+village_V7_1	village	vlandia	319.5	391.1	Savinth	Savinth.
+village_V7_2	village	vlandia	268.2	378.9	Vesin	Vesin.
+town_V8	town	vlandia	241.2	590.0	Ostican	Ostican.
+village_V8_1	village	vlandia	261.0	587.8	Horsger	Horsger.
+village_V8_2	village	vlandia	256.0	567.0	Cananc	Cananc.
+village_V8_3	village	vlandia	246.6	574.6	Remental	Remental.
+town_V9	town	vlandia	291.4	564.7	Rovalt	Rovalt.
+village_V9_1	village	vlandia	278.7	574.2	Alantas	Alantas.
+village_V9_2	village	vlandia	278.6	544.1	Halisvust	Halisvust.
+castle_B1	castle	battania	334.6	449.3	Ab Comer Castle	Ab Comer Castle.
+castle_village_B1_1	village	battania	334.6	433.9	Ab Comer	Ab Comer.
+castle_B2	castle	battania	357.4	463.4	Llanoc Hen Castle	Llanoc Hen Castle.
+castle_village_B2_1	village	battania	374.0	439.6	Llanoc Hen	Llanoc Hen.
+castle_village_B2_2	village	battania	366.2	452.7	Cantrec	Cantrec.
+castle_B3	castle	battania	333.4	538.3	Druimmor Castle	Druimmor Castle.
+castle_village_B3_1	village	battania	354.4	540.8	Druimmor	Druimmor.
+castle_B4	castle	battania	420.2	536.9	Pendraic Castle	Pendraic Castle.
+castle_village_B4_1	village	battania	430.9	521.5	Pendraic	Pendraic.
+castle_B5	castle	battania	430.5	462.1	Rhemtoil Castle	Rhemtoil Castle.
+castle_village_B5_1	village	battania	451.5	476.9	Rhemtoil	Rhemtoil.
+castle_village_B5_2	village	battania	420.1	477.8	Claig Ban	Claig Ban.
+castle_B6	castle	battania	371.1	536.0	Flintolg Castle	Flintolg Castle.
+castle_village_B6_1	village	battania	380.3	554.1	Flintolg	Flintolg.
+castle_village_B6_2	village	battania	381.3	561.0	Glintor	Glintor.
+castle_B7	castle	battania	346.3	559.4	Aster Castle	Aster Castle.
+castle_village_B7_1	village	battania	357.8	563.2	Aster	Aster.
+castle_B8	castle	battania	450.9	524.1	Uthelaim Castle	Uthelaim Castle.
+castle_village_B8_1	village	battania	470.1	513.8	Uthelaim	Uthelaim.
+town_B1	town	battania	394.2	468.8	Marunath	Marunath.
+village_B1_1	village	battania	395.7	478.6	Dalmengus	Dalmengus.
+village_B1_2	village	battania	405.3	476.7	Ebereth	Ebereth.
+village_B1_3	village	battania	378.1	484.4	Beglomuar	Beglomuar.
+village_B1_4	village	battania	378.9	460.7	Ath Cafal	Ath Cafal.
+town_B2	town	battania	368.9	514.9	Dunglanys	Dunglanys.
+village_B2_1	village	battania	360.0	498.3	Diantogmail	Diantogmail.
+village_B2_2	village	battania	358.2	475.2	Glenlithrig	Glenlithrig.
+village_B2_3	village	battania	339.7	522.0	Morihig	Morihig.
+castle_village_B7_2	village	battania	333.7	567.7	Imlagh	Imlagh.
+castle_village_B4_2	village	battania	395.2	527.9	Lindorn	Lindorn.
+town_B3	town	battania	409.2	573.9	Car Banseth	Car Banseth.
+village_B3_1	village	battania	435.2	548.4	Bog Beth	Bog Beth.
+village_B3_2	village	battania	388.7	548.2	Geunat Nal	Geunat Nal.
+village_B3_3	village	battania	401.8	552.2	Tor Leiad	Tor Leiad.
+castle_village_B3_2	village	battania	321.9	524.0	Tor Melina	Tor Melina.
+town_B4	town	battania	436.2	492.6	Seonon	Seonon.
+village_B4_1	village	battania	427.3	500.6	Bryn Glas	Bryn Glas.
+village_B4_2	village	battania	411.1	484.4	Andurn	Andurn.
+village_B4_3	village	battania	419.5	491.6	Mag Arba	Mag Arba.
+village_B4_4	village	battania	454.9	492.1	Swenryn	Swenryn.
+castle_village_B8_2	village	battania	476.3	533.1	Seordas	Seordas.
+town_B5	town	battania	339.1	492.4	Pen Cannoc	Pen Cannoc.
+village_B5_1	village	battania	344.9	468.9	Durn	Durn.
+village_B5_2	village	battania	336.5	499.1	Gainseth	Gainseth.
+village_B5_3	village	battania	320.1	462.0	Fenon Etir	Fenon Etir.
+castle_village_B1_2	village	battania	313.4	442.1	Inveth	Inveth.
+castle_K1	castle	khuzait	866.7	531.1	Usek Castle	Usek Castle.
+castle_village_K1_1	village	khuzait	867.9	542.0	Usek	Usek.
+castle_village_K1_2	village	khuzait	881.7	533.4	Esme	Esme.
+castle_K2	castle	khuzait	841.2	380.4	Akiser Castle	Akiser Castle.
+castle_village_K2_1	village	khuzait	848.8	394.3	Akiser	Akiser.
+castle_K3	castle	khuzait	872.6	490.1	Hakkun Castle	Hakkun Castle.
+castle_village_K3_1	village	khuzait	855.8	474.8	Hakkun	Hakkun.
+castle_K4	castle	khuzait	854.9	561.9	Tepes Castle	Tepes Castle.
+castle_village_K4_1	village	khuzait	842.0	574.8	Tepes	Tepes.
+castle_K5	castle	khuzait	903.4	549.0	Khimli Castle	Khimli Castle.
+castle_village_K5_1	village	khuzait	881.5	554.0	Khimli	Khimli.
+castle_K6	castle	khuzait	874.5	640.3	Dinar Castle	Dinar Castle.
+castle_village_K6_1	village	khuzait	884.8	660.7	Dinar	Dinar.
+castle_village_K6_2	village	khuzait	844.7	645.8	Karahalli	Karahalli.
+castle_K7	castle	khuzait	862.6	437.7	Simira Castle	Simira Castle.
+castle_village_K7_1	village	khuzait	864.8	400.6	Simira	Simira.
+castle_K8	castle	khuzait	869.6	353.8	Erzenur Castle	Erzenur Castle.
+castle_village_K8_1	village	khuzait	884.2	316.4	Erzenur	Erzenur.
+castle_K9	castle	khuzait	830.5	609.4	Kaysar Castle	Kaysar Castle.
+castle_village_K9_1	village	khuzait	858.1	621.9	Kaysar	Kaysar.
+castle_village_K9_2	village	khuzait	824.3	593.0	Payam	Payam.
+town_K1	town	khuzait	884.1	600.3	Baltakhand	Baltakhand.
+village_K1_1	village	khuzait	857.2	601.3	Fisnar	Fisnar.
+village_K1_2	village	khuzait	865.6	583.1	Ulaan	Ulaan.
+castle_village_K4_2	village	khuzait	871.4	575.3	Kuruluk	Kuruluk.
+village_K1_4	village	khuzait	874.2	616.3	Asalig	Asalig.
+town_K2	town	khuzait	901.6	447.5	Akkalat	Akkalat.
+village_K2_1	village	khuzait	876.9	455.3	Karakalat	Karakalat.
+village_K2_2	village	khuzait	893.0	425.3	Kohi Ajik	Kohi Ajik.
+castle_village_K8_2	village	khuzait	900.8	349.2	Gereden	Gereden.
+castle_village_K3_2	village	khuzait	899.9	488.2	Kiraz	Kiraz.
+town_K3	town	khuzait	835.2	538.6	Makeb	Makeb.
+village_K3_1	village	khuzait	849.9	500.0	Shapeshte	Shapeshte.
+village_K3_2	village	khuzait	851.7	543.7	Hanekhy	Hanekhy.
+village_K3_3	village	khuzait	823.0	561.0	Mazen	Mazen.
+town_K4	town	khuzait	902.3	518.0	Ortongard	Ortongard.
+castle_village_K5_2	village	khuzait	895.2	537.3	Omrotok	Omrotok.
+village_K4_2	village	khuzait	896.7	498.6	Ransam	Ransam.
+village_K4_3	village	khuzait	873.0	506.4	Mivanjan	Mivanjan.
+village_K4_4	village	khuzait	929.8	494.7	Urunjan	Urunjan.
+town_K5	town	khuzait	841.2	458.5	Chaikand	Chaikand.
+castle_village_K2_2	village	khuzait	837.9	356.9	Kamshar	Kamshar.
+village_K5_2	village	khuzait	848.7	485.4	Okhutan	Okhutan.
+village_K5_3	village	khuzait	856.5	452.3	Ispantar	Ispantar.
+village_K5_4	village	khuzait	853.1	425.1	Pabastan	Pabastan.
+town_K6	town	khuzait	889.9	382.6	Odokh	Odokh.
+village_K6_1	village	khuzait	905.7	368.0	Karahan	Karahan.
+village_K6_2	village	khuzait	865.2	381.5	Nutyuk	Nutyuk.
+village_K6_3	village	khuzait	908.1	400.8	Danara	Danara.
+castle_village_K7_2	village	khuzait	865.8	415.3	Tismil	Tismil.
+empire	kingdom	empire	0.0	0.0	Northern Empire	The Northern Empire.
+empire_w	kingdom	empire	0.0	0.0	Western Empire	The Western Empire.
+empire_s	kingdom	empire	0.0	0.0	Southern Empire	The Southern Empire.
+sturgia	kingdom	sturgia	0.0	0.0	Sturgia	Sturgia.
+aserai	kingdom	aserai	0.0	0.0	Aserai	The Aserai.
+vlandia	kingdom	vlandia	0.0	0.0	Vlandia	Vlandia.
+battania	kingdom	battania	0.0	0.0	Battania	Battania.
+khuzait	kingdom	khuzait	0.0	0.0	Khuzait	The Khuzaits.
+nord	kingdom	nord	0.0	0.0	Nord	The Nords.
+when_today	when		0.0	0.0	today	Today.
+when_yesterday	when		0.0	0.0	yesterday	Yesterday.
+when_2d	when		0.0	0.0	two days ago	Two days ago.
+when_3d	when		0.0	0.0	three days ago	Three days ago.
+when_4d	when		0.0	0.0	four days ago	Four days ago.
+when_5d	when		0.0	0.0	five days ago	Five days ago.
+when_week	when		0.0	0.0	a week ago	A week ago.
+when_lastweek	when		0.0	0.0	last week	Last week.
+when_fortnight	when		0.0	0.0	a fortnight ago	A fortnight ago.
+when_month	when		0.0	0.0	a month ago	A month ago.
+when_long	when		0.0	0.0	a while back	A while back.
+lord_1_1	lord	empire	654.1	505.8	Lucon	Lucon.
+lord_1_2	lord	empire	654.1	505.8	Zerosica	Zerosica.
+lord_1_41	lord	empire	654.1	505.8	Arcor	Arcor.
+lord_1_411	lord	empire	654.1	505.8	Arion	Arion.
+lord_1_31	lord	empire	654.1	505.8	Zoana	Zoana.
+lord_1_1_1	lord	empire	654.1	505.8	Susada	Susada.
+lord_1_1_2	lord	empire	654.1	505.8	Decantia	Decantia.
+lord_1_21	lord	empire	654.1	505.8	Ascyron	Ascyron.
+lord_1_3	lord	empire	525.9	430.1	Manteos	Manteos.
+lord_1_4	lord	empire	525.9	430.1	Phenoria	Phenoria.
+lord_1_22	lord	empire	525.9	430.1	Andros	Andros.
+lord_1_42	lord	empire	525.9	430.1	Belithor	Belithor.
+lord_1_32	lord	empire	525.9	430.1	Sora	Sora.
+lord_1_422	lord	empire	525.9	430.1	Maurentios	Maurentios.
+lord_1_1_3	lord	empire	525.9	430.1	Veneranda	Veneranda.
+lord_1_1_4	lord	empire	525.9	430.1	Phalarisa	Phalarisa.
+lord_1_1_5	lord	empire	525.9	430.1	Presciana	Presciana.
+lord_1_1_6	lord	empire	525.9	430.1	Adrichea	Adrichea.
+lord_1_5	lord	empire	597.7	431.3	Penton	Penton.
+lord_1_1_7	lord	empire	597.7	431.3	Hylasiana	Hylasiana.
+lord_1_1_8	lord	empire	597.7	431.3	Apolytea	Apolytea.
+lord_1_6	lord	empire	597.7	431.3	Phadon	Phadon.
+lord_1_33	lord	empire	597.7	431.3	Chalia	Chalia.
+lord_1_43	lord	empire	597.7	431.3	Chason	Chason.
+lord_1_1_9	lord	empire	597.7	431.3	Eodisia	Eodisia.
+lord_1_1_10	lord	empire	597.7	431.3	Rhoda	Rhoda.
+lord_1_1_11	lord	empire	597.7	431.3	Amaliana	Amaliana.
+lord_1_1_12	lord	empire	749.5	523.0	Epipheria	Epipheria.
+lord_1_1_13	lord	empire	749.5	523.0	Agnathea	Agnathea.
+lord_1_20	lord	empire	749.5	523.0	Encurion	Encurion.
+lord_1_64	lord	empire	749.5	523.0	Miron	Miron.
+lord_1_1_14	lord	empire	737.1	470.3	Tyliana	Tyliana.
+lord_1_1_17	lord	empire	737.1	470.3	Variasis	Variasis.
+lord_1_50	lord	empire	737.1	470.3	Gyphor	Gyphor.
+lord_1_66	lord	empire	737.1	470.3	Lantanor	Lantanor.
+lord_1_1_15	lord	empire	772.4	570.8	Justina	Justina.
+lord_1_1_16	lord	empire	772.4	570.8	Leontia	Leontia.
+lord_1_51	lord	empire	772.4	570.8	Nicasor	Nicasor.
+lord_1_67	lord	empire	772.4	570.8	Olypos	Olypos.
+lord_1_58	lord	empire	805.0	571.1	Tasynor	Tasynor.
+lord_1_70	lord	empire	805.0	571.1	Panalea	Panalea.
+lord_NE7_u	lord	empire	805.0	571.1	Nesthys	Nesthys.
+lord_NE8_l	lord	empire	627.9	402.8	Maritzios	Maritzios.
+lord_NE8_s	lord	empire	627.9	402.8	Pradentia	Pradentia.
+lord_NE8_c1	lord	empire	627.9	402.8	Theavisos	Theavisos.
+lord_NE8_c2	lord	empire	627.9	402.8	Lucala	Lucala.
+lord_1_56	lord	empire	627.9	402.8	Seranor	Seranor.
+lord_1_56_1	lord	empire	627.9	402.8	Germana	Germana.
+lord_NE9_l	lord	empire	551.2	468.2	Porphalios	Porphalios.
+lord_NE9_s	lord	empire	551.2	468.2	Aesos	Aesos.
+lord_NE9_d	lord	empire	551.2	468.2	Vamina	Vamina.
+lord_1_7	lord	empire	561.3	293.2	Garios	Garios.
+lord_1_75	lord	empire	561.3	293.2	Thephilos	Thephilos.
+lord_1_8	lord	empire	561.3	293.2	Vendelia	Vendelia.
+lord_1_34	lord	empire	561.3	293.2	Nadea	Nadea.
+lord_1_24	lord	empire	561.3	293.2	Tadeos	Tadeos.
+lord_1_44	lord	empire	561.3	293.2	Nemos	Nemos.
+lord_1_9	lord	empire	349.7	328.3	Apys	Apys.
+lord_1_10	lord	empire	349.7	328.3	Melkea	Melkea.
+lord_1_35	lord	empire	349.7	328.3	Amenon	Amenon.
+lord_1_25	lord	empire	349.7	328.3	Eronyx	Eronyx.
+lord_1_23	lord	empire	349.7	328.3	Jastion	Jastion.
+lord_1_11	lord	empire	353.0	379.1	Crotor	Crotor.
+lord_1_111	lord	empire	353.0	379.1	Casinon	Casinon.
+lord_1_12	lord	empire	353.0	379.1	Lysica	Lysica.
+lord_1_36	lord	empire	353.0	379.1	Phaea	Phaea.
+lord_1_26	lord	empire	353.0	379.1	Meritor	Meritor.
+lord_1_40	lord	empire	522.4	361.5	Tynops	Tynops.
+lord_1_40_1	lord	empire	522.4	361.5	Catella	Catella.
+lord_1_46	lord	empire	522.4	361.5	Milos	Milos.
+lord_1_46_1	lord	empire	522.4	361.5	Seorgys	Seorgys.
+lord_1_45	lord	empire	480.8	399.0	Desporion	Desporion.
+lord_1_45_1	lord	empire	480.8	399.0	Agnala	Agnala.
+lord_1_45_2	lord	empire	480.8	399.0	Phostor	Phostor.
+lord_1_45_3	lord	empire	480.8	399.0	Nereida	Nereida.
+lord_1_57	lord	empire	480.8	399.0	Altenos	Altenos.
+lord_1_57_1	lord	empire	480.8	399.0	Sophalia	Sophalia.
+lord_1_57_2	lord	empire	480.8	399.0	Jephalia	Jephalia.
+lord_1_52	lord	empire	478.9	467.4	Saratis	Saratis.
+lord_1_52_1	lord	empire	478.9	467.4	Minarvina	Minarvina.
+lord_1_52_2	lord	empire	478.9	467.4	Megarita	Megarita.
+lord_1_62	lord	empire	478.9	467.4	Sejaron	Sejaron.
+lord_1_62_1	lord	empire	478.9	467.4	Arytha	Arytha.
+lord_1_53	lord	empire	352.4	425.8	Achios	Achios.
+lord_1_73	lord	empire	352.4	425.8	Ovagos	Ovagos.
+lord_1_73_1	lord	empire	352.4	425.8	Popilia	Popilia.
+lord_1_71	lord	empire	432.7	407.2	Vipon	Vipon.
+lord_WE8_c	lord	empire	432.7	407.2	Icratia	Icratia.
+lord_WE8_u	lord	empire	432.7	407.2	Varmyros	Varmyros.
+lord_WE9_l	lord	empire	447.3	301.4	Vincantios	Vincantios.
+lord_WE9_u	lord	empire	447.3	301.4	Euresa	Euresa.
+lord_WE9_u2	lord	empire	447.3	301.4	Torvasis	Torvasis.
+lord_1_14	lord	empire	614.6	359.5	Rhagaea	Rhagaea.
+lord_1_27	lord	empire	614.6	359.5	Patyr	Patyr.
+lord_1_27_1	lord	empire	614.6	359.5	Verina	Verina.
+lord_1_27_2	lord	empire	614.6	359.5	Eutropios	Eutropios.
+lord_1_27_3	lord	empire	614.6	359.5	Vasilia	Vasilia.
+lord_1_37	lord	empire	614.6	359.5	Ira	Ira.
+lord_1_47	lord	empire	614.6	359.5	Ulbos	Ulbos.
+lord_1_47_1	lord	empire	614.6	359.5	Mina	Mina.
+lord_1_47_2	lord	empire	614.6	359.5	Casyrea	Casyrea.
+lord_1_47_3	lord	empire	614.6	359.5	Colambea	Colambea.
+lord_1_15	lord	empire	606.8	297.5	Pharon	Pharon.
+lord_1_155	lord	empire	606.8	297.5	Zeno	Zeno.
+lord_1_16	lord	empire	606.8	297.5	Martira	Martira.
+lord_1_28	lord	empire	606.8	297.5	Temion	Temion.
+lord_1_38	lord	empire	606.8	297.5	Helea	Helea.
+lord_1_48	lord	empire	606.8	297.5	Joron	Joron.
+lord_1_48_1	lord	empire	606.8	297.5	Alympia	Alympia.
+lord_1_48_2	lord	empire	606.8	297.5	Anea	Anea.
+lord_1_48_3	lord	empire	606.8	297.5	Nonesos	Nonesos.
+lord_1_177	lord	empire	803.0	257.1	Honoratus	Honoratus.
+lord_1_29	lord	empire	803.0	257.1	Sanion	Sanion.
+lord_1_17	lord	empire	803.0	257.1	Oros	Oros.
+lord_1_18	lord	empire	803.0	257.1	Jathea	Jathea.
+lord_1_39	lord	empire	803.0	257.1	Debana	Debana.
+lord_1_30	lord	empire	683.7	291.4	Turiados	Turiados.
+lord_1_30_1	lord	empire	683.7	291.4	Justina	Justina.
+lord_1_49	lord	empire	683.7	291.4	Obron	Obron.
+lord_1_49_1	lord	empire	683.7	291.4	Tristania	Tristania.
+lord_1_49_2	lord	empire	683.7	291.4	Gordiana	Gordiana.
+lord_1_30_2	lord	empire	683.7	291.4	Callinia	Callinia.
+lord_1_30_3	lord	empire	683.7	291.4	Synesios	Synesios.
+lord_1_56_2	lord	empire	683.7	291.4	Rustica	Rustica.
+lord_1_63_2	lord	empire	787.3	393.6	Comatasa	Comatasa.
+lord_1_63_3	lord	empire	787.3	393.6	Elidilea	Elidilea.
+lord_1_63	lord	empire	787.3	393.6	Baranor	Baranor.
+lord_1_63_1	lord	empire	787.3	393.6	Valaria	Valaria.
+lord_1_74	lord	empire	787.3	393.6	Zachanis	Zachanis.
+lord_1_74_1	lord	empire	787.3	393.6	Zena	Zena.
+lord_1_54	lord	empire	723.0	402.4	Sichanis	Sichanis.
+lord_1_54_1	lord	empire	723.0	402.4	Constalia	Constalia.
+lord_1_68	lord	empire	723.0	402.4	Tharos	Tharos.
+lord_1_68_1	lord	empire	723.0	402.4	Silvina	Silvina.
+lord_1_69_2	lord	empire	730.0	425.0	Dorathila	Dorathila.
+lord_1_69	lord	empire	730.0	425.0	Niphon	Niphon.
+lord_1_69_1	lord	empire	730.0	425.0	Areliana	Areliana.
+lord_1_55	lord	empire	730.0	425.0	Serandon	Serandon.
+lord_1_55_1	lord	empire	730.0	425.0	Megethia	Megethia.
+lord_1_72	lord	empire	711.9	339.9	Abalytos	Abalytos.
+lord_1_72_1	lord	empire	711.9	339.9	Viviana	Viviana.
+lord_SE8_c	lord	empire	711.9	339.9	Itaria	Itaria.
+lord_SE9_l	lord	empire	788.9	467.9	Satros	Satros.
+lord_SE9_s	lord	empire	788.9	467.9	Jonna	Jonna.
+lord_SE9_c1	lord	empire	788.9	467.9	Pagarios	Pagarios.
+lord_SE9_c2	lord	empire	788.9	467.9	Diasca	Diasca.
+lord_2_1	lord	sturgia	527.7	559.3	Raganvad	Raganvad.
+lord_2_2	lord	sturgia	527.7	559.3	Asta	Asta.
+lord_2_13_1	lord	sturgia	527.7	559.3	Lilizha	Lilizha.
+lord_2_13_2	lord	sturgia	527.7	559.3	Andruta	Andruta.
+lord_2_13_3	lord	sturgia	527.7	559.3	Luda	Luda.
+lord_2_13_4	lord	sturgia	527.7	559.3	Teta	Teta.
+lord_2_7	lord	sturgia	527.7	559.3	Simir	Simir.
+lord_2_7_1	lord	sturgia	527.7	559.3	Mimir	Mimir.
+lord_2_10	lord	sturgia	527.7	559.3	Valla	Valla.
+lord_2_13	lord	sturgia	527.7	559.3	Vidar	Vidar.
+lord_2_3	lord	sturgia	560.3	578.7	Olek	Olek.
+lord_2_4	lord	sturgia	560.3	578.7	Siga	Siga.
+lord_2_4_1	lord	sturgia	560.3	578.7	Apolanea	Apolanea.
+lord_2_8	lord	sturgia	560.3	578.7	Urik	Urik.
+lord_2_11	lord	sturgia	560.3	578.7	Idrun	Idrun.
+lord_2_111	lord	sturgia	560.3	578.7	Rozhivol	Rozhivol.
+lord_2_5	lord	sturgia	776.3	598.1	Godun	Godun.
+lord_2_6	lord	sturgia	776.3	598.1	Erta	Erta.
+lord_2_9	lord	sturgia	776.3	598.1	Lek	Lek.
+lord_2_12	lord	sturgia	776.3	598.1	Svana	Svana.
+lord_2_121	lord	sturgia	776.3	598.1	Osven	Osven.
+lord_2_14	lord	sturgia	762.3	666.0	Isvan	Isvan.
+lord_2_14_1	lord	sturgia	762.3	666.0	Valkava	Valkava.
+lord_2_14_2	lord	sturgia	762.3	666.0	Zaverena	Zaverena.
+lord_2_14_3	lord	sturgia	762.3	666.0	Vizhduna	Vizhduna.
+lord_2_16	lord	sturgia	762.3	666.0	Yorig	Yorig.
+lord_2_16_1	lord	sturgia	762.3	666.0	Tyaska	Tyaska.
+lord_2_21	lord	sturgia	762.3	666.0	Svedorn	Svedorn.
+lord_2_21_1	lord	sturgia	762.3	666.0	Izdenka	Izdenka.
+lord_2_17	lord	sturgia	384.7	663.6	Vyldur	Vyldur.
+lord_2_17_1	lord	sturgia	384.7	663.6	Dracha	Dracha.
+lord_2_22	lord	sturgia	384.7	663.6	Lashonek	Lashonek.
+lord_2_22_1	lord	sturgia	384.7	663.6	Zheneva	Zheneva.
+lord_2_24	lord	sturgia	384.7	663.6	Alvar	Alvar.
+lord_2_24_1	lord	sturgia	384.7	663.6	Zorina	Zorina.
+lord_2_18	lord	sturgia	618.7	653.5	Fafen	Fafen.
+lord_2_18_1	lord	sturgia	618.7	653.5	Zorika	Zorika.
+lord_2_23	lord	sturgia	618.7	653.5	Galden	Galden.
+lord_2_23_1	lord	sturgia	618.7	653.5	Zlatka	Zlatka.
+lord_2_15	lord	sturgia	598.0	628.7	Ratagost	Ratagost.
+lord_2_15_1	lord	sturgia	598.0	628.7	Yachana	Yachana.
+lord_2_15_2	lord	sturgia	598.0	628.7	Milanka	Milanka.
+lord_2_15_3	lord	sturgia	598.0	628.7	Velina	Velina.
+lord_2_15_4	lord	sturgia	598.0	628.7	Bovan	Bovan.
+lord_2_19	lord	sturgia	598.0	628.7	Vashorki	Vashorki.
+lord_2_19_1	lord	sturgia	598.0	628.7	Vitomira	Vitomira.
+lord_2_20	lord	sturgia	710.5	655.2	Tovir	Tovir.
+lord_2_20_1	lord	sturgia	710.5	655.2	Kisha	Kisha.
+lord_S8_u	lord	sturgia	710.5	655.2	Galyk	Galyk.
+lord_3_1	lord	aserai	344.7	220.0	Unqid	Unqid.
+lord_3_2	lord	aserai	344.7	220.0	Jinda	Jinda.
+lord_3_7	lord	aserai	344.7	220.0	Dhiyul	Dhiyul.
+lord_3_10	lord	aserai	344.7	220.0	Anidha	Anidha.
+lord_3_13	lord	aserai	344.7	220.0	Nuqar	Nuqar.
+lord_3_13_1	lord	aserai	344.7	220.0	Sira	Sira.
+lord_3_13_2	lord	aserai	344.7	220.0	Razana	Razana.
+lord_3_8	lord	aserai	550.6	149.9	Addas	Addas.
+lord_3_11	lord	aserai	550.6	149.9	Arwa	Arwa.
+lord_3_3	lord	aserai	550.6	149.9	Adram	Adram.
+lord_3_3_1	lord	aserai	550.6	149.9	Tariq	Tariq.
+lord_3_4	lord	aserai	550.6	149.9	Maraa	Maraa.
+lord_3_5	lord	aserai	758.6	150.5	Tais	Tais.
+lord_3_51	lord	aserai	758.6	150.5	Haqan	Haqan.
+lord_3_12	lord	aserai	758.6	150.5	Manan	Manan.
+lord_3_20	lord	aserai	758.6	150.5	Karith	Karith.
+lord_3_20_1	lord	aserai	758.6	150.5	Judira	Judira.
+lord_3_20_2	lord	aserai	758.6	150.5	Azina	Azina.
+lord_3_6	lord	aserai	758.6	150.5	Ruma	Ruma.
+lord_3_9	lord	aserai	758.6	150.5	Usair	Usair.
+lord_3_14	lord	aserai	629.5	125.3	Thamza	Thamza.
+lord_3_14_1	lord	aserai	629.5	125.3	Sasaitha	Sasaitha.
+lord_3_15	lord	aserai	629.5	125.3	Ghuzid	Ghuzid.
+lord_3_15_1	lord	aserai	629.5	125.3	Shimra	Shimra.
+lord_3_15_2	lord	aserai	629.5	125.3	Bushila	Bushila.
+lord_3_16	lord	aserai	629.5	125.3	Suruq	Suruq.
+lord_3_16_1	lord	aserai	629.5	125.3	Farina	Farina.
+lord_3_17	lord	aserai	460.4	114.3	Iyalas	Iyalas.
+lord_3_17_1	lord	aserai	460.4	114.3	Shaima	Shaima.
+lord_3_17_2	lord	aserai	460.4	114.3	Sanit	Sanit.
+lord_3_21	lord	aserai	460.4	114.3	Ukhai	Ukhai.
+lord_3_21_1	lord	aserai	460.4	114.3	Ashisa	Ashisa.
+lord_3_18	lord	aserai	621.1	153.5	Talas	Talas.
+lord_3_18_1	lord	aserai	621.1	153.5	Farzana	Farzana.
+lord_3_18_2	lord	aserai	621.1	153.5	Hafisa	Hafisa.
+lord_3_18_3	lord	aserai	621.1	153.5	Zuad	Zuad.
+lord_3_18_4	lord	aserai	621.1	153.5	Jalfar	Jalfar.
+lord_3_19	lord	aserai	463.5	161.5	Awdhan	Awdhan.
+lord_3_19_1	lord	aserai	463.5	161.5	Salma	Salma.
+lord_3_19_2	lord	aserai	463.5	161.5	Zulaika	Zulaika.
+lord_3_19_3	lord	aserai	463.5	161.5	Sulhana	Sulhana.
+lord_3_23	lord	aserai	463.5	161.5	Qahin	Qahin.
+lord_3_23_1	lord	aserai	463.5	161.5	Sukayna	Sukayna.
+lord_3_22	lord	aserai	804.6	203.3	Hashan	Hashan.
+lord_3_22_1	lord	aserai	804.6	203.3	Yamina	Yamina.
+lord_3_22_2	lord	aserai	804.6	203.3	Suna	Suna.
+lord_3_22_3	lord	aserai	804.6	203.3	Zanuwa	Zanuwa.
+lord_3_22_4	lord	aserai	804.6	203.3	Hajara	Hajara.
+lord_4_1	lord	vlandia	292.3	438.9	Derthert	Derthert.
+lord_4_2	lord	vlandia	292.3	438.9	Philenora	Philenora.
+lord_4_7	lord	vlandia	292.3	438.9	Alary	Alary.
+lord_4_10	lord	vlandia	292.3	438.9	Elys	Elys.
+lord_4_13	lord	vlandia	292.3	438.9	Romund	Romund.
+lord_4_14	lord	vlandia	292.3	438.9	Morcon	Morcon.
+lord_4_141	lord	vlandia	292.3	438.9	Amorcon	Amorcon.
+lord_4_15	lord	vlandia	292.3	438.9	Erdurand	Erdurand.
+lord_4_3	lord	vlandia	204.4	541.8	Aldric	Aldric.
+lord_4_3_1	lord	vlandia	204.4	541.8	Megenhelda	Megenhelda.
+lord_4_4	lord	vlandia	204.4	541.8	Elthild	Elthild.
+lord_4_8	lord	vlandia	204.4	541.8	Furnhard	Furnhard.
+lord_4_11	lord	vlandia	204.4	541.8	Liena	Liena.
+lord_4_6	lord	vlandia	246.0	428.9	Calatild	Calatild.
+lord_4_6_1	lord	vlandia	246.0	428.9	Odofled	Odofled.
+lord_4_5	lord	vlandia	246.0	428.9	Unthery	Unthery.
+lord_4_9	lord	vlandia	246.0	428.9	Thomund	Thomund.
+lord_4_12	lord	vlandia	246.0	428.9	Silvind	Silvind.
+lord_4_121	lord	vlandia	246.0	428.9	Lasand	Lasand.
+lord_4_16	lord	vlandia	307.8	376.3	Ingalther	Ingalther.
+lord_4_16_1	lord	vlandia	307.8	376.3	Mitela	Mitela.
+lord_4_17	lord	vlandia	307.8	376.3	Elbet	Elbet.
+lord_4_18	lord	vlandia	307.8	376.3	Amalgun	Amalgun.
+lord_4_181	lord	vlandia	307.8	376.3	Arthamund	Arthamund.
+lord_4_19	lord	vlandia	307.8	376.3	Asela	Asela.
+lord_4_25	lord	vlandia	262.4	601.7	Lucand	Lucand.
+lord_4_25_1	lord	vlandia	262.4	601.7	Bertliana	Bertliana.
+lord_4_21	lord	vlandia	262.4	601.7	Ospir	Ospir.
+lord_4_20	lord	vlandia	257.1	534.5	Varmund	Varmund.
+lord_4_20_1	lord	vlandia	257.1	534.5	Ingeltrud	Ingeltrud.
+lord_4_22	lord	vlandia	257.1	534.5	Servic	Servic.
+lord_4_22_1	lord	vlandia	257.1	534.5	Alwith	Alwith.
+lord_4_23	lord	vlandia	301.8	488.8	Belgir	Belgir.
+lord_4_23_1	lord	vlandia	301.8	488.8	Richelda	Richelda.
+lord_4_23_2	lord	vlandia	301.8	488.8	Anstruda	Anstruda.
+lord_4_23_3	lord	vlandia	301.8	488.8	Eleduran	Eleduran.
+lord_4_24	lord	vlandia	241.2	590.0	Hecard	Hecard.
+lord_4_24_1	lord	vlandia	241.2	590.0	Adaltrud	Adaltrud.
+lord_4_24_2	lord	vlandia	241.2	590.0	Gudonhelda	Gudonhelda.
+lord_4_24_3	lord	vlandia	241.2	590.0	Ingunde	Ingunde.
+lord_4_24_4	lord	vlandia	241.2	590.0	Irmgard	Irmgard.
+lord_4_26	lord	vlandia	241.2	590.0	Peric	Peric.
+lord_4_26_1	lord	vlandia	241.2	590.0	Reingarda	Reingarda.
+lord_4_27	lord	vlandia	231.1	456.5	Vartin	Vartin.
+lord_4_27_1	lord	vlandia	231.1	456.5	Lietgardis	Lietgardis.
+lord_V9_u	lord	vlandia	231.1	456.5	Urundulf	Urundulf.
+lord_4_28	lord	vlandia	307.3	551.3	Ecarand	Ecarand.
+lord_4_28_1	lord	vlandia	307.3	551.3	Adalindis	Adalindis.
+lord_4_28_2	lord	vlandia	307.3	551.3	Mauriana	Mauriana.
+lord_5_1	lord	battania	430.5	462.1	Caladog	Caladog.
+lord_5_1_1	lord	battania	430.5	462.1	Merag	Merag.
+lord_5_3	lord	battania	346.3	559.4	Ergeon	Ergeon.
+lord_5_3_1	lord	battania	346.3	559.4	Ranaon	Ranaon.
+lord_5_3_2	lord	battania	346.3	559.4	Ladogual	Ladogual.
+lord_5_4	lord	battania	346.3	559.4	Nywin	Nywin.
+lord_5_5	lord	battania	420.2	536.9	Melidir	Melidir.
+lord_5_5_1	lord	battania	420.2	536.9	Eilidh	Eilidh.
+lord_5_6	lord	battania	420.2	536.9	Alcaea	Alcaea.
+lord_5_7	lord	battania	430.5	462.1	Mengus	Mengus.
+lord_5_8	lord	battania	346.3	559.4	Sein	Sein.
+lord_5_9	lord	battania	420.2	536.9	Culharn	Culharn.
+lord_5_91	lord	battania	420.2	536.9	Tegan	Tegan.
+lord_5_10	lord	battania	430.5	462.1	Corein	Corein.
+lord_5_11	lord	battania	346.3	559.4	Alynneth	Alynneth.
+lord_5_12	lord	battania	420.2	536.9	Wythuin	Wythuin.
+lord_5_13	lord	battania	430.5	462.1	Muinser	Muinser.
+lord_5_13_1	lord	battania	430.5	462.1	Beasag	Beasag.
+lord_5_131	lord	battania	430.5	462.1	Rath	Rath.
+lord_5_15	lord	battania	357.4	463.4	Pryndor	Pryndor.
+lord_5_15_1	lord	battania	357.4	463.4	Floraidh	Floraidh.
+lord_5_15_2	lord	battania	357.4	463.4	Beitrin	Beitrin.
+lord_5_15_3	lord	battania	357.4	463.4	Diarbhain	Diarbhain.
+lord_5_14	lord	battania	371.1	536.0	Luichan	Luichan.
+lord_5_14_1	lord	battania	371.1	536.0	Eabyr	Eabyr.
+lord_5_16	lord	battania	339.1	492.4	Aeron	Aeron.
+lord_5_16_1	lord	battania	339.1	492.4	Liasin	Liasin.
+lord_5_16_2	lord	battania	339.1	492.4	Gawen	Gawen.
+lord_5_17	lord	battania	333.4	538.3	Aradwyr	Aradwyr.
+lord_5_17_1	lord	battania	333.4	538.3	Brighan	Brighan.
+lord_5_18	lord	battania	357.4	463.4	Branoc	Branoc.
+lord_5_18_1	lord	battania	357.4	463.4	Seonag	Seonag.
+lord_5_19	lord	battania	371.1	536.0	Fenagan	Fenagan.
+lord_5_20	lord	battania	339.1	492.4	Siaramus	Siaramus.
+lord_5_21	lord	battania	333.4	538.3	Carfyd	Carfyd.
+lord_5_21_1	lord	battania	333.4	538.3	Beathag	Beathag.
+lord_5_21_2	lord	battania	333.4	538.3	Taorse	Taorse.
+lord_5_22	lord	battania	371.1	536.0	Fiarad	Fiarad.
+lord_6_1	lord	khuzait	854.9	561.9	Monchug	Monchug.
+lord_6_2	lord	khuzait	854.9	561.9	Anat	Anat.
+lord_6_3	lord	khuzait	884.1	600.3	Bagai	Bagai.
+lord_6_4	lord	khuzait	884.1	600.3	Mesui	Mesui.
+lord_6_5	lord	khuzait	866.7	531.1	Tulag	Tulag.
+lord_6_51	lord	khuzait	866.7	531.1	Khada	Khada.
+lord_6_6	lord	khuzait	841.2	380.4	Suran	Suran.
+lord_6_7	lord	khuzait	854.9	561.9	Chaghan	Chaghan.
+lord_6_8	lord	khuzait	884.1	600.3	Esur	Esur.
+lord_6_81	lord	khuzait	884.1	600.3	Nayantai	Nayantai.
+lord_6_9	lord	khuzait	866.7	531.1	Temun	Temun.
+lord_6_10	lord	khuzait	854.9	561.9	Alijin	Alijin.
+lord_6_101	lord	khuzait	854.9	561.9	Bolat	Bolat.
+lord_6_11	lord	khuzait	884.1	600.3	Yana	Yana.
+lord_6_12	lord	khuzait	866.7	531.1	Abagai	Abagai.
+lord_6_13	lord	khuzait	854.9	561.9	Bortu	Bortu.
+lord_6_15	lord	khuzait	866.7	531.1	Oragur	Oragur.
+lord_6_15_1	lord	khuzait	866.7	531.1	Khorijin	Khorijin.
+lord_6_15_2	lord	khuzait	866.7	531.1	Sechen	Sechen.
+lord_6_16	lord	khuzait	841.2	380.4	Hurunag	Hurunag.
+lord_6_16_1	lord	khuzait	841.2	380.4	Chambui	Chambui.
+lord_6_16_2	lord	khuzait	841.2	380.4	Unagen	Unagen.
+lord_6_17	lord	khuzait	889.9	382.6	Akrum	Akrum.
+lord_6_17_1	lord	khuzait	889.9	382.6	Ergene	Ergene.
+lord_6_17_2	lord	khuzait	889.9	382.6	Yesum	Yesum.
+lord_6_18	lord	khuzait	874.5	640.3	Ilatar	Ilatar.
+lord_6_18_1	lord	khuzait	874.5	640.3	Tilun	Tilun.
+lord_6_18_2	lord	khuzait	874.5	640.3	Chagun	Chagun.
+lord_6_19	lord	khuzait	903.4	549.0	Kanujan	Kanujan.
+lord_6_19_1	lord	khuzait	903.4	549.0	Sokhatai	Sokhatai.
+lord_6_19_2	lord	khuzait	903.4	549.0	Korte	Korte.
+lord_6_20	lord	khuzait	872.6	490.1	Taslur	Taslur.
+lord_6_20_1	lord	khuzait	872.6	490.1	Jigur	Jigur.
+lord_K8_u	lord	khuzait	872.6	490.1	Boronchar	Boronchar.
+lord_6_21	lord	khuzait	889.9	382.6	Ulman	Ulman.
+lord_6_21_1	lord	khuzait	889.9	382.6	Esachei	Esachei.
+lord_6_22	lord	khuzait	874.5	640.3	Achaku	Achaku.
+lord_6_22_1	lord	khuzait	874.5	640.3	Eselen	Eselen.
+lord_6_23	lord	khuzait	903.4	549.0	Kinteg	Kinteg.
+lord_6_24	lord	khuzait	841.2	380.4	Mehir	Mehir.
+lord_A9_l	lord	aserai	422.2	155.1	Aqar	Aqar.
+lord_A9_s	lord	aserai	422.2	155.1	Thiqa	Thiqa.
+lord_A9_c	lord	aserai	422.2	155.1	Dhila	Dhila.
+lord_A9_u	lord	aserai	422.2	155.1	Qaban	Qaban.
+lord_V11_l	lord	vlandia	280.3	400.6	Berican	Berican.
+lord_V11_u	lord	vlandia	280.3	400.6	Voleric	Voleric.
+lord_V11_c1	lord	vlandia	280.3	400.6	Elendara	Elendara.
+lord_V11_c2	lord	vlandia	280.3	400.6	Dagunic	Dagunic.
+lord_S9_l	lord	sturgia	476.5	611.3	Rolan	Rolan.
+lord_S9_m	lord	sturgia	476.5	611.3	Dakhila	Dakhila.
+lord_S9_c	lord	sturgia	476.5	611.3	Forim	Forim.
+lord_S9_u	lord	sturgia	476.5	611.3	Chastimir	Chastimir.
+lord_K9_l	lord	khuzait	869.6	353.8	Gusukan	Gusukan.
+lord_K9_s	lord	khuzait	869.6	353.8	Sevin	Sevin.
+lord_K9_c1	lord	khuzait	869.6	353.8	Altu	Altu.
+lord_K9_c2	lord	khuzait	869.6	353.8	Mela	Mela.
+lord_B8_l	lord	battania	334.6	449.3	Maireas	Maireas.
+lord_B8_s	lord	battania	334.6	449.3	Rodarac	Rodarac.
+lord_B8_c	lord	battania	334.6	449.3	Guaran	Guaran.
+lord_7_1	lord	nord	724.2	801.3	Halthdar	Halthdar.
+lord_7_2	lord	nord	724.2	801.3	Jarminja	Jarminja.
+lord_7_1_1	lord	nord	724.2	801.3	Mjalrik	Mjalrik.
+lord_7_1_2	lord	nord	724.2	801.3	Sidunric	Sidunric.
+lord_7_1_3	lord	nord	724.2	801.3	Thyrsif	Thyrsif.
+lord_7_13	lord	nord	724.2	801.3	Orvi	Orvi.
+lord_7_13_1	lord	nord	724.2	801.3	Gunjadrid	Gunjadrid.
+lord_7_13_2	lord	nord	724.2	801.3	Yfinja	Yfinja.
+lord_7_13_3	lord	nord	724.2	801.3	Morgunja	Morgunja.
+lord_7_13_4	lord	nord	724.2	801.3	Valmua	Valmua.
+lord_7_3	lord	nord	525.8	767.1	Grykka	Grykka.
+lord_7_4	lord	nord	525.8	767.1	Agrynja	Agrynja.
+lord_7_4_1	lord	nord	525.8	767.1	Dyfa	Dyfa.
+lord_7_3_1	lord	nord	525.8	767.1	Gautgar	Gautgar.
+lord_7_3_2	lord	nord	525.8	767.1	Iridrun	Iridrun.
+lord_7_3_3	lord	nord	525.8	767.1	Heimkir	Heimkir.
+lord_7_5	lord	nord	159.8	756.6	Asgotha	Asgotha.
+lord_7_6	lord	nord	159.8	756.6	Vulthir	Vulthir.
+lord_7_5_1	lord	nord	159.8	756.6	Kjarvon	Kjarvon.
+lord_7_5_2	lord	nord	159.8	756.6	Aelfeyja	Aelfeyja.
+lord_7_5_3	lord	nord	159.8	756.6	Njasnir	Njasnir.
+lord_7_14	lord	nord	886.5	744.8	Gornlautir	Gornlautir.
+lord_7_14_1	lord	nord	886.5	744.8	Gulsyf	Gulsyf.
+lord_7_14_2	lord	nord	886.5	744.8	Alrika	Alrika.
+lord_7_14_3	lord	nord	886.5	744.8	Stohrith	Stohrith.
+lord_7_16	lord	nord	886.5	744.8	Kautas	Kautas.
+lord_7_16_1	lord	nord	886.5	744.8	Alsa	Alsa.
+lord_7_21	lord	nord	886.5	744.8	Svorni	Svorni.
+lord_7_21_1	lord	nord	886.5	744.8	Bjolablum	Bjolablum.
+lord_7_17	lord	nord	811.5	686.6	Horgar	Horgar.
+lord_7_17_1	lord	nord	811.5	686.6	Skathja	Skathja.
+lord_7_22	lord	nord	811.5	686.6	Bjorgir	Bjorgir.
+lord_7_22_1	lord	nord	811.5	686.6	Hralsa	Hralsa.
+lord_7_24	lord	nord	811.5	686.6	Yngvar	Yngvar.
+lord_7_24_1	lord	nord	811.5	686.6	Vystrun	Vystrun.
+lord_7_18	lord	nord	535.9	882.2	Gafnir	Gafnir.
+lord_7_18_1	lord	nord	535.9	882.2	Vitharsura	Vitharsura.
+lord_7_23	lord	nord	535.9	882.2	Karlek	Karlek.
+lord_7_23_1	lord	nord	535.9	882.2	Ulvirinja	Ulvirinja.
+lord_7_23_2	lord	nord	535.9	882.2	Olvira	Olvira.
+lord_7_15	lord	nord	888.0	694.9	Unjort	Unjort.
+lord_7_15_1	lord	nord	888.0	694.9	Tovsja	Tovsja.
+lord_7_15_2	lord	nord	888.0	694.9	Gudrinja	Gudrinja.
+lord_7_15_3	lord	nord	888.0	694.9	Svalsa	Svalsa.
+lord_7_15_4	lord	nord	888.0	694.9	Orthogar	Orthogar.
+lord_7_15_5	lord	nord	888.0	694.9	Liljan	Liljan.
+lord_7_19	lord	nord	888.0	694.9	Murin	Murin.
+lord_7_20	lord	nord	754.8	877.1	Toverik	Toverik.
+lord_7_20_1	lord	nord	754.8	877.1	Hvana	Hvana.
+lord_7_25	lord	nord	636.6	825.9	Dagvi	Dagvi.
+lord_7_25_1	lord	nord	636.6	825.9	Drivana	Drivana.
+lord_7_26	lord	nord	636.6	825.9	Otfar	Otfar.
+lord_7_27	lord	nord	636.6	825.9	Anle	Anle.
+lord_7_28	lord	nord	636.6	825.9	Triven	Triven.

@@ -1,0 +1,11 @@
+clip	frames_at_30fps	loop	speed_m_s	what it shows
+cwe_hare_stand_for_movement_data	1	no	0	the rest stance (crouched on all fours, ears up), no motion: the movement system's reference pose (as_dog: dog_stand_for_movement_data)
+cwe_hare_idle	90	yes	0	crouched, breathing, nose twitching, an ear turning now and then
+cwe_hare_idle_ears	90	yes	0	sits up on the haunches, both ears turning, back down
+cwe_hare_walk	15	yes	0.8	slow hops: forepaws, then both hind feet past them (a hop a half-second)
+cwe_hare_lope	12	yes	2.5	easy bounding, back flexing (1 m a bound)
+cwe_hare_run	10	yes	6	half-bound gallop, ears back (2 m a bound)
+cwe_hare_sprint	8	yes	12	full-stretch gallop, body flat, ears flat (3.4 m a bound)
+cwe_hare_turn_left	12	no	0	quarter turn left on the spot (a hop round)
+cwe_hare_turn_right	12	no	0	quarter turn right on the spot
+cwe_hare_death	30	no	0	rolls onto its right side, legs kick once, still

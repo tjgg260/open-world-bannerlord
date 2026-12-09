@@ -1,0 +1,13 @@
+<Prefab>
+  <!-- The compass strip (src/Gameplay/Compass, R-95, tools/design/COMPASS.md): a parchment bearing ribbon at the top centre, drawn by CweCompassWidget
+       from the atlas in GUI/CompassTextures. Takes no input; hidden where the status strip is (CompassView.Clear). The status strip moves down
+       while it is on (StatusStripVM.TopMargin). -->
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+      <Children>
+        <CweCompassWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="36" HorizontalAlignment="Center" VerticalAlignment="Top"
+                          MarginTop="4" IsVisible="@IsShown" DoNotAcceptEvents="true" />
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

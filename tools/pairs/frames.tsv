@@ -1,0 +1,30 @@
+# settlement_id	scene	theta_deg	tx	ty	dz	pairs	rms_xy_m	rms_z_m
+# world cwe_naval_full: world_xy = (tx, ty) + R(theta) . scene_xy, world_z = scene_z + dz (tools/pairs/settlement_frames.py)
+# The recovered frames (pairs > 0) follow the deployed build: re-run settlement_frames.py after every build that moves a
+# settlement (build 49: Sargot 4.8 m lower, Epicrotea 2.4 m; with 48's frames the eyes stood 6.4 m above the ground).
+# Refreshed on 54 (2026-10-27, --only the rows here: a run without --only writes all 539 and drops the @ spot rows).
+town_EN1	empire_town_g	-13.7636	24966.645	25226.669	51.952	3004	0.100	0.304
+town_B4	battle_terrain_026	0.0	0.0	0.0	0.0	0	0.0	0.0
+# Fidelity audit (S2, 2026-10-25): Seonon and castle_EN9 recovered by settlement_frames.py on cwe_naval_full; the battle
+# terrains are hand frames that put the native battle centre on a world spot of the same kind (eyes ground-relative).
+town_B4@gate	battania_town_b	16.9600	21689.969	23867.703	47.283	3494	0.067	0.635
+castle_EN9	empire_castle_g	111.4876	25605.592	23986.258	-105.787	1031	0.053	0.346
+town_B4@bt046	battle_terrain_biome_046	-23.0000	19844.097	24212.954	0.000	0	0.0	0.0
+town_B4@bt033	battle_terrain_033	241.0000	20959.616	25056.296	0.000	0	0.0	0.0
+town_EN1@bt031	battle_terrain_031	-169.0000	25939.704	25363.496	0.000	0	0.0	0.0
+# Sargot (town_V1, vlandia_town_e; S2, 2026-10-26, the user's polish): its frame recovered by settlement_frames.py on
+# cwe_naval_full; the countryside spots' hand frames put each native battle scene's battle centre on the world spot.
+town_V1	vlandia_town_e	100.4660	17438.924	19681.150	-259.462	2259	0.102	0.867
+town_V1@road_in	battle_terrain_biome_012	0.0000	14281.813	20410.648	0.000	0	0.0	0.0
+town_V1@coast	battle_terrain_020	-60.0000	16247.626	18943.108	0.000	0	0.0	0.0
+town_V1@hill_view	battle_terrain_003	42.0000	17386.408	21348.457	0.000	0	0.0	0.0
+town_V1@field	battle_terrain_biome_034	-80.0000	15848.083	21659.672	0.000	0	0.0	0.0
+town_V1@forest_edge	battle_terrain_020	-30.0000	11804.834	19170.300	0.000	0	0.0	0.0
+town_V1@village	battle_terrain_003	115.0000	16611.790	21474.929	0.000	0	0.0	0.0
+# A level-1 gate (town_V6, vlandia_city_a, 3.6 km from Sargot; S1 2026-10-26 for build 49's --own-wall-levels pilot): the
+# palisade at the campaign's own level; shoot the native half with pairwall:- (its starting level 1). Frame by settlement_frames.py.
+town_V6	vlandia_city_a	19.6334	11893.636	20392.368	45.271	2702	0.033	0.235
+town_B4@fsv	bandit_forest_sv	0.0000	42857.712	37361.304	32.711	0	0.0	0.0
+# Region one (S2, 2026-11-07): Charas and Talivel Castle, settlement_frames.py on cwe_naval_g2 (CWEShadow, build 70)
+castle_V7	vlandia_castle_005a	149.7245	15558.963	22299.166	57.918	1029	0.049	0.104
+town_V7	vlandia_town_g	-117.9474	14696.309	20780.578	-263.100	1439	0.056	1.135

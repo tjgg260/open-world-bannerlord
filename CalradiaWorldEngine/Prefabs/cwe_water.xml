@@ -1,0 +1,20 @@
+<prefabs>
+	<game_entity name="cwe_water_plane" old_prefab_name="">
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<components>
+			<meta_mesh_component name="editor_plane_high">
+				<mesh name="editor_plane_high" material="wat_canal_clear_2" argument="10.000, 0.130, 0.420, 0.900" argument2="6.000, 0.180, 0.140, 0.090"/>
+			</meta_mesh_component>
+		</components>
+		<scripts>
+			<script name="water_body">
+				<variables>
+					<variable name="Water Prefab" value="Clear Puddle"/>
+				</variables>
+			</script>
+		</scripts>
+		<tags>
+			<tag name="cwe_water"/>
+		</tags>
+	</game_entity>
+</prefabs>

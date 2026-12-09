@@ -1,0 +1,20 @@
+<rhubarbResult>
+  <metadata>
+    <soundFile />
+    <duration>5.14</duration>
+  </metadata>
+  <mouthCues>
+    <mouthCue start="0.00" end="0.16">X</mouthCue>
+    <mouthCue start="0.16" end="0.23">B</mouthCue>
+    <mouthCue start="0.23" end="0.50">E</mouthCue>
+    <mouthCue start="0.50" end="0.57">B</mouthCue>
+    <mouthCue start="0.57" end="0.64">G</mouthCue>
+    <mouthCue start="0.64" end="0.71">B</mouthCue>
+    <mouthCue start="0.71" end="0.85">C</mouthCue>
+    <mouthCue start="0.85" end="0.99">B</mouthCue>
+    <mouthCue start="0.99" end="1.38">X</mouthCue>
+    <mouthCue start="1.38" end="1.44">F</mouthCue>
+    <mouthCue start="1.44" end="1.99">B</mouthCue>
+    <mouthCue start="1.99" end="5.14">X</mouthCue>
+  </mouthCues>
+</rhubarbResult>

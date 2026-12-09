@@ -1,0 +1,3 @@
+# yard_planned_table: the drinkers' table of a shut tavern's yard, planned from the navmesh (tools/world/yard_table_plan.py)
+# settlement	location	door_x	door_y	table_x	table_y	note (scene metres)
+town_V1	tavern	4344.551	4370.304	4351.476	4369.282	planned from 1685 navmesh samples: 7.00 m out, +0.00 m aside, floor z 87.72, margin 0.5 m

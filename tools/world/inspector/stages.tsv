@@ -1,0 +1,21 @@
+# Which build stage writes which world files (R-132 M5; plan section 5 "a table of which stage changes which parts"). The parts and
+# rules follow from claims.tsv (file -> part) and part_rules.tsv (part -> rules): wi.py stages prints the joined table.
+# stage: as world_build_inslot.ps1 runs them (builder:<its timed stage>, then the wrapper's scripts). in_plan: yes when
+# preview_build.py --plan makes it (the builder's --stop-after-plan, then the stream cut and the water field); no: a plan keeps the
+# last build's. writes: regexes over the path in the module, {w} the world, as in claims.tsv (one or more, ' | ' between).
+# Vc11's times (rm89vc11_window_slot.log): the plan's stages took about 250 s of the builder's 1,200 s.
+# stage	in_plan	writes	note
+builder:settlements and roads	yes	native_settlements_{w}\.tsv | native_props_{w}\.tsv | native_scene_map_{w}\.txt | native_roads_{w}\.tsv | native_road_graph_{w}\.tsv | native_road_nodes_{w}\.tsv | native_bridges_{w}\.tsv | native_wall_levels_{w}\.tsv	settlements placed, their ground, the roads (about 75 s)
+builder:rivers, water and buildings	yes	water_planes_{w}\.tsv | water_ribbons_{w}\.tsv | float_native_ground_{w}\.tsv | native_land_paths_{w}\.tsv | wilderness_sites_{w}\.tsv | wilderness_sites_{w}\.tsv\.as_read	the carve, the fill, the D078 lift, the wild sites (read back from the last build, kept as read: recorded_input) (about 135 s)
+builder:terrain nodes and fine heights	yes	terrain_fine_{w}/meta\.txt | terrain_fine_{w}/-?\d+_-?\d+\.u16	the fine ground (about 42 s)
+builder:plan bake	yes	SceneObj/{w}/scene\.xscene | SceneObj/{w}/scene\.xscene\.baked | terrain_coarse_plan_{w}\.npy	the plan only: the settlements' and battle tiles' pieces seated by bake_pieces, as the build's props bake, with the road kit's puddles (cwe_road_puddles) and the farm pieces settled on the fine heights (cwe_lg_farms)
+builder:plan hedges	yes	StreamPacks/{w}_flora_plan/r_-?\d+_-?\d+\.fpk | StreamPacks/{w}_flora_plan/positions\.npy	the plan only: the lane hedges alone (lane_hedge_rows, the flora cells' clears) as regions of their own, in place of the build's
+builder:navmesh and its checks	no	SceneObj/{w}/navmesh\.bin	the walking surface (about 120 s)
+builder:native ground	no	SceneObj/{w}/terrain\.bin | terrain_flora_masks_{w}\.bin | terrain_palettes_{w}\.txt | native_ground_{w}\.tsv | native_flora_budget_{w}\.txt	the paint and the coarse ground (about 700 s)
+builder:flora cells	no	StreamPacks/{w}_flora/r_-?\d+_-?\d+\.fpk | StreamPacks/{w}_flora_hedges/positions\.npy	the placed flora (about 70 s)
+builder:props bake and scene written	no	SceneObj/{w}/scene\.xscene | custom_assets_{w}\.tsv | native_far_shells_{w}\.tsv	the full scene: the props bake (planned as plan bake), roads' and countryside pieces, far stand-ins (about 52 s)
+stream	yes	StreamPacks/{w}/[A-Za-z0-9_]+\.pack | SceneObj/{w}/scene\.xscene	stream_settlements.py --pack --road-stream --tile-stream --water-stream: the packs cut from the scene
+field	yes	water_field_{w}\.bin	water_field.py: the water field v2 (the plan's with --field)
+interiors	no	StreamPacks/{w}_interiors\d*/.*	stream_interiors.py
+sieges	no	SiegeLayers/{w}/[A-Za-z0-9_]+\.pack | SiegeLayers/{w}/[A-Za-z0-9_]+\.tsv	siege_layer.py
+ship lanes	no	native_ship_lanes_{w}\.tsv	ship_lanes.py

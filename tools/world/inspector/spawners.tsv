@@ -1,0 +1,117 @@
+# T1's contract (R-132 M7; spawners.py): one row per call site of GameEntity.Instantiate / CreateEmpty in CalradiaWorldEngine/src.
+# class: fixed (place from the world's tables and constants: ported to spawned.py, or "could not judge" until it is), state (outside:
+# run-time state decides; reason says which), outside (not a ground piece; reason says why), world (the world's own data the kit
+# already reads), engine (no mesh of its own: a holder, a body, a use point), test (test words, never in play).
+# file	method	n	class	what	switch	port	reason
+AutoTestLiving.cs	FloraEntity	1	test	a flora entity for a test word	-	-	test word only
+AutoTestPondProbe.cs	PlantNear	1	test	the pond probe's marker prefab	-	-	test word only
+CellStreamer.cs	AttachSplitNavMesh	1	engine	holder for a town's imported navmesh faces	-	-	navmesh holder
+CellStreamer.cs	BuildCell	1	world	a terrain cell's mesh and body	-	-	the fine ground (grounds.py)
+CellStreamer.cs	CreateMeshEntity	1	world	a streamed native piece with no prefab (meta meshes and body)	-	-	the stream packs (kit.py)
+CellStreamer.cs	F	1	world	a streamed native prefab piece	-	-	the stream packs (kit.py)
+FloraBodies.cs	BodyCreate	1	engine	a tree's invisible physics body	flora_bodies	-	body only; the tree is the flora's (flora.py)
+FloraBodies.cs	LyingTrunkBody	1	engine	a felled trunk's invisible physics body once it lies at rest (R-137)	tree_felling	-	body only (no mesh); the trunk is the felling's own moving flora mesh
+Gameplay/Aftermath/PrisonWagons.cs	Spawn	1	state	pb_prisoner_wagon behind a lord's column that holds prisoners (R-143)	party_prison_wagon	-	run-time state: a party with prisoners on the road; the wagon at its column's tail, out of the player's view
+Gameplay/Alive/ConstructionSites.cs	Place	1	state	builders' props (bd_sack_a ...) at a town's building site	town_construction	-	a building in the town's campaign construction queue
+Gameplay/Alive/Contests.cs	Prop	1	state	flag_pole_big_cloth, archery targets on the field outside the gate	alive_contests	-	a tournament, feast, holy day or market day is on
+Gameplay/Alive/Executions.cs	Stage	1	state	gallows for a bandit's execution	alive_executions_staged	-	a condemned bandit in the town
+Gameplay/Alive/Felling.cs	Fell	1	state	a felled tree's trunk (a copy of its kind's mesh, falling)	tree_felling	-	the tree the player or a woodcutter fells (its felled row, saved)
+Gameplay/Alive/Felling.cs	Look	1	engine	the native woodcutting use point beside the tree	tree_felling	-	use point only, at the tree being felled
+Gameplay/Alive/Felling.cs	PlaceStump	1	state	a stump where a tree was felled	tree_felling	-	the felled-tree records kept over stream-back and save
+Gameplay/Alive/LandMarks.cs	Put	1	fixed	PB's charcoal kiln, mine face and spoil heaps at the work sites (R-142)	land_marks_kilns	land_marks	the work sites' rows and LandMarksRules' slots; the kiln's and face's shown child is the day's, the spoil count the days worked (the port places all six)
+Gameplay/Alive/Felling.cs	Sapling	1	state	a native sprout beside a felled tree's stump (R-142)	felling_saplings	-	the felled-tree records kept over stream-back and save, by the days since the fell
+Gameplay/Alive/Fishing.cs	Place	1	state	sp_npc_villager_fishing at the water's edge	alive_fishing	-	the bank found by a ray scan near the rider
+Gameplay/Alive/Fishing.cs	Place	2	state	sp_npc_villager_fishing (the fallback without a frame)	alive_fishing	-	as Place 1
+Gameplay/Alive/Fishing.cs	PlacePitch	1	state	fish_smoker_a/b, fishnet_a: a fishing pitch on the bank	alive_fishing	-	the bank ahead of the rider (a ray scan from where he rides)
+Gameplay/Alive/Fishing.cs	PlacePitch	2	state	fishnet_a beside the pitch	alive_fishing	-	as PlacePitch 1
+Gameplay/Alive/Fishing.cs	Splash	1	state	flow_fish_a splash	alive_fishing	-	a bite while the player fishes
+Gameplay/Alive/Happenings.More.cs	BuildMore	1	state	bd_sack_a shrouds on a funeral cart	alive_roadside_funeral	-	a roadside funeral after a battle near the spot (a random roll)
+Gameplay/Alive/Happenings.cs	Prop	1	state	roadside encounter props (bd_cartbroken_a/b, bd_sack_a ...)	alive_encounters	-	a random encounter before the rider (chance rolls, battles, villages near)
+Gameplay/Alive/LandLookouts.cs	Raise	1	fixed	a cairn of piled stones by culture	alive_places_land_lookouts	land_lookouts	land_lookouts_<w>.tsv x, y, id; LookoutRules.Cairn(id) gives the pieces
+Gameplay/Alive/MarketLook.cs	Update	1	state	market-day and festival banners at a town's spots	market_look	-	the campaign day (holy day, market day, tournament) picks prefab and yaw
+Gameplay/Alive/NoticeBoards.cs	Place	1	fixed	shop_sign_base_a1 and shop_sign__a: a town's notice board inside its gate	alive_jobs	notice_boards	the town's gate (SettlementPresence.GateOf) + 14 m in, 6 m aside
+Gameplay/Alive/NoticeBoards.cs	Place	2	engine	sp_npc_wait_wall where the player reads the board	alive_jobs	-	a use point, no mesh
+Gameplay/Alive/PhysicalIncidents.cs	Prop	1	state	a staged incident's props (bd_cartbroken_a, stone_pile_a ...)	alive_incidents	-	a random incident 220-320 m before the rider
+Gameplay/Alive/Places.cs	SetPoint	1	engine	sp_npc_wait_wall at the nearest place	alive_places	-	a use point, no mesh
+Gameplay/Alive/ShoreDressing.cs	Dress	1	fixed	fish_smoker_a, fishnet_a/b, hut_b_fishing, fish barrels on a fishing village's shore	alive_fishing_shore	shore	fishing villages (campaign village type with 'fish'); bank by Fishing.WaterEdge on the drawn ground and the water field (water_field_query: SEA the sea level, its waves not ported); Random(id.GetHashCode())
+Gameplay/Alive/SpiltGoods.cs	OnMissionTick	1	state	scattered goods where a caravan was beaten	caravan_spill	-	a map event's place, for some days
+Gameplay/Alive/TavernLife.cs	BoardCore	1	fixed	the culture's board game on a tavern table	alive_tavern	tavern_inns	the inn yards (tavern_inns) and shut-tavern yards (tavern_yards) ported; the board on a placed room's own table (SetupHall/room, TavernLife ~797) not yet
+Gameplay/Alive/TavernLife.cs	InnProp	1	fixed	bd_table_a, bd_chair_c, sp_npc_musicians_a in an inn's yard	alive_tavern_inns	tavern_inns	wilderness_sites inn rows: at + (heading from a hash of the id) * (radius + 7)
+Gameplay/Alive/TavernLife.cs	Music	1	engine	sp_npc_musicians_a in a tavern	alive_tavern	-	a use point, no mesh
+Gameplay/Alive/TavernLife.cs	Prop	1	fixed	bd_table_a, two bd_chair_c before a shut tavern's door	alive_tavern_yard	tavern_yards	yard_tables_<w>.tsv, else the door frame + 6 m out, 5 m aside
+Gameplay/Alive/TavernLife.cs	SetupInn	1	engine	sp_npc_musicians_a in an inn's room	alive_tavern_inns	-	a use point, no mesh
+Gameplay/Alive/TownEvents.cs	Prop	1	state	an event's props (stone_pile_a ...)	alive_events	-	a wedding, funeral or such the campaign made, at the family seat
+Gameplay/Alive/Triumph.cs	AddCart	1	state	banners and spoils on a triumph's cart	triumph	-	a battle won or a town taken
+Gameplay/Alive/Triumph.cs	Dress	1	state	banners along the procession	triumph	-	the procession's route, while it runs
+Gameplay/Alive/Wayside.cs	Prop	1	fixed	carts, sacks, logs, a trough, a tale's own props at a wayside find	alive_wayside	wayside	Wayside.Plan in float32 (pass 1 farthest first, pass 2 the town roads; none with land_finds_from_state and a land_places table) and the plain Lay, Random(id.GetHashCode()); a tale's look, what a tale's end left and the land's event props are state
+Gameplay/Alive/WorkLife.cs	Instantiate	1	fixed	a work spot's prefab (wash, anvil, well, field work)	alive_work	work_life	the settlements' native_spots work spots, the union of hours and seasons, and their props; the field work sites (WorkSites.Layout on the streamed ground) not yet
+Gameplay/Alive/WorkLife.cs	PlaceProp	1	fixed	bd_cloth_hanging_a, bd_plough_a, bd_hay_cart_b at village work	work_props	work_life	the settlements' native_spots work spots, the union of hours and seasons, and their props; the field work sites (WorkSites.Layout on the streamed ground) not yet
+Gameplay/Alive/WorkshopLook.cs	Apply	1	state	a workshop type's stall props in place of shop_prop_* pieces	workshop_look	-	the campaign's Town.Workshops types pick the prefab
+Gameplay/Alive/WoodChop.cs	Place	1	engine	the native lumberjack use point (sp_npc_villager_lumberjack) by a village	alive_woodchop	-	use point only; the block is Prop 1
+Gameplay/Alive/WoodChop.cs	Prop	1	fixed	a chopping block, a log pile and split wood at a village yard	alive_woodchop	-	a spot by each village's centre (WoodChop.FindSpot), facing the village, WoodChopRules' offsets; ported when alive_woodchop ships
+Gameplay/Ambush/Ambushes.cs	Dress	1	fixed	bd_cartbroken_a/c, crates, fire_stones_bonfire at an ambush site	ambushes	ambushes	AmbushSites.Lurks (ambush_lurks=1): land_places lurks on a built road, sorted by flow (List.Sort ported); Random(id * 7919). The ground scan (ambush_lurks=0) is not ported
+Gameplay/Baggage/CartRig.cs	Create	1	state	bd_cart_a, a cart rig's body	-	-	its callers' state (a baggage train, a funeral, a triumph, town hours)
+Gameplay/Baggage/CartRig.cs	Create	2	state	bd_cart_wheel_a (left)	-	-	as Create 1
+Gameplay/Baggage/CartRig.cs	Create	3	state	bd_cart_wheel_a (right)	-	-	as Create 1
+Gameplay/Cameras/FreeCameraOrders.cs	ShowFlag	1	state	order_flag_a at an ordered point	free_camera_orders	-	the player's order in a battle
+Gameplay/Camp/AiCamps.Sites.cs	PlaceSome	1	state	a lord's camp: tents, fires, pots, torches	party_camp	-	a lord's party halted at night: where it stands
+Gameplay/Camp/AiCamps.cs	Place	1	state	tents at a lord's camp	party_camp	-	a lord's party halting at dusk
+Gameplay/Camp/PlayerCamp.cs	OnMissionTick	1	state	the player's camp: tents, fire	camp_life	-	the player camping on the map
+Gameplay/Companions/Campfire.cs	LayFire	1	state	burning_campfire before the player	-	-	a companion talk at the player's place
+Gameplay/Hideouts/HideoutPresence.Alarm.cs	SignalTick	1	state	sp_npc_wait_wall signal point at a hideout	hideout_signal	-	the player's hideout fight
+Gameplay/Interiors/InteriorFloor.cs	Hs	1	world	a dungeon interior's floor tiles	interiors	-	the room's .floor grid (stream_interiors.py); the room is T2's (rooms.py)
+Gameplay/Interiors/InteriorLoader.cs	ImportCombined	1	engine	holder for an interior's combined navmesh faces	interiors	-	navmesh holder
+Gameplay/Interiors/InteriorLoader.cs	ImportNav	1	engine	holder for an interior's navmesh	interiors	-	navmesh holder
+Gameplay/Interiors/PortalDoors.cs	MakeLeaf	1	outside	hut_door_a, a door leaf on a doorway	portal_doors	-	part of a portal doorway's view: the leaf is scaled to the doorway's quad and swung by how near the player is (p.Open), as the Quad row
+Gameplay/Interiors/PortalDoors.cs	Quad	1	outside	a doorway's plane showing the room beyond	portal_doors	-	a view of the room drawn on the door (render-only)
+Gameplay/Naval/CoastWrecks.cs	OnShipSunk	1	state	flotsam (barrels, crates, planks)	naval_shipwrecks	-	a ship sunk at sea
+Gameplay/Naval/CoastWrecks.cs	Place	1	fixed_gap	a hull driven up a beach (ship_a, ship_e, fishing_boat)	naval_shipwrecks	-	needs the navmesh offline: the shore search walks the navmesh (one hull per 1.5 km shore cell by a hash, found from terrain, water depth and navmesh)
+Gameplay/Naval/FishingFleets.cs	Show	1	fixed_gap	two or three fishing_boat off a fishing village, 5.5-19.5 h	naval_fishing_boats	-	needs the campaign map's naval navigation offline: NavalShore.FindWater keeps only water NavalAt accepts (NavigationHelper on the campaign map); the hash and the ring are portable
+Gameplay/Naval/NavalSpikeTest.cs	SpawnFleet	1	test	a ship behind the player	-	-	spike test word
+Gameplay/Party/PartyPresence.Prisoners.cs	NewLink	1	state	an iron chain between a captor and a prisoner	prisoner_column	-	the prisoners of a visible party
+Gameplay/Pb/PbArms.cs	Smoke	1	outside	pb_musket_effect: a musket shot's smoke at the muzzle (R-141)	pb_gun_company	-	a particle effect in the air for a few seconds where a musket fires: not a ground piece
+Gameplay/People/UsablePoints.cs	PlaceInto	1	world	native usable machines (benches, wells) with their visuals stripped	native_behaviours	-	native_props rows (the kit holds the pieces themselves)
+Gameplay/Raids/RaidPresence.cs	Place	1	state	fires and smoke at a raided village	raid_physical	-	a raid in progress
+Gameplay/Realm/PartyTracks.cs	Make	1	state	hoof and foot tracks where a party went	party_tracks	-	parties' movement
+Gameplay/Roads/Signposts.cs	Make	1	fixed	bd_pole_3m, a signpost's post	roads_signposts	signposts	the road graph's junctions of 3 or more roads and settlement gates
+Gameplay/Roads/Signposts.cs	Make	2	fixed	shop_sign__a boards on the post, one per branch (up to 3)	roads_signposts	signposts	as Make 1, each board along its branch
+Gameplay/Sieges/Breach/BreachNav.cs	ImportGroups	1	engine	holder for breach navmesh groups	siege_breach_points	-	navmesh holder
+Gameplay/Sieges/Breach/BreachPlan.cs	ShowGhost	1	state	a siege tower's or ladder's placement ghost	siege_breach_points	-	the player planning a breach
+Gameplay/Sieges/Breach/WallBreaches.cs	AddTarget	1	engine	an empty wall target for engines	siege_wall_damage	-	target holder, no mesh
+Gameplay/Sieges/Breach/WallBreaches.cs	RuntimeBreak	1	state	a broken wall's rubble	siege_wall_damage	-	a wall breached in a siege
+Gameplay/Sieges/SiegeCampVisible.cs	NewWorker	1	state	besiegers' work points (shovelling, digging, woodcutting)	siege_camp_visible	-	a besieging camp
+Gameplay/Sieges/SiegeCampVisible.cs	OnMissionTick	1	state	besiegers' tents, fires, crates, torches	siege_camp_visible	-	a besieged settlement and its besiegers
+Gameplay/Sieges/SiegeLayer.cs	ImportNav	1	engine	a navmesh holder	-	-	navmesh holder
+Gameplay/Survival/Gathering.cs	Build	1	fixed_gap	a foraging patch (cabbages, apples, mushrooms, plants)	alive_foraging	-	needs the campaign map's terrain type per face (and the season) offline: Random(a cell hash) per cell picks the patch by it
+Gameplay/Survival/Gathering.cs	Clump	1	fixed_gap	four more of the patch's prefab round it	alive_foraging	-	needs the campaign map's terrain type per face (and the season) offline: Random(a cell hash) per cell picks the patch by it
+Gameplay/WarMarks/BattleSites.cs	Make	1	state	war marks (wreckage, graves, burnt wood)	war_marks	-	battles, raids and retirements (BattleSites, Mounds, Repairs, Scars call it)
+Gameplay/WarMarks/Scars.cs	Apply	1	state	burnt houses in place of a looted village's	war_burned_swaps	-	a village looted or being raided
+Gameplay/Weather/RiverFloods.cs	Planes	1	state	flood sheets	floods	-	a thaw, rain or storm day (the sheets are river_flood_planes: W6 judges them)
+Gameplay/Wilderness/BeaconChain.cs	Make	1	state	burning_campfire_big and smoke at a beacon	beacon_chain	-	an enemy army near a signal station
+Gameplay/Wilderness/InnRooms.cs	ImportNav	1	engine	holder for an inn room's navmesh faces	inn_rooms	-	navmesh holder
+Gameplay/Wilderness/InnRooms.cs	Point	1	engine	sp_npc_wait_wall at an inn room's door	inn_rooms	-	a use point, no mesh
+Gameplay/Wilderness/InnRooms.cs	Show	1	fixed	an inn room's props (chairs, tables ...)	inn_rooms	-	cwe_inn_rooms.tsv rows in the inn's house frame (wilderness_sites)
+Gameplay/Wilderness/WildernessLife.cs	Props	1	fixed	tents, barrels, banners, a hitching rail, fires round a wilderness site; an inn's yard and night torches	wilderness	wilderness	wilderness_sites x, y, heading, radius: the golden-angle ring (a fort burnt, a camp pitched or a beacon lit: state)
+Gameplay/Wildlife/SkyBirds.cs	MakeBird	1	state	birds over the player	sky_birds	-	random spots round the player, by day
+Gameplay/Wildlife/WildlifeLogic.cs	PlaceFlock	1	state	gulls, crows, birds	wildlife	-	Random(cell hash ^ campaign day); hunting pressure
+Gameplay/World/CustomAssets.cs	AddExtras	1	world	a custom asset's moving parts	assets_moving_parts	-	custom_assets + RuntimeAssets (own.py)
+Gameplay/World/CustomAssets.cs	AddExtras	2	world	a custom asset's effects at its fx_ anchors	assets_effects	-	custom_assets' fx anchors (own.py markers)
+Gameplay/World/CustomAssets.cs	Spawn	1	world	a custom asset	-	-	custom_assets (own.py)
+Gameplay/World/CustomAssets.cs	SpawnAt	1	world	a runtime asset at a caller's frame (inn linings and floors)	inn_rooms	-	RuntimeAssets json at InnRooms' frame (with InnRooms.Show)
+Gameplay/World/CustomAssets.cs	SpawnAt	2	world	a runtime asset's stone_ effects at its fx anchors (children of the asset)	assets_effects	-	RuntimeAssets json fx anchors (own.py markers), at SpawnAt 1's frame
+Gameplay/World/FarShells.cs	Complete	1	engine	the parent of a far shell's chunk copies	far_shells	-	parent group; the shells are native_far_shells (kit.py)
+Gameplay/World/GroundPlates.cs	Create	1	world	ground plates	ground_plates	-	ground_plates tables (off in the profile)
+Gameplay/World/HearthSmoke.cs	Make	1	fixed	hearth smoke on a roof ridge	hearth_smoke	-	native_props house rows, the ridge from the meshes; by hour (a fixed roll per house)
+Gameplay/World/HearthSmoke.cs	Make	2	fixed	the same smoke as a particle system	hearth_smoke	-	as Make 1
+Gameplay/World/RoadRuts.cs	Create	1	world	road-rut decals	road_ruts	-	road_ruts tables
+Gameplay/World/SkyMarkers.cs	Create	1	outside	the pole star, a camera-facing sprite	pole_star	-	in the sky at night: light and sky are outside the inspector
+Gameplay/World/WaterRibbons.cs	Make	1	world	river ribbons	water_ribbons	-	water_ribbons (the inspector's water)
+Gameplay/World/WaterSpike.cs	Planes	1	test	a spike's water plane	water_spike_planes	-	a spike, off when its setting is empty
+Gameplay/World/WaterStreamer.cs	StreamTick	1	world	water sheets	-	-	water_planes (the inspector's water)
+NativeSettlementLoader.cs	CreateMeshEntity	1	world	a native settlement piece with no prefab	-	-	native_props and the stream packs (kit.py)
+NativeSettlementLoader.cs	ImportNavPiece	1	engine	holder for a settlement's navmesh piece	-	-	navmesh holder
+NativeSettlementLoader.cs	Vec3	1	world	a native settlement's prefab piece	-	-	native_props and the stream packs (kit.py)
+NavPool.cs	Create	1	engine	holder for a pooled navmesh tile	-	-	navmesh holder
+Gameplay/Naval/NavalBlockade.cs	Create	1	state	a besieging party's ship off a blockaded port (a visual ship)	naval_blockade	-	the siege and its besiegers' ships (SiegeEvent.IsBlockadeActive, their fleets): campaign state
+Gameplay/Naval/NavalPorts.cs	Create	1	state	a moored ship at a port's berth (the player's fleet, the shipyard's ships: a visual ship, bobbing)	-	-	which ships (Town.AvailableShips, the anchored fleet), their upgrades and damage (GetShipVisualSlotInfos, RandomValue, HitPoints) and the water height each frame: campaign state; the referee counts its subtree apart (run 20261128_191715, V7 port)
+Gameplay/Naval/Portage.cs	Show	1	state	the flagship hauled over land on portage (a visual ship)	-	-	the party's flagship and the player's track

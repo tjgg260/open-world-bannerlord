@@ -1,0 +1,82 @@
+# settlement_id	spot	scene_x	scene_y	scene_z	yaw_deg	pitch_deg	fov
+# Named cameras in each settlement's NATIVE scene coordinates (the eye, metres; yaw = compass bearing clockwise from +Y;
+# pitch up positive; fov = vertical degrees). AutoTestPair maps them into the world with frames.tsv. Epicrotea
+# (empire_town_g) spots chosen from the harvest (harvest/empire_town_g/entities.tsv, heights.bin), 2026-10-24:
+#   market  -- the market square: in the open at (528,439; ground 11.0, 10 m from the nearest house -- 531,437 put the
+#              world eye inside a house, 2026-10-24) looking south over the
+#              notables' square (sp_notables_parent 532.9,423.2) and the stall spots (sp_npc_examine_stall 520,413 / 520.7,419.6).
+#   gate    -- the main gate from outside: on the approach road 30 m out along the gatehouse axis (gatehouse
+#              empire_castle_gatehouse_a 461.4,374.8 f=(0.907,-0.42); outer gate 459.85,375.48 = the world gate mapped back),
+#              on the far bank (ground 3.7) looking over the bridge (bridge_phys 447.3,397.6) at the gatehouse.
+#   smithy  -- the smithy: 9 m in front of blacksmith_props (514.2,419.8 f=(-0.927,0.374); sp_blacksmith_with_smithing_machine
+#              510.2,419.9) looking back at it.
+#   harbour -- the quay under the north-west sea wall: on the wooden platform at port_a (477.3,502.9; planks z 1.5-1.8,
+#              walls empire_castle_wall_a 482,503) looking south-east up at the walls and the town.
+town_EN1	market	528.0	439.0	12.7	196	-4	60
+town_EN1	gate	432.6	388.1	5.5	115	4	60
+town_EN1	smithy	505.9	423.2	12.9	112	-4	55
+town_EN1	harbour	474.0	504.0	3.5	138	6	65
+town_EN1	bridge_n	451.0	419.8	1.8	202	-4	60
+town_EN1	bridge_s	434.3	379.1	1.3	22	-3	60
+town_EN1	wall_foot	486.7	410.4	10.7	276	-11	60
+town_EN1	terraces	528.5	400.1	11.9	103	-8	60
+town_EN1	road_out	374.9	387.5	3.3	98	2	60
+# The Battanian loop's countryside spots (S5, 2026-10-24): id town_B4 (Seonon) with an IDENTITY frame, so the spots are in world metres and the world half starts the mission at Seonon; eye = build 37's fine ground + 1.7 m.
+town_B4	forest_road	21379.0	24853.0	173.59	211	-4	60
+town_B4	forest_edge	21145.0	24379.0	154.86	103	-4	60
+town_B4	ford	22480.0	23650.0	90.30	190	-4	60
+# The fidelity audit's spots (S2, 2026-10-25; tools/design/FIDELITY_AUDIT.md):
+#   alley      -- a narrow street 20 m north of the market (13 houses within 7 m, no body within 2.5 m), looking down it.
+#   hall_door  -- 8 m in front of the lord's hall gate guard (sp_guard_lords_hall_gate 659.0,395.2), looking at the hall door.
+#   town_B4@gate gate -- Seonon (battania_town_b) at sp_outside_near_town_main_gate, looking at the outer gate 28 m away.
+#   castle_EN9 gate   -- empire_castle_g, 30 m out along the gate axis (outer gate 984.3,578.0), looking back at it.
+#   @bt046 / @bt033 / @bt031 -- the native battle terrains' battle centres (mean of their spawn paths), 1.7 m above ground,
+#              against a world spot of the same kind (S5's forest_road / forest_edge, a field 800 m south of Epicrotea).
+town_EN1	alley	518.0	458.0	12.8	144	-3	60
+town_EN1	hall_door	652.4	399.7	20.7	124	0	60
+town_B4@gate	gate	451.5	799.4	47.0	222	3	60
+castle_EN9	gate	1004.7	600.0	240.6	223	4	60
+town_B4@bt046	forest	1162.8	1188.9	g+1.7	188	-2	60
+town_B4@bt033	forest	502.5	490.5	g+1.7	344	-2	60
+town_EN1@bt031	field	414.5	598.4	g+1.7	6	0	60
+# Sargot (town_V1; tools/design/SARGOT_ROUTE.md; market, main_street, alley re-placed 2026-10-26 on native's navmesh,
+# 4 m+ from its edges and 6 m from awnings; walls_out inside the soft border): seven town spots in vlandia_town_e's own coordinates (harvest heights,
+# clear of bodies), six countryside spots against the battle scenes the campaign map names there (eyes 1.7 m above ground).
+town_V1	gate_out	1439.6	1537.2	322.8	229	3	60
+town_V1	gate_in	1406.4	1508.6	327.3	229	-2	60
+town_V1	main_street	1391.0	1445.0	339.0	20	-2	60
+town_V1	market	1220.0	1377.0	349.6	120	-4	60
+town_V1	hall_door	1293.4	1413.6	350.7	243	2	60
+town_V1	alley	1299.0	1496.0	343.5	60	-2	60
+town_V1	walls_out	1524.6	1610.5	312.7	229	5	60
+# road_in is an exception (coordinator, 2026-10-27): it stands on castle_village_V7_2's ground (60 m from its centre), the
+# gate approach the user rides every time. On village ground: judge ground and flora loosely against the battle scene.
+town_V1@road_in	road_in	911.8	894.0	g+1.7	136	-2	60
+town_V1@coast	coast	829.2	248.0	g+1.7	130	-2	60
+# coast_sky, coast_south (own sky lane, 2026-11-07): open sky over the sea (hill_view is forest in today's world).
+town_V1@coast	coast_sky	829.2	248.0	g+1.7	130	10	60
+town_V1@coast	coast_south	829.2	248.0	g+1.7	180	26	60
+# hill_view moved 23 m (S5, 2026-10-31): the flora fix puts a spruce 1.1 m from the old eye (925.6, 620.6) in every season. Now 6.6 m from every tree spot, 12.5 m to the first one in view.
+town_V1@hill_view	hill_view	930.8	642.8	g+1.7	270	-4	60
+# hill_sky, hill_south (own sky lane, 2026-11-07): the hill_view eye pitched up into open sky, west and toward the noon sun.
+town_V1@hill_view	hill_sky	930.8	642.8	g+1.7	270	12	60
+town_V1@hill_view	hill_south	930.8	642.8	g+1.7	180	22	60
+town_V1@field	field	1289.4	1118.0	g+1.7	10	-2	60
+# field_sun (own sky lane, 2026-11-06): the field eye turned to native's noon sun (bearing 101, elevation 42.8), the disc 13 deg above the centre.
+town_V1@field	field_sun	1289.4	1118.0	g+1.7	101	30	60
+# forest_edge is OUTSIDE the battle-stamp pilot (3.44 km from Sargot; the pilot's overlays are fully back by 3.3 km): the old
+# campaign rules (campaign forests, Mountain rule, slope rock), no tile flora. Kept for comparison with the five spots inside (S5, 2026-10-27).
+town_V1@forest_edge	forest_edge	739.2	468.0	g+1.7	60	-2	60
+town_V1@village	village	335.6	700.6	g+1.7	100	-2	60
+# town_V6 gate_out: on sp_outside_near_town_main_gate, the outer gate 21.5 m away on the spawn's own facing (36 deg), as
+# Sargot's gate_out; for build 49's level-1 walls (native half with pairwall:-).
+town_V6	gate_out	692.4	788.9	6.6	36	3	60
+town_B4@fsv	wood	745.5	367.1	g+1.7	0	0	60
+town_B4@fsv	dense	649.5	415.1	g+1.7	0	0	60
+town_B4@fsv	open	829.5	427.1	g+1.7	0	0	60
+# Region one (S2, 2026-11-07; REGION_SARGOT.md box 2): Charas (town_V7, vlandia_town_g) and Talivel Castle (castle_V7,
+# vlandia_castle_005a), from the native scenes' own spawn points: gate_out at sp_outside_near_town_main_gate / sp_player_outside
+# facing the gatehouse (24 m / 43 m ahead), Charas' market on the bazaar square east of sp_player (shop props 1342-1365, 1589-1610).
+town_V7	gate_out	1292.7	1650.5	306.0	164	3	60
+town_V7	market	1325.0	1592.0	g+1.7	79	-2	60
+castle_V7	gate	794.9	603.9	11.8	323	3	60

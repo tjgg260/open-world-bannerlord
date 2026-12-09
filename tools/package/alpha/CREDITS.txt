@@ -1,0 +1,50 @@
+OPEN WORLD BANNERLORD -- 0.2 ALPHA -- credits and licences
+=======================================================
+
+Mount & Blade II: Bannerlord and the War Sails DLC are the work and property of TaleWorlds Entertainment. This is an
+unofficial fan-made modification. It is not made, endorsed or supported by TaleWorlds. It needs the game and the DLC
+and does nothing without them.
+
+What this package contains
+--------------------------
+* The mod's own code (CalradiaWorldEngine.dll), interface layouts, text and building designs.
+* World data made by the mod's build tools FROM the game's own campaign map and scenes: terrain heights and ground
+  paint, lists of where the game's own objects stand (by name), navigation meshes, baked light probes, flora maps,
+  and still pictures of the game's interiors used behind doorways. The game's models, textures, sounds and
+  animations are NOT in the package: the world refers to them by name and the game supplies them.
+* Synthetic voice clips (1,583 short clips in 0.2, ModuleData\Voice) for some of the mod's own lines in Sargot. They were
+  generated for this mod with the VoxCPM2 text-to-speech model (OpenBMB, Apache-2.0 licence), each voice designed from
+  a written description: no actor was recorded and no real person's voice was cloned. The mouth-movement data was
+  made from the clips with Rhubarb Lip Sync (Daniel S. Wolf, MIT licence). Neither tool is included.
+* No third-party art or animation, and no other sound, in the mod's own folder.
+* A download that also holds the folder Modules\CalradiaWorldEngineAnimals ("Calradia World Engine: Animals (by
+  Artem)") carries animals by Artem (ArtemsHunts), used with permission: his red deer, wild boar, wolf and bear from
+  ArtemsHunts 1.2.0 (models, skeletons, animations and sounds), with data files of our own that name them. It holds no
+  code; its README.md says how to tick it and how to turn it off.
+* Letters carried by a companion are from Nuntius: Living Letters by FrannCC, used with permission: the idea, and the
+  use of the game's own reading scroll (carry_scroll, with the anim_reader clip) for a letter. The rest is built on this
+  mod's own systems; none of Nuntius's files is included.
+* Five siege-works arrangements from Persistent Bannerlord, by the Persistent Bannerlord team, used with their
+  permission (Prefabs\pb_siege_works.xml: earth baskets, earth sacks, a builder's kit, a pavise and a timber
+  watchtower). They are layouts of the game's own models; no art of theirs is included.
+
+* Ideas from ProceduralScenes by Bloc: the idea only; no files of his are included.
+* FrannCC, author of Nuntius: Living Letters: the concept of letters carried by a companion, used with permission (see
+  above). Letters are not part of 0.2 unless its release notes say so.
+* Synthetic voices: ALL spoken lines in the package, including ambient talk you overhear, are synthetic (VoxCPM2). There are
+  1,583 clips.
+
+What it needs but does not contain
+----------------------------------
+* Harmony for Bannerlord (Bannerlord.Harmony, by the BUTR team), which packages Harmony by Andreas Pardeike. Both are
+  under the MIT licence. Get it from Nexus Mods or the Steam Workshop.
+
+How it touches the game
+-----------------------
+* No game file is changed or replaced. The mod patches a small number of engine routines IN MEMORY while the game
+  runs (for example the limits on how many characters a scene may hold). Each patch checks the exact game build
+  first and stays off on any other build, and each has its own switch in battle_settings.txt.
+
+Terms
+-----
+This alpha is shared for testing. Please do not re-upload it elsewhere.

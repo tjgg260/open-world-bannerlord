@@ -1,0 +1,9 @@
+# P5's list (R-132 M6, plan 8.1 P5): emitter kinds by the kit's marker name, the most per square km of the world, and their hours.
+# Starting values (RULES.md); the packs carry no hours, so every emitter runs all day: hours here say what the kind should be.
+# Rows are tried in order; the first match counts. label	regex	per_km2	hours	why
+torch	torch|prt_torch|sparks	40	night	settlement lights: walls, gates and streets (native towns carry 300-900 each)
+fire	campfire|fire|burning|brazier|candle	10	all	hearths, camps and burnings
+smoke	smoke|flue	5	all	chimneys, camp smoke and our outskirts smoke (--window-smoke)
+mist	exponential_dust|fog|mist|haze	1	dawn	low haze in hollows (--window-mist); over 1 per km2 a fog bank (vc10's 1,078 new emitters)
+dust	dust	12	day	dust motes on dry open ground (--window-dust: 2 dust_a per dust_spawner_a)
+water	splash|foam|waterfall|spray|ripple	20	all	falls, foam and boats

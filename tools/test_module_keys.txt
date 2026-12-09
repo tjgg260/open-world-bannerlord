@@ -1,0 +1,7 @@
+# Keys a test module's package battle_settings.txt may set (tools/check_test_module_settings.py; relay 2026-11-30).
+# Test-only keys only: nothing a player gets. Every feature switch comes from the DLL's embedded profile
+# (CalradiaWorldEngine/battle_settings.shipping.txt); a run changes one with set: words in its run file.
+# A load-time test lever that set: words reach too late may be added here, one per line, with its owner and why.
+castle_bribe_auto   # tests only: a castle's gate bribe paid without asking (check_settings_profile SKIP)
+long_frame_ms       # the route tests' long-frame mark (check_settings_profile SKIP)
+terrain_lod_fine_scale   # S5 12-01: load-time (SettingsLoadTime Fixed), the 15a pair arms differ only in it; set: reaches it too late

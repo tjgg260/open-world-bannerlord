@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module>
+  <!-- Load right after the Bannerlord.* libraries and before every other author's mod: it hands the game 1.5.7 rewrites of
+       the allowlisted DLLs as they load (src/CompatSubModule.cs). Personal-use interop; not in a release package until
+       each listed mod's licence is checked (tools/design/MOD_AUDIT.md §9). -->
+  <Name value="Calradia World Engine: mod compatibility (1.5.7)"/>
+  <Id value="CalradiaWorldEngine.Compat"/>
+  <Version value="v0.0.1"/>
+  <SingleplayerModule value="true"/>
+  <MultiplayerModule value="false"/>
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony"/>
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="CalradiaWorldEngine.Compat"/>
+      <DLLName value="CalradiaWorldEngine.Compat.dll"/>
+      <SubModuleClassType value="CalradiaWorldEngine.Compat.CompatSubModule"/>
+      <Tags/>
+    </SubModule>
+  </SubModules>
+</Module>

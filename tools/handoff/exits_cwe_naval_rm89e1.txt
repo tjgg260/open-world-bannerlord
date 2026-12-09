@@ -1,0 +1,14 @@
+build_cwe_naval_rm89e1.log: exit 0
+stream_cwe_naval_rm89e1.log: exit 0
+spots_cwe_naval_rm89e1.log: exit 0
+alleys_cwe_naval_rm89e1.log: exit 0
+workshops_cwe_naval_rm89e1.log: exit 0
+shiplanes_cwe_naval_rm89e1.log: exit 0
+doors_cwe_naval_rm89e1.log: exit 1
+interiors4_cwe_naval_rm89e1.log: exit 0
+interiors_cwe_naval_rm89e1.log: exit 0
+sieges_cwe_naval_rm89e1.log: exit 0
+gates_cwe_naval_rm89e1.log: exit 0
+written_cwe_naval_rm89e1.log: exit 0
+stats_cwe_naval_rm89e1.log: exit 0
+oddity_cwe_naval_rm89e1.log: exit 0

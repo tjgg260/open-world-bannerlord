@@ -1,0 +1,388 @@
+# Ambient talk (R-94, tools/design/AMBIENT_TALK.md): what townsfolk say to each other and to the player, in passing.
+# Columns: set, kind (convo/bark/hawk), part (open/body/close for a conversation, line for a bark or call), speaker (A/B, body
+# lines only), roles (who may say it: towns, merchant, guard, keeper, any; a body line "A roles/B roles"), when (world tags,
+# section 4: tokens all hold, a|b either, !a not; - always), text. No names, no {variables}: lines speak without them.
+# Voiced by tools/voice/ambient_pack.py in every voice whose role fits. The Khuzait table: steppe riders and settled townsfolk.
+set	kind	part	speaker	roles	when	text
+open	convo	open		towns,merchant	morning	Morning. The dust is already up.
+open	convo	open		towns,merchant	-	There you are.
+open	convo	open		towns,merchant	-	You look weary.
+open	convo	open		towns	-	Have you heard?
+open	convo	open		towns,merchant	!night	Busy day in the yards.
+open	convo	open		towns	-	Well, look who rides in.
+open	convo	open		towns,merchant	rain	Mud to the knee, this weather.
+open	convo	open		towns,merchant	evening|night	Still about at this hour?
+open	convo	open		towns	-	A word, if you can spare it.
+open	convo	open		merchant	-	Back again, are you?
+open	convo	open		towns,merchant	cold	Cold enough to split stones.
+open	convo	open		towns,merchant	hot	This heat will kill the grass.
+close	convo	close		towns,merchant	-	Well. Ride safe.
+close	convo	close		towns,merchant	-	I should get back to the herd.
+close	convo	close		towns	-	We will see. We will see.
+close	convo	close		towns,merchant	-	The Sky keep you.
+close	convo	close		towns	-	Keep it to yourself.
+close	convo	close		towns,merchant	-	Enough talk. The work waits.
+close	convo	close		towns,merchant	snow	Get out of this snow, at least.
+close	convo	close		towns,merchant	evening|night	Go home, then. Night comes fast.
+small_bread	convo	body	A	towns/towns,merchant	-	The flour has gone up again. A coin more than last month.
+small_bread	convo	body	B	towns/towns,merchant	-	The caravans are late, that is why. Everyone is holding back.
+small_bread	convo	body	A	towns/towns,merchant	-	My little ones do not care why. They want filling.
+small_mutton	convo	body	A	towns/towns	-	Did you see the sheep the riders drove in this morning?
+small_mutton	convo	body	B	towns/towns	-	Fat ones. They will fetch a good price at the pens.
+small_mutton	convo	body	A	towns/towns	-	Fat for them. We settled folk get the lean ones and the bill.
+small_felt	convo	body	A	towns/merchant	!night	How much for this felt?
+small_felt	convo	body	B	towns/merchant	!night	For you, nine. The wool is from the high pasture.
+small_felt	convo	body	A	towns/merchant	!night	Nine! I could beat my own for less.
+small_neighbour	convo	body	A	towns/towns	day|evening	Our neighbour's boy has gone off to ride with the host.
+small_neighbour	convo	body	B	towns/towns	day|evening	Has he? And his father with no one for the carts.
+small_neighbour	convo	body	A	towns/towns	day|evening	He says there is more silver in a saddle than a workshop.
+small_fever	convo	body	A	towns/towns	-	My mother has the fever again. Third night now.
+small_fever	convo	body	B	towns/towns	-	Boil the water and keep her warm. It is all we can do.
+small_fever	convo	body	A	towns/towns	-	I have burned the herbs. I have prayed as well. Nothing changes.
+small_wedding	convo	body	A	towns/towns	day	Did you go to the wedding feast beyond the wall?
+small_wedding	convo	body	B	towns/towns	day	I did. They roasted four sheep and the kumis never ran dry.
+small_wedding	convo	body	A	towns/towns	day	Our people marry quieter. Not so many horses in the lane.
+small_tents	convo	body	A	towns/towns	-	The felt tents are crowding the south wall again.
+small_tents	convo	body	B	towns/towns	-	They were here before the wall was mended. They will be here after.
+small_tents	convo	body	A	towns/towns	-	It is their right, they say. They are the ones who hold the sword.
+small_winter	convo	body	A	towns/towns	cold|snow	I do not like the look of that sky. A hard winter is coming.
+small_winter	convo	body	B	towns/towns	cold|snow	The old herders say the same. They are bringing the flocks down early.
+small_winter	convo	body	A	towns/towns	cold|snow	Then we pay twice for firewood. Dung is for the riders.
+small_prayer	convo	body	A	towns/towns	day	I left a scrap of felt at the stone for the Sky.
+small_prayer	convo	body	B	towns/towns	day	Does it do any good?
+small_prayer	convo	body	A	towns/towns	day	It does no harm. And my grandfather did it, and his.
+small_saddles	convo	body	A	towns/merchant	day	This stitching is loose. You call it a saddle?
+small_saddles	convo	body	B	towns/merchant	day	It is a saddle that has crossed the steppe twice. Look at the leather.
+small_saddles	convo	body	A	towns/merchant	day	Look at the girth. I want it tight, or I want my coin back.
+small_wolves	convo	body	A	towns/towns	evening|night	They say wolves took two lambs from the east pen.
+small_wolves	convo	body	B	towns/towns	evening|night	Two? I heard six, and a dog.
+small_wolves	convo	body	A	towns/towns	evening|night	The herders are out with torches. Do not wander past the wall tonight.
+small_sons	convo	body	A	towns/towns	-	Your boy is growing quick. Does he ride yet?
+small_sons	convo	body	B	towns/towns	-	Since he could walk. Born in a saddle, the riders say.
+small_sons	convo	body	A	towns/towns	-	Then he will be gone by spring, and we will bring the harvest in alone.
+small_water	convo	body	A	towns/towns	hot	The well is low again this summer.
+small_water	convo	body	B	towns/towns	hot	The riders water their horses at the river and leave us the dregs.
+small_water	convo	body	A	towns/towns	hot	Say that louder and you will hear what they say back.
+small_silk	convo	body	A	towns/merchant	day	That cloth is finer than anything in the yards.
+small_silk	convo	body	B	towns/merchant	day	It came with the caravan from the far east, under the khan's seal.
+small_silk	convo	body	A	towns/merchant	day	Then the seal is worth more than the cloth.
+news_levy	convo	body	A	towns/towns,merchant	war	They say the khan is calling up every rider again.
+news_levy	convo	body	B	towns/towns,merchant	war	Every one? Then the herds are left to the boys and the old.
+news_levy	convo	body	A	towns/towns,merchant	war	And the war takes them all the same, whichever way you ride.
+news_tribute	convo	body	A	towns/towns	war|unrest	The collectors came for the war tribute this morning.
+news_tribute	convo	body	B	towns/towns	war|unrest	How much?
+news_tribute	convo	body	A	towns/towns	war|unrest	Twice the last. And they counted every head in the house.
+news_muster	convo	body	A	towns/towns,merchant	war	The horse archers have been gathering since dawn on the plain.
+news_muster	convo	body	B	towns/towns,merchant	war	I counted ten banners and then stopped.
+news_muster	convo	body	A	towns/towns,merchant	war	Pray they ride away from us, and not toward.
+news_walls	convo	body	A	towns/towns	siege	They have shut the gates. Nobody in, nobody out.
+news_walls	convo	body	B	towns/towns	siege	How long will the grain last?
+news_walls	convo	body	A	towns/towns	siege	Past the first snow. After that, I do not like to think.
+news_rider_back	convo	body	A	towns/towns	battle	A rider came in at midnight with an arrow in his shoulder.
+news_rider_back	convo	body	B	towns/towns	battle	Did he say where?
+news_rider_back	convo	body	A	towns/towns	battle	Only that the horses came back with empty saddles.
+news_steppe_fight	convo	body	A	towns/towns	battle	They say the fight on the steppe lasted till dusk.
+news_steppe_fight	convo	body	B	towns/towns	battle	Who held the field?
+news_steppe_fight	convo	body	A	towns/towns	battle	The ravens, mostly. Both sides left their dead.
+news_raid_herd	convo	body	A	towns/towns	raid	The villages are burning again. Whole herds driven off.
+news_raid_herd	convo	body	B	towns/towns	raid	Whose riders?
+news_raid_herd	convo	body	A	towns/towns	raid	It does not matter. Smoke looks the same.
+news_famine	convo	body	A	towns/merchant	famine	Grain at that price? You should be ashamed.
+news_famine	convo	body	B	towns/merchant	famine	There is none coming in. The caravans will not cross the burnt land.
+news_famine	convo	body	A	towns/merchant	famine	Then folk will go hungry and remember who grew fat.
+news_famine_flock	convo	body	A	towns/towns	famine	The flocks are thin. The herders are eating the weak ones.
+news_famine_flock	convo	body	B	towns/towns	famine	Mine ate the last of the dried curd yesterday.
+news_famine_flock	convo	body	A	towns/towns	famine	The khan's tax-takers will still count what is not there.
+news_famine_kin	convo	body	A	towns/towns	famine|poor	Half the lane has gone out to the steppe to beg from the herders.
+news_famine_kin	convo	body	B	towns/towns	famine|poor	Will they be fed?
+news_famine_kin	convo	body	A	towns/towns	famine|poor	The herders have little to give. But they do not turn a child away.
+news_unrest	convo	body	A	towns/towns	unrest	The yards are muttering. Too many taxes, too few riders in the streets.
+news_unrest	convo	body	B	towns/towns	unrest	Careful. The noyan's men have ears everywhere.
+news_unrest	convo	body	A	towns/towns	unrest	Let them listen. A stomach has no loyalty.
+news_riot	convo	body	A	towns/towns	riot	They have broken the grain store's door.
+news_riot	convo	body	B	towns/towns	riot	And the riders?
+news_riot	convo	body	A	towns/towns	riot	Watching from their horses. Laughing, I think.
+news_festival	convo	body	A	towns/towns	festival	The feast days are here. Will you go to the wrestling?
+news_festival	convo	body	B	towns/towns	festival	I will, with a full skin of kumis.
+news_festival	convo	body	A	towns/towns	festival	The riders will win. They always do.
+news_prosper	convo	body	A	towns/towns,merchant	prosper	It has been a good year for the caravans.
+news_prosper	convo	body	B	towns/towns,merchant	prosper	Wool, hides, horses all up. Even the tax collector smiles.
+news_prosper	convo	body	A	towns/towns,merchant	prosper	Do not say so loud. The Sky listens for such boasts.
+news_poor	convo	body	A	towns/towns	poor	Not a coin in the market this month.
+news_poor	convo	body	B	towns/towns	poor	The riders took their spoils elsewhere.
+news_poor	convo	body	A	towns/towns	poor	And left us the dust. A poor khan feeds a poor city.
+news_rumour_war	convo	body	A	towns/towns,merchant	war	A rider says the khan means to take another city before winter.
+news_rumour_war	convo	body	B	towns/towns,merchant	war	He says that every spring. Which city?
+news_rumour_war	convo	body	A	towns/towns,merchant	war	He did not say. The horses know. Ask them.
+news_siege_camp	convo	body	A	towns/towns	siege	The besiegers have pitched their felt tents on the hill.
+news_siege_camp	convo	body	B	towns/towns	siege	They eat our mutton and drink our wells.
+news_siege_camp	convo	body	A	towns/towns	siege	They will outwait us. Patience is their only wall.
+news_raid_road	convo	body	A	towns/merchant	raid	Raiders hit the caravan on the east road. Everything gone.
+news_raid_road	convo	body	B	towns/merchant	raid	Then the price of everything just doubled.
+news_raid_road	convo	body	A	towns/merchant	raid	Doubled and trebled. Bring a bigger purse.
+small_peace	convo	body	A	towns/towns	peace	It has been quiet since the khan came home.
+small_peace	convo	body	B	towns/towns	peace	Quiet like a drawn bow. I would not trust it.
+small_peace	convo	body	A	towns/towns	peace	Still. Better a drawn bow than a loosed arrow.
+small_peace2	convo	body	A	towns/towns,merchant	peace	With the roads open the merchants are flooding in.
+small_peace2	convo	body	B	towns/towns,merchant	peace	Good. My stall has not been this crowded in years.
+small_peace2	convo	body	A	towns/towns,merchant	peace	Enjoy it. The khan is always restless once the feast is over.
+bark_plain	bark	line		towns	morning|day	Good day to you.
+bark_plain	bark	line		towns	-	Mind the horses.
+bark_plain	bark	line		towns	-	May the Sky be kind to you.
+bark_plain	bark	line		towns	stranger	You are not one of ours.
+bark_plain	bark	line		towns	evening|night	Late to be wandering.
+bark_plain	bark	line		towns	rain	Wet enough for you?
+bark_plain	bark	line		towns	night	The dogs will find you, out at this hour.
+bark_plain	bark	line		towns	cold	Bitter day.
+bark_plain	bark	line		towns	hot	Find some shade. This sun is cruel.
+bark_plain	bark	line		towns	-	Walk wide of the herd.
+bark_armed	bark	line		towns,merchant	armed	Keep that blade sheathed in the market.
+bark_armed	bark	line		towns,merchant	armed	Easy with the steel.
+bark_armed	bark	line		towns,merchant	armed	The riders do not like strangers who carry swords.
+bark_mounted	bark	line		towns,merchant	mounted	Mind your horse in the lanes.
+bark_mounted	bark	line		towns,merchant	mounted	A fine animal. Better than you deserve.
+bark_mounted	bark	line		towns,merchant	mounted	You ride like a steppe man. Almost.
+bark_fame	bark	line		towns,merchant	fame1	Someone said you were worth knowing.
+bark_fame	bark	line		towns,merchant	fame2|fame3	That is the one the riders talk about.
+bark_fame	bark	line		towns,merchant	fame2	I have heard your name round the fires.
+bark_fame	bark	line		towns,merchant	fame3	Is it true, what they sing about you?
+bark_fame	bark	line		towns,merchant	fame3	The khan himself would want to meet you.
+bark_noble	bark	line		towns,merchant	noble	Lord. Lady.
+bark_noble	bark	line		towns,merchant	noble	Peace on your tents.
+bark_crime	bark	line		towns	crime	Keep away from me.
+bark_crime	bark	line		towns	crime	The noyan's men are looking for you.
+bark_crime	bark	line		towns	crime	Thief! Or worse. I do not care.
+bark_crime	bark	line		towns	crime	You are wanted. Do not look at me.
+bark_news	bark	line		towns,merchant	war	Have you come to fight, or to run?
+bark_news	bark	line		towns,merchant	war	The riders are gone. The town is nervous.
+bark_news	bark	line		towns,merchant	famine	Spare a handful of grain?
+bark_news	bark	line		towns,merchant	famine	Hungry times. Do not stare at my pot.
+bark_news	bark	line		towns,merchant	poor	The poor are ignored here. You, too, by the look of you.
+bark_news	bark	line		towns,merchant	stranger	Settled folk or steppe folk? You look neither.
+bark_news	bark	line		towns,merchant	rain|cold	You look like a drowned dog.
+bark_news	bark	line		towns,merchant	night	Even the sentry dogs are asleep.
+bark_news	bark	line		towns,merchant	-	The wind is rising. Mind your tent.
+bark_news	bark	line		towns,merchant	fame1	You have a name, I think.
+bark_news	bark	line		towns,merchant	noble	The khan's grace upon you.
+bark_news	bark	line		towns,merchant	stranger	Come to buy, or to look?
+bark_news	bark	line		towns,merchant	hot	Dust and heat. Drink before you faint.
+bark_news	bark	line		towns,merchant	rain	At least the grass will drink.
+bark_news	bark	line		towns,merchant	-	Fair weather to you.
+guard_watch	bark	line		guard	crime	Stop. You are wanted by the noyan.
+guard_watch	bark	line		guard	crime	Put down your weapon and come with us.
+guard_watch	bark	line		guard	crime	Do not run. You will not outride my men.
+guard_watch	bark	line		guard	crime	Your sort is not welcome in this town.
+guard_watch	bark	line		guard	armed	Sheath the blade or I will have it from you.
+guard_watch	bark	line		guard	armed	No drawn steel inside the walls.
+guard_watch	bark	line		guard	night	Curfew. Go home.
+guard_watch	bark	line		guard	night	What are you doing out after dark?
+guard_watch	bark	line		guard	night	The gates are barred. Move along.
+guard_watch	bark	line		guard	war	The khan's riders hold this town. Remember it.
+guard_watch	bark	line		guard	war	Keep your head down and your mouth shut. War is on.
+guard_watch	bark	line		guard	noble	Lord. The watch is at your service.
+guard_watch	bark	line		guard	stranger	State your business here.
+guard_watch	bark	line		guard	stranger	Strangers pay a toll at the gate. Did you pay?
+guard_watch	bark	line		guard	-	Move along.
+guard_watch	bark	line		guard	-	Nothing to see. Be on your way.
+guard_watch	bark	line		guard	rain	Poor weather for a patrol. Poorer for you.
+guard_watch	bark	line		guard	cold	Cold post, this.
+guard_watch	bark	line		guard	unrest	There will be trouble tonight. Do not be in the street.
+guard_watch	bark	line		guard	riot	The yards are shut. Go home.
+guard_watch	bark	line		guard	mounted	Dismount in the market.
+guard_watch	bark	line		guard	fame3	I know who you are. Do not cause trouble.
+guard_watch	bark	line		guard	famine	The grain stores are guarded. Do not get ideas.
+guard_watch	bark	line		guard	siege	Stay off the wall. Orders.
+guard_watch	bark	line		guard	hot	Move into the shade, and do not argue.
+hawk_mutton	hawk	line		merchant	market|day	Fat mutton, fresh from the pens!
+hawk_kumis	hawk	line		merchant	market|day	Kumis! Sour and strong, from the best mares!
+hawk_curd	hawk	line		merchant	market|morning	Dried curd, will keep all winter!
+hawk_felt	hawk	line		merchant	market|day	Good felt, thick and warm! Keeps out the wind!
+hawk_saddle	hawk	line		merchant	market|day	Saddles, bridles, stirrups! Made for the long ride!
+hawk_arrows	hawk	line		merchant	market|day	Arrows! Straight shafts, hard heads!
+hawk_horse	hawk	line		merchant	market|day	Horses! Sound wind, good legs, no vice!
+hawk_hide	hawk	line		merchant	market|day	Hides, tanned and soft! Fit for a noyan!
+hawk_rope	hawk	line		merchant	market|day	Horsehair rope! Will not rot in the wet!
+hawk_silk	hawk	line		merchant	market|day	Silk from the caravans! Fine as a spider's thread!
+hawk_leaf	hawk	line		merchant	market|day	Pressed leaf, a brick for the road!
+hawk_cheese	hawk	line		merchant	market|morning	Cheese, hard as stone and sweet as the grass!
+hawk_bread	hawk	line		merchant	market|morning	Flat bread, hot from the oven!
+hawk_salt	hawk	line		merchant	market|day	Salt for the herds! Salt for the pot!
+hawk_fur	hawk	line		merchant	market|cold	Fox and wolf furs! Warm against the frost!
+hawk_bow	hawk	line		merchant	market|day	Bows of horn and sinew! Pull one and feel it!
+hawk_blade	hawk	line		merchant	market|day	Curved blades, well balanced for the saddle!
+hawk_boots	hawk	line		merchant	market|day	Boots of felt and leather, for the cold!
+hawk_dung	hawk	line		merchant	market|day	Dried dung, a bundle for the fire!
+hawk_bone	hawk	line		merchant	market|day	Bone dice and knuckle bones, three for a coin!
+tavern_gossip	convo	body	A	towns/towns	tavern evening	The khan's riders drank the cellar dry last night.
+tavern_gossip	convo	body	B	towns/towns	tavern evening	They pay in silver, and they pay well.
+tavern_gossip	convo	body	A	towns/towns	tavern evening	They also break chairs. Count the cost.
+tavern_old	convo	body	A	towns/towns	tavern night	My grandfather remembered when this was only grass and tents.
+tavern_old	convo	body	B	towns/towns	tavern night	And now it is walls and taxes.
+tavern_old	convo	body	A	towns/towns	tavern night	The grass was better. At least it did not ask for tribute.
+tavern_herd	convo	body	A	towns/towns	tavern evening	I lost forty head to the cold last winter.
+tavern_herd	convo	body	B	towns/towns	tavern evening	Forty. Then you are no worse than most.
+tavern_herd	convo	body	A	towns/towns	tavern evening	No worse. No better. Pour me another.
+tavern_walls	convo	body	A	towns/towns	tavern evening	A rider told me walls make men soft.
+tavern_walls	convo	body	B	towns/towns	tavern evening	He drinks in a walled tavern, does he not?
+tavern_walls	convo	body	A	towns/towns	tavern evening	And pays with money from a walled city. Fools, all of us.
+tavern_caravan	convo	body	A	towns/merchant	tavern day|evening	Did the caravan from the east get through?
+tavern_caravan	convo	body	B	towns/merchant	tavern day|evening	Two days late, and short a camel. The pass was bad.
+tavern_caravan	convo	body	A	towns/merchant	tavern day|evening	As long as the silk came. The khan wants his share.
+tavern_wrestle	convo	body	A	towns/towns	tavern evening	I will wager a sheep on the tall one at the wrestling.
+tavern_wrestle	convo	body	B	towns/towns	tavern evening	A sheep? You do not even own a sheep.
+tavern_wrestle	convo	body	A	towns/towns	tavern evening	I will own two if he wins.
+tavern_keeper	bark	line		keeper	tavern evening	Kumis or ale, friend?
+tavern_keeper	bark	line		keeper	tavern night	We close when the last rider falls asleep.
+tavern_keeper	bark	line		keeper	tavern evening	No fighting inside. The riders will not forgive it.
+tavern_keeper	bark	line		keeper	tavern	Sit by the fire, there is room.
+tavern_keeper	bark	line		keeper	tavern night	Pay first. The riders have a way of forgetting.
+tavern_keeper	bark	line		keeper	tavern	Meat is hot. Ask for what you want.
+tavern_drunk	bark	line		towns	tavern night	The Sky... the Sky sees everything.
+tavern_drunk	bark	line		towns	tavern night	I rode with the khan once. Or his cousin.
+tavern_drunk	bark	line		towns	tavern night	Another round! My herd will pay.
+tavern_drunk	bark	line		towns	tavern night	They will not take my tent! I will fight them all!
+tavern_drunk	bark	line		towns	tavern night	There are wolves in my head tonight.
+tavern_drunk	bark	line		towns	tavern evening	I sold my best mare for this.
+road_pass	convo	body	A	towns/towns	road day	Is the pass clear to the next town?
+road_pass	convo	body	B	towns/towns	road day	Clear until the first snow, they say. After that, no.
+road_pass	convo	body	A	towns/towns	road day	Then I ride today and not tomorrow.
+road_bandits	convo	body	A	towns/towns	road	Bandits on the old road, hiding in the dry riverbed.
+road_bandits	convo	body	B	towns/towns	road	Steppe men or townsmen?
+road_bandits	convo	body	A	towns/towns	road	Both. Hunger makes no difference.
+road_tolls	convo	body	A	towns/merchant	road village	The toll is double at the ford. Under the khan's orders.
+road_tolls	convo	body	B	towns/merchant	road village	Double? I paid it last week as it was.
+road_tolls	convo	body	A	towns/merchant	road village	Then pay it twice and complain to the wind.
+road_travel	bark	line		towns	road	The wind will turn by evening.
+road_travel	bark	line		towns	road	Is the well ahead still sweet?
+road_travel	bark	line		towns	road	Mind the pits where the marmots dig.
+road_travel	bark	line		towns	road village	Welcome to the camp. Take what you need.
+road_travel	bark	line		towns	road village	Strangers are welcome if they bring news.
+road_travel	bark	line		towns	road rain	Cursed rain. The tracks are rivers.
+road_travel	bark	line		towns	road snow	The snow is deep ahead. Turn back if you are wise.
+road_travel	bark	line		towns	road night	Light a fire. The wolves are close.
+road_travel	bark	line		towns	road hot	Water is dear. Drink slow.
+road_travel	bark	line		towns	road village	The herds are out. Come back at dusk.
+road_travel	bark	line		towns	road	Which way to the town? I have a load for the pens.
+road_travel	bark	line		towns	road village	The elder will want to meet you.
+work_pens	convo	body	A	towns/towns	morning|day	Hold that gate. The ram is loose.
+work_pens	convo	body	B	towns/towns	morning|day	I have him. Close it behind.
+work_pens	convo	body	A	towns/towns	morning|day	Close it? He is through already.
+work_forge	convo	body	A	towns/towns	day	Pass me the tongs. This iron is cooling.
+work_forge	convo	body	B	towns/towns	day	Here. Mind the sparks.
+work_forge	convo	body	A	towns/towns	day	Harder. We need it by noon for the rider's stirrup.
+work_labour	bark	line		towns	morning|day	Pull! The felt is heavy.
+work_labour	bark	line		towns	morning|day	Steady the load. Left a little.
+work_labour	bark	line		towns	day	Tighten the girth. Not so, tighter.
+work_labour	bark	line		towns	morning	Up with the tent poles! Before the wind.
+work_labour	bark	line		towns	day	The hides want turning. They are stiffening.
+work_labour	bark	line		towns	morning|day	Water the horses before the sun is high.
+work_labour	bark	line		towns	day	Salt the meat now, not later.
+work_labour	bark	line		towns	morning	Strike the camp. The herd moves.
+work_labour	bark	line		towns	morning|day	Careful with those pots.
+work_labour	bark	line		towns	day	I have milked twelve mares since dawn.
+work_labour	bark	line		towns	morning|day	Shear this one next. She is itchy.
+work_labour	bark	line		towns	day	Hammer it flat. Harder.
+work_labour	bark	line		towns	day	Stitch it twice. The riders will test it.
+work_labour	bark	line		towns	day	Hold the bow steady while I string it.
+frame_war_ours	convo	body	A	towns/towns,merchant	fact_war ours	They say the khan has called the banners against {kingdom}.
+frame_war_ours	convo	body	B	towns/towns,merchant	fact_war ours	Then my sons ride before the first snow.
+frame_war_ours	convo	body	A	towns/towns,merchant	fact_war ours	Mine too. May the Sky grant them a short war.
+frame_war_far	convo	body	A	towns/towns,merchant	fact_war !ours	A post rider swore there is war again, {when}, and the enemy is {kingdom}.
+frame_war_far	convo	body	B	towns/towns,merchant	fact_war !ours	Let them bleed each other, far from our pastures.
+frame_war_far	convo	body	A	towns/towns,merchant	fact_war !ours	Aye, so long as the caravans still come through.
+frame_war_far2	convo	body	A	towns/towns,merchant	fact_war !ours	One side is {kingdom}, the other {kingdom2}, I heard at the well.
+frame_war_far2	convo	body	B	towns/towns,merchant	fact_war !ours	Two wolves over one carcass. Not our herd.
+frame_war_far2	convo	body	A	towns/towns,merchant	fact_war !ours	Not yet. Wolves grow hungry.
+frame_war_bark	bark	line		towns,merchant	fact_war ours	Everyone talks of {kingdom}, and nobody of the price of grain.
+frame_war_bark2	bark	line		towns,merchant	fact_war !ours	War far off, they say. One side {kingdom}, the other {kingdom2}.
+frame_peace_ours	convo	body	A	towns/towns,merchant	fact_peace ours	We have made peace with {kingdom}, they say.
+frame_peace_ours	convo	body	B	towns/towns,merchant	fact_peace ours	Peace. Until the khan grows bored of it.
+frame_peace_ours	convo	body	A	towns/towns,merchant	fact_peace ours	Let the herds fatten first. I will take any peace.
+frame_peace_far	convo	body	A	towns/towns,merchant	fact_peace !ours	Word is that peace was made, {when}. One side {kingdom}, the other {kingdom2}.
+frame_peace_far	convo	body	B	towns/towns,merchant	fact_peace !ours	Good. Fewer horses burned, fewer prices up.
+frame_peace_far	convo	body	A	towns/towns,merchant	fact_peace !ours	Peace never lasts, but the caravans love it.
+frame_peace_bark	bark	line		towns,merchant	fact_peace ours	Peace with {kingdom}, they say. I will believe it when the riders come home.
+frame_siege_a	convo	body	A	towns/towns,merchant	fact_siege	They have laid siege to {town}, {when}.
+frame_siege_a	convo	body	B	towns/towns,merchant	fact_siege	A carter swore he saw the smoke from the walls.
+frame_siege_a	convo	body	A	towns/towns,merchant	fact_siege	Walls never stopped a steppe host. Why should they stop anyone else?
+frame_siege_b	convo	body	A	towns/towns,merchant	fact_siege	The besiegers are the men of {kingdom}, I heard.
+frame_siege_b	convo	body	B	towns/towns,merchant	fact_siege	Siege is slow work. Riders hate it.
+frame_siege_b	convo	body	A	towns/towns,merchant	fact_siege	Down in {place}, they eat their horses by now, so it is said.
+frame_siege_bark	bark	line		towns,merchant	fact_siege	They say the walls are ringed, and nobody gets a word out of {castle}.
+frame_battle_a	convo	body	A	towns/towns,merchant	fact_battle	There was a great fight near {place}, {when}.
+frame_battle_a	convo	body	B	towns/towns,merchant	fact_battle	Who won?
+frame_battle_a	convo	body	A	towns/towns,merchant	fact_battle	A rider said {kingdom}, a pedlar said {kingdom2}. Nobody agrees.
+frame_battle_ours	convo	body	A	towns/towns,merchant	fact_battle ours	Our riders met the enemy in the field, {when}, against {kingdom}.
+frame_battle_ours	convo	body	B	towns/towns,merchant	fact_battle ours	How many did we lose?
+frame_battle_ours	convo	body	A	towns/towns,merchant	fact_battle ours	Nobody will say. That tells you enough.
+frame_battle_bark	bark	line		towns,merchant	fact_battle	They fought near {place}, and the crows are still fat.
+frame_raid_a	convo	body	A	towns/towns,merchant	fact_raid	Riders burned {village}, {when}.
+frame_raid_a	convo	body	B	towns/towns,merchant	fact_raid	Under whose banner?
+frame_raid_a	convo	body	A	towns/towns,merchant	fact_raid	They flew the colours of {kingdom}, a herdsman said.
+frame_raid_a	convo	body	B	towns/towns,merchant	fact_raid	Poor souls. The flocks, the felt, the winter stores, all gone.
+frame_raid_b	convo	body	A	towns/towns,merchant	fact_raid !ours	A carter swore he saw the smoke over {village}.
+frame_raid_b	convo	body	B	towns/towns,merchant	fact_raid !ours	Raiders again. They take the horses first.
+frame_raid_b	convo	body	A	towns/towns,merchant	fact_raid !ours	Aye, and then whatever is left in the tents.
+frame_raid_bark	bark	line		towns,merchant	fact_raid	Did you hear? They raided {village}, {when}.
+frame_raid_bark2	bark	line		towns,merchant	fact_raid !ours	Raiders from {kingdom}, they say, and the herds still not found.
+frame_taken_a	convo	body	A	towns/towns,merchant	fact_taken	Did you hear what became of {place}?
+frame_taken_a	convo	body	B	towns/towns,merchant	fact_taken	It flies the banner of {kingdom}, now.
+frame_taken_a	convo	body	A	towns/towns,merchant	fact_taken	And the old masters, {kingdom2}, just let it go?
+frame_taken_b	convo	body	A	towns/towns,merchant	fact_taken	They have taken the walls of {castle}, {when}.
+frame_taken_b	convo	body	B	towns/towns,merchant	fact_taken	Then the tribute will go to {kingdom}, now.
+frame_taken_b	convo	body	A	towns/towns,merchant	fact_taken	Tribute is tribute. We pay it to someone.
+frame_taken_bark	bark	line		towns,merchant	fact_taken !ours	Another town lost, far off. They say it was {place}.
+frame_death_a	convo	body	A	towns/towns,merchant	fact_death	A great lord died among {kingdom}, {when}.
+frame_death_a	convo	body	B	towns/towns,merchant	fact_death	Natural, or the sword?
+frame_death_a	convo	body	A	towns/towns,merchant	fact_death	Nobody agrees. The heirs will fight over the herds.
+frame_death_b	convo	body	A	towns/towns,merchant	fact_death !ours	They tell me a lord of {kingdom}, died {when}.
+frame_death_b	convo	body	B	towns/towns,merchant	fact_death !ours	The Sky takes the strong too.
+frame_death_b	convo	body	A	towns/towns,merchant	fact_death !ours	And the weak go on paying. Nothing changes for us.
+frame_death_bark	bark	line		towns,merchant	fact_death	Dead, a lord of {kingdom}, {when}. The Sky takes the strong too.
+frame_marriage_a	convo	body	A	towns/towns,merchant	fact_marriage	There was a great wedding among {kingdom}, {when}.
+frame_marriage_a	convo	body	B	towns/towns,merchant	fact_marriage	Those weddings are about land, not love.
+frame_marriage_a	convo	body	A	towns/towns,merchant	fact_marriage	Land, horses and a feast for the whole host, I heard.
+frame_marriage_tavern	convo	body	A	towns,keeper/towns,keeper	fact_marriage tavern evening|night	Lords wed among {kingdom}, {when}, and we pour the wine.
+frame_marriage_tavern	convo	body	B	towns,keeper/towns,keeper	fact_marriage tavern evening|night	May their herds multiply.
+frame_marriage_tavern	convo	body	A	towns,keeper/towns,keeper	fact_marriage tavern evening|night	May their feasts leave some mutton for us.
+frame_marriage_bark	bark	line		towns,merchant	fact_marriage	Two houses of {kingdom}, joined {when}. Feasting for a week, they say.
+frame_deed_1	bark	line		towns,merchant	fact_deed	You are the one from {place}, are you not?
+frame_deed_2	bark	line		towns,merchant	fact_deed	They sing of what you did at {place}.
+frame_deed_3	bark	line		towns,merchant	fact_deed	I heard about {place}, {when}. Was that you?
+frame_deed_talk	convo	body	A	towns/towns,merchant	fact_deed armed	That one there. They say it was them at {place}.
+frame_deed_talk	convo	body	B	towns/towns,merchant	fact_deed armed	Them? I heard the same, {when}.
+frame_deed_talk	convo	body	A	towns/towns,merchant	fact_deed armed	Keep your voice down. They are armed.
+frame_deed_4	bark	line		towns,merchant	fact_deed fame1|fame2|fame3	Rider, was it you at {place}, {when}?
+frame_famine_a	convo	body	A	towns/towns,merchant	fact_famine	In {town}, they say, people eat the seed grain.
+frame_famine_a	convo	body	B	towns/towns,merchant	fact_famine	The caravans will not go near them.
+frame_famine_a	convo	body	A	towns/towns,merchant	fact_famine	Hunger spreads like fire in dry grass.
+frame_famine_b	convo	body	A	towns/towns,merchant	fact_famine	Bread riots next, in {place}, I would wager.
+frame_famine_b	convo	body	B	towns/towns,merchant	fact_famine	We should watch our own granaries.
+frame_famine_b	convo	body	A	towns/towns,merchant	fact_famine	Watch them? Lock them, and set a guard.
+frame_famine_bark	bark	line		towns,merchant	fact_famine	Hunger in {town}. Stock up while you can.
+frame_famine_tavern	convo	body	A	towns,keeper/towns,keeper	fact_famine tavern evening|night	A drover came through from {place}, thin as a rope.
+frame_famine_tavern	convo	body	B	towns,keeper/towns,keeper	fact_famine tavern evening|night	Did he say what is wrong there?
+frame_famine_tavern	convo	body	A	towns,keeper/towns,keeper	fact_famine tavern evening|night	No grain, no meat. Only prayers.
+frame_lord_own_a	convo	body	A	towns/towns,merchant	fact_death ourlord !lady	Our noyan is dead, {when}. Noyan {lord}, gone to the Sky.
+frame_lord_own_a	convo	body	B	towns/towns,merchant	fact_death ourlord !lady	Who takes the herds now? His sons will not share.
+frame_lord_own_a	convo	body	A	towns/towns,merchant	fact_death ourlord !lady	Whoever it is, the tribute rises. It always does after a funeral.
+frame_lord_own_lady	convo	body	A	towns/towns,merchant	fact_death ourlord lady	They are mourning Lady {lord}, {when}. Our own noyan.
+frame_lord_own_lady	convo	body	B	towns/towns,merchant	fact_death ourlord lady	She was hard, but she was fair with the grazing.
+frame_lord_own_lady	convo	body	A	towns/towns,merchant	fact_death ourlord lady	Fair is a rare thing in a noyan. We will miss her.
+frame_lord_own_bark	bark	line		towns,merchant	fact_death ourlord !lady	Mourning Noyan {lord}. The old noyan is gone, and now the knives come out.
+frame_lord_own_lady_bark	bark	line		towns,merchant	fact_death ourlord lady	The Sky keep Lady {lord}. Our noyan, gone.
+frame_lord_far_a	convo	body	A	towns/towns,merchant	fact_death !ourlord !lady	A great man died among {kingdom}, {when}. Noyan {lord}.
+frame_lord_far_a	convo	body	B	towns/towns,merchant	fact_death !ourlord !lady	Sword or sickness?
+frame_lord_far_a	convo	body	A	towns/towns,merchant	fact_death !ourlord !lady	Who knows. A rider told me, and riders embroider.
+frame_lord_far_lady	convo	body	A	towns/towns,merchant	fact_death !ourlord lady	Among {kingdom}, they buried Lady {lord}, {when}.
+frame_lord_far_lady	convo	body	B	towns/towns,merchant	fact_death !ourlord lady	I knew her name even out here. A proud woman.
+frame_lord_far_lady	convo	body	A	towns/towns,merchant	fact_death !ourlord lady	Her heirs will have a hard winter.
+frame_lord_far_bark	bark	line		towns,merchant	fact_death !ourlord	Dead, {when}. {lord}, of all the lords. The Sky takes the strong too.
+frame_lord_wed_own	convo	body	A	towns/towns,merchant	fact_marriage ourlord	Our noyan is marrying, {when}. Have you heard? Noyan {lord}.
+frame_lord_wed_own	convo	body	B	towns/towns,merchant	fact_marriage ourlord	Then there will be a feast, and we will be asked for mutton.
+frame_lord_wed_own	convo	body	A	towns/towns,merchant	fact_marriage ourlord	And for tribute to pay the bride-price. Mutton is the cheap part.
+frame_lord_wed_own_bark	bark	line		towns,merchant	fact_marriage ourlord !lady	Our noyan has wed, {when}. Lord {lord}, with a new wife and new demands.
+frame_lord_wed_far	convo	body	A	towns/towns,merchant	fact_marriage !ourlord	Wed, {when}, among {kingdom}. {lord}, they say.
+frame_lord_wed_far	convo	body	B	towns/towns,merchant	fact_marriage !ourlord	Land, horses and a feast, again.
+frame_lord_wed_far	convo	body	A	towns/towns,merchant	fact_marriage !ourlord	May their herds multiply, and may they leave ours alone.
+frame_lord_wed_far_bark	bark	line		towns,merchant	fact_marriage !ourlord	A great wedding, {when}. Who'd have thought it of {lord}?

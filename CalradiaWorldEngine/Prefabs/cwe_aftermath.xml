@@ -1,0 +1,65 @@
+<!-- R-143 battle aftermath (tools/design/AFTERMATH.md): carcasses on Persistent Bannerlord 1.8.0's meshes (Corpse_and_carcass.tpac,
+     staged by tools/assets/pb/stage_pb.ps1 as pb_corpse_and_carcass.tpac; the PB team's permission, 2026-11-29). Spawned only by
+     VillageScars with aftermath_livestock and pb_assets on. No physics: PB ships no collision for them (flat, off roads). -->
+<prefabs>
+	<game_entity name="cwe_carcass_cow" old_prefab_name="">
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<components>
+			<meta_mesh_component name="pb_cow_corpse"/>
+		</components>
+		<tags>
+			<tag name="cwe_aftermath"/>
+		</tags>
+	</game_entity>
+	<game_entity name="cwe_carcass_sheep" old_prefab_name="">
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<components>
+			<meta_mesh_component name="pb_sheep_corpse"/>
+		</components>
+		<tags>
+			<tag name="cwe_aftermath"/>
+		</tags>
+	</game_entity>
+	<game_entity name="cwe_carcass_hog" old_prefab_name="">
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<components>
+			<meta_mesh_component name="pb_hog_corpse"/>
+		</components>
+		<tags>
+			<tag name="cwe_aftermath"/>
+		</tags>
+	</game_entity>
+	<game_entity name="cwe_carcass_goose" old_prefab_name="">
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<components>
+			<meta_mesh_component name="pb_goose_corpse"/>
+		</components>
+		<tags>
+			<tag name="cwe_aftermath"/>
+		</tags>
+	</game_entity>
+	<game_entity name="cwe_carcass_chicken" old_prefab_name="">
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<components>
+			<meta_mesh_component name="pb_chicken_corpse"/>
+		</components>
+		<tags>
+			<tag name="cwe_aftermath"/>
+		</tags>
+	</game_entity>
+	<!-- A purse: native bd_sack_b drawn small on a child (as pb_loot), so the root stays at identity whatever frame it is given. -->
+	<game_entity name="cwe_purse" old_prefab_name="">
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<children>
+			<game_entity name="cwe_purse_bag" old_prefab_name="">
+				<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" scale="0.200, 0.300, 0.220"/>
+				<components>
+					<meta_mesh_component name="bd_sack_b"/>
+				</components>
+			</game_entity>
+		</children>
+		<tags>
+			<tag name="cwe_aftermath"/>
+		</tags>
+	</game_entity>
+</prefabs>

@@ -1,0 +1,105 @@
+group	text	spoken	who and where
+capt_open	It's done, my lord.		captain report: opener, a clean win mood:relieved
+capt_open	That's the end of them, my lord.		captain report: opener, a clean win mood:relieved
+capt_open	They're beaten, my lord. It went well.		captain report: opener, a clean win mood:relieved
+capt_open	It's done, my lord. It cost us.		captain report: opener, a costly win mood:grim
+capt_open	We held, my lord, but we paid for it.		captain report: opener, a costly win mood:grim
+capt_open	It's over, my lord. Dear bought, though.		captain report: opener, a costly win mood:grim
+capt_open	It's done, my lord. That was too close.		captain report: opener, a near thing mood:shaken
+capt_open	We're still standing, my lord. Barely.		captain report: opener, a near thing mood:shaken
+capt_open	I thought they had us for a while there, my lord.		captain report: opener, a near thing mood:shaken
+capt_open	It's done, my lady.		captain report: opener, a clean win mood:relieved
+capt_open	That's the end of them, my lady.		captain report: opener, a clean win mood:relieved
+capt_open	They're beaten, my lady. It went well.		captain report: opener, a clean win mood:relieved
+capt_open	It's done, my lady. It cost us.		captain report: opener, a costly win mood:grim
+capt_open	We held, my lady, but we paid for it.		captain report: opener, a costly win mood:grim
+capt_open	It's over, my lady. Dear bought, though.		captain report: opener, a costly win mood:grim
+capt_open	It's done, my lady. That was too close.		captain report: opener, a near thing mood:shaken
+capt_open	We're still standing, my lady. Barely.		captain report: opener, a near thing mood:shaken
+capt_open	I thought they had us for a while there, my lady.		captain report: opener, a near thing mood:shaken
+capt_count	We lost no one.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	None are badly hurt.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took none of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost one man.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	One is wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took one of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed one of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost two.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Two are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took two of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed two of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost three.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Three are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took three of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed three of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost four.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Four are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took four of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed four of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost five.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Five are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took five of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed five of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost six.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Six are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took six of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed six of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost seven.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Seven are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took seven of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed seven of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost eight.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Eight are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took eight of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed eight of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost nine.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Nine are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took nine of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed nine of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost ten.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Ten are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took ten of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed ten of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost eleven.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Eleven are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took eleven of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed eleven of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost twelve.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Twelve are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took twelve of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed twelve of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost fifteen or so.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Fifteen or so are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took fifteen or so of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We freed a good many of their captives.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost about a score.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	About a score are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took about a score of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost near thirty.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Near thirty are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took near thirty of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost two score or more.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Two score or more are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took two score or more of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We lost more than fifty.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	More than fifty are wounded.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	We took more than fifty of them alive.		captain report: the dead, wounded, prisoners and captives freed (CaptainReportRules)
+capt_count	Their gear is in the packs.		captain report: the loot
+capt_count	We've stripped what's worth having.		captain report: the loot
+capt_ask	What do we do with the prisoners, my lord?		captain report: his question, last
+capt_ask	And the prisoners, my lord?		captain report: his question, last
+capt_ask	Your orders, my lord?		captain report: his question, last
+capt_ask	What now, my lord?		captain report: his question, last
+capt_ack	Aye, my lord. They'll walk with the wagons.		captain report: his answer to the player's order
+capt_ack	Aye. I'll see them chained.		captain report: his answer to the player's order
+capt_ack	Aye, my lord. I'll cut them loose.		captain report: his answer to the player's order
+capt_ack	As you say. They can run home.		captain report: his answer to the player's order
+capt_ack	Aye, my lord. I'll see to them.		captain report: his answer to the player's order
+capt_ack	I'll have the wounded seen to.		captain report: his answer to the player's order
+capt_ask	What do we do with the prisoners, my lady?		captain report: his question, last
+capt_ask	And the prisoners, my lady?		captain report: his question, last
+capt_ask	Your orders, my lady?		captain report: his question, last
+capt_ask	What now, my lady?		captain report: his question, last
+capt_ack	Aye, my lady. They'll walk with the wagons.		captain report: his answer to the player's order
+capt_ack	Aye, my lady. I'll cut them loose.		captain report: his answer to the player's order
+capt_ack	Aye, my lady. I'll see to them.		captain report: his answer to the player's order

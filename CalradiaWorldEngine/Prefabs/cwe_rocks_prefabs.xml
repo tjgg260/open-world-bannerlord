@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The two pilot boulders as prefab entities with their convex bodies (S5: a few dozen static entities round Seonon and
+     Epicrotea; as flora the same meshes go without a body). Native's pattern (Native/Prefabs: rock_001 with
+     <physics shape="bo_rock_001" override_material="stone"/>). Came in with the pack that carries their meshes and
+     bodies (AssetPackages/pack0.tpac, the editor import of 2026-10-26; tools/assets/natural/README.md). -->
+<prefabs>
+	<game_entity name="cwe_rock_lichen_boulder" old_prefab_name="">
+		<physics shape="bo_cwe_rock_lichen_boulder" override_material="stone"/>
+		<components>
+			<meta_mesh_component name="cwe_rock_lichen_boulder"/>
+		</components>
+	</game_entity>
+	<game_entity name="cwe_rock_dry_boulder_a" old_prefab_name="">
+		<physics shape="bo_cwe_rock_dry_boulder_a" override_material="stone"/>
+		<components>
+			<meta_mesh_component name="cwe_rock_dry_boulder_a"/>
+		</components>
+	</game_entity>
+</prefabs>

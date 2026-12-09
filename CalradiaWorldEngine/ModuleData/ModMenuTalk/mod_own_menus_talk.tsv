@@ -1,0 +1,79 @@
+# Mods' OWN-menu options, offered in talk (R-163 brief B4; switch mod_own_menus_as_talk, needs mod_menus_as_talk; tools/design/MOD_MENUS_AS_TALK.md "The mods' own menus").
+# Same columns as mod_menu_talk.tsv, and two more:
+#   kind   where the option sits: visit | wait | event | camp | other (blank: visit). Rows of the other kinds are left out when mod_own_menus_as_talk is 0.
+#   hours  for how=time only (1 to 168): the option only led to a wait; the line sends the player to "pass time" (R-163 B1's verb, ModMenuTalk.PassTime) and
+#          the option's own code does not run. Such a row is offered only once that verb is registered.
+# speaker also takes: quartermaster (a smith or armourer), priest (a preacher), banker (a merchant notable), companion (the player's companion),
+# family (a hero of the player's clan). A row offered by "lord" is the commander or any lord.
+# Not here, on purpose: Back, Leave, Continue and Cancel buttons (a talk has "Never mind."), the steps of an event that needs an answer (ambush, sortie,
+# orphan, duel), "Talk to..." (it already is talk), and options whose menu or option id the scan could not read (dynamic ids). The doc lists them.
+# Every row says "scan" until it is checked in a run: speaker and wording by hand now; whether the code runs from talk, not yet.
+mod	menu	option	speaker	line	answer	how	kind	hours	note
+ServeAsSoldier	party_wait	party_wait_ask_assignment	lord	I would ask for a different assignment.	I will see what the roster allows.	run	wait		scan; the enlisted soldier's wait menu
+ServeAsSoldier	party_wait	party_wait_change_equipment	quartermaster|merchant	I need to visit the weaponsmith.	Aye. The smith's tent is that way.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_visit_settlement	lord	Permission to ride into the settlement, sir.	Be back before the column marches.	run	wait		scan; the button's text names the settlement
+ServeAsSoldier	party_wait	party_wait_train	lord|guard	I would train with the troops.	Fall in with the drill, then.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_tournament	lord	I would enter the tournament.	Go, and bring the army some credit.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_bandit_attack	lord	I will ride out as bait for the bandits.	Draw them in. We will be waiting.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_villager_attack	lord	Let me raid the enemy's villagers.	Take what you can, and be quick.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_caravan_attack	lord	Let me strike the enemy's caravan.	Hit them hard and bring the goods back.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_give_prisoners	quartermaster|merchant	I have prisoners to hand over.	Leave them with the guard. I will write it down.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_service_record	lord|quartermaster	Show me my service record.	It is all written here.	run	wait		scan; leads to sas_service_record, shown over the world until its Back
+ServeAsSoldier	party_wait	party_wait_ask_leave	lord	I request leave.	Granted, if the army can spare you.	run	wait		scan
+ServeAsSoldier	party_wait	party_wait_leave	lord	I am leaving this party.	Then go, and be done with it.	run	wait		scan
+SmithingEssentials	town	town_wait	innkeeper	I will rest here until my hands are fresh.	There is a bed upstairs. Sleep well.	time	wait	8	scan; the option only waits until smithing stamina is full (its se_stamina_wait menu), so time passes in the world instead
+FaithsOfCalradia	faiths_place	faiths_pray	priest	I would pray.	Kneel, and let your heart be still.	run	wait		scan; menu inferred; starts the mod's praying wait menu (faiths_praying), a later pass for B1
+FaithsOfCalradia	faiths_place	faiths_offering	priest	I wish to make an offering.	The faith is grateful.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_absolution	priest	I seek absolution.	Confess, and be lightened of it.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_pilgrimage	priest	I would go on pilgrimage.	It is a hard road, and a blessed one.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_sacrifice	priest	I would make a sacrifice.	Then do it as the rite requires.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_dedicate	priest	I would dedicate myself.	Speak the words, and we will begin.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_convert	priest	I would turn to your faith.	Then you are welcome among us.	run	other		scan
+FaithsOfCalradia	faiths_place	faiths_policy	priest|lord	How does the faith stand here?	Let me tell you how things are kept.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_preacher	priest	I would speak with the preacher's work.	Aye, there is work to be done.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_found_holy	priest|notable	I would found a holy place here.	A worthy thought. It will cost you.	run	other		scan; menu inferred
+FaithsOfCalradia	faiths_place	faiths_artifact_seek	priest	I seek a holy relic.	There are tales of such things.	run	other		scan
+FaithsOfCalradia	faiths_place	faiths_artifact_forge	priest	I would have a relic forged.	The smiths of the faith can do it.	run	other		scan
+FaithsOfCalradia	faiths_place	faiths_relic_return	priest	I bring back a relic.	The faith will not forget it.	run	other		scan
+FaithsOfCalradia	faiths_place	faiths_fervor_open	priest	How fervent is the faith in these parts?	Come and see where it stands.	run	other		scan; leads to faiths_fervor, shown over the world until its Back
+FaithsOfCalradia	faiths_fervor	faiths_fervor_relic	priest	Let the faith's fervour turn to the relic.	So be it.	run	other		scan
+FaithsOfCalradia	faiths_fervor	faiths_fervor_companion	priest	Let my companions share the fervour.	They are welcome at the altar.	run	other		scan
+FaithsOfCalradia	faiths_fervor	faiths_fervor_doctrine	priest	Teach me the doctrine.	Sit, and listen.	run	other		scan
+FaithsOfCalradia	faiths_spread	faiths_spread_preach	priest	I would preach the faith here.	Then preach, and the people will hear you.	run	other		scan
+FaithsOfCalradia	faiths_spread	faiths_spread_party	priest	I would hold a gathering for the faithful.	Send word, and they will come.	run	other		scan
+TournamentsXPanded	menu_town_tournament_join	bm_select_tournamentprize	arena	I want to choose the prize.	Look at what is on offer and pick.	run	other		scan; in the tournament's join menu
+TournamentsXPanded	menu_town_tournament_join	bm_reroll_tournamentprize	arena	Let me see a different prize.	For a fee, the master will find another.	run	other		scan
+ArenaOverhaulRedux	menu_town_tournament_join	participate_as_team	arena	I would enter as a team.	Put down your names, then.	run	other		scan; the same join menu as Tournaments XPanded
+SimpleBank	town	Bank	banker|merchant	I would see to my money.	Of course. Let me open the books.	run	other		scan; the option id is the mod's _bankMenuId; leads to the Bank menu, shown over the world
+SimpleBank	castle	Bank	lord	I would see to my money.	The steward keeps the vault. This way.	run	other		scan
+AutoTrader	port_menu	autotrade_port	merchant|notable	Trade my wares for me while I am in port.	I will see to the trading.	run	camp		scan; the port menu of War Sails, left out of the visit table until we know the world shows it
+HideoutPlus	hideout_place	str_order_attack	companion	Send the troops in.	They will go in at your word.	run	camp		scan; read from the mod's code (HideoutBehavior.AddGameMenus)
+FamilyControl	fc_fam_overview	fc_fo_preg	family	Who is expecting a child?	Let me think who it is.	run	other		scan
+FamilyControl	fc_fam_overview	fc_fo_journal	family	Let us read the family journal.	It is all written there.	run	other		scan
+FamilyControl	fc_fam_overview	fc_fo_council	family	We should hold a family council.	Gather them, then.	run	other		scan
+FamilyControl	fc_fam_overview	fc_fo_heir	family|lord	I must name an heir.	It is a weighty choice.	run	other		scan
+FamilyControl	fc_fam_letters	fc_fl_heart	family	I would have a heart-to-heart talk.	Of course. Sit with me.	run	other		scan
+FamilyControl	fc_fam_letters	fc_fl_letter	family|innkeeper	I want to send a letter.	The couriers will carry it, for a price.	run	other		scan
+FamilyControl	fc_fam_letters	fc_fl_cgift	family|merchant	I want to send a gift by courier.	It will arrive in good order.	run	other		scan
+FamilyControl	fc_fam_letters	fc_fl_visit	family	I will visit the family.	They will be glad to see you.	run	other		scan
+FamilyControl	fc_fam_care	fc_fc_midwife	family|innkeeper	We should hire a midwife.	A good one is worth the coin.	run	other		scan
+FamilyControl	fc_fam_care	fc_fc_rest	family	She should stay until the birth.	It would be kindest.	run	other		scan
+FamilyControl	fc_fam_care	fc_fc_rejoin	family	Come back into the party.	Gladly.	run	other		scan
+FamilyControl	fc_fam_educate	fc_fe_guardian	family|lord	I will appoint a guardian.	Choose someone you trust.	run	other		scan
+FamilyControl	fc_fam_educate	fc_fe_path	family	Choose an education path.	Let us think what suits the child.	run	other		scan
+FamilyControl	fc_fam_educate	fc_fe_ward_send	family|lord	I will send a child as a ward.	They will be well kept.	run	other		scan
+FamilyControl	fc_fam_educate	fc_fe_ward_accept	family|lord	I will accept a ward.	Then let the child come.	run	other		scan
+FamilyControl	fc_fam_educate	fc_fe_ward_return	family|lord	It is time to return a ward.	Send them home with our thanks.	run	other		scan
+FamilyControl	fc_fam_feasts	fc_ff_feast	family|lord	We should hold a noble feast.	It will be remembered.	run	other		scan
+FamilyControl	fc_fam_feasts	fc_ff_party	family|innkeeper	Let us have a party in the tavern.	The ale will flow.	run	other		scan
+FamilyControl	fc_fam_feasts	fc_ff_nameday	family	It is a name day.	Then we should mark it.	run	other		scan
+FamilyControl	fc_fam_feasts	fc_ff_court	family|lord	Present us at court.	We shall go in our best.	run	other		scan
+FamilyControl	fc_fam_feasts	fc_ff_ann	family	Our wedding anniversary is near.	So it is. Let us mark it.	run	other		scan
+FamilyControl	fc_fam_kin	fc_fk_orphan	family|notable	I would take an orphan into the family.	A kind act. Let us see to it.	run	other		scan
+FamilyControl	fc_fam_kin	fc_fk_legit	family|lord	I would acknowledge a child born out of wedlock.	Then it must be done openly.	run	other		scan
+FamilyControl	fc_fam_kin	fc_fk_grown	family	Our grown child could ride with us.	They are ready, I think.	run	other		scan
+FamilyControl	fc_fam_kin	fc_fk_redress	family	Our grown child needs a new name and clothes.	It is time they had them.	run	other		scan
+MorePrisonerInteractions	gamemenu_mpi_huntinggame	gamemenu_mpi_huntinggame_start	lord|guard	Let the hunt begin.	Release him, and we shall see.	run	other		scan
+LipottyTroops	town	lrm_training_ground	arena|guard	I would use the training ground.	The yard is yours.	run	other		scan; menu inferred from the scan's flags (town, castle, village), one row each
+LipottyTroops	castle	lrm_training_ground	lord|guard	I would use the training ground.	The yard is yours.	run	other		scan; menu inferred
+LipottyTroops	village	lrm_training_ground	notable	I would use the training ground.	The yard is yours.	run	other		scan; menu inferred

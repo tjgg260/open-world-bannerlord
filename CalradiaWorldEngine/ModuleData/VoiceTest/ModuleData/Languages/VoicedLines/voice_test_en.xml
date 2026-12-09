@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Test only: one of our lines (Alive/ArmWrestle.cs, cwe_arm_stake) said with native's clips where they lie, to prove the plumbing and nothing else: the
+     words will not match. Nothing is copied or renamed; the paths climb out of this folder to SandBox and NavalDLC. One clip per accent and gender, so any
+     townsperson finds one (DefaultVoiceOverModel's last resort: accent plus gender, any persona). -->
+<Base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <VoiceOvers>
+    <VoiceOver id="cwe_arm_stake">
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/imperial_high_male_curt_001" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/imperial_high_female_curt_001" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/imperial_low_male_curt_013" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/imperial_low_female_ironic_007" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/vlandian_male_curt_010" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/vlandian_female_ironic_005" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/sturgian_male_generic_HzabMi4t" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/sturgian_female_generic_bAir72Sf" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/khuzait_male_curt_oYskGouF" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/khuzait_female_earnest_LvafEVjz" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/aserai_male_earnest_aGP9qTGp" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/aserai_female_earnest_LvafEVjz" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/battanian_male_curt_010" />
+      <Voice path="../../../../../SandBox/ModuleData/Languages/VoicedLines/EN/$PLATFORM/battanian_female_softspoken_009" />
+      <Voice path="../../../../../NavalDLC/ModuleData/Languages/VoicedLines/EN/$PLATFORM/nord_male_curt_aGP9qTGp" />
+      <Voice path="../../../../../NavalDLC/ModuleData/Languages/VoicedLines/EN/$PLATFORM/nord_female_curt_jAOcpROC" />
+    </VoiceOver>
+  </VoiceOvers>
+</Base>

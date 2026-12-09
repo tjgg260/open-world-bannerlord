@@ -1,0 +1,275 @@
+# The sameness score (sameness.py, R-138). score: 0-100, 100 = no two alike.
+what	measure	value
+building	pieces	1354
+building	looks	71
+building	alike_50	0.2166
+building	alike_pose_50	0.0452
+building	alike_200	0.3381
+building	alike_pose_200	0.0405
+building	alike_1000	0.2808
+building	alike_pose_1000	0.0228
+building	twin_50	0.4143
+building	twin_pose_50	0.0894
+building	score	72.2
+building	score_pose	96.4
+bush	pieces	39349
+bush	looks	567
+bush	alike_50	0.0302
+bush	alike_pose_50	0.0142
+bush	alike_200	0.0183
+bush	alike_pose_200	0.0077
+bush	alike_1000	0.0073
+bush	alike_pose_1000	0.0014
+bush	twin_50	0.3095
+bush	twin_pose_50	0.0623
+bush	score	98.1
+bush	score_pose	99.2
+fallen wood	pieces	54602
+fallen wood	looks	202
+fallen wood	alike_50	0.2406
+fallen wood	alike_pose_50	0.2406
+fallen wood	alike_200	0.2172
+fallen wood	alike_pose_200	0.2172
+fallen wood	alike_1000	0.1703
+fallen wood	alike_pose_1000	0.1703
+fallen wood	twin_50	0.9617
+fallen wood	twin_pose_50	0.9595
+fallen wood	score	79.1
+fallen wood	score_pose	79.1
+fence and wall	pieces	19534
+fence and wall	looks	21
+fence and wall	alike_50	0.9704
+fence and wall	alike_pose_50	0.2925
+fence and wall	alike_200	0.9083
+fence and wall	alike_pose_200	0.0989
+fence and wall	alike_1000	0.8073
+fence and wall	alike_pose_1000	0.0530
+fence and wall	twin_50	0.9956
+fence and wall	twin_pose_50	0.9687
+fence and wall	score	10.5
+fence and wall	score_pose	85.2
+ground plant	pieces	319317
+ground plant	looks	108
+ground plant	alike_50	0.2608
+ground plant	alike_pose_50	0.2608
+ground plant	alike_200	0.2082
+ground plant	alike_pose_200	0.2082
+ground plant	alike_1000	0.2059
+ground plant	alike_pose_1000	0.2059
+ground plant	twin_50	0.9988
+ground plant	twin_pose_50	0.9988
+ground plant	score	77.5
+ground plant	score_pose	77.5
+other prop	pieces	63
+other prop	looks	21
+other prop	alike_50	
+other prop	alike_pose_50	
+other prop	alike_200	
+other prop	alike_pose_200	
+other prop	alike_1000	0.0667
+other prop	alike_pose_1000	0.0111
+other prop	twin_50	0.0635
+other prop	twin_pose_50	0.0000
+other prop	score	93.3
+other prop	score_pose	98.9
+own asset	pieces	121
+own asset	looks	13
+own asset	alike_50	
+own asset	alike_pose_50	
+own asset	alike_200	0.1224
+own asset	alike_pose_200	0.0204
+own asset	alike_1000	0.2027
+own asset	alike_pose_1000	0.0411
+own asset	twin_50	0.0331
+own asset	twin_pose_50	0.0165
+own asset	score	83.7
+own asset	score_pose	96.9
+reed	pieces	62895
+reed	looks	18
+reed	alike_50	0.2022
+reed	alike_pose_50	0.2022
+reed	alike_200	0.2007
+reed	alike_pose_200	0.2007
+reed	alike_1000	0.1980
+reed	alike_pose_1000	0.1980
+reed	twin_50	0.9965
+reed	twin_pose_50	0.9945
+reed	score	80.0
+reed	score_pose	80.0
+rock	pieces	242577
+rock	looks	260
+rock	alike_50	0.1133
+rock	alike_pose_50	0.1132
+rock	alike_200	0.1054
+rock	alike_pose_200	0.1054
+rock	alike_1000	0.0957
+rock	alike_pose_1000	0.0957
+rock	twin_50	0.9884
+rock	twin_pose_50	0.9820
+rock	score	89.5
+rock	score_pose	89.5
+settlement piece	pieces	146676
+settlement piece	looks	7644
+settlement piece	alike_50	0.0234
+settlement piece	alike_pose_50	0.0015
+settlement piece	alike_200	0.0156
+settlement piece	alike_pose_200	0.0005
+settlement piece	alike_1000	0.0132
+settlement piece	alike_pose_1000	0.0003
+settlement piece	twin_50	0.8376
+settlement piece	twin_pose_50	0.2918
+settlement piece	score	98.3
+settlement piece	score_pose	99.9
+tree	pieces	143769
+tree	looks	1191
+tree	alike_50	0.0401
+tree	alike_pose_50	0.0023
+tree	alike_200	0.0399
+tree	alike_pose_200	0.0022
+tree	alike_1000	0.0345
+tree	alike_pose_1000	0.0019
+tree	twin_50	0.8764
+tree	twin_pose_50	0.3192
+tree	score	96.2
+tree	score_pose	99.8
+vine and crop	pieces	69255
+vine and crop	looks	19
+vine and crop	alike_50	0.4146
+vine and crop	alike_pose_50	0.4135
+vine and crop	alike_200	0.3324
+vine and crop	alike_pose_200	0.3318
+vine and crop	alike_1000	0.2902
+vine and crop	alike_pose_1000	0.2890
+vine and crop	twin_50	0.9967
+vine and crop	twin_pose_50	0.9847
+vine and crop	score	65.4
+vine and crop	score_pose	65.5
+yard goods	pieces	4189
+yard goods	looks	221
+yard goods	alike_50	0.2108
+yard goods	alike_pose_50	0.0102
+yard goods	alike_200	0.1353
+yard goods	alike_pose_200	0.0068
+yard goods	alike_1000	0.0990
+yard goods	alike_pose_1000	0.0038
+yard goods	twin_50	0.6135
+yard goods	twin_pose_50	0.1652
+yard goods	score	85.2
+yard goods	score_pose	99.3
+ride	kits_per_km	4.5643
+ride	different_per_km	2.2821
+ride	repeat	0.5000
+ride	longest_gap_m	1028
+ride	score	50.0
+place:alehouse	places	33
+place:alehouse	different	6
+place:alehouse	like	0.7019
+place:alehouse	identical	0.8387
+place:alehouse	score	29.8
+place:cottage	places	263
+place:cottage	different	47
+place:cottage	like	0.7840
+place:cottage	identical	0.7290
+place:cottage	score	21.6
+place:cross	places	14
+place:cross	different	7
+place:cross	like	0.5099
+place:cross	identical	0.6429
+place:cross	score	49.0
+place:deserted	places	124
+place:deserted	different	49
+place:deserted	like	0.6759
+place:deserted	identical	0.4355
+place:deserted	score	32.4
+place:deserted_hamlet	places	2
+place:deserted_hamlet	different	2
+place:deserted_hamlet	like	
+place:deserted_hamlet	identical	
+place:deserted_hamlet	score	
+place:farmstead	places	112
+place:farmstead	different	43
+place:farmstead	like	0.5934
+place:farmstead	identical	0.4685
+place:farmstead	score	40.7
+place:hamlet	places	51
+place:hamlet	different	43
+place:hamlet	like	0.3094
+place:hamlet	identical	0.0784
+place:hamlet	score	69.1
+place:inn	places	11
+place:inn	different	4
+place:inn	like	0.7778
+place:inn	identical	0.7500
+place:inn	score	22.2
+place:lurk	places	27
+place:lurk	different	26
+place:lurk	like	0.0965
+place:lurk	identical	0.0000
+place:lurk	score	90.3
+place:mill	places	3
+place:mill	different	3
+place:mill	like	0.3333
+place:mill	identical	0.0000
+place:mill	score	66.7
+place:windmill	places	7
+place:windmill	different	3
+place:windmill	like	1.0000
+place:windmill	identical	1.0000
+place:windmill	score	0.0
+building	worst:hut_b	447 copies, 175 copy pairs within 50 m
+building	worst:hut_a	318 copies, 155 copy pairs within 50 m
+building	worst:stone_bridge_wide	44 copies, 59 copy pairs within 50 m
+building	worst:mill_flour_sack	24 copies, 58 copy pairs within 50 m
+building	worst:hut_c	168 copies, 13 copy pairs within 50 m
+bush	worst:flora_shrub_summer_4	10534 copies, 22022 copy pairs within 50 m
+bush	worst:flora_shrub_summer_2	10208 copies, 10028 copy pairs within 50 m
+bush	worst:flora_shrub_summer	8977 copies, 5840 copy pairs within 50 m
+bush	worst:flora_shrub_summer_3	9242 copies, 2491 copy pairs within 50 m
+bush	worst:shrub_d	136 copies, 36 copy pairs within 50 m
+fallen wood	worst:forest_ruinous_tree_beech__branch_b	3293 copies, 362338 copy pairs within 50 m
+fallen wood	worst:forest_ruinous_tree_beech__branch_c	3129 copies, 331455 copy pairs within 50 m
+fallen wood	worst:forest_ruinous_tree_beech__branch_a	3194 copies, 329747 copy pairs within 50 m
+fallen wood	worst:brushwood_c	7671 copies, 95319 copy pairs within 50 m
+fallen wood	worst:brushwood_f	7134 copies, 86102 copy pairs within 50 m
+fence and wall	worst:fence_old_a5	16689 copies, 366593 copy pairs within 50 m
+fence and wall	worst:fence_a	1763 copies, 16943 copy pairs within 50 m
+fence and wall	worst:fence_empire_a	856 copies, 5738 copy pairs within 50 m
+fence and wall	worst:fence_old_a4	88 copies, 924 copy pairs within 50 m
+fence and wall	worst:stonewall_2b3	18 copies, 24 copy pairs within 50 m
+ground plant	worst:flora_green_k	30350 copies, 5948669 copy pairs within 50 m
+ground plant	worst:flora_grass_a_small	35265 copies, 4391945 copy pairs within 50 m
+ground plant	worst:flora_dry_plant_f	6431 copies, 4365420 copy pairs within 50 m
+ground plant	worst:flora_grass_a_big	34068 copies, 4020442 copy pairs within 50 m
+ground plant	worst:flora_green_j	13711 copies, 1347093 copy pairs within 50 m
+other prop	worst:castle_plank_ramp_b	4 copies, 2 copy pairs within 50 m
+own asset	worst:rt:cwe_standing_stone_battania	19 copies, 2 copy pairs within 50 m
+reed	worst:flora_reed_c	16087 copies, 3289067 copy pairs within 50 m
+reed	worst:flora_reed_d	16483 copies, 2856784 copy pairs within 50 m
+reed	worst:flora_reed_b	10214 copies, 1772738 copy pairs within 50 m
+reed	worst:flora_reed_a	9834 copies, 1662803 copy pairs within 50 m
+reed	worst:flora_reed_e	5865 copies, 336686 copy pairs within 50 m
+rock	worst:ground_rock_1	13762 copies, 523401 copy pairs within 50 m
+rock	worst:ground_rock_9	13784 copies, 505639 copy pairs within 50 m
+rock	worst:ground_rock_4	13405 copies, 503863 copy pairs within 50 m
+rock	worst:ground_rock_7	12749 copies, 486777 copy pairs within 50 m
+rock	worst:ground_rock_3	13396 copies, 481087 copy pairs within 50 m
+settlement piece	worst:bd_sack_c	7634 copies, 166070 copy pairs within 50 m
+settlement piece	worst:stone_pile_h	3181 copies, 98603 copy pairs within 50 m
+settlement piece	worst:stone_pile_d	3140 copies, 84347 copy pairs within 50 m
+settlement piece	worst:sturgia_castle_log_a	835 copies, 73839 copy pairs within 50 m
+settlement piece	worst:bd_wood_heap_c	3366 copies, 68069 copy pairs within 50 m
+tree	worst:tree_spruce_3	18049 copies, 133013 copy pairs within 50 m
+tree	worst:tree_spruce_2	21861 copies, 117560 copy pairs within 50 m
+tree	worst:tree_pines_spring	14724 copies, 72378 copy pairs within 50 m
+tree	worst:tree_spruce_4	10673 copies, 38771 copy pairs within 50 m
+tree	worst:tree_spruce_8	8188 copies, 34659 copy pairs within 50 m
+vine and crop	worst:agriculture_favabeans	14753 copies, 8749783 copy pairs within 50 m
+vine and crop	worst:agriculture_garlic	13728 copies, 8677014 copy pairs within 50 m
+vine and crop	worst:agriculture_leek	18756 copies, 7239611 copy pairs within 50 m
+vine and crop	worst:agriculture_carrot	10543 copies, 2862623 copy pairs within 50 m
+vine and crop	worst:agriculture_chickpeas	3714 copies, 881281 copy pairs within 50 m
+yard goods	worst:bd_sack_c	873 copies, 13916 copy pairs within 50 m
+yard goods	worst:bd_barrel_a	325 copies, 689 copy pairs within 50 m
+yard goods	worst:merchandise_ironware_pitchfork	117 copies, 536 copy pairs within 50 m
+yard goods	worst:bd_wood_heap_c	146 copies, 360 copy pairs within 50 m
+yard goods	worst:bd_basket_a	259 copies, 347 copy pairs within 50 m

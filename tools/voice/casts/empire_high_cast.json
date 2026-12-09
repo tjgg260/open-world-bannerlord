@@ -1,0 +1,21 @@
+{
+ "_about": "R-94 imperial high register: an imperial merchant notable's voice (accent imperial_high).",
+ "accent": "imperial_high",
+ "voices": [
+  {
+   "name": "merchant1",
+   "gender": "male",
+   "persona": "ironic",
+   "role": "merchant",
+   "describe": "A man in his fifties, a wealthy city merchant of an old family, polished and measured, smooth low voice, a formal, measured, educated English accent",
+   "seed": "Quality is remembered long after the price is forgotten, my friend."
+  }
+ ],
+ "groups": {
+  "ask": [
+   "merchant1"
+  ],
+  "guard": [],
+  "patron": []
+ }
+}

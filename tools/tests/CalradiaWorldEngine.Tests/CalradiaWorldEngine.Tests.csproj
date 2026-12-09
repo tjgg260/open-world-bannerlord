@@ -1,0 +1,274 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Offline unit tests for the mod's rule logic (tools/tests/README.md). No game DLLs: the mod's pure source files are
+       compiled in here directly (the Compile items below), with tiny stand-ins for Log, ModulePaths and AutoTest (Stubs/).
+       Same framework, language and platform as CalradiaWorldEngine.csproj. Never builds into a game module. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>10.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>CalradiaWorldEngine.Tests</RootNamespace>
+    <Nullable>disable</Nullable>
+    <!-- the mod's sources carry their own warnings; ours are not hidden by them -->
+    <NoWarn>$(NoWarn);CS0414;CS0169;CS0649</NoWarn>
+    <ModSrc>$(MSBuildThisFileDirectory)..\..\..\CalradiaWorldEngine\</ModSrc>
+  </PropertyGroup>
+
+  <!-- The three packages approved on 2026-11-14 (the user: "Yeah let's use xunit"), pinned exactly. Nothing else. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="[18.12.0]" />
+    <PackageReference Include="xunit" Version="[2.9.3]" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="[4.0.1]" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- The mod's own code under test: files with no TaleWorlds types (keep them that way: a game type here breaks the build). -->
+  <ItemGroup>
+    <Compile Include="$(ModSrc)src\BattleSettings.cs" Link="Mod\BattleSettings.cs" />
+    <Compile Include="$(ModSrc)src\ShadowScratchRules.cs" Link="Mod\ShadowScratchRules.cs" />
+    <Compile Include="$(ModSrc)src\XmlPoolRules.cs" Link="Mod\XmlPoolRules.cs" />
+    <Compile Include="$(ModSrc)src\QuietGcRules.cs" Link="Mod\QuietGcRules.cs" />
+    <Compile Include="$(ModSrc)src\MappedFile.cs" Link="Mod\MappedFile.cs" />
+    <Compile Include="$(ModSrc)src\PrewarmBodiesRules.cs" Link="Mod\PrewarmBodiesRules.cs" />
+    <Compile Include="$(ModSrc)src\PhysxShapeSetRules.cs" Link="Mod\PhysxShapeSetRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Tests\ResultFileWriter.cs" Link="Mod\ResultFileWriter.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Save\AutoSaveMoment.cs" Link="Mod\AutoSaveMoment.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\VineLookRules.cs" Link="Mod\VineLookRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\FarShellRules.cs" Link="Mod\FarShellRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\EnvmapMoments.cs" Link="Mod\EnvmapMoments.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\ScreenReturnRules.cs" Link="Mod\ScreenReturnRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\TerrainRingSettlementRules.cs" Link="Mod\TerrainRingSettlementRules.cs" />
+    <Compile Include="$(ModSrc)src\TerrainLodScaleRules.cs" Link="Mod\TerrainLodScaleRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\RoadRutRules.cs" Link="Mod\RoadRutRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Pb\PbRules.cs" Link="Mod\PbRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Wilderness\TollLedger.cs" Link="Mod\TollLedger.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Sight\SightRaster.cs" Link="Mod\SightRaster.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Sight\SightRules.cs" Link="Mod\SightRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\MarchRules.cs" Link="Mod\MarchRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\GoingRaster.cs" Link="Mod\GoingRaster.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\MarchGoing.cs" Link="Mod\MarchGoing.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\MarchDay.cs" Link="Mod\MarchDay.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\MarchCrossings.cs" Link="Mod\MarchCrossings.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\MarchOrder.cs" Link="Mod\MarchOrder.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterFlowBake.cs" Link="Mod\WaterFlowBake.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\RiverShaderRules.cs" Link="Mod\RiverShaderRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterDryPackRules.cs" Link="Mod\WaterDryPackRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\RiverFlowTexture.cs" Link="Mod\RiverFlowTexture.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\RibbonEnds.cs" Link="Mod\RibbonEnds.cs" />
+    <Compile Include="$(ModSrc)src\PairGlide.cs" Link="Mod\PairGlide.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Tests\ShotAimRules.cs" Link="Mod\ShotAimRules.cs" />
+    <Compile Include="$(ModSrc)src\FloraEdgeRules.cs" Link="Mod\FloraEdgeRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Realm\TrackFadeRules.cs" Link="Mod\TrackFadeRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterFieldFrame.cs" Link="Mod\WaterFieldFrame.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\KeyRules.cs" Link="Mod\KeyRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\FieldRules.cs" Link="Mod\FieldRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\FarmYardRules.cs" Link="Mod\FarmYardRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\VineRowSpots.cs" Link="Mod\VineRowSpots.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\PastureRules.cs" Link="Mod\PastureRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Wildlife\LivestockRules.cs" Link="Mod\LivestockRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\LandWorkPlan.cs" Link="Mod\LandWorkPlan.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\CastleRules.cs" Link="Mod\CastleRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\RoadLifeRules.cs" Link="Mod\RoadLifeRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\MomentRules.cs" Link="Mod\MomentRules.cs" />
+    <Compile Include="$(ModSrc)src\ShaderMappingHeader.cs" Link="Mod\ShaderMappingHeader.cs" />
+    <Compile Include="$(ModSrc)src\SettingsLoadTime.cs" Link="Mod\SettingsLoadTime.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LootPlan.cs" Link="Mod\LootPlan.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\SiegeCrew.cs" Link="Mod\SiegeCrew.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\SiegeWorksPlan.cs" Link="Mod\SiegeWorksPlan.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\BattleLodRules.cs" Link="Mod\BattleLodRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\SiegeAlarmRules.cs" Link="Mod\SiegeAlarmRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LeaveRule.cs" Link="Mod\LeaveRule.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\SiegeWordRules.cs" Link="Mod\SiegeWordRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\SiegeNewsRules.cs" Link="Mod\SiegeNewsRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\WatchChainRules.cs" Link="Mod\WatchChainRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\RoadPostRules.cs" Link="Mod\RoadPostRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\OwnEconomyRules.cs" Link="Mod\OwnEconomyRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\BattleReportRules.cs" Link="Mod\BattleReportRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\BattleModGateRules.cs" Link="Mod\BattleModGateRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\ModSceneRules.cs" Link="Mod\ModSceneRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\SasRoleRules.cs" Link="Mod\SasRoleRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\TournamentCompatRules.cs" Link="Mod\TournamentCompatRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\AmbushPlan.cs" Link="Mod\AmbushPlan.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\InnRules.cs" Link="Mod\InnRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\AmbushRules.cs" Link="Mod\AmbushRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\CompassRules.cs" Link="Mod\CompassRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\MeetingRules.cs" Link="Mod\MeetingRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LandPlaceTable.cs" Link="Mod\LandPlaceTable.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LandTables.cs" Link="Mod\LandTables.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LandWords.cs" Link="Mod\LandWords.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\PlaceRumours.cs" Link="Mod\PlaceRumours.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\RoomRows.cs" Link="Mod\RoomRows.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\YardTableRules.cs" Link="Mod\YardTableRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\YardTableRows.cs" Link="Mod\YardTableRows.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\FistFightRules.cs" Link="Mod\FistFightRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\PotAimRules.cs" Link="Mod\PotAimRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\InnRoomRules.cs" Link="Mod\InnRoomRules.cs" />
+    <None Include="$(ModSrc)ModuleData\cwe_inn_rooms.tsv" Link="cwe_inn_rooms.tsv" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)..\..\world\rooms_extra\interiors_in_buildings_extra_cwe_naval_rm89vc3.tsv" Link="interiors_in_buildings_extra_cwe_naval_rm89vc3.tsv" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)..\..\world\rooms_extra\yard_tables_cwe_naval_rm89vc5.tsv" Link="yard_tables_cwe_naval_rm89vc5.tsv" CopyToOutputDirectory="PreserveNewest" Condition="Exists('$(MSBuildThisFileDirectory)..\..\world\rooms_extra\yard_tables_cwe_naval_rm89vc5.tsv')" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\RobberyLog.cs" Link="Mod\RobberyLog.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LandPresence.cs" Link="Mod\LandPresence.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LandPatrol.cs" Link="Mod\LandPatrol.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LandWoods.cs" Link="Mod\LandWoods.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LandWater.cs" Link="Mod\LandWater.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LooseMountRule.cs" Link="Mod\LooseMountRule.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\PackRules.cs" Link="Mod\PackRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\ArrowAim.cs" Link="Mod\ArrowAim.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LookoutRules.cs" Link="Mod\LookoutRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LookoutView.cs" Link="Mod\LookoutView.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\WindowRules.cs" Link="Mod\WindowRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\LoadHoldRules.cs" Link="Mod\LoadHoldRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\StreamPaceRules.cs" Link="Mod\StreamPaceRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\SunClockRules.cs" Link="Mod\SunClockRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\ForageSight.cs" Link="Mod\ForageSight.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\NoMenuRules.cs" Link="Mod\NoMenuRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\StallClock.cs" Link="Mod\StallClock.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\HorseCallRules.cs" Link="Mod\HorseCallRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\ColumnHurry.cs" Link="Mod\ColumnHurry.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\CampTurn.cs" Link="Mod\CampTurn.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\StallRule.cs" Link="Mod\StallRule.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\PostRoll.cs" Link="Mod\PostRoll.cs" />
+    <None Include="$(ModSrc)ModuleData\cwe_land_events.xml" Link="cwe_land_events.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\PopView.cs" Link="Mod\PopView.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\PopWaitRules.cs" Link="Mod\PopWaitRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\MapSheetFrame.cs" Link="Mod\MapSheetFrame.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\PinRules.cs" Link="Mod\PinRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\MusicEndRules.cs" Link="Mod\MusicEndRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\HareRules.cs" Link="Mod\HareRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\JobReachRules.cs" Link="Mod\JobReachRules.cs" />
+    <Compile Include="$(ModSrc)src\WorldStatics.cs" Link="Mod\WorldStatics.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Naval\NavalGateRules.cs" Link="Mod\NavalGateRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Naval\PortageRouteRules.cs" Link="Mod\PortageRouteRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Naval\ShipPoolRules.cs" Link="Mod\ShipPoolRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Camp\CampEveningRules.cs" Link="Mod\CampEveningRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Camp\CampIncidentRules.cs" Link="Mod\CampIncidentRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Camp\CompanionRequestRules.cs" Link="Mod\CompanionRequestRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Naval\MirrorPoolRules.cs" Link="Mod\MirrorPoolRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Naval\FerryCourseRules.cs" Link="Mod\FerryCourseRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Sieges\SiegeOutcome.cs" Link="Mod\SiegeOutcome.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Routines\RoutineClock.cs" Link="Mod\RoutineClock.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Wildlife\Species.cs" Link="Mod\Species.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Properties\HouseRules.cs" Link="Mod\HouseRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Looting\PurseRules.cs" Link="Mod\PurseRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Sieges\SurrenderRules.cs" Link="Mod\SurrenderRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Sieges\AttritionRules.cs" Link="Mod\AttritionRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\RaidNewsRules.cs" Link="Mod\RaidNewsRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\DiffusionRules.cs" Link="Mod\DiffusionRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\Fact.cs" Link="Mod\Fact.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\KnowledgeRules.cs" Link="Mod\KnowledgeRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\NewsTellRules.cs" Link="Mod\NewsTellRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\LocalNewsRules.cs" Link="Mod\LocalNewsRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\LetterRules.cs" Link="Mod\LetterRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Knowledge\LetterRules.Bearers.cs" Link="Mod\LetterRules.Bearers.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\Diplomacy\DiplomacyRules.cs" Link="Mod\DiplomacyRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\Bellum\BellumRules.cs" Link="Mod\BellumRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\FeastMod\FeastRules.cs" Link="Mod\FeastRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\HallRules.cs" Link="Mod\HallRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Survival\SurvivalRules.cs" Link="Mod\SurvivalRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\WarMarks\MoundSave.cs" Link="Mod\MoundSave.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Companions\DeedStandingRules.cs" Link="Mod\DeedStandingRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Enlisted\ServiceRules.cs" Link="Mod\ServiceRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\SeasonNumbers.cs" Link="Mod\SeasonNumbers.cs" />
+    <Compile Include="$(ModSrc)src\GateFaceRules.cs" Link="Mod\GateFaceRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Playtest\FilePoll.cs" Link="Mod\FilePoll.cs" />
+    <Compile Include="$(ModSrc)src\RideCarryRules.cs" Link="Mod\RideCarryRules.cs" />
+    <Compile Include="$(ModSrc)src\StreamMarginRules.cs" Link="Mod\StreamMarginRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\WorkSiteGround.cs" Link="Mod\WorkSiteGround.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\FineGroundRules.cs" Link="Mod\FineGroundRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Pacing\PacingRules.cs" Link="Mod\PacingRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Pacing\ModTimeRules.cs" Link="Mod\ModTimeRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterShaderCache.cs" Link="Mod\WaterShaderCache.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterFieldReader.cs" Link="Mod\WaterFieldReader.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterMaskCode.cs" Link="Mod\WaterMaskCode.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterMaskRivers.cs" Link="Mod\WaterMaskRivers.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WaterFieldLayout.cs" Link="Mod\WaterFieldLayout.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Roads\RoadJoin.cs" Link="Mod\RoadJoin.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Roads\RoadKnots.cs" Link="Mod\RoadKnots.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Roads\RoadWarmRules.cs" Link="Mod\RoadWarmRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\VillagerWarmRules.cs" Link="Mod\VillagerWarmRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\RoadTrafficRules.cs" Link="Mod\RoadTrafficRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\TrafficTrips.cs" Link="Mod\TrafficTrips.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Party\ShownCap.cs" Link="Mod\ShownCap.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\AmbientTalkRules.cs" Link="Mod\AmbientTalkRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\AmbientTalkFrames.cs" Link="Mod\AmbientTalkFrames.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Audio\PlaceSoundRules.cs" Link="Mod\PlaceSoundRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Audio\FarSoundRules.cs" Link="Mod\FarSoundRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Conversation\VoicePick.cs" Link="Mod\VoicePick.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Conversation\VoiceCasting.cs" Link="Mod\VoiceCasting.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Conversation\CaptainReportRules.cs" Link="Mod\CaptainReportRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\WorldStory\Sim\WorldSalt.cs" Link="Mod\WorldSalt.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\WorldStory\Sim\QuestDirectorRules.cs" Link="Mod\QuestDirectorRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\WorldStory\Sim\QuestParts.cs" Link="Mod\QuestParts.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\WorldStory\Sim\QuestPacing.cs" Link="Mod\QuestPacing.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\WorldStory\Sim\QuestWarmRules.cs" Link="Mod\QuestWarmRules.cs" />
+    <!-- R-126's replay fixtures: real causes from six fresh campaigns' logs and S5's campaign log (tools/design/world_quests) -->
+    <None Include="Fixtures\*.tsv" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Fixtures\*.bin" CopyToOutputDirectory="PreserveNewest" />
+    <!-- read as text by WaterFieldLayoutTests: the caves' data layout and the patch that writes it must agree -->
+    <None Include="$(ModSrc)..\tools\re\water_field_caves.py" Link="Sources\water_field_caves.py" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(ModSrc)src\Gameplay\World\WaterFieldPatch.cs" Link="Sources\WaterFieldPatch.cs" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\SkyShaderCacheRules.cs" Link="Mod\SkyShaderCacheRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\CloudNoise.cs" Link="Mod\CloudNoise.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\PopIn\PopInRules.cs" Link="Mod\PopInRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\PopIn\PopTally.cs" Link="Mod\PopTally.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\WoodChopRules.cs" Link="Mod\WoodChopRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\AiiRules.cs" Link="Mod\AiiRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\ModPlaceRules.cs" Link="Mod\ModPlaceRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\ShownInWorldRules.cs" Link="Mod\ShownInWorldRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\MinimapRules.cs" Link="Mod\MinimapRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\TrackedWayRules.cs" Link="Mod\TrackedWayRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\FourberieRules.cs" Link="Mod\FourberieRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\AiiHailRules.cs" Link="Mod\AiiHailRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\AiiWave1Rules.cs" Link="Mod\AiiWave1Rules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\ModNoticeRules.cs" Link="Mod\ModNoticeRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\FellingRules.cs" Link="Mod\FellingRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\LandMarksRules.cs" Link="Mod\LandMarksRules.cs" />
+    <Compile Include="$(ModSrc)src\FloraTreesRules.cs" Link="Mod\FloraTreesRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\TownIdleRules.cs" Link="Mod\TownIdleRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Aftermath\AftermathRules.cs" Link="Mod\AftermathRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\FellingFall.cs" Link="Mod\FellingFall.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\CarryLoads.cs" Link="Mod\CarryLoads.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\ChildAges.cs" Link="Mod\ChildAges.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\PassReactionRules.cs" Link="Mod\PassReactionRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Alive\EveningRules.cs" Link="Mod\EveningRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\CustomSpawnsRules.cs" Link="Mod\CustomSpawnsRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\ServeAsSoldierRules.cs" Link="Mod\ServeAsSoldierRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\ServeAsSoldier\SaSWorldRules.cs" Link="Mod\SaSWorldRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\Retinues\RetinuesRules.cs" Link="Mod\RetinuesRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\ModPartyRules.cs" Link="Mod\ModPartyRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\ModelReattachRules.cs" Link="Mod\ModelReattachRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\LivingEconomyRules.cs" Link="Mod\LivingEconomyRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Audio\ActionSoundRules.cs" Link="Mod\ActionSoundRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\IncidentRoutes.cs" Link="Mod\IncidentRoutes.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Tests\BoredomRules.cs" Link="Mod\BoredomRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Tests\ModWordRules.cs" Link="Mod\ModWordRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\IncidentTalkRules.cs" Link="Mod\IncidentTalkRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Logic\IncidentOpenings.cs" Link="Mod\IncidentOpenings.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Menus\ModMenuTalkRules.cs" Link="Mod\ModMenuTalkRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Compat\CompatHubRules.cs" Link="Mod\CompatHubRules.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\Menus\PopupTalkRules.cs" Link="Mod\PopupTalkRules.cs" />
+    <!-- the shipping profile, embedded under the DLL's own name, so BattleSettings reads it exactly as in the game -->
+    <EmbeddedResource Include="$(ModSrc)battle_settings.shipping.txt" LogicalName="battle_settings.shipping.txt" Link="Mod\battle_settings.shipping.txt" />
+  </ItemGroup>
+
+  <!-- CalradiaWorldEngine.Compat (the 1.5.7 rewriter, relay GO 12-06): its game-free core, tested on Cecil fixtures. Mono.Cecil
+       is the 0.11.6 the Bannerlord.Harmony module ships (no package); without that module these tests are left out. -->
+  <PropertyGroup>
+    <CompatSrc>$(MSBuildThisFileDirectory)..\..\..\CalradiaWorldEngine.Compat\src\</CompatSrc>
+    <HarmonyBin>C:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord\Modules\Bannerlord.Harmony\bin\Win64_Shipping_Client</HarmonyBin>
+    <HaveCecil Condition="Exists('$(HarmonyBin)\Mono.Cecil.dll')">true</HaveCecil>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(HaveCecil)' == 'true'">
+    <Reference Include="$(HarmonyBin)\Mono.Cecil.dll" Private="true" />
+    <Compile Include="$(CompatSrc)RewriteRules.cs" Link="Compat\RewriteRules.cs" />
+    <Compile Include="$(CompatSrc)RewriteEngine.cs" Link="Compat\RewriteEngine.cs" />
+    <Compile Include="$(CompatSrc)RewriteCache.cs" Link="Compat\RewriteCache.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(HaveCecil)' != 'true'">
+    <Compile Remove="CompatRewriterTests.cs" />
+  </ItemGroup>
+
+</Project>

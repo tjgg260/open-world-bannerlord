@@ -1,0 +1,76 @@
+# Builder feature flags that stay OUT of a batch's build line, each with its reason (check_build_flags.py; relay 2026-11-30).
+# Format: <--flag><TAB><reason: owner and why it stays off>. A flag here that is also in the line, or that is gone, fails the check.
+# "UNREVIEWED" rows were seeded by coordinator-3 on 2026-11-30 from vc13's line (the flags it did not carry): each owner replaces
+# the reason with a real one, or the flag goes in the next line. check_build_flags.py counts them on every run.
+#
+# Modes, stops and dumps: they cut a build short or keep scratch; never in a real build.
+--assets-only	mode: rewrites the runtime settlement assets of an existing scene only; not a full build
+--keep-ng-work	debug: keeps the painter's work folder for painter_dump.py (66 MB of scratch)
+--palette-plan-only	mode: stops after the palette solve
+--preview-only	mode: writes the previews and stops
+--river-plan-stop	mode: stops at the river plan dump
+--stop-after-plan	mode: the inspector's dry run (preview_build.py --plan)
+--stop-after-water	mode: the fast preview (preview_build.py)
+--water-fill-stop	mode: stops at the water fill dump
+--no-build-cache	A/B: builds every settlement product afresh (byte-identical world proof); the cache is the default
+--navmesh-lists	A/B: the old grid navmesh path (13 GB); the NumPy default writes the same bytes
+--no-navmesh-checks	skips a check the gates step runs again; the checks stay on
+--no-prt-store	skips the native probe store stage; the store stays on
+--bridge-one-per-place	strict stop: the count is printed and the inspector gates bridges; stopping a slot on it is the bridge lane's call
+# The old path of a shipped default ("no-" and the like): off means the shipped behaviour.
+--no-roads	old path: no roads
+--no-settlement-navmesh	old path: grid navmesh only
+--no-siege-ground	old path: siege paths left as the grid has them
+--no-town-blades	old path: pilot settlements paint the meadow role again
+--no-town-trees	old path: pilot tree layers as roles again
+--no-border-cap	old path: settlement ground not stopped inside its scene (before build 49)
+--no-fine-ways	old path: fine heights without rivers and roads (build 36)
+--no-harmonic-ring	old path: per-direction blend ramps (the sunbursts)
+--cliff-backing-into-water	old path: --cliff-backing without its water guard (K9_2's bank ran 125 m into its river)
+--road-kit-fringe	subset: the road kit's verge fringe alone; --road-kit (in the line) carries it
+--road-kit-puddles	subset: the road kit's puddles alone; --road-kit (in the line) carries it
+# Decided off, with the decision.
+--hybrid-ponds	off since 2026-11-08: the pond showed as a square sheet over the grass in game (HYBRID_WORLD.md)
+--painter-trees-cells	R-137 route A: blocked on runtime reach 1 km vs 5 km (fell-all-trees 11-29); not a valley-batch flag yet
+# UNREVIEWED: not in vc13's line; owner to give the reason or put the flag in the next line.
+--bake-siege-nav	UNREVIEWED (sieges)
+--big-tier	UNREVIEWED (native ground)
+--bridge-deck-faces	UNREVIEWED (bridges / navmesh)
+--cliff-backing-carvable	S5 11-30: off; a rebuild-B experiment (rivers through carried banks, village_A6_4), never judged against the water and bank rules
+--cliff-guard-past-reach	S5 11-30: off; written for V7_1's coast, never built or judged
+--flora-cells	UNREVIEWED (flora streaming)
+--flora-piece-entities	UNREVIEWED (D125, R-132 cost)
+--hero-spots	UNREVIEWED (R-121 hero spots: branch not merged to main)
+--hybrid-level-core	UNREVIEWED (hybrid; the line uses --hybrid-level-core-from)
+--hybrid-moats	UNREVIEWED (hybrid)
+--land-growth-deserted-bare	S5 11-30: off for good; D056's crash-split diagnostic (ruins' stones only), the crash's cause is fixed
+--land-growth-pb-pieces	R-138 (12-01): Persistent Bannerlord's farm pieces ship only with the PB companion assets in the module (R-139); plan 4 gated them (VALLEY_VARIETY.md), not yet in a batch
+--land-growth-pieces-inline	S5 11-30: off for good; D056 step 3 diagnostic (does the load limit count prefab instances), not a feature
+--native-seat	S5 11-30: off; moved 32 fine nodes up to 116 m (relay 11-29); --native-seat-back replaces it in the line until fixed and re-proven
+--native-seat-spur	S5 11-30: off; moved 32 fine nodes up to 116 m (relay 11-29); --native-seat-back replaces it until fixed and re-proven
+--native-step	UNREVIEWED (palette key change)
+--palette-under-forest	UNREVIEWED (flora palettes)
+--river-local-budget	UNREVIEWED (rivers: Hargard's pass, whole map)
+--role-blades	UNREVIEWED (native ground)
+--sea-floor-paint	S5 11-30: off; written for Mabwaz (W7), outside the rm89 window; waits for a whole-map line
+--settlement-sea-floor-keep-ports	UNREVIEWED (needs --settlement-sea-floor)
+--stamp-all-no-forests	UNREVIEWED (needs --stamp-all)
+--tile-plates	UNREVIEWED (needs --ground-plates; ground plates off)
+--town-blades-all	UNREVIEWED (native ground, up to ~90 level-9 slices)
+--water-shore-raise	UNREVIEWED (R-121 water one surface)
+--water-stream	UNREVIEWED (water planes streamed at runtime)
+--wilderness	UNREVIEWED (wilderness sites)
+--window-dust	UNREVIEWED (R-121 window fx)
+--window-mist	UNREVIEWED (R-121 window fx)
+# Held out with the reason (coordinator-3 11-30 23:00): remove the row when the proof lands.
+--river-confluence-cap	R-133 12-01 held: the plan gate fails it at the D143 junction (W4 6 -> 27)
+--river-overlap-join	R-133 12-01 held: not proven (no plan gate with it yet)
+--road-coast-aware	D149 (things-todo-wild 12-01) held: not proven (no plan gate with it yet); then the line takes it
+--farm-open-houses	R-138 D155 / D156 (12-01): built with offline tests (tests/test_open_houses.py); goes in the line once its plan gate on the batch line passes
+--land-growth-meadow-trees	S5 R-155 gap 3 (12-02): held until its plan proof (trees on open grazed land only; W9r / R2 trees-in-ways at 0 new) -- then into the next line
+--land-growth-crop-feather	r138 (12-02, S5 vc16 review W4_near): held until its plan proof and a W4_near shot pair -- then into the next line
+--core-rock-fallback	S5 12-02 (vc15 shot review, town_V7's grass shore): held until a plan proof shows V1 / V6 / V7's steep faces take the flat rock on palette nodes and nothing else moves -- then into the next line
+--road-over-outskirts	S5 12-03: off in the 0.2 line (the p17 road photo series kept it off; --road-edges and --never-bare-outskirts do the edges)
+--road-surface-match-flags	S5 12-03: only with the dusty-road trial (--road-surface mp_sergeant_map_011); vc18 keeps today's road colour unless the user picks the trial
+--bank-edge	S5 12-03: not in the 0.2 line (the reeds ride --bank-kit since b34a6040)
+--watch-site	faster-builds-2 12-03: out of the vc18 / 0.2 line: with it two castle watchtowers stand 95 m and 539 m from a carriageway and R-134's own-buildings gate stops the build (vc18 try 10:26, bar 80 m); R-156 owner to make watch sites keep the tower road rule

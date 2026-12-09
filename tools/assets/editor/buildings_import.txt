@@ -1,0 +1,41 @@
+# The buildings and objects for the editor import (2026-10-25, the coordinator: the cities' churches, mosques, minarets
+# and stave churches, and catalogue_c), one asset per line. Their FBX: CalradiaWorldEngine/AssetSources/<name>/<name>.fbx
+# (tools/assets/models/catalogue.py --editor). stage_assets.ps1 copies them into the import module.
+# faith (catalogue_d.py)
+cwe_church_empire
+cwe_church_vlandia
+cwe_church_sturgia
+cwe_mosque_aserai
+cwe_minaret_aserai
+cwe_church_nord
+cwe_holy_well_battania
+cwe_shrine_khuzait
+# chapels (catalogue_b.py)
+cwe_chapel_vlandia
+cwe_chapel_sturgia
+cwe_chapel_empire
+# catalogue_c.py
+cwe_beacon_pyre
+cwe_beacon_varda
+cwe_watchtower_nord
+cwe_alehouse_vlandia
+cwe_relay_empire
+cwe_well_station_aserai
+cwe_toll_booth
+cwe_toll_empire
+cwe_windmill_vlandia
+cwe_windmill_sails
+cwe_animal_mill_aserai
+cwe_charcoal_clamp
+cwe_beehives
+cwe_mine_mouth
+cwe_salt_pans
+cwe_olive_press
+cwe_bath_house_empire
+cwe_zawiya_aserai
+cwe_clochan_battania
+cwe_monastery_vlandia
+cwe_monastery_empire
+cwe_prop_wine_press
+cwe_prop_pottery
+cwe_prop_tanning_vats

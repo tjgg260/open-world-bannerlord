@@ -1,0 +1,25 @@
+{
+ "name": "cwe_wild_boar",
+ "skeleton": "hog_skeleton",
+ "bones": 42,
+ "lod_triangles": [
+  2976,
+  1190,
+  356,
+  234
+ ],
+ "weights": "nearest two bone segments, inverse distance^4 (deterministic)",
+ "unweighted_vertices": 0,
+ "head_bone": "hog_head_joint",
+ "bone_axes": {
+  "blender_y": "+s",
+  "blender_z": "u",
+  "votes": {
+   "+s": 34,
+   "+f": 2,
+   "-u": 2,
+   "+u": 2,
+   "-s": 1
+  }
+ }
+}

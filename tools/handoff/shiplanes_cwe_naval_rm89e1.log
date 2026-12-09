@@ -1,0 +1,5 @@
+ship lanes (plan): the plan has 10.4 km of navigable centreline; gaps 10.7 km shallow, 0.0 km narrow on the built heights (step 12.7 m); joins made 0, refused over land 0; 0 lane nodes at bridges
+ship lanes old (campaign lines) vs new (the plan) on the same world: 0.0 km in 0 nodes -> 0.0 km in 0 nodes
+ship lanes: 0 nodes, 0 edges, 0.0 km of lane (0.0 km shallow) from 13 river lines
+  mouths 0, heads of navigation at bridges 0, where the bed rises 0
+wrote C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\CalradiaWorldEngineHybrid\native_ship_lanes_cwe_naval_rm89e1.tsv

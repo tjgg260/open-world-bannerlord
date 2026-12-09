@@ -1,0 +1,85 @@
+== Roads
+T1: 415 segments, 233 km
+T2: 647 segments, 421 km
+T3: 419 segments, 282 km
+all: 1481 segments, 937 km; styles {'road_paved': 415, 'earth_steppe': 111, 'road': 821, 'pebbles': 134}
+flags: {'pass': 58, 'bridge': 167, 'caravan': 245, 'direct': 20, 'forest': 20, 'ford': 7}
+nodes 1261: 465 gates, 806 junctions of 3+ roads
+runtime signposts possible (Signposts.cs: 3+ junctions and gates): 1261; built-in table rows 0; cwe_signpost assets 7
+milestones: 125
+
+== Rivers
+river network: 459 lines (55 spurs dropped), 183 km; 222 navigable, 314 joined to the sea, 46 mouths; band width p10/50/90 114/242/369 m
+campaign map river mask: 48.8 km2 of river
+water planes 10111, covering 19.4 km2
+river lines 459: 183 km, with a water plane on the centre line 73 km (40 %)
+  inland (over 500 m from the sea): 171 km, 72 km with water (42 %)
+  line kinds: {'navigable': 222, 'stream': 237}
+river mask covered by a water plane: 19 %
+river reaches in the flood table 1819, settlement bodies 111
+campaign terrain Bridge: 0.0 km2
+campaign terrain UnderBridge: 1.2 km2
+campaign terrain Fording: 0.0 km2
+campaign terrain NonNavigableRiver: 4.2 km2
+campaign terrain River: 21.9 km2
+campaign terrain Lake: 0.0 km2
+campaign terrain Forest: 120.6 km2
+campaign terrain Swamp: 0.0 km2
+campaign map bridge sites: 48
+
+== Crossings
+bridge pieces in the scene: {'emp_bridge_g': 1, 'map_bridge_c': 6, 'map_bridge_a': 2, 'cwe_bridge_stone_bridge_wide': 79}; 29 places (pieces within 80 m as one)
+campaign bridge sites with a bridge within 300 m: 28 of 48
+fords: 19 countryside fords located (from river_flood 16 and the build log's first 12; the build printed 20 made), 7 road segments flagged ford by the campaign faces (a tag: nothing is built for it)
+road crossings of river centre lines: 29 (the build printed 32 on its planned channels, 25 bridged)
+places a road enters the map's river mask (the mask is the broad band, so an upper bound): 90, with a bridge within 120 m: 21
+  by what is there: {'bridge': 23, 'neither, water there': 2, 'neither, dry bed': 2, 'ford': 2}
+  neither: (26493,25076) T1 wet, (22551,24199) T2 wet, (22504,24098) T2 dry, (24608,26341) T3 dry
+  T1: {'bridge': 5, 'neither, water there': 1}
+  T2: {'bridge': 16, 'neither, water there': 1, 'neither, dry bed': 1}
+  T3: {'ford': 2, 'neither, dry bed': 1, 'bridge': 2}
+road length with a water plane on its centre line: 14.9 km (no heights here: a causeway or deck may stand above it)
+bridge places on the road network: 24 of 29
+
+== Mills, quarries, mines, work camps
+custom assets 1230, by kind: cwe_fence_palisade 486, cwe_milestone_empire 125, cwe_fence_rail 104, cwe_tent_khuzait 41, cwe_ovoo_khuzait 38, cwe_runestone_nord 38, cwe_fence_hitching 35, cwe_wayside_cross_vlandia 35, cwe_watchtower_empire 30, cwe_idol_sturgia 26, cwe_standing_stone_battania 24, cwe_gate_tower 19, cwe_chapel_empire 18, cwe_zawiya_aserai 17, cwe_inn_empire 17, cwe_relay_empire 17, cwe_tent_aserai 17, cwe_trading_post 14, cwe_charcoal_clamp 13, cwe_mine_mouth 12, cwe_salt_pans 9, cwe_olive_press 9, cwe_timber_keep 8, cwe_signpost 7, cwe_inn_battania 7, cwe_watchtower_nord 7, cwe_inn_vlandia 6, cwe_watchtower_battania 6, cwe_inn_khuzait 6, cwe_watermill_empire 6, cwe_watchtower_sturgia 5, cwe_inn_sturgia 4, cwe_well_station_aserai 4, cwe_watchtower_khuzait 4, cwe_watchtower_vlandia 3, cwe_toll_booth 3, cwe_animal_mill_aserai 2, cwe_watchtower_a 1, cwe_beacon_pyre 1, cwe_motte 1, cwe_chapel_sturgia 1, cwe_windmill_vlandia 1, cwe_watermill_vlandia 1, cwe_alehouse_vlandia 1, cwe_ferry_landing 1
+wilderness sites 673: {'beacon': 1, 'campground': 131, 'fort': 22, 'hermitage': 18, 'inn': 59, 'landmark': 100, 'mill': 11, 'relay_post': 37, 'ruin': 60, 'shieling': 56, 'toll': 3, 'tower': 43, 'trading_post': 14, 'working_site': 118}
+templates of working_site rows: {'vineyard_huts': 10, 'mine': 13, 'herders_camp': 11, 'hunters_camp': 7, 'salt_works': 9, 'fold': 21, 'date_grove': 6, 'olive_press': 9, 'logging': 13, 'fish_huts': 15, 'horse_lines': 4}
+templates of mill rows: {'windmill': 1, 'watermill': 8, 'animal_mill': 2}
+mills as runtime assets: 10 of 11 mill sites
+entities named *mill* in scene.xscene: 0
+work sites (WorkSites.cs: people work there): 232: {'fold': 46, 'salt': 12, 'horses': 27, 'mine': 18, 'fish': 35, 'lumber': 16, 'charcoal': 16, 'vines': 16, 'olive': 20, 'clay': 17, 'hunters': 9}
+quarry rows in the work sites table: 0
+work sites to the nearest graph road: median 286 m, within 150 m 32 %, within 300 m 53 % (their footpaths are not in the graph)
+mills to the nearest road: 6, 78, 170, 178, 328, 381, 476, 528, 647, 731 m
+watermills with water within 60 m: 3 of 7
+villages in the settlement table: 307; settlement kinds {'town': 57, 'castle': 76, 'village': 307, 'port': 29, 'hideout': 99}
+
+== Forest
+campaign Forest terrain: 121 km2 of 1605 km2 with a face
+map tree cover > 0.5: 170 km2 in 255 patches; largest 7.0, 6.0, 5.8, 4.8, 4.6, 4.5 km2; over 1 km2: 41
+map tree cover > 0.25: 236 km2 in 265 patches; largest 27.1, 11.4, 9.1, 9.0, 8.7, 8.4 km2; over 1 km2: 56
+tree cover by kind (km2 > 0.5): conifer 121, broadleaf 49, acacia 0
+  T1 road in map Forest: 31 km (13 %)
+  T2 road in map Forest: 40 km (9 %)
+  T3 road in map Forest: 35 km (12 %)
+near-tree table (trees a km2 at native density): map total 7.65 M; mean in map Forest 25330, outside it 3720 (cells with any)
+  map Forest cells with no near trees: 2 %; under 2,000 a km2: 13 %; percentiles 10/50/90: 812/20957/55925
+  cells with map cover > 0.5: mean 24845 a km2; no near trees 2 %; under 2,000: 12 %
+  trees outside any cover (cover < 0.1, cells with trees): 45 % of cells over 2,000 a km2
+
+== Rides
+counted as something beside the road, within 150 m: settlement 568, roadside asset 480, ruin, shieling, hermitage 134, work site 232, bridge 29, ford 26 (fences, milestones, farm props, forest-floor props not counted)
+share of road length with nothing beside it: T1 61 %, T2 53 %, T3 34 %
+longest empty run within one segment: 4.9 km T2 seg 617 from (29342,42086); 4.6 km T2 seg 610 from (41285,42201); 3.6 km T1 seg 94 from (39148,19205); 3.2 km T2 seg 749 from (32847,42007); 2.9 km T3 seg 1480 from (8452,38476); 2.8 km T2 seg 476 from (43091,34373)
+261 neighbour rides between towns and castles (each one's 3 nearest by road): length median 4.2 km; longest empty stretch median 1.0, p90 2.5, max 7.5 km (at 12 m/s: 1.4, 3.4, 10.4 min)
+87 town to town rides: length median 6.7 km (9 min), longest empty stretch median 1.3, p90 2.5, max 7.5 km
+stops a ride: median 5; km between stops median 1.0
+  town_N2 - town_N3: 16.2 km, empty 7.5 km, 10 stops
+  town_N2 - town_N4: 28.0 km, empty 7.5 km, 16 stops
+  town_N2 - town_S5: 32.6 km, empty 7.5 km, 20 stops
+  castle_N5 - town_N2: 9.4 km, empty 7.5 km, 3 stops
+  castle_N3 - town_N2: 10.8 km, empty 4.9 km, 6 stops
+  castle_N6 - castle_N8: 7.8 km, empty 4.6 km, 4 stops
+  town_ES4 - town_ES6: 6.7 km, empty 3.7 km, 6 stops
+  town_ES5 - town_ES6: 7.0 km, empty 3.6 km, 5 stops

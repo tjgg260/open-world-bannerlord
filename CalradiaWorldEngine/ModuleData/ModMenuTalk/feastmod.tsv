@@ -1,0 +1,11 @@
+# FeastMod (Feast and Gatherings 2.5.0) visit-menu options offered in talk (tools/design/COMPAT_FEASTMOD.md F1; read by ModMenuTalk,
+# mod_menus_as_talk, after its own mod_menu_talk.tsv). Checked by hand against its DLL (SimpleFeastBehavior, SocialEventManager), 12-06.
+# Speaker mod_steward: a hero of the player's clan in a settlement the player owns (registered by FeastModCompatBehavior).
+# Its feast-status, hall and scheduled-events menus are not offered: the hall itself shows the gathering (F3) and its guests take a toast (F4).
+mod	menu	option	speaker	line	answer	how	note
+FeastMod	town	town_feast_host	mod_steward	Make ready a feast. Send out the invitations.	It will be done. The riders go out within the hour.	run	its condition: owner, gold, not on cooldown, none under way
+FeastMod	castle	castle_feast_host	mod_steward	Make ready a feast. Send out the invitations.	It will be done. The riders go out within the hour.	run	as town_feast_host
+FeastMod	town	town_feast_cooldown	mod_steward	Could we hold another feast?		run	its code says how many days are left
+FeastMod	castle	castle_feast_cooldown	mod_steward	Could we hold another feast?		run	as town_feast_cooldown
+FeastMod	town	town_social_events	mod_steward	I would hold a gathering in the hall.	What manner of gathering, my lord?	run	its code opens feastmod_social_menu over the world (a birthday, a wedding or a memorial for a clan member)
+FeastMod	castle	castle_social_events	mod_steward	I would hold a gathering in the hall.	What manner of gathering, my lord?	run	as town_social_events

@@ -1,0 +1,105 @@
+# inn_rooms (R-88; tools/design/ROADSIDE_INNS.md "Rooms inside the valley's inns"): a room inside each of our own inn assets, in the house's own frame
+# (x along the front, y into the house, z up from the floor; angles in degrees, 0 facing +y). Read by Gameplay/Logic/InnRoomRules.cs; the xUnit gates
+# (InnRoomRulesTests) run over this file. Each prop's bounds come from its prefab's size row: measured by the mesh dump run 20261125_091900 (MiniHy,
+# support_meshes/<mesh>.tsv), or "est" for the small things on tables. Turned by the engine's RotateAboutUp: x' = x cos - y sin, y' = x sin + y cos.
+# Stools (bd_chair_c) sit facing their local -x (TavernLife.SetupInn's board chairs): yaw -90 faces +y, 90 faces -y, 0 faces -x, 180 faces +x.
+# The wall torch hangs off its mount towards its local -y: yaw 90 on a west wall, -90 on an east wall, 0 on a back wall, 180 on a front wall.
+#
+# kind	model	...
+# house	model	x0	y0	x1	y1	ceiling	lining	floor_asset	floor_min
+# block	model	x0	y0	x1	y1	note
+# keep	model	x0	y0	x1	y1	note	(no furniture, still floor)
+# door	model	in_x	in_y	in_yaw	out_x	out_y	out_yaw	wall_y
+# prop	model	prefab	x	y	z	yaw	[tag]	[scale]
+# spot	model	role	x	y	yaw
+# only	model	site_id	(no only row: every site of the model)
+# size	prefab	x0	x1	y0	y1	z0	z1	source
+#
+size	bd_table_a	-3.47	3.59	-0.77	0.75	0.00	0.81	run 20261125_091900
+size	bd_table_b	-2.02	1.94	-0.77	0.75	0.00	0.81	run 20261125_091900
+size	bd_table_e	-0.87	0.91	-0.41	0.44	0.00	0.80	run 20261125_091900
+size	bd_chair_c	-0.29	0.29	-0.27	0.29	0.00	0.50	run 20261125_091900
+size	bd_chair_b	-0.30	0.30	-0.27	0.30	0.00	1.06	run 20261125_091900
+size	bd_barrel_a	-0.44	0.45	-0.45	0.46	-0.01	1.17	run 20261125_091900
+size	bd_barrel_b	-0.44	0.45	-0.45	0.46	-0.01	1.17	run 20261125_091900
+size	bd_cupboard_a	-0.83	0.86	-0.44	0.38	0.00	2.87	run 20261125_091900
+size	bd_shelf_b	-1.41	1.43	-0.68	0.16	-0.51	1.43	run 20261125_091900
+size	hut_door_a	-1.46	-0.01	-0.16	0.12	0.04	3.09	run 20261125_091900
+size	torch_wall_a	-0.07	0.07	-0.48	0.01	-0.29	0.51	run 20261125_091900
+size	burning_campfire	-0.57	0.68	-0.50	0.54	-0.01	0.48	run 20261125_091900 (burned_wood_a; the flames are particles)
+size	kitchen_pitcher_a	-0.10	0.10	-0.10	0.10	0.00	0.30	est
+size	kitchen_mug_a	-0.06	0.06	-0.06	0.06	0.00	0.12	est
+size	kitchen_mug_b	-0.06	0.06	-0.06	0.06	0.00	0.12	est
+size	torch_candle_a_fire	-0.05	0.05	-0.05	0.05	0.00	0.30	est
+#
+# ---- the Vlandian coaching inn (cwe_inn_vlandia: house 16 x 9 m, front wall y 0, door anchor passage_taproom at (-2.0, -0.6)). Its own model is a closed
+# ground floor (tools/design/inn_rooms/survey.py): stone walls 0.6 m thick whose inner faces stand at x +-7.40, y 0.60 and 8.40, a stone slab whose top is at
+# 0.30, the plaster underside of the upper storey at 3.40, the door (x -2.75..-1.25) and windows (x -6.1..-5.1, 1.1..2.1, 4.9..5.9; back -3.6..-2.4 and
+# 3.55..4.45) closed by timber panels, and an invisible chimney column in its collision. So the room is that ground floor: the keeper's barrels and counter
+# at the west end with a small table by the door, one long table along the back, the hearth on the chimney's east face, the board game in the south-east,
+# the brawl's floor before the door.
+house	cwe_inn_vlandia	-7.4	0.6	7.4	8.4	3.4	cwe_room_inn_vlandia	cwe_room_inn_vlandia_floor	0.35
+block	cwe_inn_vlandia	3.55	5.05	4.85	6.15	chimney stack
+keep	cwe_inn_vlandia	-3.6	7.4	-2.4	8.4	back door's way
+keep	cwe_inn_vlandia	-2.75	0.6	-1.25	2.0	front door's way
+door	cwe_inn_vlandia	-2.0	1.5	0	-2.0	-1.8	180	0.0
+prop	cwe_inn_vlandia	bd_barrel_a	-6.9	3.85	0	0
+prop	cwe_inn_vlandia	bd_barrel_a	-6.9	4.8	0	0
+prop	cwe_inn_vlandia	bd_barrel_b	-6.9	5.75	0	0
+prop	cwe_inn_vlandia	bd_table_e	-4.7	4.3	0	90	counter
+prop	cwe_inn_vlandia	kitchen_pitcher_a	-4.7	4.8	0.8	0
+prop	cwe_inn_vlandia	torch_candle_a_fire	-4.7	3.8	0.8	0
+prop	cwe_inn_vlandia	bd_shelf_b	-5.6	8.23	0.51	0
+prop	cwe_inn_vlandia	bd_table_e	-4.4	1.6	0	0
+prop	cwe_inn_vlandia	bd_chair_c	-5.65	1.6	0	180
+prop	cwe_inn_vlandia	bd_chair_c	-3.15	1.6	0	0
+prop	cwe_inn_vlandia	kitchen_mug_a	-4.6	1.5	0.8	0
+prop	cwe_inn_vlandia	bd_table_b	0.0	7.0	0	0
+prop	cwe_inn_vlandia	bd_chair_c	-1.5	5.95	0	-90
+prop	cwe_inn_vlandia	bd_chair_c	-0.5	5.95	0	-90
+prop	cwe_inn_vlandia	bd_chair_c	0.5	5.95	0	-90
+prop	cwe_inn_vlandia	bd_chair_c	1.5	5.95	0	-90
+prop	cwe_inn_vlandia	bd_chair_c	-1.5	8.05	0	90
+prop	cwe_inn_vlandia	bd_chair_c	-0.5	8.05	0	90
+prop	cwe_inn_vlandia	bd_chair_c	0.5	8.05	0	90
+prop	cwe_inn_vlandia	bd_chair_c	1.5	8.05	0	90
+prop	cwe_inn_vlandia	kitchen_mug_a	-0.8	6.9	0.81	0
+prop	cwe_inn_vlandia	kitchen_mug_b	0.6	7.1	0.81	0
+prop	cwe_inn_vlandia	torch_candle_a_fire	-0.2	7.0	0.81	0
+prop	cwe_inn_vlandia	burning_campfire	5.55	5.6	0	0	hearth
+prop	cwe_inn_vlandia	bd_table_e	6.0	2.5	0	90	board
+prop	cwe_inn_vlandia	bd_chair_c	7.0	2.5	0	0	gambler_npc
+prop	cwe_inn_vlandia	bd_chair_c	5.0	2.5	0	180	gambler_player
+prop	cwe_inn_vlandia	torch_wall_a	-7.39	6.6	1.7	90
+prop	cwe_inn_vlandia	torch_wall_a	7.39	4.0	1.7	-90
+prop	cwe_inn_vlandia	torch_wall_a	0.0	8.39	1.7	0
+prop	cwe_inn_vlandia	torch_wall_a	-4.4	0.61	1.7	180
+spot	cwe_inn_vlandia	keeper	-5.75	4.3	-90
+spot	cwe_inn_vlandia	maid	-3.3	3.0	-45
+spot	cwe_inn_vlandia	musician	6.5	7.5	135
+spot	cwe_inn_vlandia	drinker	-2.0	4.2	-60
+spot	cwe_inn_vlandia	drinker	3.0	3.6	150
+spot	cwe_inn_vlandia	drinker	2.8	7.4	-120
+spot	cwe_inn_vlandia	brawl	1.0	3.0	0
+#
+# ---- the Vlandian alehouse (cwe_alehouse_vlandia: house 8.2 x 6.2 m, front wall y -3.1, door anchor passage_taproom at (-1.6, -3.7)): one room under a
+# loft (boards at 3.15 m, beams under 3.0), its floor over the plinth the model has inside (top 0.50); the alewife at her barrels by the west wall, a
+# table with four stools; the inside of the door is a native door scaled to the room (0.74: 2.29 m); no brawl inside (a fight goes out to the yard).
+house	cwe_alehouse_vlandia	-3.8	-2.8	3.8	2.8	3.0	cwe_room_alehouse_vlandia	cwe_room_alehouse_vlandia_floor	0.55
+only	cwe_alehouse_vlandia	lp_alehouse_4
+door	cwe_alehouse_vlandia	-1.6	-2.0	0	-1.6	-4.4	180	-3.1
+prop	cwe_alehouse_vlandia	hut_door_a	-1.055	-2.68	0	0	inner_door	0.74
+prop	cwe_alehouse_vlandia	bd_barrel_a	-3.3	2.3	0	0
+prop	cwe_alehouse_vlandia	bd_barrel_b	-3.3	1.35	0	0
+prop	cwe_alehouse_vlandia	bd_table_e	1.4	0.8	0	0
+prop	cwe_alehouse_vlandia	bd_chair_c	1.0	-0.15	0	-90
+prop	cwe_alehouse_vlandia	bd_chair_c	1.9	-0.15	0	-90
+prop	cwe_alehouse_vlandia	bd_chair_c	2.95	0.8	0	0
+prop	cwe_alehouse_vlandia	bd_chair_c	-0.15	0.8	0	180
+prop	cwe_alehouse_vlandia	kitchen_mug_a	1.2	0.7	0.8	0
+prop	cwe_alehouse_vlandia	torch_candle_a_fire	1.6	0.9	0.8	0
+prop	cwe_alehouse_vlandia	torch_wall_a	3.79	-1.2	1.7	-90
+prop	cwe_alehouse_vlandia	torch_wall_a	-3.79	-1.0	1.7	90
+spot	cwe_alehouse_vlandia	keeper	-2.4	1.6	-90
+spot	cwe_alehouse_vlandia	drinker	-0.6	-0.9	135
+spot	cwe_alehouse_vlandia	drinker	2.6	-1.6	160

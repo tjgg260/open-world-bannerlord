@@ -1,0 +1,35 @@
+<!-- skeleton_scales entry for cwe_red_deer on horse_skeleton (NEW_ASSETS.md 2.2) -->
+<Scale_for_skeleton id="cwe_red_deer" skeleton="horse_skeleton">
+  <bone name="horsepelvis" scale="0.780, 0.780, 0.780"/>
+  <bone name="horsespine1" scale="0.780, 0.780, 0.780"/>
+  <bone name="horsespine2" scale="0.780, 0.780, 0.780"/>
+  <bone name="horsespine3" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselleg1" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselleg2" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselleg3" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselleg4" scale="0.780, 0.780, 0.780"/>
+  <bone name="horsellegankle" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselfronthoof" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserleg1" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserleg2" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserleg3" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserleg4" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserlegankle" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserfronthoof" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselfemur" scale="0.780, 0.780, 0.780"/>
+  <bone name="horseltibia" scale="0.780, 0.780, 0.780"/>
+  <bone name="horsellargecannon" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselphalanx" scale="0.780, 0.780, 0.780"/>
+  <bone name="horselrearhoof" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserfemur" scale="0.780, 0.780, 0.780"/>
+  <bone name="horsertibia" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserlargecannon" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserphalanx" scale="0.780, 0.780, 0.780"/>
+  <bone name="horserrearthoof" scale="0.780, 0.780, 0.780"/>
+  <bone name="horsetail1" scale="0.500, 0.500, 0.500"/>
+  <bone name="horsetail2" scale="0.500, 0.500, 0.500"/>
+  <bone name="horsetail3" scale="0.500, 0.500, 0.500"/>
+  <bone name="horseneck1" scale="0.920, 0.920, 0.920"/>
+  <bone name="horseneck2" scale="0.920, 0.920, 0.920"/>
+  <bone name="horse_head" scale="0.850, 0.850, 0.850"/>
+</Scale_for_skeleton>

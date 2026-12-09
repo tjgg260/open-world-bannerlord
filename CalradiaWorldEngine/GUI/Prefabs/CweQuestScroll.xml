@@ -1,0 +1,374 @@
+<Prefab>
+  <!-- The quests screen (J) as a parchment scroll: src/Gameplay/QuestScroll (QuestScrollPatch loads this movie instead
+       of SandBox's QuestsScreen, on the same QuestsVM). Every binding and command is the native screen's: the sort
+       selector, the active and old quest lists (selection, tracking), the chosen quest's stages with their links and
+       pencilled progress, the time left, the quest giver (encyclopedia), Done. -->
+  <Parameters>
+    <Parameter Name="IsEnabled" DefaultValue="true" />
+  </Parameters>
+  <Constants>
+    <!-- the sort selector: the native screen's dropdown as it is -->
+    <Constant Name="DropdownCenterBrush" Value="Quest.Sorting.Dropdown.Center.Small" />
+    <Constant Name="DropdownListBackgroundBrush" Value="Quest.Sorting.Dropdown.Extension.Small" />
+    <Constant Name="ItemBrush" Value="Standard.DropdownItem" />
+    <Constant Name="DropdownCenterTextBrush" Value="SPOptions.Dropdown.Center.Text" />
+    <Constant Name="ItemTextBrush" Value="SPOptions.Dropdown.Item.Text" />
+    <Constant Name="DropdownCenter.Height" BrushLayer="Default" BrushName="Quest.Sorting.Dropdown.Center.Small" BrushValueType="Height" />
+    <Constant Name="Party.Toggle.ExpandIndicator.Width" BrushLayer="Default" BrushName="Party.Toggle.ExpandIndicator" BrushValueType="Width" />
+    <Constant Name="Party.Toggle.ExpandIndicator.Height" BrushLayer="Default" BrushName="Party.Toggle.ExpandIndicator" BrushValueType="Height" />
+    <Constant Name="Ink" Value="#2E1E12FF" />
+    <Constant Name="Sepia" Value="#6B4A2BFF" />
+    <Constant Name="Wax" Value="#8E1F17FF" />
+  </Constants>
+  <Window>
+    <Widget Id="QuestsScreenWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+
+        <!-- The room: dark, the scroll unrolled on it -->
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#120C07FF" AlphaFactor="0.94" />
+
+        <Widget Id="Scroll" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1600" SuggestedHeight="1010" HorizontalAlignment="Center" VerticalAlignment="Center">
+          <Children>
+
+            <!-- The sheet: a parchment ground (legible even without the paper), the incidents screen's paper over it,
+                 darker at the edges -->
+            <Widget Id="Sheet" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="34" MarginRight="34" MarginTop="24" MarginBottom="24">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D9C397FF" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="MapIncidents\paper_texture_tile_colored" AlphaFactor="0.92" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="46" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#5A3C1EFF" AlphaFactor="0.10" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="18" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#5A3C1EFF" AlphaFactor="0.14" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="46" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#5A3C1EFF" AlphaFactor="0.10" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="18" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#5A3C1EFF" AlphaFactor="0.14" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#3A2614FF" AlphaFactor="0.16" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#3A2614FF" AlphaFactor="0.16" />
+
+                <Widget Id="Content" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="76" MarginRight="76" MarginTop="44" MarginBottom="40">
+                  <Children>
+
+                    <!-- Heading, written across the top, and its rule -->
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="58" VerticalAlignment="Top" Brush="CweScroll.Title" Text="@QuestTitleText" />
+                    <CweInkWidget Id="TitleRule" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="640" SuggestedHeight="10" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="60" Mark="Rule" Thickness="2.2" InkAlpha="0.75" Seed="3" />
+                    <CweInkWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="8" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="70" Mark="Rule" Thickness="1.4" InkAlpha="0.5" Seed="11" />
+
+                    <!-- ============================== The list: what is to be done, what is done ============================== -->
+                    <Widget Id="LeftColumn" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="560" HorizontalAlignment="Left" MarginTop="96" MarginBottom="70">
+                      <Children>
+
+                        <!-- Sorting -->
+                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="46" VerticalAlignment="Top">
+                          <Children>
+                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" Brush="CweScroll.Note" Text="@SortQuestsText" />
+                            <NavigationScopeTargeter ScopeID="QuestSortSelectorScope" ScopeParent="..\DropdownParent" />
+                            <AnimatedDropdownWidget Id="DropdownParent" DataSource="{SortSelector}" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="220" HorizontalAlignment="Right" VerticalAlignment="Center" DropdownContainerWidget="DropdownClipWidget\DropdownContainerWidget" ListPanel="DropdownClipWidget\DropdownContainerWidget\ScrollablePanel\ClipRect\PrimaryUsageSelectorList" Button="DropdownButtonContainer\DropdownButton" CurrentSelectedIndex="@SelectedIndex" TextWidget="DropdownButtonContainer\DropdownButton\SelectedTextWidget" DropdownClipWidget="DropdownClipWidget" ScrollbarWidget="DropdownClipWidget\DropdownContainerWidget\VerticalScrollbar" GamepadNavigationIndex="0">
+                              <Children>
+                                <Widget Id="DropdownButtonContainer" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!DropdownCenter.Height" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                  <Children>
+                                    <ButtonWidget Id="DropdownButton" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotPassEventsToChildren="true" Brush="!DropdownCenterBrush" IsEnabled="*IsEnabled">
+                                      <Children>
+                                        <ScrollingRichTextWidget Id="SelectedTextWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" MarginLeft="7" MarginRight="7" PositionYOffset="1" Brush="!DropdownCenterTextBrush" IsAutoScrolling="false" ScrollOnHoverWidget="..\..\DropdownButton" />
+                                      </Children>
+                                    </ButtonWidget>
+                                  </Children>
+                                </Widget>
+                                <Widget Id="DropdownClipWidget" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" ClipContents="true" WidgetToCopyHeightFrom="DropdownContainerWidget\ScrollablePanel">
+                                  <Children>
+                                    <BrushWidget Id="DropdownContainerWidget" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" VerticalAlignment="Bottom" SuggestedWidth="250" SuggestedHeight="380" HorizontalAlignment="Center" Brush="!DropdownListBackgroundBrush">
+                                      <Children>
+                                        <ScrollablePanel Id="ScrollablePanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" AutoHideScrollBars="true" ClipRect="ClipRect" MarginBottom="20" VerticalAlignment="Bottom" InnerPanel="ClipRect\PrimaryUsageSelectorList" MaxHeight="355" VerticalScrollbar="..\VerticalScrollbar">
+                                          <Children>
+                                            <Widget Id="ClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" ClipContents="true" MaxHeight="355">
+                                              <Children>
+                                                <ListPanel Id="PrimaryUsageSelectorList" DataSource="{ItemList}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                  <ItemTemplate>
+                                                    <ButtonWidget Id="DropdownItemButton" DoNotUseCustomScale="true" DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="29" MarginLeft="10" MarginRight="10" HorizontalAlignment="Center" VerticalAlignment="Bottom" ButtonType="Radio" UpdateChildrenStates="true" IsEnabled="@CanBeSelected" Brush="Standard.DropdownItem.SoundBrush">
+                                                      <Children>
+                                                        <ImageWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="5" MarginRight="5" Brush="!ItemBrush" />
+                                                        <ScrollingRichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" MarginLeft="7" MarginRight="7" VerticalAlignment="Center" Brush="!ItemTextBrush" Text="@StringItem" IsAutoScrolling="false" ScrollOnHoverWidget="..\..\DropdownItemButton" />
+                                                      </Children>
+                                                    </ButtonWidget>
+                                                  </ItemTemplate>
+                                                </ListPanel>
+                                              </Children>
+                                            </Widget>
+                                          </Children>
+                                        </ScrollablePanel>
+                                        <ScrollbarWidget Id="VerticalScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" VerticalAlignment="Center" MarginTop="15" MarginBottom="15" AlignmentAxis="Vertical" Handle="VerticalScrollbarHandle" IsVisible="false" MaxValue="100" MinValue="0">
+                                          <Children>
+                                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.2" Color="#5A4033FF" />
+                                            <ImageWidget Id="VerticalScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="10" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" />
+                                          </Children>
+                                        </ScrollbarWidget>
+                                      </Children>
+                                    </BrushWidget>
+                                  </Children>
+                                </Widget>
+                              </Children>
+                            </AnimatedDropdownWidget>
+                          </Children>
+                        </Widget>
+
+                        <!-- The entries -->
+                        <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="56" MarginRight="14" AutoHideScrollBarHandle="true" AutoHideScrollBars="true" ClipRect="QuestsClipRect" InnerPanel="QuestsClipRect\QuestsList" VerticalScrollbar="..\QuestsScrollbar">
+                          <Children>
+                            <NavigationScopeTargeter ScopeID="QuestListScope" ScopeParent="..\QuestsClipRect" ScopeMovements="Vertical" IsDefaultNavigationScope="true" DoNotAutoNavigateAfterSort="true" />
+                            <Widget Id="QuestsClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                              <Children>
+                                <NavigatableListPanel Id="QuestsList" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MinIndex="1" StepSize="1000">
+                                  <Children>
+
+                                    <!-- To be done -->
+                                    <PartyHeaderToggleWidget DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44" CollapseIndicator="ActiveQuestsCollapser\ActiveQuestsCollapseIndicator" ListPanel="..\ActiveQuestsList" HorizontalAlignment="Left" VerticalAlignment="Top" Brush="CweScroll.Header" WidgetToClose="..\ActiveQuestsList">
+                                      <Children>
+                                        <ListPanel Id="ActiveQuestsCollapser" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                          <Children>
+                                            <BrushWidget Id="ActiveQuestsCollapseIndicator" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Party.Toggle.ExpandIndicator.Width" SuggestedHeight="!Party.Toggle.ExpandIndicator.Height" VerticalAlignment="Center" MarginRight="8" Brush="Party.Toggle.ExpandIndicator" />
+                                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" Brush="CweScroll.Section" Text="@ActiveQuestsText" />
+                                          </Children>
+                                        </ListPanel>
+                                        <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" VerticalAlignment="Bottom" Mark="Rule" Thickness="1.3" InkAlpha="0.45" Seed="21" />
+                                      </Children>
+                                    </PartyHeaderToggleWidget>
+
+                                    <NavigatableListPanel Id="ActiveQuestsList" DataSource="{ActiveQuestsList}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" UseSelfIndexForMinimum="true" MarginBottom="18">
+                                      <ItemTemplate>
+                                        <QuestItemButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" ButtonType="Radio" Command.Click="ExecuteSelection" IsCompleted="@IsCompleted" IsRemainingDaysHidden="@IsRemainingDaysHidden" IsSelected="@IsSelected" QuestDateText="QuestDateText" QuestDateXOffset="0" QuestDateYOffset="0" QuestNameText="QuestNameText" QuestNameXOffset="0" QuestNameYOffset="0" NormalItemBrush="CweScroll.QuestItem" MainStoryLineItemBrush="CweScroll.QuestItem" IsMainStoryLineQuest="@IsMainQuest" NavalStorylineItemBrush="CweScroll.QuestItem" IsNavalStorylineQuest="@IsNavalQuest">
+                                          <Children>
+                                            <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent">
+                                              <Children>
+                                                <!-- sealed by its giver, or an ink dot -->
+                                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" MarginLeft="4">
+                                                  <Children>
+                                                    <!-- a lord: red wax; a notable: a smaller brown seal (quest_seals: IsMainQuest marks the lord) -->
+                                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="SPKingdom\king_seal" IsHidden="@IsQuestGiverHeroHidden">
+                                                      <Children>
+                                                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="SPKingdom\king_seal" IsVisible="@IsMainQuest" />
+                                                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="SPKingdom\king_seal" Color="#8A6A3AFF" IsHidden="@IsMainQuest" />
+                                                      </Children>
+                                                    </Widget>
+                                                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" SuggestedHeight="10" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="!Ink" IsVisible="@IsQuestGiverHeroHidden" />
+                                                  </Children>
+                                                </Widget>
+                                                <TextWidget Id="QuestNameText" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="360" MarginLeft="12" MarginRight="6" Brush="CweScroll.QuestName" Text="@Name" />
+                                                <!-- followed on the map: a pencil tick -->
+                                                <CweInkWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" VerticalAlignment="Center" Mark="Tick" Thickness="2" InkAlpha="0.7" IsVisible="@IsTracked" />
+                                              </Children>
+                                            </ListPanel>
+                                            <TextWidget Id="QuestDateText" WidthSizePolicy="Fixed" SuggestedWidth="110" HeightSizePolicy="StretchToParent" MarginRight="6" HorizontalAlignment="Right" Brush="CweScroll.QuestDate" IsHidden="@IsRemainingDaysHidden" Text="@RemainingDaysTextCombined" />
+                                            <!-- something new written in it: a drop of wax -->
+                                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" HorizontalAlignment="Right" VerticalAlignment="Top" MarginTop="4" MarginRight="2" Sprite="BlankWhiteCircle" Color="!Wax" IsVisible="@IsUpdated" />
+                                          </Children>
+                                        </QuestItemButtonWidget>
+                                      </ItemTemplate>
+                                    </NavigatableListPanel>
+
+                                    <!-- Done with -->
+                                    <PartyHeaderToggleWidget DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44" CollapseIndicator="OldQuestsCollapser\OldQuestsCollapseIndicator" ListPanel="..\OldQuestsList" HorizontalAlignment="Left" VerticalAlignment="Top" Brush="CweScroll.Header" WidgetToClose="..\OldQuestsList">
+                                      <Children>
+                                        <ListPanel Id="OldQuestsCollapser" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                          <Children>
+                                            <BrushWidget Id="OldQuestsCollapseIndicator" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Party.Toggle.ExpandIndicator.Width" SuggestedHeight="!Party.Toggle.ExpandIndicator.Height" VerticalAlignment="Center" MarginRight="8" Brush="Party.Toggle.ExpandIndicator" />
+                                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" Brush="CweScroll.Section" Text="@OldQuestsText" />
+                                          </Children>
+                                        </ListPanel>
+                                        <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" VerticalAlignment="Bottom" Mark="Rule" Thickness="1.3" InkAlpha="0.45" Seed="22" />
+                                        <HintWidget DataSource="{OldQuestsHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsDisabled="true" />
+                                      </Children>
+                                    </PartyHeaderToggleWidget>
+
+                                    <NavigatableListPanel Id="OldQuestsList" DataSource="{OldQuestsList}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" UseSelfIndexForMinimum="true">
+                                      <ItemTemplate>
+                                        <QuestItemButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="46" NormalItemBrush="CweScroll.QuestItem" MainStoryLineItemBrush="CweScroll.QuestItem" NavalStorylineItemBrush="CweScroll.QuestItem" IsNavalStorylineQuest="@IsNavalQuest" ButtonType="Radio" Command.Click="ExecuteSelection" IsCompleted="@IsCompleted" IsRemainingDaysHidden="@IsRemainingDaysHidden" IsSelected="@IsSelected" QuestDateText="QuestDateText" QuestDateXOffset="0" QuestDateYOffset="0" IsMainStoryLineQuest="@IsMainQuest" QuestNameText="QuestNameText" QuestNameXOffset="0" QuestNameYOffset="0">
+                                          <Children>
+                                            <ListPanel Id="QuestTuple" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                                              <Children>
+                                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" MarginLeft="4">
+                                                  <Children>
+                                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsHidden="@IsQuestGiverHeroHidden">
+                                                      <Children>
+                                                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="SPKingdom\king_seal" AlphaFactor="0.6" IsVisible="@IsMainQuest" />
+                                                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="24" SuggestedHeight="24" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="SPKingdom\king_seal" Color="#8A6A3AFF" AlphaFactor="0.6" IsHidden="@IsMainQuest" />
+                                                      </Children>
+                                                    </Widget>
+                                                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="9" SuggestedHeight="9" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="!Sepia" IsVisible="@IsQuestGiverHeroHidden" />
+                                                  </Children>
+                                                </Widget>
+                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="10">
+                                                  <Children>
+                                                    <TextWidget Id="QuestNameText" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CweScroll.QuestName.Old" Text="@Name" />
+                                                    <!-- done: struck through in ink; failed: in wax red -->
+                                                    <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="16" VerticalAlignment="Center" MarginRight="120" Mark="Strike" Thickness="2.2" InkAlpha="0.8" IsVisible="@IsCompletedSuccessfully" />
+                                                    <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="16" VerticalAlignment="Center" MarginRight="120" Mark="Strike" InkColor="#8E1F17FF" Thickness="2.2" InkAlpha="0.8" Seed="5" IsHidden="@IsCompletedSuccessfully" />
+                                                  </Children>
+                                                </Widget>
+                                              </Children>
+                                            </ListPanel>
+                                            <TextWidget Id="QuestDateText" WidthSizePolicy="Fixed" SuggestedWidth="110" HeightSizePolicy="StretchToParent" MarginRight="6" HorizontalAlignment="Right" Brush="CweScroll.QuestDate" IsHidden="@IsRemainingDaysHidden" Text="@RemainingDaysTextCombined" />
+                                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" HorizontalAlignment="Right" VerticalAlignment="Top" MarginTop="4" MarginRight="2" Sprite="BlankWhiteCircle" Color="!Wax" IsVisible="@IsUpdated" />
+                                          </Children>
+                                        </QuestItemButtonWidget>
+                                      </ItemTemplate>
+                                    </NavigatableListPanel>
+
+                                  </Children>
+                                </NavigatableListPanel>
+                              </Children>
+                            </Widget>
+                          </Children>
+                        </ScrollablePanel>
+
+                        <ScrollbarWidget Id="QuestsScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" MarginTop="56" AlignmentAxis="Vertical" Handle="QuestsScrollbarHandle" MaxValue="100" MinValue="0">
+                          <Children>
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="!Ink" AlphaFactor="0.25" />
+                            <Widget Id="QuestsScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="6" SuggestedHeight="24" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="!Ink" AlphaFactor="0.6" />
+                          </Children>
+                        </ScrollbarWidget>
+
+                      </Children>
+                    </Widget>
+
+                    <!-- Between the columns: a ruled line -->
+                    <CweInkWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="10" HorizontalAlignment="Left" MarginLeft="588" MarginTop="104" MarginBottom="60" Mark="Rule" Vertical="true" Thickness="1.6" InkAlpha="0.4" Seed="31" />
+
+                    <!-- ============================== The chosen quest ============================== -->
+                    <Widget Id="RightColumn" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="626" MarginTop="96" MarginBottom="70">
+                      <Children>
+
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CweScroll.Section" Brush.FontSize="34" Brush.TextHorizontalAlignment="Center" IsHidden="@IsThereAnyQuest" Text="@NoActiveQuestText" />
+
+                        <!-- Who asked it, how long is left, followed on the map -->
+                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="120" VerticalAlignment="Top" IsVisible="@IsThereAnyQuest">
+                          <Children>
+
+                            <!-- the quest giver, sealed with their arms -->
+                            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="250" HorizontalAlignment="Left" IsHidden="@IsCurrentQuestGiverHeroHidden" Command.Click="ExecuteOpenQuestGiverEncyclopedia" DoNotPassEventsToChildren="true">
+                              <Children>
+                                <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="24" HorizontalAlignment="Right" VerticalAlignment="Top" Brush="CweScroll.Note" Text="@QuestGiverText" IsDisabled="true" />
+                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="96" SuggestedHeight="74" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="30" MarginBottom="10">
+                                  <Children>
+                                    <ImageIdentifierWidget DataSource="{CurrentQuestGiverHero\ImageIdentifier}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="87" SuggestedHeight="65" HorizontalAlignment="Center" VerticalAlignment="Center" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" IsDisabled="true" ValueFactor="-25" SaturationFactor="-55" />
+                                    <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Mark="Box" Thickness="2" InkAlpha="0.7" Seed="41" IsDisabled="true" />
+                                  </Children>
+                                </Widget>
+                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="76" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginBottom="6">
+                                  <Children>
+                                    <Widget DataSource="{SelectedQuest}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsDisabled="true">
+                                      <Children>
+                                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="SPKingdom\king_seal" IsDisabled="true" IsVisible="@IsMainQuest" />
+                                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="58" SuggestedHeight="58" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="SPKingdom\king_seal" Color="#8A6A3AFF" IsDisabled="true" IsHidden="@IsMainQuest" />
+                                      </Children>
+                                    </Widget>
+                                    <ImageIdentifierWidget DataSource="{CurrentQuestGiverHero\ClanBanner}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="34" HorizontalAlignment="Center" VerticalAlignment="Center" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" AlphaFactor="0.55" IsDisabled="true" />
+                                  </Children>
+                                </Widget>
+                                <HintWidget DataSource="{CurrentQuestGiverHero}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsDisabled="true" />
+                              </Children>
+                            </ButtonWidget>
+
+                            <!-- days left -->
+                            <ListPanel DataSource="{SelectedQuest}" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="150" HorizontalAlignment="Left" MarginLeft="280" StackLayout.LayoutMethod="VerticalTopToBottom" IsHidden="@IsRemainingDaysHidden">
+                              <Children>
+                                <TextWidget DataSource="{..}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="CweScroll.Note" Brush.TextHorizontalAlignment="Center" Text="@TimeRemainingLbl" />
+                                <AutoHideZeroTextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="4" Brush="CweScroll.Days" IntText="@RemainingDays" IsHidden="@IsRemainingDaysHidden" />
+                                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="CweScroll.Note" Brush.TextHorizontalAlignment="Center" IsHidden="@IsRemainingDaysHidden" Text="@RemainingDaysText" />
+                                <HintWidget DataSource="{..\TimeRemainingHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsDisabled="true" IsHidden="@IsRemainingDaysHidden" />
+                              </Children>
+                            </ListPanel>
+
+                            <!-- followed on the map (the native quest tracking) -->
+                            <ButtonWidget DataSource="{SelectedQuest}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" HorizontalAlignment="Right" VerticalAlignment="Center" Command.Click="ExecuteToggleQuestTrack" UpdateChildrenStates="true" IsVisible="@IsTrackable" DoNotPassEventsToChildren="true">
+                              <Children>
+                                <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" UpdateChildrenStates="true">
+                                  <Children>
+                                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="28" VerticalAlignment="Center">
+                                      <Children>
+                                        <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Mark="Box" Thickness="2" InkAlpha="0.8" Seed="51" />
+                                        <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Mark="Tick" Thickness="2.4" InkAlpha="0.9" Seed="52" IsVisible="@IsTracked" />
+                                      </Children>
+                                    </Widget>
+                                    <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="10" Brush="CweScroll.Track" Text="Followed on the map" />
+                                  </Children>
+                                </ListPanel>
+                              </Children>
+                            </ButtonWidget>
+
+                          </Children>
+                        </Widget>
+
+                        <!-- Its name, then what has been written of it -->
+                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="60" VerticalAlignment="Top" MarginTop="128" Brush="CweScroll.QuestTitle" Text="@CurrentQuestTitle" IsVisible="@IsThereAnyQuest" />
+                        <CweInkWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="8" VerticalAlignment="Top" MarginTop="190" Mark="Rule" Thickness="1.5" InkAlpha="0.5" Seed="61" IsVisible="@IsThereAnyQuest" />
+
+                        <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="204" MarginRight="20" AutoHideScrollBars="true" ClipRect="MyClipRect" InnerPanel="MyClipRect\ParentList" VerticalScrollbar="..\QuestLogScrollbar">
+                          <Children>
+                            <NavigationScopeTargeter ScopeID="QuestsRightPanelScope" ScopeParent="..\MyClipRect" />
+                            <Widget Id="MyClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" GamepadNavigationIndex="0">
+                              <Children>
+                                <ListPanel Id="ParentList" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                  <Children>
+                                    <ListPanel Id="CurrentQuestStagesList" DataSource="{CurrentQuestStages}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                      <ItemTemplate>
+                                        <CweQuestScrollStage MarginBottom="14" />
+                                      </ItemTemplate>
+                                    </ListPanel>
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="60" IsEnabled="false" />
+                                  </Children>
+                                </ListPanel>
+                              </Children>
+                            </Widget>
+                          </Children>
+                        </ScrollablePanel>
+
+                        <ScrollbarWidget Id="QuestLogScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" MarginTop="204" AlignmentAxis="Vertical" Handle="QuestLogScrollbarHandle" IsVisible="false" MaxValue="100" MinValue="0">
+                          <Children>
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="!Ink" AlphaFactor="0.25" />
+                            <Widget Id="QuestLogScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="6" SuggestedHeight="24" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="!Ink" AlphaFactor="0.6" />
+                          </Children>
+                        </ScrollbarWidget>
+
+                      </Children>
+                    </Widget>
+
+                    <!-- Done: a wax-red tab at the foot of the sheet -->
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="48" HorizontalAlignment="Right" VerticalAlignment="Bottom" Brush="CweScroll.Button" Command.Click="ExecuteClose" UpdateChildrenStates="true" DoNotPassEventsToChildren="true">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CweScroll.ButtonText" Text="@DoneLbl" />
+                      </Children>
+                    </ButtonWidget>
+
+                  </Children>
+                </Widget>
+              </Children>
+            </Widget>
+
+            <!-- The rollers, top and bottom: a dark wooden rod with a worn highlight and turned ends -->
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" VerticalAlignment="Top">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="22" MarginRight="22" Sprite="BlankWhiteSquare_9" Color="#3B2412FF" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" MarginLeft="22" MarginRight="22" MarginTop="9" Sprite="BlankWhiteSquare_9" Color="#8A5F38FF" AlphaFactor="0.6" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="5" MarginLeft="22" MarginRight="22" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#1E1209FF" AlphaFactor="0.8" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="52" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="#2A190CFF" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="13" Sprite="BlankWhiteCircle" Color="#6B4526FF" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="52" HorizontalAlignment="Right" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="#2A190CFF" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="13" Sprite="BlankWhiteCircle" Color="#6B4526FF" />
+              </Children>
+            </Widget>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" VerticalAlignment="Bottom">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="22" MarginRight="22" Sprite="BlankWhiteSquare_9" Color="#3B2412FF" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" MarginLeft="22" MarginRight="22" MarginTop="9" Sprite="BlankWhiteSquare_9" Color="#8A5F38FF" AlphaFactor="0.6" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="5" MarginLeft="22" MarginRight="22" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#1E1209FF" AlphaFactor="0.8" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="52" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="#2A190CFF" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="13" Sprite="BlankWhiteCircle" Color="#6B4526FF" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="52" HorizontalAlignment="Right" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="#2A190CFF" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="13" Sprite="BlankWhiteCircle" Color="#6B4526FF" />
+              </Children>
+            </Widget>
+
+          </Children>
+        </Widget>
+
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

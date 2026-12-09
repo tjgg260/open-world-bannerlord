@@ -1,0 +1,82 @@
+{
+ "_about": "R-94 khuzait town cast (tools/voice/make_casts.py): seven voices designed from descriptions, the same roles and names as sargot_cast.json; accent khuzait as the game's model gives it.",
+ "accent": "khuzait",
+ "voices": [
+  {
+   "name": "guard1",
+   "gender": "male",
+   "persona": "curt",
+   "role": "guard",
+   "describe": "A man in his thirties, a noyan's guard, hard and curt, flat low voice, a clipped Central Asian-tinged English accent",
+   "seed": "Stand aside. The noyan's men ride through here, not walk."
+  },
+  {
+   "name": "keeper1",
+   "gender": "male",
+   "persona": "earnest",
+   "role": "keeper",
+   "describe": "A middle-aged man, a keeper of a caravan inn, friendly and practical, warm steady voice, a clipped Central Asian-tinged English accent",
+   "seed": "Kumis for the riders, wine for the townsmen. Sit where you like."
+  },
+  {
+   "name": "merchant1",
+   "gender": "male",
+   "persona": "ironic",
+   "role": "merchant",
+   "describe": "A man in his forties, a caravan trader, sharp and quick, bright clipped voice, a clipped Central Asian-tinged English accent",
+   "seed": "Silk from the east, horses from the steppe, and salt from the south."
+  },
+  {
+   "name": "towns1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A young man in his twenties, a horse herder in town, cocky and easy, light clipped voice, a clipped Central Asian-tinged English accent",
+   "seed": "My horses are faster than any in this market, ask anyone."
+  },
+  {
+   "name": "townsold1",
+   "gender": "male",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old man in his sixties, a settled townsman under the khan, careful and tired, slow dry voice, a clipped Central Asian-tinged English accent",
+   "seed": "The riders came in my father's time. We learned to bow and to count."
+  },
+  {
+   "name": "towns2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "A woman in her thirties, a herder's wife at market, blunt and capable, firm voice, a clipped Central Asian-tinged English accent",
+   "seed": "The flock is thin after the cold. I'll sell two and keep the rest."
+  },
+  {
+   "name": "townsold2",
+   "gender": "female",
+   "persona": "softspoken",
+   "role": "towns",
+   "describe": "An old woman in her sixties, a grandmother of the tents, wry and patient, husky voice, a clipped Central Asian-tinged English accent",
+   "seed": "The sky is wide and the khan is far. Only the wind gets here quickly."
+  }
+ ],
+ "groups": {
+  "ask": [
+   "guard1",
+   "keeper1",
+   "merchant1",
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ],
+  "guard": [
+   "guard1"
+  ],
+  "patron": [
+   "towns1",
+   "townsold1",
+   "towns2",
+   "townsold2"
+  ]
+ }
+}

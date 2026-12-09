@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Offline tests for mod code that needs the game's plain maths library (TaleWorlds.Library: Vec3, MathF, MBMath), apart from
+       CalradiaWorldEngine.Tests so that project stays free of every game file (tools/tests/README.md). The game's DLLs are
+       referenced from the installed game, read only, never copied back; only TaleWorlds.Library and its two managed
+       dependencies are copied into this bin. Without the game installed the project builds with no tests in it (a clean
+       skip): every test file sits in the Condition'ed ItemGroup below. Never builds into a game module. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>10.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>CalradiaWorldEngine.GameLibTests</RootNamespace>
+    <Nullable>disable</Nullable>
+    <NoWarn>$(NoWarn);CS0414;CS0169;CS0649</NoWarn>
+    <ModSrc>$(MSBuildThisFileDirectory)..\..\..\CalradiaWorldEngine\</ModSrc>
+    <BannerlordDir Condition="'$(BannerlordDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord</BannerlordDir>
+    <GameBin>$(BannerlordDir)\bin\Win64_Shipping_Client</GameBin>
+    <HaveGameLibs Condition="Exists('$(GameBin)\TaleWorlds.Library.dll')">true</HaveGameLibs>
+    <!-- every source is listed under the condition below; none comes in by the SDK's glob -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <!-- The three packages approved on 2026-11-14, pinned exactly, as in CalradiaWorldEngine.Tests. Nothing else. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="[18.12.0]" />
+    <PackageReference Include="xunit" Version="[2.9.3]" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="[4.0.1]" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(HaveGameLibs)' == 'true'">
+    <!-- run time: the plain maths library and what it needs (copied into bin) -->
+    <Reference Include="$(GameBin)\TaleWorlds.Library.dll" Private="true" />
+    <Reference Include="$(GameBin)\Newtonsoft.Json.dll" Private="true" />
+    <Reference Include="$(GameBin)\System.Numerics.Vectors.dll" Private="true" />
+    <!-- compile time only (a tested method must not touch these types: they are not copied, and need the engine) -->
+    <Reference Include="$(GameBin)\TaleWorlds.CampaignSystem.dll" Private="false" />
+    <Reference Include="$(GameBin)\TaleWorlds.Core.dll" Private="false" />
+
+    <Compile Include="..\CalradiaWorldEngine.Tests\Stubs\GameStubs.cs" Link="Stubs\GameStubs.cs" />
+    <Compile Include="$(ModSrc)src\BattleSettings.cs" Link="Mod\BattleSettings.cs" />
+    <EmbeddedResource Include="$(ModSrc)battle_settings.shipping.txt" LogicalName="battle_settings.shipping.txt" Link="Mod\battle_settings.shipping.txt" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\WorldClock.cs" Link="Mod\WorldClock.cs" />
+    <Compile Include="$(ModSrc)src\Gameplay\World\SeasonNumbers.cs" Link="Mod\SeasonNumbers.cs" />
+    <Compile Include="Stubs\*.cs" />
+    <Compile Include="Tests\*.cs" />
+  </ItemGroup>
+
+</Project>

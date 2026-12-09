@@ -1,0 +1,12 @@
+cwe_ready_swing_045_1h_horseback: 12 frames at 30 fps (0.40 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 0 cm)
+cwe_release_swing_045_1h_horseback: 10 frames at 30 fps (0.33 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 25 cm); tip path 5.06 m, peak tip speed 22.1 m/s, contact at frame 5
+cwe_blocked_swing_045_1h_horseback: 15 frames at 30 fps (0.50 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 25 cm)
+cwe_ready_swing_135_1h_horseback: 12 frames at 30 fps (0.40 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 0 cm)
+cwe_release_swing_135_1h_horseback: 10 frames at 30 fps (0.33 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 27 cm); tip path 5.10 m, peak tip speed 22.9 m/s, contact at frame 5
+cwe_blocked_swing_135_1h_horseback: 15 frames at 30 fps (0.50 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 22 cm)
+cwe_ready_swing_225_1h_horseback: 12 frames at 30 fps (0.40 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 12 cm)
+cwe_release_swing_225_1h_horseback: 10 frames at 30 fps (0.33 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 25 cm); tip path 5.11 m, peak tip speed 22.5 m/s, contact at frame 5
+cwe_blocked_swing_225_1h_horseback: 15 frames at 30 fps (0.50 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 24 cm)
+cwe_ready_swing_315_1h_horseback: 12 frames at 30 fps (0.40 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 11 cm)
+cwe_release_swing_315_1h_horseback: 10 frames at 30 fps (0.33 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 27 cm); tip path 5.15 m, peak tip speed 23.4 m/s, contact at frame 5
+cwe_blocked_swing_315_1h_horseback: 15 frames at 30 fps (0.50 s); hand within 0.0 cm of its target (the arc beyond the arm by up to 26 cm)

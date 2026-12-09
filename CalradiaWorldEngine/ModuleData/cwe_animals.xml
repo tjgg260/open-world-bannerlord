@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calradia World Engine: the wild animals (src/Gameplay/Wildlife, WISHLIST_WORLD 4). Never merchandise, never put in a
+     roster: they only walk the world as agents (Mission.SpawnMonster).
+     Our own species, skinned on native skeletons by tools/assets/animals and brought in by the one-time editor import
+     (tools/assets/EDITOR_IMPORT_GUIDE.md, "Animals"): cwe_deer (horse_skeleton), cwe_boar (hog_skeleton), cwe_wolf
+     (dog_skeleton). Until their meshes exist the game spawns the stand-ins (AnimalAssets.ItemFor decides per mission):
+     a slim brown horse for the deer, the native hog for the boar, the native dog for the wolf. Our three name no
+     material: the imported mesh brings its own (whatever name the editor gave it). -->
+<Items>
+	<!-- Our own (after the editor import). -->
+	<Item
+		id="cwe_deer"
+		name="{=!}Deer"
+		mesh="cwe_deer"
+		item_category="animal"
+		is_merchandise="false"
+		value="40"
+		weight="150"
+		Type="Animal">
+		<ItemComponent>
+			<Horse
+				monster="Monster.cwe_horse_wild"
+				extra_health="-140"
+				maneuver="80"
+				speed="48"
+				charge_damage="0"
+				body_length="95"
+				is_mountable="false">
+			</Horse>
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<Item
+		id="cwe_boar"
+		name="{=!}Boar"
+		mesh="cwe_boar"
+		item_category="animal"
+		is_merchandise="false"
+		value="40"
+		weight="150"
+		Type="Animal">
+		<ItemComponent>
+			<Horse
+				monster="Monster.hog"
+				maneuver="55"
+				speed="26"
+				charge_damage="10"
+				body_length="110"
+				is_mountable="false">
+			</Horse>
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<Item
+		id="cwe_wolf"
+		name="{=!}Wolf"
+		mesh="cwe_wolf"
+		item_category="animal"
+		is_merchandise="false"
+		value="20"
+		weight="45"
+		Type="Animal">
+		<ItemComponent>
+			<!-- extra_health -20: a wolf has 40 (cwe_dog's 60 - 20; the dog keeps 60): two good body hits kill it (relay 2026-11-25, R-127) -->
+			<Horse
+				monster="Monster.cwe_dog"
+				extra_health="-20"
+				maneuver="85"
+				speed="38"
+				charge_damage="0"
+				body_length="120"
+				is_mountable="false">
+			</Horse>
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<!-- Stand-ins until the import. -->
+	<Item
+		id="cwe_deer_standin"
+		name="{=!}Deer"
+		mesh="horse_brown"
+		item_category="animal"
+		is_merchandise="false"
+		value="40"
+		weight="150"
+		Type="Animal">
+		<ItemComponent>
+			<Horse
+				monster="Monster.cwe_horse_wild"
+				extra_health="-140"
+				maneuver="80"
+				speed="48"
+				charge_damage="0"
+				body_length="95"
+				is_mountable="false"
+				skeleton_scale="cwe_deer_standin">
+				<Materials>
+					<Material
+						name="horse_brown_mat" />
+				</Materials>
+			</Horse>
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<Item
+		id="cwe_boar_standin"
+		name="{=!}Boar"
+		mesh="hog_mesh"
+		item_category="animal"
+		is_merchandise="false"
+		value="40"
+		weight="150"
+		Type="Animal">
+		<ItemComponent>
+			<Horse
+				monster="Monster.hog"
+				maneuver="55"
+				speed="26"
+				charge_damage="10"
+				body_length="110"
+				is_mountable="false"
+				skeleton_scale="cwe_boar_standin" />
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<Item
+		id="cwe_wolf_standin"
+		name="{=!}Wolf"
+		mesh="dog"
+		item_category="animal"
+		is_merchandise="false"
+		value="20"
+		weight="45"
+		Type="Animal">
+		<ItemComponent>
+			<!-- extra_health -20: 40, as every wolf (relay 2026-11-25, R-127) -->
+			<Horse
+				monster="Monster.cwe_dog"
+				extra_health="-20"
+				maneuver="85"
+				speed="38"
+				charge_damage="0"
+				body_length="120"
+				is_mountable="false">
+				<Materials>
+					<Material
+						name="dog_a" />
+				</Materials>
+			</Horse>
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<!-- Dogs (Gameplay/Wildlife/Dogs, alive_dogs): the native dog on our dog monster (native's own dog item points at the
+	     hog's monster, whose skeleton is not the dog's). -->
+	<Item
+		id="cwe_dog"
+		name="{=!}Dog"
+		mesh="dog"
+		item_category="animal"
+		is_merchandise="false"
+		value="20"
+		weight="30"
+		Type="Animal">
+		<ItemComponent>
+			<Horse
+				monster="Monster.cwe_dog"
+				maneuver="80"
+				speed="34"
+				charge_damage="0"
+				body_length="110"
+				is_mountable="false">
+				<Materials>
+					<Material
+						name="dog_a" />
+				</Materials>
+			</Horse>
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<!-- The steppe herds: horses that can't be ridden off (a wild herd, not a free mount). -->
+	<Item
+		id="cwe_wild_horse"
+		name="{=!}Wild Horse"
+		mesh="horse_brown"
+		item_category="animal"
+		is_merchandise="false"
+		value="60"
+		weight="400"
+		Type="Animal">
+		<ItemComponent>
+			<Horse
+				monster="Monster.cwe_horse_wild"
+				maneuver="60"
+				speed="42"
+				charge_damage="5"
+				body_length="100"
+				is_mountable="false">
+				<AdditionalMeshes>
+					<Mesh
+						name="horse_mane"
+						affected_by_cover="true" />
+				</AdditionalMeshes>
+				<Materials>
+					<Material
+						name="horse_brown_mat" />
+					<Material
+						name="horse_black_mat" />
+					<Material
+						name="horse_grey_mat" />
+				</Materials>
+			</Horse>
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+</Items>

@@ -1,0 +1,35 @@
+19 settlements, 92 interior locations (84 with a door in the world), 23 distinct interior scenes
+    floor: 5680 grid points from its terrain, diffusemap=ground2;areamap=ground_area_map_a;normalmap=ground2_bump;specularmap=ground2_s;tile=7.000
+  arena_battania_a: 93 pieces, 798 xml entities, 5 markers, navmesh 267 faces (authored ids {0: 267}), size 60 x 81 x 7 m, 192 kB; {'dropped': 25}
+    floor: 7049 grid points from its terrain, diffusemap=desert_floor_a;areamap=desert_floor_a;normalmap=desert_floor_a_n;specularmap=desert_floor_a_s;displacementmap=desert_floor_a_h;tile=7.000
+  arena_empire_a: 118 pieces, 1223 xml entities, 5 markers, navmesh 288 faces (authored ids {0: 288}), size 118 x 61 x 9 m, 270 kB; {'dropped': 21}
+    floor: 5040 grid points from its terrain, diffusemap=grass_a_d;areamap=dry_grass;normalmap=grass_a_n;specularmap=grass_a_s;displacementmap=grass_a_h;tile=1.000
+  arena_vlandia_a: 89 pieces, 904 xml entities, 10 markers, navmesh 222 faces (authored ids {0: 222}), size 53 x 79 x 8 m, 211 kB; {'dropped': 17}
+  battania_castle_keep_a_l1_interior: 72 pieces, 741 xml entities, 97 markers, navmesh 563 faces (authored ids {0: 563}), size 36 x 37 x 13 m, 143 kB; {'other_variant': 321, 'dropped': 3, 'siege_effect': 1}
+  battania_castle_keep_a_l2_interior: 59 pieces, 617 xml entities, 77 markers, navmesh 510 faces (authored ids {0: 510}), size 36 x 26 x 7 m, 113 kB; {'other_variant': 338, 'dropped': 3, 'siege_effect': 4}
+  battania_castle_keep_a_l3_interior: 60 pieces, 626 xml entities, 108 markers, navmesh 479 faces (authored ids {0: 479}), size 40 x 42 x 26 m, 124 kB; {'other_variant': 349, 'dropped': 3, 'siege_effect': 4}
+    floor: 3130 grid points from its terrain, diffusemap=ground_earth_d;normalmap=ground_earth_n;specularmap=ground_earth_s;displacementmap=ground_earth_h;tile=5.000
+  battania_dungeon_stealth: 155 pieces, 1598 xml entities, 30 markers, navmesh 595 faces (authored ids {0: 595}), size 92 x 79 x 10 m, 426 kB; {'other_variant': 24, 'dropped': 15}
+  battania_town_house_a_interior_a_tavern: 63 pieces, 709 xml entities, 32 markers, navmesh 240 faces (authored ids {0: 240}), size 31 x 23 x 7 m, 140 kB; {'dropped': 3}
+  battania_town_house_b_interior_b_house: 20 pieces, 216 xml entities, 8 markers, navmesh 59 faces (authored ids {0: 59}), size 17 x 17 x 5 m, 49 kB; {'dropped': 1}
+  empire_castle_keep_a_l1_interior: 38 pieces, 423 xml entities, 82 markers, navmesh 380 faces (authored ids {0: 380}), size 33 x 28 x 12 m, 82 kB; {'other_variant': 212, 'dropped': 2, 'siege_effect': 3}
+  empire_castle_keep_a_l2_interior: 36 pieces, 375 xml entities, 72 markers, navmesh 472 faces (authored ids {0: 472}), size 38 x 29 x 7 m, 80 kB; {'other_variant': 408, 'dropped': 3, 'siege_effect': 2}
+  empire_castle_keep_a_l3_interior: 75 pieces, 844 xml entities, 90 markers, navmesh 556 faces (authored ids {0: 556}), size 32 x 37 x 20 m, 223 kB; {'other_variant': 459, 'dropped': 3, 'siege_effect': 2}
+    floor: 5688 grid points from its terrain, diffusemap=ground_soil_b_d;normalmap=ground_soil_b_n;specularmap=ground_soil_b_s;displacementmap=ground_soil_b_h;tile=7.000
+  empire_dungeon_stealth: 252 pieces, 2488 xml entities, 46 markers, navmesh 986 faces (authored ids {0: 986}), size 166 x 147 x 7 m, 685 kB; {'other_variant': 25, 'dropped': 24}
+  empire_house_c_tavern_a: 53 pieces, 570 xml entities, 40 markers, navmesh 196 faces (authored ids {0: 196}), size 21 x 21 x 7 m, 111 kB; {'dropped': 4}
+  empire_house_d_interior_house: 19 pieces, 204 xml entities, 5 markers, navmesh 57 faces (authored ids {0: 51, 3: 6}), size 21 x 14 x 4 m, 55 kB; {'other_variant': 7, 'dropped': 1}
+    floor: 6586 grid points from its terrain, diffusemap=desert_floor_b;areamap=desert_floor_a;normalmap=ground_earth_n;specularmap=ground_earth_s;displacementmap=ground_earth_h;tile=30.000
+  empire_shipyard: 369 pieces, 3451 xml entities, 115 markers, navmesh 1198 faces (authored ids {2: 580, 1: 618}), size 114 x 95 x 8 m, 1372 kB; {'dropped': 37}
+  european_castle_keep_a_l1_interior: 48 pieces, 494 xml entities, 85 markers, navmesh 523 faces (authored ids {0: 523}), size 29 x 30 x 13 m, 90 kB; {'other_variant': 264, 'dropped': 3, 'siege_effect': 1}
+  european_castle_keep_a_l2_interior: 54 pieces, 568 xml entities, 86 markers, navmesh 505 faces (authored ids {0: 505}), size 29 x 30 x 13 m, 106 kB; {'other_variant': 354, 'dropped': 12, 'siege_effect': 2}
+  european_castle_keep_a_l3_interior: 92 pieces, 943 xml entities, 94 markers, navmesh 792 faces (authored ids {0: 792}), size 51 x 50 x 22 m, 173 kB; {'other_variant': 636, 'siege_effect': 9, 'dropped': 8}
+  vlandia_city_house_a_interior_house: 23 pieces, 255 xml entities, 7 markers, navmesh 97 faces (authored ids {0: 97}), size 13 x 18 x 10 m, 53 kB; {'dropped': 2}
+    floor: 3390 grid points from its terrain, diffusemap=ground_soil_b_d;normalmap=ground_soil_b_n;specularmap=ground_soil_b_s;displacementmap=ground_soil_b_h;tile=5.000
+  vlandia_dungeon_stealth: 224 pieces, 2482 xml entities, 58 markers, navmesh 719 faces (authored ids {0: 719}), size 116 x 67 x 20 m, 621 kB; {'other_variant': 24, 'dropped': 18}
+    floor: 12066 grid points from its terrain, diffusemap=ground_soil_e_d;normalmap=ground_soil_e_n;specularmap=ground_soil_e_s;displacementmap=ground_soil_e_h;tile=2.000
+  vlandia_shipyard: 269 pieces, 2681 xml entities, 80 markers, navmesh 1448 faces (authored ids {2: 828, 1: 620}), size 152 x 114 x 11 m, 831 kB; {'dropped': 30}
+  vlandia_tavern_interior_a: 46 pieces, 519 xml entities, 27 markers, navmesh 171 faces (authored ids {0: 171}), size 22 x 16 x 6 m, 109 kB; {'dropped': 3}
+combined navmesh prefabs: 1 (23 scenes, 11323 faces)
+interiors: 23 scenes -> 2327 pieces, 23729 xml entities, 11323 navmesh faces; prewarm 748 distinct resource entities; manifest native_interiors4_cwe_naval_rm89e1.tsv
+build cache interiors: 0 reused, 1 built (interiors4)

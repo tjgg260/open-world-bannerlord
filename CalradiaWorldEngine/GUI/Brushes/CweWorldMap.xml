@@ -1,0 +1,37 @@
+<Brushes>
+  <Brush Name="CweMap.Title" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F4E1C4FF" FontSize="34" TextOutlineColor="#000000FF" TextOutlineAmount="0" TextGlowRadius="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweMap.Body" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Top">
+    <Styles>
+      <Style Name="Default" FontColor="#E8D8BCFF" FontSize="20" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweMap.Legend" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Top">
+    <Styles>
+      <Style Name="Default" FontColor="#E8D8BCFF" FontSize="17" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweMap.Small" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#C9B79AFF" FontSize="16" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweMap.Hover" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F4E1C4FF" FontSize="22" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweMap.Answer" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Top">
+    <Styles>
+      <Style Name="Default" FontColor="#F1D9A0FF" FontSize="19" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweMap.Button" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F4E1C4FF" FontSize="20" />
+    </Styles>
+  </Brush>
+</Brushes>

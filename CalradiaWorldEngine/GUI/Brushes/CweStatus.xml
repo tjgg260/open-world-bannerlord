@@ -1,0 +1,19 @@
+<Brushes>
+  <!-- The status strip and the quest list (src/Gameplay/StatusStrip, GUI/Prefabs/CweStatusStrip.xml): the combat HUD's cream on a dark outline, an amber for what
+       wants attention, a pale gold for the quests. -->
+  <Brush Name="CweStatus.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F0D9B5FF" FontSize="19" TextOutlineColor="#000000FF" TextOutlineAmount="0.6" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweStatus.Warn" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F0A848FF" FontSize="19" TextOutlineColor="#000000FF" TextOutlineAmount="0.6" />
+    </Styles>
+  </Brush>
+  <Brush Name="CweStatus.Quest" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#E8D9A0FF" FontSize="17" TextOutlineColor="#000000FF" TextOutlineAmount="0.6" />
+    </Styles>
+  </Brush>
+</Brushes>

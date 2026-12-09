@@ -1,0 +1,24 @@
+{
+ "name": "cwe_red_fox",
+ "skeleton": "dog_skeleton",
+ "bones": 52,
+ "lod_triangles": [
+  3398,
+  1358,
+  407,
+  101
+ ],
+ "weights": "nearest two bone segments, inverse distance^4 (deterministic)",
+ "unweighted_vertices": 0,
+ "head_bone": "Rig_Head",
+ "bone_axes": {
+  "blender_y": "+s",
+  "blender_z": "u",
+  "votes": {
+   "+s": 41,
+   "-s": 3,
+   "+u": 2,
+   "-u": 2
+  }
+ }
+}

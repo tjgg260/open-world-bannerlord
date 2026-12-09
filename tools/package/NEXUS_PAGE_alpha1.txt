@@ -1,0 +1,107 @@
+NEXUS MODS PAGE -- DRAFT FOR ALPHA 1 (for the author to paste by hand; not part of the zip)
+==========================================================================================
+Fields marked [AUTHOR] are the author's to fill or confirm. Nothing here has been uploaded.
+
+MOD NAME
+  Open World Bannerlord (0.1 alpha)
+
+VERSION
+  0.1 alpha (the game's launcher shows v0.1.0)
+
+CATEGORY
+  [AUTHOR: e.g. "Overhaul" or "Maps"]
+
+BRIEF OVERVIEW (the short line under the title)
+  The War Sails campaign map as one seamless world: ride, walk and sail between Calradia's towns, castles and villages
+  with no loading screens while the campaign keeps running. Early alpha: needs v1.5.6, War Sails, Harmony and 32 GB RAM.
+
+-------------------------------------------------------------------------------------------------------------------
+DESCRIPTION
+-------------------------------------------------------------------------------------------------------------------
+
+WHAT IT IS
+Open World Bannerlord turns the War Sails campaign map into one open world that you play on foot, on horseback and on
+deck. The game's own towns, castles, villages and hideouts stand where the map puts them, joined by countryside, roads,
+rivers and sea, with no loading screen between them. The campaign keeps running inside the world: parties travel, armies
+march, sieges and battles happen where they are, and you can join them.
+
+WHAT THIS ALPHA IS -- AND IS NOT
+* It is an early test build. Start a NEW campaign for it and keep your normal saves apart.
+* It was made and tested on one PC: a laptop with 32 GB of memory and an RTX 4070 Laptop GPU. It has not been tested on others.
+* It is NOT finished: see the known issues. Some planned activities are switched off.
+* It is NOT compatible with other mods. It was only run with the vanilla modules, War Sails and Harmony.
+
+REQUIREMENTS
+* Mount & Blade II: Bannerlord v1.5.6.
+* The War Sails DLC (the world is its map).
+* Harmony for Bannerlord (Bannerlord.Harmony), which is not included.
+* 32 GB of memory. The game holds about 22-24 GB while you play, and Windows grows its page file by about 10 GB, so
+  keep 15 GB or more free on the system drive.
+* About 7 GB of disk space (6.5 GB unpacked; the download is 3.9 GB).
+
+INSTALL
+1. Install Harmony for Bannerlord if you do not have it.
+2. Extract the archive into your Bannerlord folder (the one that holds "bin" and "Modules"), so that
+   Modules\CalradiaWorldEngineAlpha\README.txt exists.
+3. Start the game with "Play - Quick Start (Sargot).cmd" (a new sandbox campaign that drops you at Sargot's gate) or
+   "Play - Main Menu.cmd" (the main menu with the right modules loaded) from that folder.
+The first start compiles the world's terrain shaders and takes about 15 minutes. The game looks frozen while it does
+this, but it is working. Later starts take about 3 minutes.
+
+UNINSTALL
+Delete Modules\CalradiaWorldEngineAlpha. You can also delete the world's compiled shaders in
+C:\ProgramData\Mount and Blade II Bannerlord\Shaders\TerrainShaders\CalradiaWorldEngineAlpha.
+Saves made in the world need the mod to load.
+
+KNOWN ISSUES
+* Frame rate on the test laptop: about 40-45 fps riding the roads round Sargot (dips to about 27); battles of 1,000
+  fighters about 38 fps (dips to 25); 2,000 fighters about 31 fps (dips to 21); a harbour full of ships about 28 fps.
+* Sieges: the attackers do not get up the walls yet; an assault with no progress for 7 minutes is called off.
+* Big battles start and end without long pauses now; at the very end of a battle of 1,000 or more one frame can still
+  take about a tenth of a second.
+* Water: in a few low fields the sea stands on the ground or land shows under water near the coast; rivers have no
+  waterfalls. A new water system comes in the updates.
+* The world is a new build made on release night (the game's own towns, castles and villages in their own scenes, our
+  countryside between them); it was only play-tested on a short ride. One hideout (hideout_mountain_1) sits partly
+  below sea level.
+* Rocks: a few rock and cliff pieces can still be seen through from behind.
+* Countryside light is flatter than in the game's own scenes at noon, and the shade is too dark in the evening.
+* The "Bring 6 fish" quest line can stall after its fight.
+* Boarding your ship at a port was fixed in this build (one test pass). Sea battles and boarding fights were not tested.
+* EXPERIMENTAL, switched on for this release with little or no testing (each can be turned off with one line in
+  battle_settings.txt, listed in README.txt): our own sky (tested on one NVIDIA card only), synthetic voices, the new
+  water level for dry low ground, three faster battle-line routines and a memory clean-up at a battle's end.
+The full list is in README.txt inside the archive.
+
+HOW IT WORKS (and what it changes on your PC)
+* The mod patches the game engine in memory while the game runs, to lift limits that an open world hits (agent pools,
+  memory pools, big-battle physics and similar). It never changes a game file on disk.
+* The patches switch on only for the game builds the mod recognises by a checksum (v1.5.6, and v1.5.5.124170), and stay
+  off on any other build. Each has a switch in battle_settings.txt in the mod's folder.
+* The start files set one .NET runtime option (the garbage collector's memory threshold) for that one game process only.
+  Nothing else on your PC is changed. They do not edit your game settings or your launcher's mod list.
+* The mod sends nothing over the network: no crash reports, no telemetry. It writes its log (cwe_log.txt) and, after a
+  crash, cwe_crash.txt into its own folder. Please attach them to bug reports.
+
+REPORTING A PROBLEM
+Post in the Bugs tab with what you were doing and where. Attach cwe_log.txt, cwe_crash.txt if there is one, and the
+newest rgl_log_*.txt from C:\ProgramData\Mount and Blade II Bannerlord\logs, plus your game version and memory size.
+
+CREDITS AND LICENCES
+* Mount & Blade II: Bannerlord and War Sails are by TaleWorlds Entertainment. This is an unofficial fan mod, free of
+  charge, and not endorsed by TaleWorlds.
+* The world is built FROM the game's own scenes and campaign map. The archive holds object placements (by the game's
+  own object names), ground heights, navigation meshes, flora placements, interior layouts, light data baked for this
+  mod and stills of interiors. It holds no TaleWorlds models, textures, sounds, animations or code. Your installed game
+  supplies all of those, and the mod does not run without it. TaleWorlds permits mods to use their game content (they
+  run a modding competition and give permission); this mod is free and uses it on that basis.
+* Harmony (Andreas Pardeike, MIT licence), via Bannerlord.Harmony by the BUTR team. Not included; a requirement.
+* SYNTHETIC VOICES: some people in Sargot speak the mod's own lines with voices generated by the VoxCPM2
+  text-to-speech model (OpenBMB, Apache-2.0), each designed from a written description -- no actor was recorded and no
+  real person's voice was cloned. Lip sync by Rhubarb Lip Sync (Daniel S. Wolf, MIT). Add voice_lines=0 to
+  battle_settings.txt to silence them.
+* No third-party art is in this alpha. (Later versions may add CC0 assets, credited here when they ship.)
+
+PERMISSIONS (Nexus permission settings)
+  Upload to other sites: no. Modification: ask first. Conversion: no. Asset use: ask first. Commercial use: no.
+                                                                     [AUTHOR: your choice]

@@ -1,0 +1,687 @@
+{
+ "settlement": "town_EN1",
+ "scene": "empire_town_g",
+ "tier": "regional",
+ "culture": "empire",
+ "note": "Epicrotea (CITIES_1200 phase 1): the native town is the kastron on its island; the lower town on the west bank over the land gate's bridge, crossed by a decumanus and a cardo meeting at the forum; a workshop street north of the forum; a harbour quarter on the strip between the north walls and the north channel; gardens on the island east of the walls; villas with garden walls along the roads about 500 m out. Scene frame (empire_town_g), metres.",
+ "core": {
+  "keep": "native"
+ },
+ "radius": 430,
+ "glacis": 50,
+ "districts": [
+  {
+   "name": "lower town",
+   "kind": "lower_town",
+   "density": 0.8,
+   "outline": [
+    [
+     402,
+     300
+    ],
+    [
+     404,
+     462
+    ],
+    [
+     300,
+     470
+    ],
+    [
+     180,
+     470
+    ],
+    [
+     122,
+     420
+    ],
+    [
+     116,
+     330
+    ],
+    [
+     150,
+     240
+    ],
+    [
+     260,
+     205
+    ],
+    [
+     340,
+     220
+    ],
+    [
+     392,
+     262
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_b",
+     "empire_town_f",
+     "empire_town_i",
+     "empire_town_n",
+     "empire_town_s",
+     "empire_town_o",
+     "empire_town_a"
+    ],
+    "max_relief": 6,
+    "min_houses": 3
+   }
+  },
+  {
+   "name": "workshops",
+   "kind": "workshops",
+   "density": 0.75,
+   "outline": [
+    [
+     404,
+     470
+    ],
+    [
+     400,
+     560
+    ],
+    [
+     340,
+     640
+    ],
+    [
+     220,
+     645
+    ],
+    [
+     150,
+     570
+    ],
+    [
+     122,
+     470
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_f",
+     "empire_town_i",
+     "empire_town_e",
+     "empire_town_m",
+     "empire_town_k",
+     "empire_town_p",
+     "empire_town_l"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   }
+  },
+  {
+   "name": "harbour quarter",
+   "kind": "harbour",
+   "density": 0.6,
+   "outline": [
+    [
+     492,
+     548
+    ],
+    [
+     560,
+     548
+    ],
+    [
+     640,
+     520
+    ],
+    [
+     700,
+     480
+    ],
+    [
+     748,
+     505
+    ],
+    [
+     720,
+     560
+    ],
+    [
+     640,
+     585
+    ],
+    [
+     560,
+     592
+    ],
+    [
+     496,
+     578
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_r",
+     "empire_town_b",
+     "empire_town_n",
+     "empire_town_o",
+     "empire_town_s"
+    ],
+    "max_relief": 5,
+    "min_houses": 2
+   }
+  },
+  {
+   "name": "gardens",
+   "kind": "gardens",
+   "density": 0.35,
+   "outline": [
+    [
+     712,
+     296
+    ],
+    [
+     790,
+     258
+    ],
+    [
+     828,
+     318
+    ],
+    [
+     832,
+     470
+    ],
+    [
+     792,
+     522
+    ],
+    [
+     730,
+     492
+    ],
+    [
+     712,
+     420
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_g",
+     "empire_town_d",
+     "empire_town_c",
+     "empire_town_h"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   }
+  },
+  {
+   "name": "south suburb",
+   "kind": "suburb",
+   "density": 0.45,
+   "outline": [
+    [
+     452,
+     125
+    ],
+    [
+     700,
+     112
+    ],
+    [
+     765,
+     182
+    ],
+    [
+     725,
+     222
+    ],
+    [
+     600,
+     212
+    ],
+    [
+     482,
+     218
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_d",
+     "empire_town_c",
+     "empire_town_h",
+     "empire_town_k",
+     "empire_town_e"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   }
+  },
+  {
+   "name": "north suburb",
+   "kind": "suburb",
+   "density": 0.45,
+   "outline": [
+    [
+     440,
+     690
+    ],
+    [
+     560,
+     680
+    ],
+    [
+     680,
+     690
+    ],
+    [
+     760,
+     730
+    ],
+    [
+     700,
+     800
+    ],
+    [
+     560,
+     815
+    ],
+    [
+     440,
+     790
+    ]
+   ],
+   "palette": {
+    "scenes": [
+     "empire_town_d",
+     "empire_town_c",
+     "empire_town_h",
+     "empire_town_k",
+     "empire_town_e"
+    ],
+    "max_relief": 6,
+    "min_houses": 2
+   }
+  }
+ ],
+ "streets": [
+  {
+   "name": "decumanus",
+   "line": [
+    [
+     387,
+     374
+    ],
+    [
+     300,
+     378
+    ],
+    [
+     210,
+     386
+    ],
+    [
+     125,
+     396
+    ]
+   ],
+   "width": 10,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "cardo",
+   "line": [
+    [
+     300,
+     212
+    ],
+    [
+     300,
+     378
+    ],
+    [
+     296,
+     470
+    ],
+    [
+     270,
+     640
+    ]
+   ],
+   "width": 9,
+   "surface": "paved",
+   "front": true
+  },
+  {
+   "name": "workshop street",
+   "line": [
+    [
+     300,
+     470
+    ],
+    [
+     360,
+     520
+    ],
+    [
+     395,
+     548
+    ]
+   ],
+   "width": 6,
+   "surface": "road",
+   "front": true
+  },
+  {
+   "name": "quay",
+   "line": [
+    [
+     500,
+     566
+    ],
+    [
+     580,
+     572
+    ],
+    [
+     660,
+     552
+    ],
+    [
+     730,
+     520
+    ]
+   ],
+   "width": 7,
+   "surface": "road",
+   "front": true
+  },
+  {
+   "name": "garden lane",
+   "line": [
+    [
+     752,
+     300
+    ],
+    [
+     778,
+     400
+    ],
+    [
+     770,
+     492
+    ]
+   ],
+   "width": 4,
+   "surface": "road",
+   "front": true
+  },
+  {
+   "name": "south lane",
+   "line": [
+    [
+     470,
+     168
+    ],
+    [
+     600,
+     160
+    ],
+    [
+     740,
+     172
+    ]
+   ],
+   "width": 5,
+   "surface": "road",
+   "front": true
+  },
+  {
+   "name": "north lane",
+   "line": [
+    [
+     430,
+     730
+    ],
+    [
+     580,
+     745
+    ],
+    [
+     740,
+     745
+    ]
+   ],
+   "width": 5,
+   "surface": "road",
+   "front": true
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "forum fountain",
+   "prefab": "empire_market_fountain",
+   "at": [
+    300,
+    400
+   ],
+   "yaw": 0,
+   "plaza": 26
+  },
+  {
+   "name": "forum column",
+   "prefab": "empire_column_a",
+   "at": [
+    316,
+    418
+   ],
+   "yaw": 0,
+   "plaza": 0
+  },
+  {
+   "name": "forum shrine",
+   "prefab": "empire_house_shrine_a",
+   "at": [
+    278,
+    428
+   ],
+   "yaw": 90,
+   "plaza": 0
+  },
+  {
+   "name": "quay fountain",
+   "prefab": "empire_street_fountain_a",
+   "at": [
+    600,
+    560
+   ],
+   "yaw": 180,
+   "plaza": 10
+  }
+ ],
+ "villas": [
+  {
+   "at": [
+    410,
+    900
+   ],
+   "yaw": 0,
+   "house": "roman_house_big_a",
+   "garden": [
+    36,
+    30
+   ]
+  },
+  {
+   "at": [
+    360,
+    860
+   ],
+   "yaw": 90,
+   "house": "roman_houses_a",
+   "garden": [
+    30,
+    26
+   ]
+  },
+  {
+   "at": [
+    440,
+    -60
+   ],
+   "yaw": 180,
+   "house": "roman_house_big_a",
+   "garden": [
+    36,
+    30
+   ]
+  },
+  {
+   "at": [
+    380,
+    -20
+   ],
+   "yaw": 270,
+   "house": "roman_houses_b",
+   "garden": [
+    30,
+    26
+   ]
+  },
+  {
+   "at": [
+    90,
+    520
+   ],
+   "yaw": 0,
+   "house": "roman_house_big_a",
+   "garden": [
+    36,
+    30
+   ]
+  },
+  {
+   "at": [
+    60,
+    300
+   ],
+   "yaw": 90,
+   "house": "roman_houses_c",
+   "garden": [
+    30,
+    26
+   ]
+  }
+ ],
+ "clear_zones": [
+  {
+   "name": "land gate approach",
+   "kind": "siege_approach",
+   "outline": [
+    [
+     440,
+     350
+    ],
+    [
+     440,
+     400
+    ],
+    [
+     330,
+     410
+    ],
+    [
+     330,
+     342
+    ]
+   ]
+  },
+  {
+   "name": "forum",
+   "kind": "plaza",
+   "outline": [
+    [
+     328.0,
+     400.0
+    ],
+    [
+     325.9,
+     410.7
+    ],
+    [
+     319.8,
+     419.8
+    ],
+    [
+     310.7,
+     425.9
+    ],
+    [
+     300.0,
+     428.0
+    ],
+    [
+     289.3,
+     425.9
+    ],
+    [
+     280.2,
+     419.8
+    ],
+    [
+     274.1,
+     410.7
+    ],
+    [
+     272.0,
+     400.0
+    ],
+    [
+     274.1,
+     389.3
+    ],
+    [
+     280.2,
+     380.2
+    ],
+    [
+     289.3,
+     374.1
+    ],
+    [
+     300.0,
+     372.0
+    ],
+    [
+     310.7,
+     374.1
+    ],
+    [
+     319.8,
+     380.2
+    ],
+    [
+     325.9,
+     389.3
+    ]
+   ]
+  }
+ ],
+ "crowd": {
+  "budget": 200,
+  "by_district": {
+   "lower town": 80,
+   "workshops": 45,
+   "harbour quarter": 45,
+   "gardens": 20,
+   "south suburb": 20,
+   "north suburb": 15
+  },
+  "hours": [
+   6,
+   21
+  ]
+ },
+ "triumph": null
+}

@@ -1,0 +1,43 @@
+arm	t	hours	kind	id	metres	men	local
+L1	259.0	2.244	band	band:Looters_3	699	3	1
+L1	331.0	2.868	band	band:Looters_3	700	3	1
+L1	351.4	3.045	band	band:Looters_3	697	3	1
+L1	582.1	5.045	band	band:Looters_3	698	3	1
+L1	833.9	7.227	band	band:Looters_3	696	3	1
+L1	1155.0	10.010	band	band:Looters_3	697	3	1
+L1	1167.9	10.122	band	band:Looters_3	487	3	1
+L1	1185.3	10.273	end		0	0	0
+L2	42.8	0.371	band	band:Looters_8	122	8	1
+L2	69.9	0.606	band	band:Looters_3	700	3	1
+L2	86.4	0.749	band	band:Looters_3	532	3	1
+L2	178.4	1.546	band	band:Looters_8	54	8	1
+L2	178.4	1.546	band	band:Looters_3	631	3	1
+L2	349.0	3.025	band	band:Mountain_Bandits_14	299	14	1
+L2	349.1	3.025	band	band:Looters_8	345	8	1
+L2	662.9	5.745	band	band:Looters_3	456	3	1
+L2	844.2	7.316	band	band:Looters_10	242	10	1
+L2	844.2	7.317	band	band:Looters_11	254	11	1
+L2	994.4	8.618	band	band:Looters_3	697	3	1
+L2	1013.3	8.782	band	band:Mountain_Bandits_3	650	3	1
+L2	1031.9	8.943	band	band:Looters_3	700	3	1
+L2	1146.7	9.938	band	band:Mountain_Bandits_3	700	3	1
+L2	1198.3	10.385	rest_start		0	0	0
+L2	1201.6	14.186	band	band:Mountain_Bandits_14	303	14	1
+L2	1202.3	15.101	raided	raided:village_EW1_2:2185869	5664	0	1
+L2	1202.6	15.361	band	band:Looters_3	696	3	1
+L2	1211.9	26.203	muster	muster:lord_5_1_party_1:2185863	5805	0	0
+L2	1219.0	34.385	raided	raided:castle_village_EW6_1:2185889	7891	0	1
+L2	1239.0	57.602	warloss	warloss:town_EW3:2185912	5269	0	1
+L2	1245.3	64.966	robbed	robbed:Villagers_of_Verecsand:3199,8922	2595	0	1
+L2	1247.7	67.654	band	band:Mountain_Bandits_3	610	3	1
+L2	1249.3	69.510	band	band:Mountain_Bandits_14	243	14	1
+L2	1260.4	82.385	rest_end		0	0	0
+L2	1264.7	82.423	band	band:Looters_14	271	14	1
+L2	1266.1	82.435	band	band:Looters_10	347	10	1
+L2	1266.2	82.435	band	band:Looters_3	489	3	1
+L2	1266.2	82.435	band	band:Looters_3	622	3	1
+L2	1385.5	83.469	band	band:Looters_3	353	3	1
+L2	1385.5	83.470	band	band:Looters_3	675	3	1
+L2	1388.1	83.492	band	band:Looters_10	349	10	1
+L2	1388.3	83.494	band	band:Looters_9	157	9	1
+L2	1415.1	83.726	end		0	0	0

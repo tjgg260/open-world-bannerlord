@@ -1,0 +1,100 @@
+asset	group	scan	size_m	class	bb_radius	lod_triangles	body	plant	materials	authors	review
+cwe_log_dead_a	forest_floor	dead_tree_trunk	3.05 x 0.28 x 0.29	big	1.5281	6000/2500/800/250	bo_cwe_log_dead_a		cwe_log_dead_a_mat	Rob Tuytel	
+cwe_log_dead_b	forest_floor	dead_tree_trunk_02	4.05 x 1.06 x 1.06	big	2.0854	6000/2500/800/250	bo_cwe_log_dead_b		cwe_log_dead_b_mat	Jenelle van Heerden,Rico Cilliers	
+cwe_stump_a	forest_floor	tree_stump_01	1.43 x 1.59 x 0.57	medium	0.9561	3999/1500/499/149	bo_cwe_stump_a		cwe_stump_a_mat	Rob Tuytel	
+cwe_stump_b	forest_floor	tree_stump_02	1.52 x 1.39 x 0.52	medium	0.8472	4000/1499/500/150	bo_cwe_stump_b		cwe_stump_b_mat	Rob Tuytel	
+cwe_roots_big	forest_floor	root_cluster_01	4.12 x 2.68 x 1.51	big	2.2058	6000/2499/799/329	bo_cwe_roots_big		cwe_roots_big_mat	Jenelle van Heerden,Rico Cilliers	
+cwe_root_1	forest_floor	root_cluster_02	1.45 x 2.28 x 0.19	medium	1.2042	3999/1499/500/150			cwe_root_mat	Jenelle van Heerden	
+cwe_root_2	forest_floor	root_cluster_02	0.33 x 1.25 x 0.14	medium	0.628	3999/1500/499/149			cwe_root_mat	Jenelle van Heerden	
+cwe_root_3	forest_floor	root_cluster_02	0.31 x 0.98 x 0.12	medium	0.4912	2000/799/300/99			cwe_root_mat	Jenelle van Heerden	
+cwe_root_4	forest_floor	root_cluster_02	0.33 x 0.78 x 0.09	medium	0.3955	2000/800/299/100			cwe_root_mat	Jenelle van Heerden	
+cwe_root_5	forest_floor	root_cluster_02	0.27 x 0.68 x 0.06	medium	0.3437	2000/800/299/100			cwe_root_mat	Jenelle van Heerden	
+cwe_root_6	forest_floor	root_cluster_02	0.28 x 0.45 x 0.09	small	0.2319	1000/399/149/58			cwe_root_mat	Jenelle van Heerden	
+cwe_root_7	forest_floor	root_cluster_02	0.30 x 0.40 x 0.06	small	0.2167	1000/399/149/59			cwe_root_mat	Jenelle van Heerden	
+cwe_root_8	forest_floor	root_cluster_02	0.24 x 0.39 x 0.06	small	0.2071	1000/399/150/60			cwe_root_mat	Jenelle van Heerden	
+cwe_root_single	forest_floor	single_root	0.56 x 1.84 x 0.18	medium	0.9445	3999/1500/500/149			cwe_root_single_mat	Jenelle van Heerden	
+cwe_branches_dry_1	forest_floor	dry_branches_medium_01	0.32 x 1.30 x 0.34	medium	0.6751	3999/1499/499/149			cwe_branches_dry_mat	Rico Cilliers	
+cwe_branches_dry_2	forest_floor	dry_branches_medium_01	0.15 x 1.04 x 0.14	medium	0.5238	2000/800/300/100			cwe_branches_dry_mat	Rico Cilliers	
+cwe_branches_dry_3	forest_floor	dry_branches_medium_01	0.13 x 0.78 x 0.14	medium	0.391	2000/800/300/100			cwe_branches_dry_mat	Rico Cilliers	
+cwe_pine_roots_1	forest_floor	pine_roots	1.74 x 0.83 x 0.14	medium	0.9125	4000/1500/499/330			cwe_pine_roots_1_mat	Rob Tuytel	
+cwe_pine_roots_2	forest_floor	pine_roots	1.63 x 0.99 x 0.15	medium	0.8943	3999/1499/500/248			cwe_pine_roots_2_mat	Rob Tuytel	
+cwe_fern_1	forest_floor	fern_02	0.99 x 0.89 x 0.43	medium	0.6559	2384/1999/799/250		yes	cwe_fern_mat	Rob Tuytel,Rico Cilliers	
+cwe_fern_2	forest_floor	fern_02	0.87 x 0.77 x 0.35	medium	0.5088	2248/2000/799/249		yes	cwe_fern_mat	Rob Tuytel,Rico Cilliers	
+cwe_fern_3	forest_floor	fern_02	0.55 x 0.61 x 0.29	medium	0.3686	784/784/784/250		yes	cwe_fern_mat	Rob Tuytel,Rico Cilliers	
+cwe_fern_4	forest_floor	fern_02	0.57 x 0.59 x 0.21	medium	0.3553	816/816/800/249		yes	cwe_fern_mat	Rob Tuytel,Rico Cilliers	
+cwe_nettle_1	forest_floor	nettle_plant	0.10 x 0.09 x 0.22	small	0.1086	3999/2000/799/249		yes	cwe_nettle_mat	Rob Tuytel,Rico Cilliers	
+cwe_nettle_2	forest_floor	nettle_plant	0.08 x 0.10 x 0.19	small	0.0967	3999/2000/800/250		yes	cwe_nettle_mat	Rob Tuytel,Rico Cilliers	
+cwe_nettle_3	forest_floor	nettle_plant	0.08 x 0.09 x 0.13	small	0.069	3999/1998/800/249		yes	cwe_nettle_mat	Rob Tuytel,Rico Cilliers	
+cwe_nettle_4	forest_floor	nettle_plant	0.07 x 0.07 x 0.10	small	0.0541	3999/1998/799/249		yes	cwe_nettle_mat	Rob Tuytel,Rico Cilliers	
+cwe_nettle_5	forest_floor	nettle_plant	0.06 x 0.04 x 0.06	small	0.0397	3592/1998/799/249		yes	cwe_nettle_mat	Rob Tuytel,Rico Cilliers	
+cwe_nettle_6	forest_floor	nettle_plant	0.06 x 0.04 x 0.02	small	0.0313	1088/1088/800/250		yes	cwe_nettle_mat	Rob Tuytel,Rico Cilliers	
+cwe_shrub_a_1	forest_floor	shrub_01	0.23 x 0.20 x 0.40	small	0.2134	4000/2000/799/716		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_2	forest_floor	shrub_01	0.23 x 0.21 x 0.37	small	0.2088	4000/2000/800/249		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_3	forest_floor	shrub_01	0.18 x 0.17 x 0.35	small	0.1798	4000/2000/800/434		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_4	forest_floor	shrub_01	0.18 x 0.17 x 0.33	small	0.1741	4000/2000/800/250		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_5	forest_floor	shrub_01	0.16 x 0.17 x 0.29	small	0.1588	3999/1999/800/250		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_6	forest_floor	shrub_01	0.11 x 0.11 x 0.25	small	0.1292	4000/1999/800/434		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_7	forest_floor	shrub_01	0.14 x 0.15 x 0.20	small	0.1067	4000/1999/800/249		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_8	forest_floor	shrub_01	0.09 x 0.11 x 0.18	small	0.0969	3836/1999/799/250		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_a_9	forest_floor	shrub_01	0.09 x 0.10 x 0.12	small	0.0683	2676/1998/800/249		yes	cwe_shrub_a_mat	Rico Cilliers	
+cwe_shrub_b_1	forest_floor	shrub_02	1.56 x 2.02 x 1.16	medium	1.1696	7999/4000/1600/500		yes	cwe_shrub_b_mat	Rico Cilliers	
+cwe_shrub_b_2	forest_floor	shrub_02	1.16 x 1.45 x 1.49	medium	0.8775	7590/3999/1599/500		yes	cwe_shrub_b_mat	Rico Cilliers	
+cwe_shrub_b_3	forest_floor	shrub_02	0.98 x 1.13 x 1.33	medium	0.7646	5242/3999/1600/500		yes	cwe_shrub_b_mat	Rico Cilliers	
+cwe_shrub_b_4	forest_floor	shrub_02	0.95 x 0.97 x 1.08	medium	0.6779	3999/2000/800/250		yes	cwe_shrub_b_mat	Rico Cilliers	
+cwe_shrub_c_1	forest_floor	shrub_03	0.20 x 0.15 x 0.40	small	0.2034	2385/2000/799/250		yes	cwe_shrub_c_mat	Rico Cilliers	
+cwe_shrub_c_2	forest_floor	shrub_03	0.18 x 0.12 x 0.35	small	0.1771	2134/1999/799/250		yes	cwe_shrub_c_mat	Rico Cilliers	
+cwe_shrub_c_3	forest_floor	shrub_03	0.10 x 0.11 x 0.30	small	0.1529	1790/1790/800/249		yes	cwe_shrub_c_mat	Rico Cilliers	
+cwe_shrub_c_4	forest_floor	shrub_03	0.11 x 0.09 x 0.26	small	0.1286	1978/1978/800/250		yes	cwe_shrub_c_mat	Rico Cilliers	
+cwe_shrub_d_1	forest_floor	shrub_04	0.16 x 0.17 x 0.28	small	0.144	3998/1998/800/249		yes	cwe_shrub_d_mat	Rico Cilliers	
+cwe_shrub_d_2	forest_floor	shrub_04	0.22 x 0.19 x 0.27	small	0.1484	3999/2000/799/394		yes	cwe_shrub_d_mat	Rico Cilliers	
+cwe_shrub_d_3	forest_floor	shrub_04	0.14 x 0.17 x 0.21	small	0.1154	4000/1999/800/250		yes	cwe_shrub_d_mat	Rico Cilliers	
+cwe_shrub_d_4	forest_floor	shrub_04	0.14 x 0.11 x 0.20	small	0.1051	3726/1999/800/250		yes	cwe_shrub_d_mat	Rico Cilliers	
+cwe_rock_pebble	rocks_quarry	rock_09	0.07 x 0.14 x 0.03	small	0.076	1000/398/150/58			cwe_rock_pebble_mat	Jenelle van Heerden	
+cwe_rock_stone_b	rocks_quarry	stone_01	0.15 x 0.09 x 0.07	small	0.0803	998/400/150/60			cwe_rock_stone_b_mat	Dario Barresi,Rico Cilliers	
+cwe_rock_moss_b_1	rocks_quarry	rock_moss_set_01	2.24 x 3.37 x 1.47	big	1.9781	6000/2500/800/250	bo_cwe_rock_moss_b_1		cwe_rock_moss_b_mat	Kless Gyzen	
+cwe_rock_moss_b_2	rocks_quarry	rock_moss_set_01	2.65 x 3.26 x 1.26	big	1.9866	6000/2500/800/250	bo_cwe_rock_moss_b_2		cwe_rock_moss_b_mat	Kless Gyzen	
+cwe_rock_moss_b_3	rocks_quarry	rock_moss_set_01	1.82 x 3.00 x 1.21	medium	1.536	4000/1500/500/150	bo_cwe_rock_moss_b_3		cwe_rock_moss_b_mat	Kless Gyzen	
+cwe_rock_moss_b_4	rocks_quarry	rock_moss_set_01	2.13 x 2.76 x 1.26	medium	1.5006	4000/1500/500/150	bo_cwe_rock_moss_b_4		cwe_rock_moss_b_mat	Kless Gyzen	
+cwe_rock_moss_b_5	rocks_quarry	rock_moss_set_01	2.13 x 1.97 x 1.77	medium	1.4708	3999/1499/499/149	bo_cwe_rock_moss_b_5		cwe_rock_moss_b_mat	Kless Gyzen	
+cwe_rock_moss_b_6	rocks_quarry	rock_moss_set_01	2.11 x 2.08 x 1.10	medium	1.447	4000/1500/500/150	bo_cwe_rock_moss_b_6		cwe_rock_moss_b_mat	Kless Gyzen	
+cwe_rock_dry_boulder_c	rocks_quarry	namaqualand_boulder_03	2.41 x 3.06 x 1.47	big	1.6575	6000/2500/800/250	bo_cwe_rock_dry_boulder_c		cwe_rock_dry_boulder_c_mat	Jenelle van Heerden,Dario Barresi	
+cwe_rock_dry_boulder_d	rocks_quarry	namaqualand_boulder_04	2.52 x 2.50 x 1.90	medium	1.7244	4000/1500/500/150	bo_cwe_rock_dry_boulder_d		cwe_rock_dry_boulder_d_mat	Jenelle van Heerden	
+cwe_rock_dry_boulder_e	rocks_quarry	namaqualand_boulder_06	0.68 x 1.21 x 0.65	medium	0.6385	3998/1500/498/150	bo_cwe_rock_dry_boulder_e		cwe_rock_dry_boulder_e_mat	Greg Zaal,Jenelle van Heerden	
+cwe_rock_face_a	rocks_quarry	rock_face_01	7.11 x 5.62 x 4.98	big	4.6732	5999/2500/798/249	bo_cwe_rock_face_a		cwe_rock_face_a_mat	Dario Barresi	
+cwe_rock_face_b	rocks_quarry	rock_face_02	4.87 x 3.47 x 4.73	big	3.622	5999/2499/799/250	bo_cwe_rock_face_b		cwe_rock_face_b_mat	Dario Barresi,Rico Cilliers	
+cwe_cliff_mountainside	rocks_quarry	mountainside	10.21 x 5.25 x 10.53	big	6.957	5999/2500/799/250	bo_cwe_cliff_mountainside		cwe_cliff_mountainside_mat	Dario Barresi,Rico Cilliers	
+cwe_barrel_set_1	village_props	wooden_barrels_01	4.44 x 1.89 x 0.39	big	2.3612	6000/2500/798/250	bo_cwe_barrel_set_1		cwe_barrel_set_1_mat	James Ray Cock	
+cwe_barrel_set_2	village_props	wooden_barrels_01	0.74 x 0.74 x 0.92	medium	0.5486	2000/800/300/130	bo_cwe_barrel_set_2		cwe_barrel_set_2_mat	James Ray Cock	
+cwe_barrel_set_3	village_props	wooden_barrels_01	0.74 x 0.74 x 0.92	medium	0.5476	2000/800/300/130	bo_cwe_barrel_set_3		cwe_barrel_set_3_mat	James Ray Cock	
+cwe_barrel_wine	village_props	wine_barrel_01	0.74 x 0.76 x 0.87	medium	0.5329	1999/800/299/109	bo_cwe_barrel_wine		cwe_barrel_wine_mat	James Ray Cock	
+cwe_bucket_a	village_props	wooden_bucket_01	0.37 x 0.34 x 0.55	medium	0.3135	1999/799/299/99	bo_cwe_bucket_a		cwe_bucket_a_mat	James Ray Cock	
+cwe_bucket_b	village_props	wooden_bucket_02	0.61 x 0.62 x 0.35	medium	0.3543	2000/799/299/152	bo_cwe_bucket_b		cwe_bucket_b_mat	James Ray Cock	
+cwe_crate_a	village_props	wooden_crate_01	0.82 x 0.41 x 0.35	medium	0.4366	2000/800/300/100	bo_cwe_crate_a		cwe_crate_a_mat	James Ray Cock	
+cwe_crate_b	village_props	wooden_crate_02	1.17 x 0.53 x 0.46	medium	0.6136	2000/800/300/100	bo_cwe_crate_b		cwe_crate_b_mat	James Ray Cock,Jurita Burger	check: stencilled letters on the side
+cwe_basket_wicker	village_props	wicker_basket_01	0.38 x 0.29 x 0.12	small	0.2352	2352/2352/2352/2352			cwe_basket_wicker_mat	Kuutti Siitonen	
+cwe_stool_a	village_props	wooden_stool_01	0.42 x 0.44 x 0.44	small	0.3737	1000/400/150/60	bo_cwe_stool_a		cwe_stool_a_mat	Kuutti Siitonen	
+cwe_stool_b	village_props	wooden_stool_02	0.27 x 0.18 x 0.18	small	0.165	1000/398/150/60			cwe_stool_b_mat	Kuutti Siitonen	
+cwe_table_plank	village_props	wooden_table_02	1.13 x 0.71 x 0.80	medium	0.7729	196/196/196/100	bo_cwe_table_plank		cwe_table_plank_mat	Serhii Khromov	
+cwe_bowl_wood	village_props	wooden_bowl_01	0.31 x 0.31 x 0.09	small	0.1662	1000/400/150/60			cwe_bowl_wood_mat	Oliver Harries	
+cwe_pot_clay	village_props	ceramic_pot	0.66 x 0.50 x 0.37	medium	0.3289	1998/800/300/100	bo_cwe_pot_clay		cwe_pot_clay_mat	Aron Łyczek	
+cwe_lantern_wood	village_props	wooden_lantern_01	0.22 x 0.23 x 0.53	medium	0.2955	2000/800/300/274			cwe_lantern_wood_1_mat,cwe_lantern_wood_2_mat	James Ray Cock	check: glass panes (period lanterns used horn)
+cwe_candlestick_wood	village_props	wooden_candlestick	0.10 x 0.10 x 0.22	small	0.1203	1000/399/150/59			cwe_candlestick_wood_mat	Josh Dean	
+cwe_chest_iron_bound	village_props	treasure_chest	0.96 x 0.52 x 0.62	medium	0.6005	1999/800/712/712	bo_cwe_chest_iron_bound		cwe_chest_iron_bound_mat	Rico Cilliers	check: domed trunk, later look
+cwe_fire_pit_stone	village_props	stone_fire_pit	1.45 x 1.43 x 0.39	medium	0.7363	3887/1500/499/149	bo_cwe_fire_pit_stone		cwe_fire_pit_stone_mat	Sebastian Platen	
+cwe_spinning_wheel	village_props	spinning_wheel_01	0.49 x 1.02 x 0.97	medium	0.6056	1999/800/648/648	bo_cwe_spinning_wheel		cwe_spinning_wheel_mat	Sofia Pahaoja	check: flyer wheel: 16th-century type
+cwe_tool_hammer	tools	cross_pein_hammer	0.10 x 0.02 x 0.30	small	0.156	1000/400/150/60			cwe_tool_hammer_mat	Tics	
+cwe_tool_pickaxe	tools	picke_dirty_01	0.55 x 0.07 x 1.12	medium	0.5754	2000/798/300/98			cwe_tool_pickaxe_mat	Dennis Halbeck	
+cwe_tool_spade	tools	rusted_spade_01	0.17 x 0.05 x 1.10	medium	0.5536	2000/800/300/100			cwe_tool_spade_mat	Blemonade	check: D-handle, all-steel blade
+cwe_tool_hatchet	tools	hatchet	0.03 x 0.10 x 0.29	small	0.151	1000/399/150/59			cwe_tool_hatchet_mat	James Ray Cock,Ulan Cabanilla	hold: modern rubber grip
+cwe_tool_axe	tools	wooden_axe_03	0.05 x 0.16 x 0.63	medium	0.3257	2000/800/299/100			cwe_tool_axe_mat	Ulan Cabanilla	
+cwe_tool_broom	tools	wooden_broom	0.49 x 0.11 x 1.45	medium	0.761	4000/1500/500/253			cwe_tool_broom_1_mat,cwe_tool_broom_2_mat	Balen	hold: modern push broom with taped handle
+cwe_food_apple	food_animals	food_apple_01	0.10 x 0.10 x 0.09	small	0.0507	1000/400/150/60			cwe_food_apple_mat	Oliver Harries	
+cwe_food_root_veg	food_animals	sweet_potato	0.06 x 0.06 x 0.10	small	0.0506	1000/400/150/60			cwe_food_root_veg_mat	Jan Martens	hold: a potato (New World)
+cwe_rat	food_animals	street_rat	0.03 x 0.15 x 0.03	small	0.076	999/400/150/60			cwe_rat_1_mat,cwe_rat_2_mat	Sean Buckley	
+cwe_pier_wood_1	port	modular_wooden_pier	3.10 x 0.47 x 7.00	big	3.71	5999/2499/800/335	bo_cwe_pier_wood_1		cwe_pier_wood_1_mat,cwe_pier_wood_2_mat	Rico Cilliers	
+cwe_pier_wood_2	port	modular_wooden_pier	2.49 x 3.52 x 4.27	big	2.8387	5998/2499/799/249	bo_cwe_pier_wood_2		cwe_pier_wood_1_mat,cwe_pier_wood_2_mat	Rico Cilliers	
+cwe_pier_wood_3	port	modular_wooden_pier	2.46 x 3.16 x 4.16	big	2.7088	6000/2499/800/250	bo_cwe_pier_wood_3		cwe_pier_wood_1_mat,cwe_pier_wood_2_mat	Rico Cilliers	
+cwe_pier_wood_4	port	modular_wooden_pier	2.21 x 3.08 x 3.85	big	2.6475	2460/2460/800/250	bo_cwe_pier_wood_4		cwe_pier_wood_1_mat	Rico Cilliers	
+cwe_pier_wood_5	port	modular_wooden_pier	2.51 x 3.39 x 3.84	big	2.6209	6000/2500/800/248	bo_cwe_pier_wood_5		cwe_pier_wood_1_mat,cwe_pier_wood_2_mat	Rico Cilliers	
+cwe_pier_wood_6	port	modular_wooden_pier	2.51 x 3.39 x 3.84	big	2.6006	6000/2499/800/250	bo_cwe_pier_wood_6		cwe_pier_wood_1_mat,cwe_pier_wood_2_mat	Rico Cilliers	
+cwe_pier_wood_7	port	modular_wooden_pier	2.52 x 2.20 x 0.08	medium	1.6427	4000/1500/500/150	bo_cwe_pier_wood_7		cwe_pier_wood_2_mat	Rico Cilliers	

@@ -1,0 +1,18 @@
+<Prefab>
+  <!-- The minimap (R-162; src/Gameplay/WorldMap/MinimapView.cs, CweMinimapWidget.cs; tools/design/MOD_MAP_UI.md): a round parchment disc in the
+       bottom-left, above native's health bar and our stamina bar, with the nearest tracked thing named under it. Takes no input. -->
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+      <Children>
+        <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="@Size" HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                   MarginLeft="30" MarginBottom="@BottomMargin" StackLayout.LayoutMethod="VerticalTopToBottom" IsVisible="@IsShown" DoNotAcceptEvents="true">
+          <Children>
+            <CweMinimapWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@Size" SuggestedHeight="@Size" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="4" Brush="CweStatus.Quest" Text="@Caption"
+                        IsVisible="@HasCaption" DoNotAcceptEvents="true" />
+          </Children>
+        </ListPanel>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

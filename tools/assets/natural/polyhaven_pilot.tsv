@@ -1,0 +1,32 @@
+# The Poly Haven pilot (CC0, polyhaven.com/license): 5 rock models and 2 ground textures, 2k, for Battania's
+# forest floor and the Empire's dry hills. fetch_polyhaven.ps1 downloads exactly these into
+# C:/Users/tjgg2/cwe_asset_sources/polyhaven/<asset>/ (outside the repo) and checks each size.
+asset	kind	culture	map	bytes	url
+boulder_01	model	battania	fbx	6482860	https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/boulder_01/boulder_01_2k.fbx
+boulder_01	model	battania	diff	21373302	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/boulder_01/boulder_01_diff_2k.png
+boulder_01	model	battania	nor_gl	22138290	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/boulder_01/boulder_01_nor_gl_2k.png
+boulder_01	model	battania	arm	13733909	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/boulder_01/boulder_01_arm_2k.png
+rock_moss_set_02	model	battania	fbx	2106892	https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/rock_moss_set_02/rock_moss_set_02_2k.fbx
+rock_moss_set_02	model	battania	diff	6058656	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/rock_moss_set_02/rock_moss_set_02_diff_2k.png
+rock_moss_set_02	model	battania	nor_gl	25590101	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/rock_moss_set_02/rock_moss_set_02_nor_gl_2k.png
+rock_moss_set_02	model	battania	arm	2907108	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/rock_moss_set_02/rock_moss_set_02_arm_2k.png
+rock_07	model	battania	fbx	1160220	https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/rock_07/rock_07_2k.fbx
+rock_07	model	battania	diff	14165138	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/rock_07/rock_07_diff_2k.png
+rock_07	model	battania	nor_gl	14247247	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/rock_07/rock_07_nor_gl_2k.png
+rock_07	model	battania	arm	5260207	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/rock_07/rock_07_arm_2k.png
+namaqualand_boulder_02	model	empire	fbx	3095484	https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/namaqualand_boulder_02/namaqualand_boulder_02_2k.fbx
+namaqualand_boulder_02	model	empire	diff	20924181	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/namaqualand_boulder_02/namaqualand_boulder_02_diff_2k.png
+namaqualand_boulder_02	model	empire	nor_gl	20555970	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/namaqualand_boulder_02/namaqualand_boulder_02_nor_gl_2k.png
+namaqualand_boulder_02	model	empire	arm	14687167	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/namaqualand_boulder_02/namaqualand_boulder_02_arm_2k.png
+namaqualand_boulder_05	model	empire	fbx	3036268	https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/namaqualand_boulder_05/namaqualand_boulder_05_2k.fbx
+namaqualand_boulder_05	model	empire	diff	17781283	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/namaqualand_boulder_05/namaqualand_boulder_05_diff_2k.png
+namaqualand_boulder_05	model	empire	nor_gl	17900566	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/namaqualand_boulder_05/namaqualand_boulder_05_nor_gl_2k.png
+namaqualand_boulder_05	model	empire	arm	13744173	https://dl.polyhaven.org/file/ph-assets/Models/png/2k/namaqualand_boulder_05/namaqualand_boulder_05_arm_2k.png
+forest_leaves_02	texture	battania	diffuse	9748582	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/forest_leaves_02/forest_leaves_02_diffuse_2k.png
+forest_leaves_02	texture	battania	nor_gl	10708761	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/forest_leaves_02/forest_leaves_02_nor_gl_2k.png
+forest_leaves_02	texture	battania	arm	6912984	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/forest_leaves_02/forest_leaves_02_arm_2k.png
+forest_leaves_02	texture	battania	disp	6503840	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/forest_leaves_02/forest_leaves_02_disp_2k.png
+dry_ground_rocks	texture	empire	diff	26825845	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/dry_ground_rocks/dry_ground_rocks_diff_2k.png
+dry_ground_rocks	texture	empire	nor_gl	26793071	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/dry_ground_rocks/dry_ground_rocks_nor_gl_2k.png
+dry_ground_rocks	texture	empire	arm	19340896	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/dry_ground_rocks/dry_ground_rocks_arm_2k.png
+dry_ground_rocks	texture	empire	disp	8045734	https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/dry_ground_rocks/dry_ground_rocks_disp_2k.png

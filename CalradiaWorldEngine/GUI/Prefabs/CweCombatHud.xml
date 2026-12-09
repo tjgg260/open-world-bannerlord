@@ -1,0 +1,31 @@
+<Prefab>
+  <!-- The player's stamina and wounds (src/Gameplay/Combat/CombatHudView.cs): a bar above the health bar, bottom left. -->
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+      <Children>
+        <!-- A lost eye: that side darkened (native gradients, General\Mission\DamageTakenMelee*). -->
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="520" HorizontalAlignment="Left" Sprite="General\Mission\DamageTakenMeleeLeft"
+                Color="#000000FF" AlphaFactor="0.9" IsVisible="@BlindLeft" DoNotAcceptEvents="true" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="520" HorizontalAlignment="Right" Sprite="General\Mission\DamageTakenMeleeRight"
+                Color="#000000FF" AlphaFactor="0.9" IsVisible="@BlindRight" DoNotAcceptEvents="true" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="260" HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                MarginLeft="30" MarginBottom="150" IsVisible="@IsShown" DoNotAcceptEvents="true">
+          <Children>
+            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="CweCombat.Small" Text="@WoundText" IsVisible="@HasWounds" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="10" MarginTop="4" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.55">
+                  <Children>
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@BarWidth" Sprite="BlankWhiteSquare_9" Color="#E8D9A0FF" IsVisible="@IsFresh" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@BarWidth" Sprite="BlankWhiteSquare_9" Color="#D08A30FF" IsVisible="@IsTired" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@BarWidth" Sprite="BlankWhiteSquare_9" Color="#B03020FF" IsVisible="@IsSpent" />
+                  </Children>
+                </Widget>
+              </Children>
+            </ListPanel>
+          </Children>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

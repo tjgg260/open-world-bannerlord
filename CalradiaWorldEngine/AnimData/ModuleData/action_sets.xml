@@ -1,0 +1,1025 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Our clips in native's human action sets (tools/anim/make_action_xml.py writes this file). A module's
+     ModuleData/action_sets.xml merges into native's by set id; the animation names are the clips the Modding Kit
+     editor imports from AssetSources/cwe_anims_combat/*.fbx (one take each, named after the file).
+
+     Kept out of ModuleData until that import is done: an action naming a clip the game doesn't have is not
+     something to find out about in a running game. tools/assets/EDITOR_IMPORT_GUIDE.md, "Animations". -->
+<action_sets>
+	<action_set
+		id="as_human_warrior"
+		skeleton="human_skeleton"
+		movement_system="bipedal">
+		<action type="act_cwe_shield_punch" animation="cwe_shield_punch" />
+		<action type="act_cwe_dodge_sidestep_right" animation="cwe_dodge_sidestep_right" />
+		<action type="act_cwe_dodge_sidestep_left" animation="cwe_dodge_sidestep_left" />
+		<action type="act_cwe_limp_walk_forward" animation="cwe_limp_walk_forward" />
+		<action type="act_cwe_limp_walk_forward_right" animation="cwe_limp_walk_forward_right" />
+		<action type="act_cwe_limp_walk_severe" animation="cwe_limp_walk_severe" />
+		<action type="act_cwe_limp_walk_severe_right" animation="cwe_limp_walk_severe_right" />
+		<action type="act_cwe_limp_run" animation="cwe_limp_run" />
+		<action type="act_cwe_limp_run_right" animation="cwe_limp_run_right" />
+		<action type="act_cwe_jog_forward" animation="cwe_jog_forward" />
+		<action type="act_cwe_sprint_forward" animation="cwe_sprint_forward" />
+		<action type="act_cwe_strafe_run_right" animation="cwe_strafe_run_right" />
+		<action type="act_cwe_strafe_run_left" animation="cwe_strafe_run_left" />
+		<action type="act_cwe_run_start" animation="cwe_run_start" />
+		<action type="act_cwe_run_stop" animation="cwe_run_stop" />
+		<action type="act_cwe_turn_in_place_left" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_turn_in_place_right" animation="cwe_turn_in_place_right" />
+		<action type="act_cwe_walk_to_jog" animation="cwe_walk_to_jog" />
+		<action type="act_cwe_jog_to_walk" animation="cwe_jog_to_walk" />
+		<action type="act_cwe_jog_to_sprint" animation="cwe_jog_to_sprint" />
+		<action type="act_cwe_sprint_to_jog" animation="cwe_sprint_to_jog" />
+		<action type="act_cwe_sprint_stop" animation="cwe_sprint_stop" />
+		<action type="act_cwe_jog_forward_onehand" animation="cwe_jog_forward_onehand" />
+		<action type="act_cwe_jog_forward_shield" animation="cwe_jog_forward_shield" />
+		<action type="act_cwe_jog_forward_twohand" animation="cwe_jog_forward_twohand" />
+		<action type="act_cwe_jog_forward_ranged" animation="cwe_jog_forward_ranged" />
+		<action type="act_cwe_sprint_forward_onehand" animation="cwe_sprint_forward_onehand" />
+		<action type="act_cwe_sprint_forward_shield" animation="cwe_sprint_forward_shield" />
+		<action type="act_cwe_sprint_forward_twohand" animation="cwe_sprint_forward_twohand" />
+		<action type="act_cwe_sprint_forward_ranged" animation="cwe_sprint_forward_ranged" />
+		<action type="act_cwe_jog_lean_left" animation="cwe_jog_lean_left" />
+		<action type="act_cwe_jog_lean_left_onehand" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_cwe_jog_lean_left_shield" animation="cwe_jog_lean_left_shield" />
+		<action type="act_cwe_jog_lean_left_twohand" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_cwe_jog_lean_left_ranged" animation="cwe_jog_lean_left_ranged" />
+		<action type="act_cwe_jog_lean_right" animation="cwe_jog_lean_right" />
+		<action type="act_cwe_jog_lean_right_onehand" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_cwe_jog_lean_right_shield" animation="cwe_jog_lean_right_shield" />
+		<action type="act_cwe_jog_lean_right_twohand" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_cwe_jog_lean_right_ranged" animation="cwe_jog_lean_right_ranged" />
+		<action type="act_cwe_sprint_lean_left" animation="cwe_sprint_lean_left" />
+		<action type="act_cwe_sprint_lean_left_onehand" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_cwe_sprint_lean_left_shield" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_cwe_sprint_lean_left_twohand" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_cwe_sprint_lean_left_ranged" animation="cwe_sprint_lean_left_ranged" />
+		<action type="act_cwe_sprint_lean_right" animation="cwe_sprint_lean_right" />
+		<action type="act_cwe_sprint_lean_right_onehand" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_cwe_sprint_lean_right_shield" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_cwe_sprint_lean_right_twohand" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_cwe_sprint_lean_right_ranged" animation="cwe_sprint_lean_right_ranged" />
+	</action_set>
+	<!-- as_human_female_warrior derives from as_human_warrior; listed as well in case a merge doesn't reach it -->
+	<action_set
+		id="as_human_female_warrior"
+		base_set="as_human_warrior">
+		<action type="act_cwe_shield_punch" animation="cwe_shield_punch" />
+		<action type="act_cwe_dodge_sidestep_right" animation="cwe_dodge_sidestep_right" />
+		<action type="act_cwe_dodge_sidestep_left" animation="cwe_dodge_sidestep_left" />
+		<action type="act_cwe_limp_walk_forward" animation="cwe_limp_walk_forward" />
+		<action type="act_cwe_limp_walk_forward_right" animation="cwe_limp_walk_forward_right" />
+		<action type="act_cwe_limp_walk_severe" animation="cwe_limp_walk_severe" />
+		<action type="act_cwe_limp_walk_severe_right" animation="cwe_limp_walk_severe_right" />
+		<action type="act_cwe_limp_run" animation="cwe_limp_run" />
+		<action type="act_cwe_limp_run_right" animation="cwe_limp_run_right" />
+		<action type="act_cwe_jog_forward" animation="cwe_jog_forward" />
+		<action type="act_cwe_sprint_forward" animation="cwe_sprint_forward" />
+		<action type="act_cwe_strafe_run_right" animation="cwe_strafe_run_right" />
+		<action type="act_cwe_strafe_run_left" animation="cwe_strafe_run_left" />
+		<action type="act_cwe_run_start" animation="cwe_run_start" />
+		<action type="act_cwe_run_stop" animation="cwe_run_stop" />
+		<action type="act_cwe_turn_in_place_left" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_turn_in_place_right" animation="cwe_turn_in_place_right" />
+		<action type="act_cwe_walk_to_jog" animation="cwe_walk_to_jog" />
+		<action type="act_cwe_jog_to_walk" animation="cwe_jog_to_walk" />
+		<action type="act_cwe_jog_to_sprint" animation="cwe_jog_to_sprint" />
+		<action type="act_cwe_sprint_to_jog" animation="cwe_sprint_to_jog" />
+		<action type="act_cwe_sprint_stop" animation="cwe_sprint_stop" />
+		<action type="act_cwe_jog_forward_onehand" animation="cwe_jog_forward_onehand" />
+		<action type="act_cwe_jog_forward_shield" animation="cwe_jog_forward_shield" />
+		<action type="act_cwe_jog_forward_twohand" animation="cwe_jog_forward_twohand" />
+		<action type="act_cwe_jog_forward_ranged" animation="cwe_jog_forward_ranged" />
+		<action type="act_cwe_sprint_forward_onehand" animation="cwe_sprint_forward_onehand" />
+		<action type="act_cwe_sprint_forward_shield" animation="cwe_sprint_forward_shield" />
+		<action type="act_cwe_sprint_forward_twohand" animation="cwe_sprint_forward_twohand" />
+		<action type="act_cwe_sprint_forward_ranged" animation="cwe_sprint_forward_ranged" />
+		<action type="act_cwe_jog_lean_left" animation="cwe_jog_lean_left" />
+		<action type="act_cwe_jog_lean_left_onehand" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_cwe_jog_lean_left_shield" animation="cwe_jog_lean_left_shield" />
+		<action type="act_cwe_jog_lean_left_twohand" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_cwe_jog_lean_left_ranged" animation="cwe_jog_lean_left_ranged" />
+		<action type="act_cwe_jog_lean_right" animation="cwe_jog_lean_right" />
+		<action type="act_cwe_jog_lean_right_onehand" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_cwe_jog_lean_right_shield" animation="cwe_jog_lean_right_shield" />
+		<action type="act_cwe_jog_lean_right_twohand" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_cwe_jog_lean_right_ranged" animation="cwe_jog_lean_right_ranged" />
+		<action type="act_cwe_sprint_lean_left" animation="cwe_sprint_lean_left" />
+		<action type="act_cwe_sprint_lean_left_onehand" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_cwe_sprint_lean_left_shield" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_cwe_sprint_lean_left_twohand" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_cwe_sprint_lean_left_ranged" animation="cwe_sprint_lean_left_ranged" />
+		<action type="act_cwe_sprint_lean_right" animation="cwe_sprint_lean_right" />
+		<action type="act_cwe_sprint_lean_right_onehand" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_cwe_sprint_lean_right_shield" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_cwe_sprint_lean_right_twohand" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_cwe_sprint_lean_right_ranged" animation="cwe_sprint_lean_right_ranged" />
+	</action_set>
+	<!-- A hurt man (CombatAnims.SetLimp): forward walks limp on the left leg, forward runs hobble. -->
+	<action_set
+		id="as_human_warrior_cwe_limp"
+		base_set="as_human_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_run" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_run" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_torch" animation="cwe_limp_run" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_run" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_bow" animation="cwe_limp_run" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_run" />
+		<action type="act_cwe_limp_walk_forward" animation="cwe_limp_walk_forward" />
+	</action_set>
+	<action_set
+		id="as_human_warrior_cwe_limp_right"
+		base_set="as_human_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_torch" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_bow" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_run_right" />
+		<action type="act_cwe_limp_walk_forward_right" animation="cwe_limp_walk_forward_right" />
+	</action_set>
+	<!-- Badly hurt: walks and runs are the severe limp. -->
+	<action_set
+		id="as_human_warrior_cwe_limp_severe"
+		base_set="as_human_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_torch" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_bow" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_walk_severe" />
+		<action type="act_cwe_limp_walk_severe" animation="cwe_limp_walk_severe" />
+	</action_set>
+	<action_set
+		id="as_human_warrior_cwe_limp_severe_right"
+		base_set="as_human_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_torch" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_bow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_cwe_limp_walk_severe_right" animation="cwe_limp_walk_severe_right" />
+	</action_set>
+	<!-- Our movement (move_anims, CombatAnims.SetMove): the jog (arms by what he holds), running strafes and the turn on
+	     the spot unarmed. The movement sets name these same codes, so they need no change. -->
+	<action_set
+		id="as_human_warrior_cwe_move"
+		base_set="as_human_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_jog_forward" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_jog_forward" />
+		<action type="act_run_forward_1h" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_2h" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_jog_forward_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_jog_forward_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_jog_forward" animation="cwe_jog_forward" />
+	</action_set>
+	<!-- Sprinting (MovementFeel with move_anims, CombatAnims.SetSprint): as _cwe_move, the forward runs sprinting. -->
+	<action_set
+		id="as_human_warrior_cwe_sprint"
+		base_set="as_human_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_sprint_forward" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_sprint_forward" />
+		<action type="act_run_forward_1h" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_2h" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_sprint_forward_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_sprint_forward_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_sprint_forward" animation="cwe_sprint_forward" />
+	</action_set>
+	<!-- Leaning into a turn at a run (MovementFeel move_lean, CombatAnims.SetLean): as _cwe_move / _cwe_sprint. -->
+	<action_set
+		id="as_human_warrior_cwe_lean_left"
+		base_set="as_human_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_jog_lean_left" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_jog_lean_left" />
+		<action type="act_run_forward_1h" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_2h" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_jog_lean_left_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_jog_lean_left_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_jog_lean_left" animation="cwe_jog_lean_left" />
+	</action_set>
+	<action_set
+		id="as_human_warrior_cwe_lean_right"
+		base_set="as_human_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_jog_lean_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_jog_lean_right" />
+		<action type="act_run_forward_1h" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_2h" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_jog_lean_right_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_jog_lean_right_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_jog_lean_right" animation="cwe_jog_lean_right" />
+	</action_set>
+	<action_set
+		id="as_human_warrior_cwe_sprint_lean_left"
+		base_set="as_human_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_sprint_lean_left" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_sprint_lean_left" />
+		<action type="act_run_forward_1h" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_2h" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_sprint_lean_left_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_sprint_lean_left_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_sprint_lean_left" animation="cwe_sprint_lean_left" />
+	</action_set>
+	<action_set
+		id="as_human_warrior_cwe_sprint_lean_right"
+		base_set="as_human_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_sprint_lean_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_sprint_lean_right" />
+		<action type="act_run_forward_1h" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_2h" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_sprint_lean_right_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_sprint_lean_right_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_sprint_lean_right" animation="cwe_sprint_lean_right" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_limp"
+		base_set="as_human_female_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_run" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_run" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_torch" animation="cwe_limp_run" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_run" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_run" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_run" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_run" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_run" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_bow" animation="cwe_limp_run" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_forward" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_run" />
+		<action type="act_cwe_limp_walk_forward" animation="cwe_limp_walk_forward" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_limp_right"
+		base_set="as_human_female_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_torch" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_bow" animation="cwe_limp_run_right" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_forward_right" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_run_right" />
+		<action type="act_cwe_limp_walk_forward_right" animation="cwe_limp_walk_forward_right" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_limp_severe"
+		base_set="as_human_female_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_torch" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_bow" animation="cwe_limp_walk_severe" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_severe" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_walk_severe" />
+		<action type="act_cwe_limp_walk_severe" animation="cwe_limp_walk_severe" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_limp_severe_right"
+		base_set="as_human_female_warrior">
+		<action type="act_walk_forward_unarmed" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_unarmed" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_unarmed_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_dagger" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_dagger" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_dagger_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_torch" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_torch" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_torch_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_heavy_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h_axe" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h_axe" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_polearm_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_bow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_bow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_walk_forward_crossbow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_run_forward_crossbow" animation="cwe_limp_walk_severe_right" />
+		<action type="act_cwe_limp_walk_severe_right" animation="cwe_limp_walk_severe_right" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_move"
+		base_set="as_human_female_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_jog_forward" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_jog_forward" />
+		<action type="act_run_forward_1h" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_jog_forward_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_jog_forward_shield" />
+		<action type="act_run_forward_2h" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_jog_forward_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_jog_forward_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_jog_forward_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_jog_forward" animation="cwe_jog_forward" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_sprint"
+		base_set="as_human_female_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_sprint_forward" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_sprint_forward" />
+		<action type="act_run_forward_1h" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_sprint_forward_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_sprint_forward_shield" />
+		<action type="act_run_forward_2h" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_sprint_forward_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_sprint_forward_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_sprint_forward_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_sprint_forward" animation="cwe_sprint_forward" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_lean_left"
+		base_set="as_human_female_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_jog_lean_left" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_jog_lean_left" />
+		<action type="act_run_forward_1h" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_jog_lean_left_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_jog_lean_left_shield" />
+		<action type="act_run_forward_2h" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_jog_lean_left_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_jog_lean_left_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_jog_lean_left_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_jog_lean_left" animation="cwe_jog_lean_left" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_lean_right"
+		base_set="as_human_female_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_jog_lean_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_jog_lean_right" />
+		<action type="act_run_forward_1h" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_jog_lean_right_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_jog_lean_right_shield" />
+		<action type="act_run_forward_2h" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_jog_lean_right_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_jog_lean_right_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_jog_lean_right_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_jog_lean_right" animation="cwe_jog_lean_right" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_sprint_lean_left"
+		base_set="as_human_female_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_sprint_lean_left" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_sprint_lean_left" />
+		<action type="act_run_forward_1h" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_sprint_lean_left_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_sprint_lean_left_shield" />
+		<action type="act_run_forward_2h" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_sprint_lean_left_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_sprint_lean_left_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_sprint_lean_left_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_sprint_lean_left" animation="cwe_sprint_lean_left" />
+	</action_set>
+	<action_set
+		id="as_human_female_warrior_cwe_sprint_lean_right"
+		base_set="as_human_female_warrior">
+		<action type="act_run_forward_unarmed" animation="cwe_sprint_lean_right" />
+		<action type="act_run_forward_unarmed_left_stance" animation="cwe_sprint_lean_right" />
+		<action type="act_run_forward_1h" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_1h_left_stance" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_dagger" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_dagger_left_stance" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_torch" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_torch_left_stance" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_thrown" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_heavy_thrown" animation="cwe_sprint_lean_right_onehand" />
+		<action type="act_run_forward_1h_with_shield" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_1h_with_shield_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_1h_with_h_shld_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_shield_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_polearm_with_h_shld_left_stance" animation="cwe_sprint_lean_right_shield" />
+		<action type="act_run_forward_2h" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_2h_left_stance" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_2h_axe_left_stance" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_polearm" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_polearm_left_stance" animation="cwe_sprint_lean_right_twohand" />
+		<action type="act_run_forward_bow" animation="cwe_sprint_lean_right_ranged" />
+		<action type="act_run_forward_crossbow" animation="cwe_sprint_lean_right_ranged" />
+		<action type="act_run_right_unarmed" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed" animation="cwe_turn_in_place_left" />
+		<action type="act_run_right_unarmed_left_stance" animation="cwe_strafe_run_right" />
+		<action type="act_run_left_unarmed_left_stance" animation="cwe_strafe_run_left" />
+		<action type="act_turn_unarmed_left_stance" animation="cwe_turn_in_place_left" />
+		<action type="act_cwe_sprint_lean_right" animation="cwe_sprint_lean_right" />
+	</action_set>
+</action_sets>

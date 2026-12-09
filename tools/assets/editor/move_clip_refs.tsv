@@ -1,0 +1,6 @@
+# makemove.ps1: the values each move copies from the native clip it stands in for, one row per reference clip,
+# tab-separated: reference clip, then the inspector fields ("Field=value;..." as clipset2.ps1 -Fields takes them), then
+# the flags to tick (comma-separated). Filled from clipdump.ps1 on each reference in the editor before makemove runs.
+# Rows wanted: run_forward_unarmed run_forward_1h run_forward_1h_with_shield run_forward_2h_axe run_forward_bow
+# walk_forward_unarmed run_left_unarmed run_right_unarmed turn_unarmed hand_shield_bash stagger_right stagger_left
+# stagger_forward

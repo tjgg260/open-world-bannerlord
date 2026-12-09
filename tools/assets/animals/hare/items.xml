@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- STAGED, not loaded: the hare's item, for CalradiaWorldEngine/ModuleData/cwe_animals.xml with the clips (README.md).
+     Native's own hare mesh (it ships, skinned to hare_skeleton; native's hare item is commented out in 1.5.5).
+     body_length 100: native scales a spawned mount by body_length / 100 (Mission.BuildAgent -> SetInitialAgentScale), and
+     the mesh is already a real hare's size; the 2026-10-24 item's 40 made a 21 cm hare. -->
+<Items>
+	<Item
+		id="cwe_hare"
+		name="{=!}Hare"
+		mesh="hare"
+		item_category="animal"
+		is_merchandise="false"
+		value="5"
+		weight="3"
+		Type="Animal">
+		<ItemComponent>
+			<Horse
+				monster="Monster.cwe_hare"
+				maneuver="90"
+				speed="34"
+				charge_damage="0"
+				body_length="100"
+				is_mountable="false" />
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+</Items>

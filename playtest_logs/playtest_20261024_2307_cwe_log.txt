@@ -1,0 +1,1241 @@
+20:44:26.389 modules: Bannerlord.Harmony, Native, SandBoxCore, Sandbox, StoryMode, CustomBattle, NavalDLC, CalradiaWorldEngine
+20:44:26.399 xml pool patch: xml documents now parse into a 512 MB pool (was 32 MB), scenes hold up to 4194304 entities (was 262144), positions up to 200 km (was 10385 m); 42 sites
+20:44:26.400 code patch: entity removal searches the entity list from the back
+20:44:26.400 code patch: agent contact overflow is no longer logged per contact
+20:44:26.400 code patch: navmesh nearest-face lookup no longer scans every face for far positions
+20:44:26.406 battle settings: shipping profile (223 keys) with 0 overrides from battle_settings.txt
+20:44:26.406 code patch: contact solver: 3 passes for big crowds of touching agents
+20:44:26.406 code patch: physics: at most 2 substeps a frame
+20:44:26.406 code patch: AI no longer searches every agent for a free horse (the player still mounts)
+20:44:26.413 code patch: navmesh path search cap installed -- none until a siege scopes one
+20:44:26.425 code patch: navmesh prefab imports redo islands and face data for the new faces only (0x4C6A82 / 0x400510 / 0x4C6A8E); face switches by id walk only the id's imported block (0x4020D0); navmesh vectors grow with slack (0x3FEBF4 / 0x3FEF1E / 0x3FF1CF)
+20:44:26.428 code patch: occlusion culler frees its old vertex arrays when it rebuilds
+20:44:26.465 render alloc patch: page shift 12 -> 15 (30 sites, GPU buffers shrink): 2,097,152 render objects a frame per pool (was 262,144), pages 5120 KB / 9728 KB on demand; 4 pages made before the patch retired
+20:44:26.466 native: battle size 2000 needs an agent cap of 2900
+20:44:26.485 native: agent pools 2040 -> 3000 (1725 sites patched, Mission 25 MB)
+20:44:26.510 native: agent cap 2040 -> 2900 at 0x7FFAC5BC5760
+20:44:26.519 harmony: patched ConversationManager.OpenMapConversation (prefix)
+20:44:26.527 harmony: patched CampaignMission.OpenConversationMission (prefix)
+20:44:26.533 harmony: PlayerCaptivity.set_CaptorParty: 1 MapState cast(s) now take the map state under the open world
+20:44:26.542 harmony: patched PlayerCaptivity.CaptorParty (setter) (transpiler)
+20:44:26.545 harmony: MenuHelper.EncounterOrderAttack: 1 MapState cast(s) now take the map state under the open world
+20:44:26.553 harmony: patched MenuHelper.EncounterOrderAttack (transpiler)
+20:44:26.557 harmony: patched Mission.EndMission (prefix)
+20:44:26.568 harmony: patched Mission.EndMissionInternal (prefix)
+20:44:26.575 harmony: patched GameStateManager.CleanStates (quit scope)
+20:44:26.577 harmony: patched CoreCallbacksGenerated.Mission_EndMission (quit scope)
+20:44:26.579 harmony: patched MapState.EnterMenuMode (postfix)
+20:44:26.581 harmony: patched MapState.ExitMenuMode (postfix)
+20:44:26.585 harmony: patched GameType.IsClanWindowAccessibleAtMission (getter) (postfix)
+20:44:26.587 harmony: patched MapScreen.TaleWorlds.CampaignSystem.GameState.IMapStateHandler.OnBattleSimulationStarted (prefix)
+20:44:26.588 harmony: patched MapScreen.TaleWorlds.CampaignSystem.GameState.IMapStateHandler.OnBattleSimulationEnded (prefix)
+20:44:26.592 harmony: NavalInitializationCampaignBehavior.OnCharacterCreationIsOver: 1 story pop-up call(s) now go through story_popups
+20:44:26.595 harmony: patched NavalInitializationCampaignBehavior.OnCharacterCreationIsOver (transpiler)
+20:44:26.597 harmony: patched SandBoxMissionViews.OpenSimpleMountedPlayerMission (postfix)
+20:44:26.598 kingdom: Phase 4 fixes off (battle_settings.txt phase4_fixes=1 turns them on)
+20:44:26.606 arena: patched FightTournamentGame.OpenMission
+20:44:26.607 arena: patched CampaignMission.OpenArenaStartMission
+20:44:26.608 arena: patched CampaignMissionManager.TaleWorlds.CampaignSystem.CampaignMission.ICampaignMissionManager.OpenArenaStartMission
+20:44:26.609 arena: patched ArenaPracticeFightMissionController.StartPlayerPractice
+20:44:26.610 arena: patched ArenaMasterCampaignBehavior.conversation_arena_join_tournament_on_consequence
+20:44:26.612 arena: patched TournamentVM.EndTournamentMission
+20:44:26.649 roads: patched DefaultPartySpeedCalculatingModel.CalculateFinalSpeed (road speed; on with roads_speed=1)
+20:44:26.656 roads: patched MobileParty.ComputePath (parties follow the roads; on with roads_ai=1)
+20:44:26.667 quest scroll: patched (LoadMovie True, quests screen close True)
+20:44:26.691 knowledge: log entries become facts
+20:44:26.734 mount probe: on (Agent.Mount logged for the player)
+20:44:26.734 kingdom: Phase 4 build off (battle_settings.txt phase4_build=1 with phase4_fixes=1 turns it on; now False/False)
+20:44:26.774 hideouts: patches -- 8 applied
+20:44:26.800 quests: quest scenes in place off (battle_settings.txt quest_scenes=1 turns them on)
+20:44:26.819 gameplay: Harmony 2.4.2.0: 43 patches applied, 0 failed
+20:44:26.857 nav island patch: 10 navmesh calls timed
+20:44:26.857 nav island patch: ready (nav_island_patch on: siege scopes skip the whole-map island re-floods)
+20:44:26.858 forced gc: Common.MemoryCleanupGC skipped while the open world runs
+20:44:26.862 code patch: environment probe far plane from our float (2000 m; 0x380BFC)
+20:44:26.870 code patch: navmesh segment walks (ladder queues) give up below depth 1024 instead of overflowing the stack
+20:44:26.879 sieges: Harmony patches applied (tag queries, inside-castle face id)
+20:44:26.888 sieges: patched CampaignMission.OpenSiegeMissionWithDeployment
+20:44:26.889 sieges: patched CampaignMission.OpenSiegeLordsHallFightMission
+20:44:26.891 sieges: patched CampaignMissionManager.TaleWorlds.CampaignSystem.CampaignMission.ICampaignMissionManager.OpenSiegeMissionWithDeployment
+20:44:26.892 sieges: patched CampaignMissionManager.TaleWorlds.CampaignSystem.CampaignMission.ICampaignMissionManager.OpenSiegeLordsHallFightMission
+20:44:26.892 sieges: patched MenuContext.OpenTroopSelection
+20:44:26.896 sieges: patched LadderQueueManager.ConditionsAreMet
+20:44:26.897 sieges: patched TeamAISiegeComponent.SetAreLaddersReady
+20:44:26.906 sieges: patched DestructableComponent.OnHit
+20:44:26.912 sieges: patched Scene.MergeFacesWithId (diagnostics)
+20:44:26.913 sieges: patched Scene.SeparateFacesWithId (diagnostics)
+20:44:26.915 sieges: patched Scene.SwapFaceConnectionsWithID (diagnostics)
+20:44:26.916 sieges: patched Formation.CountUnitsOnNavMeshIDMod10
+20:44:26.933 sieges: patched SiegeQuerySystem.LocateAttackers
+20:44:26.935 sieges: patched SiegeLane.IsUnderAttack
+20:44:26.937 sieges: re-entry guard on PlayerEncounter.Update
+20:44:26.939 sieges: re-entry guard on GameMenu.ActivateGameMenu
+20:44:26.941 sieges: re-entry guard on GameMenu.SwitchToMenu
+20:44:26.942 sieges: re-entry guard on MenuContext.Refresh
+20:44:26.944 sieges: re-entry guard on CampaignMapConversation.OpenConversation
+20:44:26.953 sieges: re-entry guard on PlayerEncounter.Finish
+20:44:26.959 sieges: re-entry guard on PlayerEncounter.Init
+20:44:26.981 sieges: re-entry guard on EncounterManager.StartSettlementEncounter
+20:44:26.984 sieges: re-entry guard on EnterSettlementAction.ApplyForParty
+20:44:26.986 sieges: re-entry guard on LeaveSettlementAction.ApplyForParty
+20:44:26.991 sieges: re-entry guard on MapState.EnterMenuMode
+20:44:26.992 sieges: re-entry guard on MapState.ExitMenuMode
+20:44:26.994 sieges: patched GameMenu.SwitchToMenu
+20:44:27.000 sieges: patched UsableMachine.GetValidVacantReachableStandingPointForAgent (a throw = no usable point)
+20:44:27.002 sieges: re-entry guard on ConversationManager.OpenMapConversation
+20:44:27.007 sieges: re-entry guard on PlayerEncounter.DoCaptureHeroes
+20:44:27.008 sieges: patched SiegeLane.IsDefended
+20:44:27.009 sieges: patched SiegeLane.IsPowerBehindLane
+20:44:27.012 sieges: patched UsableMachine.TaleWorlds.MountAndBlade.IDetachment.GetExactCostOfAgentAtSlot
+20:44:27.018 sieges: UsableMachine.IsAgentOnInconvenientNavmesh reads the face at the agent (1 cached-face calls replaced)
+20:44:27.020 sieges: SiegeTower.IsAgentOnInconvenientNavmesh reads the face at the agent (1 cached-face calls replaced)
+20:44:27.021 sieges: StrategicArea.IsAgentOnInconvenientNavmesh reads the face at the agent (1 cached-face calls replaced)
+20:44:27.045 breach: Mission.MissileHitCallback postfixed (siege_wall_damage)
+20:44:27.060 world ready: 12 of 12 in place, 0 load-bearing missing
+20:44:27.060   ok  engine build: TaleWorlds.Native.dll 6ac88eb2
+20:44:27.060   ok  XmlPoolPatch (position limit 200 km, entity pools): applied
+20:44:27.060   ok  RenderAllocPatch (render objects a frame): page shift 15
+20:44:27.060   ok  NavmeshImportPatch (incremental navmesh imports): applied
+20:44:27.060   ok  NodeCapPatch (terrain nodes per axis): off (not applied)
+20:44:27.060   ok  OcclusionLeakPatch (culler frees its arrays): applied
+20:44:27.060   ok  campaign tick (Campaign.RealTick / Tick / LateAITick by reflection): found
+20:44:27.060   ok  TerrainLod (fine-height ring, scratch-slot probe): engine functions bound
+20:44:27.060   ok  CultureAtmospheres name patch (0x62B8D1): off (off (atmo_cultures=0)) (optional)
+20:44:27.060   ok  EnvmapPatch (probe far plane): 2000 m (optional)
+20:44:27.060   ok  AStarCapPatch (path search cap): off (cap 2147483647) (optional)
+20:44:27.060   ok  FloraPatch (far grass bands): off (not applied) (optional)
+20:44:49.696 autotest: main menu reached, starting a new sandbox campaign
+20:44:54.183 night follows the sun: day 04:00-20:00 (civil dawn 4.11, dusk 19.89; year 1.02)
+20:45:01.798 autotest: campaign intro video up, skipping it
+20:45:02.202 autotest: character creation up, finishing it with its defaults
+20:45:03.219 story pop-up "Call of the Oceans" not shown (story_popups=0): its "Continue" taken (it has no action)
+20:45:03.316 start: character creation over -- Eren of the Battania, party at map (Vec2) X: 588.72 Y: 501.8274
+20:45:03.543 autotest: main party put at town_EN1's gate, map (Vec2) X: 508.707 Y: 509.4321
+20:45:03.694 autotest: campaign map up, opening the open world over it
+20:45:03.696 world ready (open world): ok  engine build: TaleWorlds.Native.dll 6ac88eb2; ok  XmlPoolPatch (position limit 200 km, entity pools): applied; ok  RenderAllocPatch (render objects a frame): page shift 15; ok  NavmeshImportPatch (incremental navmesh imports): applied; ok  NodeCapPatch (terrain nodes per axis): off (not applied); ok  OcclusionLeakPatch (culler frees its arrays): applied; ok  campaign tick (Campaign.RealTick / Tick / LateAITick by reflection): found; ok  TerrainLod (fine-height ring, scratch-slot probe): engine functions bound; ok  CultureAtmospheres name patch (0x62B8D1): off (off (atmo_cultures=0)) (optional); ok  EnvmapPatch (probe far plane): 2000 m (optional); ok  AStarCapPatch (path search cap): off (cap 2147483647) (optional); ok  FloraPatch (far grass bands): off (not applied) (optional)
+20:45:03.728 terrain shaders: dropped C:\ProgramData\Mount and Blade II Bannerlord\Shaders\TerrainShaders\CalradiaWorldEngine\cwe_naval_full and C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\CalradiaWorldEngine\SceneObj\cwe_naval_full\ShaderCache (compiled for other scene files: scene.xscene:8464836:639284611232686389|scene.xscene.baked:437812347:639284611047778731|terrain.bin:211245761:639284610693962650 vs scene.xscene:8466796:639284674494823548|scene.xscene.baked:456969076:639284674278402250|terrain.bin:211331683:639284670666533307)
+20:45:03.729 flora stream: cwe_naval_full streams its grass; its terrain node images stay after loading
+20:45:03.847 open world: mission views MissionCampaignView, MissionConversationCameraView, MissionGauntletConversationView, MissionGauntletBarterView, MissionGauntletSingleplayerEscapeMenu, MissionGauntletOptionsUIHandler, MissionGauntletMainAgentEquipDropView, MissionSingleplayerViewHandler, MissionGauntletNavalAgentStatus, MissionGauntletMainAgentEquipmentControllerView, MissionGauntletAgentLockVisualizerView, MissionAgentContourControllerView, OpenWorldMenuView, SimulationView, WorldMapView, CombatHudView
+20:45:04.049 living world: opened cwe_naval_full from the campaign at map (Vec2) X: 508.707 Y: 509.4321
+20:46:28.343 portal doors: MissionScreen.UpdateCamera (postfix) and Scene.BoxCastOnlyForCamera (prefix) patched
+20:46:28.350 people: CampaignMissionComponent.OnCharacterLocationChanged patched
+20:46:28.358 people: WalkingBehavior.Tick patched (waits while no settlement is current)
+20:46:28.576 living world: cwe_naval_full, scene = map * 50 - (0, 0)
+20:46:28.724 living world: Eren spawned at scene (25435,25472)
+20:46:28.725 open world: campaign mission context up -- CampaignMission.Current CampaignMissionComponent, mode StartUp; behaviours: BasicMissionHandler, CasualtyHandler, AgentCommonAILogic, MissionOptionsComponent, OpenWorldBattles, ArmyPreload, OpenWorldPlayer, CampaignTicker, PartyMirror, CampaignSiegeSync, CampaignMissionComponent, MissionConversationLogic, OpenWorldCampaignContext, OpenWorldConversations, InteractionHub, SettlementPresence, CaptivityPresence, PartyPresence, PartyOrders, Scouts, PartyHail, SingleOrders, CampRest, BattleViewGate, ArenaPocket, PocketTournament, ArenaPractice, LootField, RoadMountCap, Signposts, WeatherDirector, PlayerCamp, HorseWind, HeraldryLogic, LawLogic, Parley, RoutineDirector, CurfewGates, Torches, WildlifeLogic, BaggageTrain, BattleSites, VillageScars, TownScars, Banter, WildernessLife, RealmBridges, FastHorse, Ambushes, WorkLife, Crier, Executions, PhysicalIncidents, PlaytestSnap, HideoutPresence, HideoutRaid, HideoutBoss, Harbour, RaidPresence, GauntletCustomBattleMissionCheatView, MissionGauntletCrosshair, MissionGamepadEffectsView, MissionMainAgentController, MissionGauntletMainAgentControlModeView, RangedSiegeWeaponViewController, MissionGauntletCategoryLoadManager, MissionSettlementPrepareView, MissionSoundParametersView, MissionCampaignView, MissionConversationCameraView, MissionGauntletConversationView, MissionGauntletBarterView, MissionGauntletSingleplayerEscapeMenu, MissionGauntletOptionsUIHandler, MissionGauntletMainAgentEquipDropView, MissionSingleplayerViewHandler, MissionGauntletNavalAgentStatus, MissionGauntletMainAgentEquipmentControllerView, MissionGauntletAgentLockVisualizerView, MissionAgentContourControllerView, OpenWorldMenuView, SimulationView, WorldMapView, CombatHudView, StatisticsMissionLogic, OpenWorldFlee, FrameGovernor, WorldHealth, CellStreamer, NativeSettlementLoader, InteriorLoader, PortalDoors, SettlementPeople, RoadStreamer, BakedSiegeNav, CustomAssets, WaterStreamer, TickGate, StreamFade, TerrainRing, GroundPlates, FlickerAb, FloraStream, Townsfolk, SiegeTransition, ReachabilityGuard, CampaignAssault, LordsHallFight, BreachPlanner, AtmosphereDirector, AutoTestLiving
+20:46:28.726 interaction: handlers sendtroops, house, curfew, wild_talk, talk, joinbattle, hail, harbour, village, defend, horse, plead, signpost, door, people
+20:46:28.731 settlements: 440 settlement areas to enter on foot
+20:46:28.731 keys: T make camp / wait in town, Y scouts out / back, M world map, H ask where you are, End / Insert playtest snapshot, Ctrl+O from the campaign map into the world
+20:46:28.736 torches: key Home, one in 10 of the column after dark, item torch
+20:46:28.842 world map: 539 places (99 hideouts at their campaign position), 235119 road segments
+20:46:28.849 hideouts: 99 placed spots in cwe_naval_full
+20:46:28.862 hideouts: 99 camps in the world, 40 occupied, 0 spotted
+20:46:29.543 settlements: baked into the scene -- 0 settlement entities, 0 matched to prop rows, 0 gates taken over
+20:46:29.734 settlements: packed world -- pieces unpacked from C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\CalradiaWorldEngine\StreamPacks\cwe_naval_full as settlements come within 3100 m
+20:46:33.611 settlements: prewarmed every piece resource -- read 135 ms, meshes and textures 2169 ms, 2088 physics bodies 192 ms, drop 1223 ms; private 12426 -> 14191 MB
+20:46:33.612 settlements: streamed -- 133281 piece scenes for 568 settlements and 2634 battle tiles, loaded within 2500 m (4 ms per frame), removed beyond 3200 m
+20:46:33.613 settlements: 3202 in cwe_naval_full, 862496 entities, 0 navmesh pieces (266 scripted static face ids), streamed within 900 m
+20:46:33.682 interiors: set interiors4, 54 interior scenes, 133 settlements with interiors (580 locations); loaded within 350 m of a settlement's doors
+20:46:33.926 interiors: navmesh park at (11210,7411), 6746 m from the nearest settlement
+20:46:36.596 interiors: navmesh cwe_in4__all_0 imported at id 1000050 in 81 ms, 49 interiors attached in 2829 ms; scene faces now 5282421
+20:46:36.876 interiors: navmesh cwe_in4__all_1 imported at id 1000100 in 5 ms, 5 interiors attached in 274 ms; scene faces now 5284933
+20:46:36.876 portal doors: on (clearance 0.42 m, aperture 1.5 x 2.4 m, live view off: doorway still)
+20:46:36.918 tick gate: 304 baked roots (2,572 direct children) of 24,909 entities, gated beyond 400 m; always: ; 0 had the flag already, 0 span the map and stay ticking () (30 ms); streamed settlement pieces join as they come in
+20:46:36.942 flora stream on: layers 9,10,11,12,13,14,15, radius 300 m, step 120 m
+20:46:36.967 scene look: on; world fog start 50 -> base 50 m, falloff offset 0.00, enforced grade '' kept; 469 settlements, 568 looks from the tsv (the rest read from scene.xscene on demand)
+20:46:36.969 atmosphere director: on (curves True, cultures off: off (atmo_cultures=0), latitude 46.0, sun step 0.05 deg, static shadows on, envmap far 2000 m); sun 42.9 deg at bearing 113, light hour 7.85
+20:46:37.124 world map: texture cwe_map_traveller_a98f563d10151045.dds loaded in 14 ms (4096 x 4096, 8.0 MB, loaded True)
+20:46:37.127 world map: texture cwe_map_atlas_traveller_a98f563d10151045.dds loaded in 4 ms (1024 x 1024, 1.0 MB, loaded True)
+20:46:37.127 world map: sheet traveller a98f563d10151045 (17 landmarks, 258 road links, 139 places drawn, warp True)
+20:46:37.145 people: 104834 native spots in 495 settlements
+20:46:37.172 people: 268 usable prefabs in 118 prefab files
+20:46:39.760 hang sampler armed (stall 12000 ms)
+20:46:39.827 nav grid (open world): 1024x1024 cells of 47.8 x 47.1 m from (3104,0); 648408 non-empty, 9701566 face entries, mean 15, max 1558, 3088 cells over 500, 0 over 2000; fullest cell (17672,18921): 1558 entries, 1558 distinct faces
+20:46:39.829 terrain ring: on -- 16x16 nodes of 3256 m, fine level 10 (3.18 m), physics level 10, heights -101.2..317.2
+20:46:39.854 water streamer: 8702 water planes streamed from water_planes_cwe_naval_full.tsv (created within 1500 m, removed beyond +300 m)
+20:46:39.863 custom assets: 1042 placements in custom_assets_cwe_naval_full.tsv (32 assets); spawned within 2500 m of the player, removed beyond 3200 m
+20:46:39.891 custom assets: cwe_watchtower_a built: 270 triangles in 3 meshes (materials stone_wall_2a_noparallax, plank_b2, thatched_roof_b), LODs 270 triangles, collision 24 triangles
+20:46:39.899 custom assets: ray down onto cwe_watchtower_a: hit at z 65.0 (8.8 m above its base; terrain 56.5)
+20:46:39.899 custom assets: path across cwe_watchtower_a along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 810723 id 0
+20:46:39.900 custom assets: path across cwe_watchtower_a along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 810723 id 0
+20:46:39.909 baked siege navmesh: 0 settlements, 0 faces in 0 ids; switched off within 3500 m, 4 ids a frame
+20:46:39.916 people: recruiting line added to notables' dialogue
+20:46:39.941 interiors: town_EN1 -- loading tavern empire_house_c_tavern_a (53 pieces), lordshall empire_castle_keep_a_l2_interior (36 pieces), prison empire_dungeon_stealth (252 pieces) above (25578,25495), 4 more near their doors; private 15748 MB
+20:46:39.970 interiors: empire_castle_keep_a_l2_interior: 36 pieces unpacked in 36 ms
+20:46:39.990 settlement tile_c43_48: 1 pieces unpacked in 17 ms, 0 rows indexed in 2 ms
+20:46:39.990 settlement tile_16: 1 pieces unpacked in 18 ms, 0 rows indexed in 2 ms
+20:46:39.991 settlement tile_15: 1 pieces unpacked in 19 ms, 0 rows indexed in 2 ms
+20:46:39.996 settlement tile_14: 2 pieces unpacked in 25 ms, 0 rows indexed in 0 ms
+20:46:40.001 settlement tile_c44_49: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.001 settlement tile_c44_50: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.002 settlement tile_c45_46: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.007 settlement tile_c45_47: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.010 settlement tile_c44_48: 3 pieces unpacked in 39 ms, 0 rows indexed in 0 ms
+20:46:40.018 settlement tile_17: 4 pieces unpacked in 47 ms, 0 rows indexed in 0 ms
+20:46:40.019 settlement tile_c44_47: 4 pieces unpacked in 47 ms, 0 rows indexed in 0 ms
+20:46:40.020 settlement tile_c45_51: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+20:46:40.023 settlement tile_c44_46: 4 pieces unpacked in 52 ms, 0 rows indexed in 0 ms
+20:46:40.026 settlement tile_c45_48: 2 pieces unpacked in 24 ms, 0 rows indexed in 0 ms
+20:46:40.035 settlement tile_c45_52: 2 pieces unpacked in 25 ms, 0 rows indexed in 0 ms
+20:46:40.036 settlement tile_c46_48: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+20:46:40.039 settlement tile_c46_49: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.039 settlement tile_c45_49: 3 pieces unpacked in 37 ms, 0 rows indexed in 0 ms
+20:46:40.041 settlement tile_c45_50: 3 pieces unpacked in 37 ms, 0 rows indexed in 0 ms
+20:46:40.044 settlement tile_c45_53: 2 pieces unpacked in 26 ms, 0 rows indexed in 0 ms
+20:46:40.046 settlement tile_c46_47: 2 pieces unpacked in 26 ms, 0 rows indexed in 0 ms
+20:46:40.055 settlement tile_c47_44: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.057 settlement tile_c46_46: 3 pieces unpacked in 39 ms, 0 rows indexed in 0 ms
+20:46:40.059 settlement tile_c47_47: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.065 settlement tile_c46_52: 2 pieces unpacked in 26 ms, 0 rows indexed in 0 ms
+20:46:40.069 settlement tile_c46_53: 2 pieces unpacked in 29 ms, 0 rows indexed in 0 ms
+20:46:40.070 settlement tile_c47_46: 2 pieces unpacked in 25 ms, 0 rows indexed in 0 ms
+20:46:40.072 settlement tile_c47_50: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+20:46:40.072 settlement tile_c47_49: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.075 settlement tile_c46_50: 3 pieces unpacked in 39 ms, 0 rows indexed in 0 ms
+20:46:40.081 settlement tile_c47_52: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.081 settlement tile_c47_51: 1 pieces unpacked in 15 ms, 0 rows indexed in 0 ms
+20:46:40.082 settlement tile_c47_53: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.085 settlement tile_c48_51: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.089 settlement tile_c48_52: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.094 settlement tile_c48_54: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+20:46:40.095 settlement tile_c47_48: 3 pieces unpacked in 40 ms, 0 rows indexed in 0 ms
+20:46:40.097 settlement tile_c48_49: 2 pieces unpacked in 25 ms, 0 rows indexed in 0 ms
+20:46:40.097 settlement tile_c49_44: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.100 settlement tile_18: 10 pieces unpacked in 129 ms, 0 rows indexed in 0 ms
+20:46:40.107 settlement tile_c49_49: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+20:46:40.117 settlement tile_c49_52: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:46:40.117 settlement tile_c46_51: 6 pieces unpacked in 80 ms, 0 rows indexed in 0 ms
+20:46:40.119 settlement tile_c48_55: 3 pieces unpacked in 37 ms, 0 rows indexed in 0 ms
+20:46:40.130 settlement tile_c49_55: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.134 settlement tile_c49_54: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:46:40.136 settlement tile_c49_50: 3 pieces unpacked in 39 ms, 0 rows indexed in 0 ms
+20:46:40.138 settlement tile_c49_51: 3 pieces unpacked in 40 ms, 0 rows indexed in 0 ms
+20:46:40.143 settlement tile_c50_47: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.149 settlement tile_c50_50: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.152 settlement tile_c49_53: 3 pieces unpacked in 45 ms, 0 rows indexed in 0 ms
+20:46:40.153 settlement tile_c50_49: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:46:40.160 interiors: empire_house_c_tavern_a: 53 pieces unpacked in 226 ms
+20:46:40.170 settlement tile_c49_47: 6 pieces unpacked in 82 ms, 0 rows indexed in 0 ms
+20:46:40.173 settlement tile_c50_48: 3 pieces unpacked in 38 ms, 0 rows indexed in 0 ms
+20:46:40.174 settlement tile_c49_48: 6 pieces unpacked in 79 ms, 0 rows indexed in 0 ms
+20:46:40.176 settlement tile_c51_44: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:46:40.178 settlement tile_c50_53: 2 pieces unpacked in 25 ms, 0 rows indexed in 0 ms
+20:46:40.178 settlement tile_c50_46: 4 pieces unpacked in 58 ms, 0 rows indexed in 0 ms
+20:46:40.179 settlement tile_c50_54: 2 pieces unpacked in 25 ms, 0 rows indexed in 0 ms
+20:46:40.185 settlement tile_c50_51: 3 pieces unpacked in 42 ms, 0 rows indexed in 0 ms
+20:46:40.190 settlement tile_c51_50: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:46:40.194 settlement tile_c51_52: 1 pieces unpacked in 15 ms, 0 rows indexed in 0 ms
+20:46:40.196 settlement tile_c51_53: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.197 settlement tile_c51_46: 2 pieces unpacked in 26 ms, 0 rows indexed in 0 ms
+20:46:40.203 settlement tile_c51_48: 2 pieces unpacked in 28 ms, 0 rows indexed in 0 ms
+20:46:40.203 settlement tile_c48_53: 9 pieces unpacked in 121 ms, 0 rows indexed in 0 ms
+20:46:40.203 settlement tile_c51_47: 2 pieces unpacked in 30 ms, 0 rows indexed in 0 ms
+20:46:40.204 settlement tile_c51_49: 2 pieces unpacked in 27 ms, 0 rows indexed in 0 ms
+20:46:40.205 settlement tile_c50_52: 4 pieces unpacked in 54 ms, 0 rows indexed in 0 ms
+20:46:40.205 settlement tile_c51_51: 2 pieces unpacked in 26 ms, 0 rows indexed in 0 ms
+20:46:40.205 settlement tile_c52_46: 1 pieces unpacked in 14 ms, 0 rows indexed in 0 ms
+20:46:40.210 settlement tile_c52_54: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+20:46:40.210 settlement tile_c52_48: 1 pieces unpacked in 14 ms, 0 rows indexed in 0 ms
+20:46:40.214 settlement tile_c53_46: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+20:46:40.214 settlement tile_c52_55: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+20:46:40.219 settlement tile_c54_48: 1 pieces unpacked in 15 ms, 0 rows indexed in 0 ms
+20:46:40.222 settlement tile_c55_48: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:46:40.222 settlement tile_c53_48: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:46:40.226 settlement tile_c53_47: 2 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+20:46:40.233 settlement tile_c54_47: 2 pieces unpacked in 28 ms, 0 rows indexed in 0 ms
+20:46:40.241 settlement tile_c52_49: 4 pieces unpacked in 45 ms, 0 rows indexed in 0 ms
+20:46:40.357 roads: cwe_naval_full -- 1497 segments (938 km: T1 224 km, T2 413 km, T3 301 km), 1267 nodes, tier raster 2085²; read in 249 ms
+20:46:40.358 roads: signposts -- post bd_pole_3m found, board shop_sign__a found
+20:46:40.393 settlement hideout_forest_18: 35 pieces unpacked in 413 ms, 571 rows indexed in 10 ms
+20:46:40.415 settlement hideout_forest_17: 38 pieces unpacked in 444 ms, 571 rows indexed in 2 ms
+20:46:40.468 orders: the player commands their team (8 formations)
+20:46:40.525 alive: 104834 native spots in 495 settlements; 5410 work spots
+20:46:40.700 orders: the order bar is up in the world (the native battle order keys)
+20:46:40.789 campaign: Summer 1, 1084, 0 ticks, 1359 active parties; frame 97026.6 ms (wall clock), campaign real tick 0.0 + tick 0.0 + AI 0.0 ms per frame; sun set 0x; worst frame 0 ms, 0 over 50 ms, 0 over 100 ms; gen2 GCs so far 35; occluder rebuilds 0; world systems (ms per frame): PartyPresence 32.06 (worst 32), WaterStreamer 26.33 (worst 26), InteriorLoader 21.52 (worst 22), NativeSettlementLoader 19.49 (worst 19), TerrainRing 18.02 (worst 18), HideoutPresence 16.41 (worst 16), BakedSiegeNav 9.45 (worst 9), PortalDoors 8.25 (worst 8), Townsfolk 6.77 (worst 7), CampaignAssault 4.98 (worst 5), FloraStream 4.70 (worst 5), ReachabilityGuard 4.64 (worst 5), PartyMirror 3.90 (worst 4), RoadStreamer 3.56 (worst 4), CampaignSiegeSync 2.29 (worst 2), SiegeTransition 2.13 (worst 2), TickGate 1.36 (worst 1); streaming governor headroom 1.0 ms: Settlements 5.44, Flora 0.00, Terrain 0.00, Water 1.81, Roads 0.00, Interiors 19.75; 0 forced starts
+20:46:40.792 render: camera near 0.10 far 12500 fov 1.59 at (25435, 25470, 61); time of day 3.1 (day True), flora instances 0, water strength 10.00, scene cwe_naval_full, mission mode StartUp
+20:46:40.792 scene physics flags: +0xCA 1, +0xCB 0, +0x2D9A 1
+20:46:40.796 preload: 224 new items queued from parties within 2500 m (35 troop types seen)
+20:46:41.018 settlement castle_village_EN9_1: 95 pieces unpacked in 1049 ms, 464 rows indexed in 2 ms
+20:46:41.075 settlement hideout_forest_16: 94 pieces unpacked in 1074 ms, 931 rows indexed in 32 ms
+20:46:41.078 settlement castle_village_S3_1: 98 pieces unpacked in 1109 ms, 696 rows indexed in 1 ms
+20:46:41.226 settlement castle_village_EN9_2: 115 pieces unpacked in 1253 ms, 881 rows indexed in 6 ms
+20:46:41.300 settlement castle_village_EW8_2: 120 pieces unpacked in 1330 ms, 662 rows indexed in 2 ms
+20:46:41.343 settlement village_EN1_2: 129 pieces unpacked in 1371 ms, 977 rows indexed in 5 ms
+20:46:41.381 settlement village_EN1_3: 134 pieces unpacked in 1413 ms, 675 rows indexed in 1 ms
+20:46:41.440 settlement castle_S2: 148 pieces unpacked in 1464 ms, 996 rows indexed in 9 ms
+20:46:41.545 custom assets: cwe_inn_vlandia built: 2588 triangles in 8 meshes (materials interior_wood_a, crude_iron, plank_c_trunk, plank_b2, stucco_9, stone_wall_2a_noparallax, stone_wall_new_b, thatched_roof_b), LODs 2588/1892/584/264 triangles, collision 180 triangles
+20:46:41.545 custom assets: ray down onto cwe_inn_vlandia: hit at z 66.0 (9.5 m above its base; terrain 57.0)
+20:46:41.545 custom assets: path across cwe_inn_vlandia along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 811814 id 0
+20:46:41.546 custom assets: path across cwe_inn_vlandia along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 811814 id 0
+20:46:41.555 settlement tile_c49_49: loading 1 pieces (325 m away; private 15891 MB)
+20:46:41.573 settlement tile_c49_49: scratch scene dropped in 2 ms
+20:46:41.577 settlement tile_c49_49: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:46:41.587 settlement tile_c49_49: in the world (private 15887 MB, occlusion blocks freed 0) -- 1 pieces, 12 ms of loading in all (read 8, copy 3, adopt 2), worst piece 12 ms = cwe_naval_full__tile_c49_49__0000 (8 ms read, 4 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 29 running, 29 started, 0 finished, 57 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:46:41.588 world health: World ready: 82 world systems running, nothing stopped. Running: Ambushes, ArenaPocket, ArenaPractice, ArmyPreload, AtmosphereDirector, BaggageTrain, BakedSiegeNav, Banter, BattleSites, BattleViewGate, BreachPlanner, CampaignAssault, CampaignSiegeSync, CampaignTicker, CampRest, CaptivityPresence, CellStreamer, CombatHudView, Crier, CurfewGates, CustomAssets, Executions, FastHorse, FlickerAb, FloraStream, FrameGovernor, GroundPlates, Harbour, HeraldryLogic, HideoutBoss, HideoutPresence, HideoutRaid, HorseWind, InteractionHub, InteriorLoader, LawLogic, LootField, LordsHallFight, NativeSettlementLoader, OpenWorldBattles, OpenWorldCampaignContext, OpenWorldConversations, OpenWorldFlee, OpenWorldMenuView, OpenWorldPlayer, Parley, PartyHail, PartyMirror, PartyOrders, PartyPresence, PhysicalIncidents, PlayerCamp, PlaytestSnap, PocketTournament, PortalDoors, RaidPresence, ReachabilityGuard, RealmBridges, RoadMountCap, RoadStreamer, RoutineDirector, Scouts, SettlementPeople, SettlementPresence, SiegeTransition, Signposts, SimulationView, SingleOrders, StreamFade, TerrainRing, TickGate, Torches, TownScars, Townsfolk, VillageScars, WaterStreamer, WeatherDirector, WildernessLife, WildlifeLogic, WorkLife, WorldHealth, WorldMapView
+20:46:41.703 settlement castle_village_S2_2: 174 pieces unpacked in 1727 ms, 1232 rows indexed in 7 ms
+20:46:41.710 settlement castle_S3: 176 pieces unpacked in 1734 ms, 1810 rows indexed in 10 ms
+20:46:41.756 settlement village_EN1_1: 190 pieces unpacked in 1787 ms, 998 rows indexed in 2 ms
+20:46:41.787 settlement castle_EW8: 197 pieces unpacked in 1805 ms, 1021 rows indexed in 15 ms
+20:46:41.791 long frame 991 ms: GCs in it gen0 11, gen1 4, gen2 0; managed heap 428 MB; world systems in it: campaign.Tick 164 ms (2 GCs), NativeSettlementLoader 61 ms, PartyPresence 36 ms, CampaignTicker 27 ms, WaterStreamer 26 ms (1 GCs)
+20:46:41.814 settlement village_B4_4: 200 pieces unpacked in 1844 ms, 662 rows indexed in 2 ms
+20:46:41.815 settlement castle_village_B8_2: 200 pieces unpacked in 1845 ms, 631 rows indexed in 1 ms
+20:46:41.846 interiors: empire_dungeon_stealth: 252 pieces unpacked in 1912 ms
+20:46:41.858 settlement castle_village_B8_1: 210 pieces unpacked in 1879 ms, 661 rows indexed in 10 ms
+20:46:42.002 settlement castle_B8: 291 pieces unpacked in 2023 ms, 2212 rows indexed in 12 ms
+20:46:42.053 settlement castle_EN9: 327 pieces unpacked in 2065 ms, 1747 rows indexed in 21 ms
+20:46:42.073 settlement castle_EN3: 336 pieces unpacked in 2095 ms, 2758 rows indexed in 9 ms
+20:46:42.262 settlement town_EN1: 574 pieces unpacked in 2248 ms, 4199 rows indexed in 48 ms
+20:46:42.564 custom assets: cwe_watchtower_vlandia built: 2688 triangles in 5 meshes (materials interior_wood_a, crude_iron, plank_b2, stone_wall_2a_noparallax, thatched_roof_b), LODs 2688/2148/540/172 triangles, collision 120 triangles
+20:46:42.564 custom assets: ray down onto cwe_watchtower_vlandia: hit at z 69.8 (12.3 m above its base; terrain 57.9)
+20:46:42.565 custom assets: path across cwe_watchtower_vlandia along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: none
+20:46:42.565 custom assets: path across cwe_watchtower_vlandia along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: none
+20:46:42.576 settlement town_EN1: loading 574 pieces (144 m away; private 15918 MB)
+20:46:42.579 long frame 812 ms: GCs in it gen0 12, gen1 5, gen2 1; managed heap 372 MB; world systems in it: CampaignTicker 199 ms (1 GCs), NativeSettlementLoader 15 ms, ArmyPreload 6 ms, InteriorLoader 0 ms, StreamFade 0 ms
+20:46:42.636 custom assets: cwe_watchtower_battania built: 380 triangles in 4 meshes (materials interior_wood_a, natural_stone_wall_noparallax, moss_b_mat, thatched_roof), LODs 380/352/228/228 triangles, collision 12 triangles
+20:46:42.637 custom assets: ray down onto cwe_watchtower_battania: hit at z 69.7 (9.0 m above its base; terrain 61.3)
+20:46:42.637 custom assets: path across cwe_watchtower_battania along (1,0): 23.2 m for 18.0 m straight; navmesh under its centre: none
+20:46:42.638 custom assets: path across cwe_watchtower_battania along (0,1): 24.3 m for 18.0 m straight; navmesh under its centre: none
+20:46:42.859 custom assets: cwe_fence_palisade built: 696 triangles in 3 meshes (materials interior_wood_a, plank_c_trunk, plank_b2), LODs 696/472/12/12 triangles, collision 12 triangles
+20:46:42.918 custom assets: cwe_gate_tower built: 316 triangles in 3 meshes (materials interior_wood_a, plank_c_trunk, plank_b2), LODs 316/316/196/112 triangles, collision 48 triangles
+20:46:42.918 custom assets: ray down onto cwe_gate_tower: hit at z 69.1 (7.9 m above its base; terrain 61.6)
+20:46:42.918 custom assets: path across cwe_gate_tower along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 5220557 id 0
+20:46:42.918 custom assets: path across cwe_gate_tower along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 5220557 id 0
+20:46:43.255 custom assets: cwe_inn_battania built: 1360 triangles in 5 meshes (materials interior_wood_a, natural_stone_wall_noparallax, moss_b_mat, thatched_roof, battania_walls_inside), LODs 1360/1360/724/680 triangles, collision 336 triangles
+20:46:43.256 custom assets: ray down onto cwe_inn_battania: hit at z 91.5 (5.0 m above its base; terrain 86.7)
+20:46:43.256 custom assets: path across cwe_inn_battania along (1,0): 36.3 m for 18.0 m straight; navmesh under its centre: none
+20:46:43.256 custom assets: path across cwe_inn_battania along (0,1): 33.9 m for 18.0 m straight; navmesh under its centre: none
+20:46:43.274 long frame 343 ms: GCs in it gen0 4, gen1 1, gen2 0; managed heap 389 MB; world systems in it: NativeSettlementLoader 18 ms, CampaignTicker 8 ms, ArmyPreload 4 ms, InteriorLoader 0 ms, FloraStream 0 ms
+20:46:43.296 custom assets: cwe_fence_hitching built: 120 triangles in 3 meshes (materials interior_wood_a, crude_iron, plank_c_trunk), LODs 120/36/36/36 triangles, collision 12 triangles
+20:46:43.366 custom assets: cwe_idol_sturgia built: 300 triangles in 5 meshes (materials interior_wood_a, plank_c_trunk, roof_wood_nord_a, wood_nord_detail_a, rock_1_plain), LODs 300/252/92/36 triangles, collision 12 triangles
+20:46:43.368 custom assets: ray down onto cwe_idol_sturgia: hit at z 78.7 (0.4 m above its base; terrain 78.7)
+20:46:43.368 custom assets: path across cwe_idol_sturgia along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 879947 id 0
+20:46:43.368 custom assets: path across cwe_idol_sturgia along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 879947 id 0
+20:46:43.491 custom assets: cwe_watermill_empire built: 836 triangles in 8 meshes (materials interior_wood_a, empire_wall_a, crude_iron, plank_b2, stone_wall_2a_noparallax, stone_wall_new_b, roman_roof, water_plane_dirty), LODs 836/632/136/124 triangles, collision 36 triangles
+20:46:43.492 custom assets: ray down onto cwe_watermill_empire: hit at z 80.2 (5.5 m above its base; terrain 75.3)
+20:46:43.492 custom assets: path across cwe_watermill_empire along (1,0): 22.6 m for 18.0 m straight; navmesh under its centre: none
+20:46:43.492 custom assets: path across cwe_watermill_empire along (0,1): 22.4 m for 18.0 m straight; navmesh under its centre: none
+20:46:43.582 custom assets: cwe_watchtower_empire built: 424 triangles in 6 meshes (materials interior_wood_a, empire_wall_brick, plank_b2, stone_wall_2a_noparallax, stone_wall_new_b, roman_roof), LODs 424/424/112/52 triangles, collision 24 triangles
+20:46:43.720 custom assets: cwe_trading_post built: 1024 triangles in 9 meshes (materials awning_cloth_a, interior_wood_a, bd_fabric_a, fence_old_b, crude_iron, plank_c_trunk, plank_b2, ship_ropes_a, thatched_roof_b), LODs 1024/760/616/68 triangles, collision 48 triangles
+20:46:43.783 custom assets: cwe_milestone_empire built: 168 triangles in 2 meshes (materials empire_wall_a, stone_wall_new_b), LODs 168/168/64/64 triangles, collision 12 triangles
+20:46:44.025 atmosphere director: 16 skybox keyframes pre-warmed, one a frame
+20:46:44.037 settlements: 0 gates set to their settlement's state after mission start
+20:46:44.053 alive: work life on -- Summer, day 1, 9.3 h
+20:46:44.076 alive: 80 countryside work sites (12 quarry, 19 mine, 16 lumber, 16 charcoal, 17 clay)
+20:46:44.680 terrain ring: node 7,7 fine -- node 7,7 -> level 10 (physics 10): 12.5 + 0.0 + 5.7 + 24.5 ms over 4 frames; ground check: max 0.28 m, mean 0.03 m off the given heights at 25 points; given 36.7..198.5; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 56DFA900A00 hf2 56DFA900E60
+20:46:46.133 terrain ring: node 7,8 fine -- node 7,8 -> level 10 (physics 10): 9.8 + 0.0 + 6.8 + 22.4 ms over 4 frames; ground check: max 0.15 m, mean 0.02 m off the given heights at 25 points; given -3.3..173.3; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 56DD28A30C0 hf2 56DD28A3E80
+20:46:46.921 parties: Caravan of Salea the Wool Weaver shown with 27 men (27 spawned so far), 0 m from the player, camera 16 m from the last one
+20:46:47.090 preload: 35 troop types, 224 items loaded so far (442 ms in all, slowest item 18.6 ms)
+20:46:47.125 parties: Caravan of Rhovarion the Broker shown with 24 men (24 spawned so far), 34 m from the player, camera 17 m from the last one
+20:46:47.198 parties: Manteos' Party shown with 7 men (7 spawned so far), 687 m from the player, camera 693 m from the last one
+20:46:47.307 settlement hideout_forest_2: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_forest_4: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_forest_6: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_forest_8: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_forest_11: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_forest_14: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_forest_16: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_forest_17: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_seaside_1: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_seaside_7: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.307 settlement hideout_seaside_8: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_seaside_11: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_seaside_12: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_seaside_16: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_seaside_19: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_seaside_20: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_2: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_4: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_7: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_9: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_11: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_13: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_14: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_mountain_18: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.308 settlement hideout_desert_1: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_desert_3: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_desert_4: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_desert_6: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_desert_8: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_desert_10: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_desert_12: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_desert_14: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_steppe_2: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_steppe_3: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_steppe_4: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_steppe_5: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_steppe_6: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_steppe_14: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.309 settlement hideout_steppe_18: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.310 settlement hideout_steppe_20: SIEGE -- 0 props removed, gates left to the guards
+20:46:47.335 render alloc: peak 19,426 / 19,426 render objects a frame in the last 10 s (160 / 304-byte pools; capacity 2,097,152, vanilla 262,144; highest this session 19,426); over 152 ticks the GPU buffers were replaced 0 times (+0x44 now 32,768) and the first page pointers changed 0 times; third pool (384-byte, unpatched, capacity 262,144) peak 39, highest this session 85
+20:46:47.993 terrain ring: node 8,7 fine -- node 8,7 -> level 10 (physics 10): 10.9 + 0.0 + 6.1 + 21.1 ms over 4 frames; ground check: max 0.04 m, mean 0.02 m off the given heights at 25 points; given -11.3..146.2; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 570375DD8E0 hf2 570375DDA20
+20:46:50.160 terrain ring: node 8,8 fine -- node 8,8 -> level 10 (physics 10): 9.7 + 0.0 + 4.9 + 21.4 ms over 4 frames; ground check: max 0.05 m, mean 0.01 m off the given heights at 25 points; given -24.2..135.0; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 57028F14BA0 hf2 57028F14D80
+20:46:51.291 parties: Looters shown with 3 men (3 spawned so far), 694 m from the player, camera 694 m from the last one
+20:46:52.375 terrain ring: node 6,7 fine -- node 6,7 -> level 10 (physics 10): 9.9 + 0.0 + 6.3 + 22.9 ms over 4 frames; ground check: max 0.04 m, mean 0.01 m off the given heights at 25 points; given 63.6..267.7; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 58B0E11AF00 hf2 58B0E11AFA0
+20:46:54.658 night bandits: night ending day 91077: 8.2 h dark (spawn scale 1.00): 0 looter parties, 0 bandit parties over 0 night hours (Native: 4 night hours at scale 1)
+20:46:54.660 campaign: Summer 1, 1084, 89 ticks, 1375 active parties; frame 78.4 ms (wall clock), campaign real tick 0.6 + tick 4.7 + AI 0.4 ms per frame; sun set 0x; worst frame 991 ms, 123 over 50 ms, 17 over 100 ms; gen2 GCs so far 37; occluder rebuilds 109; world systems (ms per frame): NativeSettlementLoader 31.39 (worst 211), CampaignTicker 5.99 (worst 199), campaign.Tick 4.74 (worst 164), ArmyPreload 2.52 (worst 21), InteriorLoader 1.94 (worst 26), TerrainRing 1.36 (worst 29), FloraStream 0.71 (worst 20), PartyPresence 0.71 (worst 22), campaign.RealTick 0.56 (worst 12), campaign.LateAITick 0.38 (worst 4), OpenWorldBattles 0.04 (worst 6), HideoutPresence 0.04 (worst 4), Townsfolk 0.04 (worst 1), ReachabilityGuard 0.03 (worst 2), StreamFade 0.02 (worst 2), CampaignSiegeSync 0.02 (worst 0), SiegeTransition 0.01 (worst 0), CampaignAssault 0.01 (worst 0), OpenWorldPlayer 0.01 (worst 2), WaterStreamer 0.01 (worst 1), PortalDoors 0.01 (worst 0), TickGate 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.1 ms: Settlements 9.33, Flora 0.69, Terrain 1.20, Water 0.01, Roads 0.00, Interiors 1.94; 92 forced starts
+20:46:54.660 render: camera near 0.10 far 12500 fov 1.59 at (25435, 25470, 61); time of day 11.1 (day True), flora instances 0, water strength 10.00, scene cwe_naval_full, mission mode StartUp
+20:46:54.660 scene physics flags: +0xCA 1, +0xCB 0, +0x2D9A 1
+20:46:54.913 terrain ring: node 7,6 fine -- node 7,6 -> level 10 (physics 10): 10.6 + 0.0 + 6.0 + 21.3 ms over 4 frames; ground check: max 0.05 m, mean 0.02 m off the given heights at 25 points; given 3.9..240.4; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 58E32ED9600 hf2 58E32ED96A0
+20:46:54.981 flora stream: grass rebuilt around (25435,25470) in 124.6 ms over 37 frames, 37 records (most in a frame 20.2 ms; rebuild 1)
+20:46:55.021 routines: Morning -> Afternoon at 12.09
+20:46:55.636 atmosphere director: sky: hour 12.25, year 1.02 (season 1), sun elev 61.0 bearing 187, moon elev -8.0 phase 0.77 (44% lit), light hour 11.55 (clock 12.34), dark False (0.00); director 0.157 ms/frame avg, worst 11.39 ms; curves 38, sun writes 95, skybox crossings 2 (fades 1, fading 3.8 s), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_EN1 100% (empire_town_g: fog start 30, falloff 0.00, grade '', wind 1.40,1.20); fog start 30, falloff 0.00, grade blend - 0.00, world grade '' on
+20:46:56.635 terrain ring: node 6,8 fine -- node 6,8 -> level 10 (physics 10): 9.7 + 0.0 + 6.3 + 25.1 ms over 4 frames; ground check: max 0.05 m, mean 0.01 m off the given heights at 25 points; given 4.0..199.5; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 593C218F460 hf2 593C218F500
+20:46:57.987 terrain ring: node 8,6 fine -- node 8,6 -> level 10 (physics 10): 10.9 + 0.0 + 6.1 + 23.2 ms over 4 frames; ground check: max 0.05 m, mean 0.02 m off the given heights at 25 points; given -27.3..154.0; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 59262B4A8C0 hf2 59262B49F60
+20:46:58.487 settlement town_EN1: slow piece cwe_naval_full__town_EN1__0516 38 ms (read 7, copy 32 [copyfrom 32, frame 0, var-rate physics 0], adopt 0; 6 in scratch) -- 16 entities, 8 bodies, 7 scripted (DestructableComponent), top empire_castle_wall_a_l3
+20:46:58.666 parties: Manteos' Party shown with 178 men (178 spawned so far), 293 m from the player, camera 343 m from the last one
+20:46:59.366 terrain ring: node 6,6 fine -- node 6,6 -> level 10 (physics 10): 10.2 + 0.0 + 6.8 + 24.4 ms over 4 frames; ground check: max 0.04 m, mean 0.02 m off the given heights at 25 points; given 5.5..191.9; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 59F9DE00AA0 hf2 59F9DE00B40
+20:46:59.747 settlement town_EN1: slow piece cwe_naval_full__town_EN1__0130 33 ms (read 6, copy 27 [copyfrom 27, frame 0, var-rate physics 0], adopt 0; 20 in scratch) -- 13 entities, 7 bodies, 2 scripted (UsablePlace,AnimationPoint), top _barrier_04x04m,merchandise_cheese_b,fence_f,fence_f
+20:46:59.772 autotest:   battles: your battles so far 0, other battles shown now 0, campaign encounter none, last outcome: 
+20:46:59.775 autotest: living world: scene cwe_naval_full, player at (25435,25472), campaign Summer 1, 1084, 1375 active parties, time scale 1
+20:46:59.776 autotest:   player (25435,25472) -> main party at map (508.7,509.4) = scene (Vec2) X: 25435.35 Y: 25471.61
+20:46:59.776 autotest:   parties shown around the player: 0; stragglers caught up out of sight so far: 0
+20:46:59.780 autotest:   parties at their real size: 4 parties, 187 men walking; spawns 232, fades 45, catch-ups 203, in view 0
+20:46:59.783 autotest:     Manteos' Party (lord, 178 men) 240 m away, tier Full: 178 shown of 178 wanted (0 to come, 149 caught up), trailing by 57 m, 48.5 m/s
+20:46:59.784 autotest:     Looters (bandits, 8 men) 406 m away, tier Thin: 3 shown of 3 wanted (0 to come, 3 caught up), trailing by 211 m, 56.6 m/s
+20:46:59.784 autotest:     Caravan of Rhovarion the Broker (caravan, 24 men) 683 m away, tier Thin: 3 shown of 3 wanted (0 to come, 24 caught up), trailing by 628 m, 55.9 m/s
+20:46:59.785 autotest:     Caravan of Salea the Wool Weaver (caravan, 27 men) 688 m away, tier Thin: 3 shown of 3 wanted (0 to come, 27 caught up), trailing by 580 m, 56.4 m/s
+20:46:59.826 settlement town_EN1: slow piece cwe_naval_full__town_EN1__0424 38 ms (read 39, copy 0 [copyfrom 0, frame 0, var-rate physics 0], adopt 0; 1 in scratch) -- 12 entities, 0 bodies, 0 scripted (), top wooden_platform_2_plank_f_column,wooden_platform_2_plank_a,wooden_platform_2_plank_a,kitchen_bottle_a
+20:47:03.618 parties: Caravan of Salea the Wool Weaver -- 3 men no longer shown (out of range): 3 gone unseen, 0 in view walking on until out of sight
+20:47:04.143 parties: Caravan of Rhovarion the Broker -- 3 men no longer shown (out of range): 3 gone unseen, 0 in view walking on until out of sight
+20:47:04.682 parties: Manteos' Party -- 178 men no longer shown (into Epicrotea): 177 gone unseen, 1 in view walking on until out of sight
+20:47:04.824 autotest:   snaps: hour forced to 11.0, parties hidden
+20:47:04.826 atmosphere director: light hour snapped 15.29 -> 10.62 (the clock jumped)
+20:47:04.826 custom assets: 47 in the scene of 1042 placements (47 spawned, 0 removed so far), 13 assets built in 2219 ms (worst 742 ms), 47 with collision
+20:47:04.875 settlement tile_c55_47: 3 pieces unpacked in 3 ms, 0 rows indexed in 0 ms
+20:47:04.882 campaign: Summer 1, 1084, 213 ticks, 1372 active parties; frame 41.2 ms (wall clock), campaign real tick 0.4 + tick 0.8 + AI 0.3 ms per frame; sun set 0x; worst frame 92 ms, 45 over 50 ms, 0 over 100 ms; gen2 GCs so far 37; occluder rebuilds 85; world systems (ms per frame): NativeSettlementLoader 11.79 (worst 56), CampaignTicker 1.58 (worst 15), InteriorLoader 0.80 (worst 20), campaign.Tick 0.79 (worst 13), TerrainRing 0.66 (worst 26), PartyPresence 0.52 (worst 5), campaign.RealTick 0.41 (worst 2), campaign.LateAITick 0.33 (worst 2), FloraStream 0.05 (worst 3), Townsfolk 0.04 (worst 1), SiegeTransition 0.03 (worst 0), HideoutPresence 0.02 (worst 0), ReachabilityGuard 0.02 (worst 0), CampaignAssault 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), PortalDoors 0.01 (worst 0), TickGate 0.00 (worst 0), WaterStreamer 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), ArmyPreload 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.0 ms: Settlements 8.89, Flora 0.01, Terrain 0.58, Water 0.00, Roads 0.00, Interiors 0.80; 64 forced starts
+20:47:04.882 render: camera near 0.10 far 12500 fov 1.59 at (25532, 25440, 67); time of day 10.6 (day True), flora instances 0, water strength 10.00, scene cwe_naval_full, mission mode StartUp
+20:47:04.882 scene physics flags: +0xCA 1, +0xCB 0, +0x2D9A 1
+20:47:05.374 routines: Afternoon -> Morning at 11.00
+20:47:05.514 settlement town_EN1: slow piece cwe_naval_full__town_EN1__0230 35 ms (read 34, copy 2 [copyfrom 2, frame 0, var-rate physics 0], adopt 0; 11 in scratch) -- 10 entities, 7 bodies, 0 scripted (), top pottery_a6,empire_house_tower_h1,pottery_c,masa
+20:47:05.771 atmosphere director: sky: hour 11.00, year 1.03 (season 1), sun elev 58.8 bearing 152, moon elev 5.9 phase 0.77 (43% lit), light hour 10.62 (clock 10.62), dark False (0.00); director 0.139 ms/frame avg, worst 11.39 ms; curves 75, sun writes 231, skybox crossings 5 (fades 1, fading 13.8 s), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_EN1 100% (empire_town_g: fog start 30, falloff 0.00, grade '', wind 1.40,1.20); fog start 30, falloff 0.00, grade blend - 0.00, world grade '' on
+20:47:05.949 settlement town_EN1: slow piece cwe_naval_full__town_EN1__0509 52 ms (read 52, copy 0 [copyfrom 0, frame 0, var-rate physics 0], adopt 0; 1 in scratch) -- 12 entities, 6 bodies, 4 scripted (UsablePlace,AnimationPoint), top fence_old_b5,armor_merchant_helmet_c,bd_wood_heap_a,bd_cart_a
+20:47:08.817 interiors: town_EN1 tavern (empire_house_c_tavern_a) ready -- 53 pieces, 42 lights, 498 ms of loading over 28877 ms, worst piece 26 ms; private 17563 MB
+20:47:10.505 settlement town_EN1: scratch scene dropped in 3 ms
+20:47:10.506 settlement town_EN1: collision check -- 7 of 20 rays hit a streamed entity, 13 bare ground, 0 nothing
+20:47:10.511 settlement town_EN1: in the world (private 17497 MB, occlusion blocks freed 1020) -- 574 pieces, 4534 ms of loading in all (read 4167, copy 636, adopt 28), worst piece 52 ms = cwe_naval_full__town_EN1__0509 (52 ms read, 0 ms copy+adopt), 2 gates; 0 frames skipped as slow so far; fades: 1 running, 164 started, 163 finished, 816 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:10.539 settlement tile_c49_50: loading 3 pieces (432 m away; private 17497 MB)
+20:47:10.867 settlement tile_c49_50: scratch scene dropped in 5 ms
+20:47:10.867 settlement tile_c49_50: collision check -- 0 of 3 rays hit a streamed entity, 3 bare ground, 0 nothing
+20:47:10.873 settlement tile_c49_50: in the world (private 17503 MB, occlusion blocks freed 1020) -- 3 pieces, 15 ms of loading in all (read 16, copy 1, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c49_50__0001 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 1 running, 164 started, 163 finished, 817 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:10.899 settlement tile_c50_49: loading 1 pieces (492 m away; private 17503 MB)
+20:47:10.976 townsfolk: 1101 character types with civilian clothes, e.g. battanian_volunteer, vlandian_sharpshooter, aserai_tribal_horseman, guard, looter, sea_raiders_bandit
+20:47:11.001 townsfolk town_EN1: 65 people at 207 spots, 65 doors to flee into
+20:47:11.076 settlement tile_c50_49: scratch scene dropped in 1 ms
+20:47:11.076 settlement tile_c50_49: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:47:11.082 settlement tile_c50_49: in the world (private 17483 MB, occlusion blocks freed 1020) -- 1 pieces, 5 ms of loading in all (read 5, copy 1, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c50_49__0000 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 1 running, 164 started, 163 finished, 818 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:11.118 settlement tile_c48_49: loading 2 pieces (524 m away; private 17483 MB)
+20:47:11.362 settlement tile_c48_49: scratch scene dropped in 4 ms
+20:47:11.362 settlement tile_c48_49: collision check -- 0 of 2 rays hit a streamed entity, 2 bare ground, 0 nothing
+20:47:11.368 settlement tile_c48_49: in the world (private 17483 MB, occlusion blocks freed 1020) -- 2 pieces, 9 ms of loading in all (read 9, copy 0, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c48_49__0001 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 1 running, 164 started, 163 finished, 819 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:11.396 settlement tile_c50_48: loading 3 pieces (609 m away; private 17479 MB)
+20:47:11.759 settlement tile_c50_48: scratch scene dropped in 2 ms
+20:47:11.759 settlement tile_c50_48: collision check -- 0 of 3 rays hit a streamed entity, 3 bare ground, 0 nothing
+20:47:11.766 settlement tile_c50_48: in the world (private 17479 MB, occlusion blocks freed 1020) -- 3 pieces, 14 ms of loading in all (read 14, copy 1, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c50_48__0001 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 164 started, 164 finished, 821 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:11.792 settlement tile_c49_48: loading 6 pieces (637 m away; private 17479 MB)
+20:47:12.584 settlement tile_c49_48: scratch scene dropped in 5 ms
+20:47:12.584 settlement tile_c49_48: collision check -- 0 of 6 rays hit a streamed entity, 6 bare ground, 0 nothing
+20:47:12.591 settlement tile_c49_48: in the world (private 17474 MB, occlusion blocks freed 1020) -- 6 pieces, 29 ms of loading in all (read 29, copy 1, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c49_48__0005 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 164 started, 164 finished, 821 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:12.622 settlement tile_c50_50: loading 1 pieces (666 m away; private 17479 MB)
+20:47:12.738 settlement tile_c50_50: scratch scene dropped in 2 ms
+20:47:12.738 settlement tile_c50_50: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:47:12.744 settlement tile_c50_50: in the world (private 17482 MB, occlusion blocks freed 1020) -- 1 pieces, 5 ms of loading in all (read 5, copy 0, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c50_50__0000 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 164 started, 164 finished, 821 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:12.779 settlement tile_c51_50: loading 1 pieces (784 m away; private 17483 MB)
+20:47:12.886 settlement tile_c51_50: scratch scene dropped in 2 ms
+20:47:12.886 settlement tile_c51_50: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:47:12.893 settlement tile_c51_50: in the world (private 17483 MB, occlusion blocks freed 1020) -- 1 pieces, 5 ms of loading in all (read 5, copy 0, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c51_50__0000 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 164 started, 164 finished, 821 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:12.921 settlement tile_c51_49: loading 2 pieces (845 m away; private 17483 MB)
+20:47:13.141 settlement tile_c51_49: scratch scene dropped in 2 ms
+20:47:13.141 settlement tile_c51_49: collision check -- 0 of 2 rays hit a streamed entity, 2 bare ground, 0 nothing
+20:47:13.149 settlement tile_c51_49: in the world (private 17483 MB, occlusion blocks freed 1020) -- 2 pieces, 10 ms of loading in all (read 10, copy 0, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c51_49__0001 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 164 started, 164 finished, 821 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:13.174 settlement tile_c49_51: loading 3 pieces (937 m away; private 17483 MB)
+20:47:13.518 settlement tile_c49_51: scratch scene dropped in 2 ms
+20:47:13.518 settlement tile_c49_51: collision check -- 0 of 3 rays hit a streamed entity, 3 bare ground, 0 nothing
+20:47:13.525 settlement tile_c49_51: in the world (private 17483 MB, occlusion blocks freed 1020) -- 3 pieces, 15 ms of loading in all (read 16, copy 1, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c49_51__0000 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 164 started, 164 finished, 821 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:13.555 settlement village_EN1_1: loading 190 pieces (947 m away; private 17483 MB)
+20:47:14.854 water streamer: 163 of 8702 streamed water planes live (within 1500 m; 163 created, 0 removed so far)
+20:47:14.936 campaign: Summer 1, 1084, 373 ticks, 1374 active parties; frame 31.4 ms (wall clock), campaign real tick 0.5 + tick 1.3 + AI 0.3 ms per frame; sun set 0x; worst frame 89 ms, 9 over 50 ms, 0 over 100 ms; gen2 GCs so far 37; occluder rebuilds 61; world systems (ms per frame): NativeSettlementLoader 6.11 (worst 53), CampaignTicker 2.15 (worst 24), campaign.Tick 1.27 (worst 23), InteriorLoader 1.02 (worst 12), campaign.RealTick 0.50 (worst 4), campaign.LateAITick 0.33 (worst 4), Townsfolk 0.22 (worst 57), TerrainRing 0.03 (worst 1), SiegeTransition 0.02 (worst 0), HideoutPresence 0.02 (worst 0), PortalDoors 0.01 (worst 1), FloraStream 0.01 (worst 0), ReachabilityGuard 0.01 (worst 1), CampaignAssault 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), PartyPresence 0.00 (worst 0), WaterStreamer 0.00 (worst 0), TickGate 0.00 (worst 0), ArmyPreload 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), StreamFade 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.0 ms: Settlements 5.94, Flora 0.00, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 1.02; 98 forced starts
+20:47:15.813 atmosphere director: sky: hour 11.00, year 1.04 (season 1), sun elev 58.9 bearing 151, moon elev 7.5 phase 0.78 (41% lit), light hour 10.62 (clock 10.62), dark False (0.00); director 0.118 ms/frame avg, worst 11.39 ms; curves 113, sun writes 274, skybox crossings 5 (fades 2, fading 3.8 s), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_EN1 100% (empire_town_g: fog start 30, falloff 0.00, grade '', wind 1.40,1.20); fog start 30, falloff 0.00, grade blend - 0.00, world grade '' on
+20:47:16.831 autotest:   snaps 0: at (25532,25439) heading 179, ground 64.0
+20:47:18.011 autotest:     floating within 150 m: 0
+20:47:18.136 autotest:     water within 250 m: 15 water planes; boats 7, afloat 7, aground 0:  at (25457,25305) hull 55.6, ground 54.7, water 55.6 AFLOAT;  at (25412,25340) hull 55.5, ground 54.9, water 55.6 AFLOAT;  at (25427,25344) hull 55.5, ground 55.2, water 55.6 AFLOAT;  at (25533,25603) hull 55.6, ground 55.1, water 55.6 AFLOAT;  at (25452,25289) hull 55.6, ground 54.8, water 55.6 AFLOAT;  at (25453,25296) hull 55.6, ground 55.0, water 55.6 AFLOAT;  at (25545,25617) hull 55.5, ground 54.9, water 55.6 AFLOAT
+20:47:18.138 long frame 1323 ms: GCs in it gen0 8, gen1 3, gen2 0; managed heap 557 MB; world systems in it: CampaignTicker 4 ms, InteriorLoader 0 ms, NativeSettlementLoader 0 ms, HideoutPresence 0 ms, CampaignAssault 0 ms
+20:47:19.471 interiors: town_EN1 lordshall (empire_castle_keep_a_l2_interior) ready -- 36 pieces, 41 lights, 264 ms of loading over 39527 ms, worst piece 12 ms; private 17587 MB
+20:47:24.909 world map: recognition: A village ahead
+20:47:25.347 preload: 2 new items queued from parties within 2500 m (36 troop types seen)
+20:47:25.380 preload: 36 troop types, 226 items loaded so far (448 ms in all, slowest item 18.6 ms)
+20:47:27.217 long frame 1133 ms: GCs in it gen0 0, gen1 0, gen2 0; managed heap 561 MB; world systems in it: campaign.RealTick 1 ms, campaign.Tick 1 ms, campaign.LateAITick 0 ms, NativeSettlementLoader 0 ms, Townsfolk 0 ms
+20:47:27.277 campaign: Summer 1, 1084, 565 ticks, 1390 active parties; frame 32.1 ms (wall clock), campaign real tick 0.5 + tick 0.7 + AI 0.3 ms per frame; sun set 0x; worst frame 1323 ms, 2 over 50 ms, 2 over 100 ms; gen2 GCs so far 37; occluder rebuilds 16; world systems (ms per frame): NativeSettlementLoader 2.07 (worst 15), CampaignTicker 1.53 (worst 15), InteriorLoader 1.19 (worst 23), campaign.Tick 0.68 (worst 14), campaign.RealTick 0.52 (worst 2), campaign.LateAITick 0.28 (worst 1), Townsfolk 0.04 (worst 3), TerrainRing 0.03 (worst 1), SiegeTransition 0.02 (worst 0), HideoutPresence 0.02 (worst 0), ArmyPreload 0.02 (worst 5), PortalDoors 0.01 (worst 0), FloraStream 0.01 (worst 0), ReachabilityGuard 0.01 (worst 0), CampaignAssault 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), PartyPresence 0.01 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.0 ms: Settlements 1.94, Flora 0.00, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 1.19; 153 forced starts
+20:47:28.154 atmosphere director: sky: hour 11.00, year 1.04 (season 1), sun elev 59.0 bearing 151, moon elev 9.1 phase 0.78 (40% lit), light hour 10.63 (clock 10.63), dark False (0.00); director 0.102 ms/frame avg, worst 11.39 ms; curves 151, sun writes 317, skybox crossings 5 (fades 2, fading 13.8 s), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_EN1 100% (empire_town_g: fog start 30, falloff 0.00, grade '', wind 1.40,1.20); fog start 30, falloff 0.00, grade blend - 0.00, world grade '' on
+20:47:31.180 interiors: navmesh of empire_house_c_tavern_a moved to town_EN1 in 0.2 ms
+20:47:31.207 interiors: navmesh of empire_house_c_tavern_a parked in 0.1 ms
+20:47:31.207 portal doors: town_EN1/tavern faces in 21 ms -- outside the door's face 1.76 x 3.04 m, 1.28 m behind the plane, 50 runs; inside the door's face 1.60 x 2.96 m, 1.07 m behind the plane, 37 runs
+20:47:31.208 portal doors: town_EN1/tavern (empire_house_c_tavern_a): door surface 0.67 m beyond the passage outside (navmesh to -0.15, barrier at 0.00), 0.47 m inside (navmesh to -0.15, barrier at 0.00); planes at (25587.0,25537.5,66.7) and (25577.9,25493.7,466.7), turn 87 deg
+20:47:31.208 interiors: navmesh of empire_house_c_tavern_a moved to town_EN1 in 0.1 ms
+20:47:31.226 portal doors: doorway material (pbr_main_map, self-lit)
+20:47:31.231 portal doors: doorway material (pbr_main_map, self-lit)
+20:47:31.233 portal doors: town_EN1/tavern doorways: from outside still empire_house_c_tavern_a, from inside daylight
+20:47:31.233 portal doors: at town_EN1/tavern
+20:47:31.239 interiors: town_EN1 house_1 (empire_house_d_interior_house, 19 pieces) -- loading, the player is near its door
+20:47:31.239 interiors: town_EN1 house_2 (empire_house_d_interior_house, 19 pieces) -- loading, the player is near its door
+20:47:31.239 interiors: town_EN1 house_3 (empire_house_d_interior_house, 19 pieces) -- loading, the player is near its door
+20:47:31.257 interiors: empire_house_d_interior_house: 19 pieces unpacked in 18 ms
+20:47:31.295 settlement tile_46: 1 pieces unpacked in 3 ms, 0 rows indexed in 0 ms
+20:47:31.298 settlement tile_c51_55: 3 pieces unpacked in 4 ms, 0 rows indexed in 0 ms
+20:47:31.397 menus: entered town
+20:47:31.399 save: autosave due (entered Epicrotea) -- made at the next pause
+20:47:31.399 settlements: entered Epicrotea on foot -- Settlement.CurrentSettlement Epicrotea, location center, menu town (unseen)
+20:47:31.443 people: visit to Epicrotea -- the cast follows once it has streamed in
+20:47:31.444 people: location now center
+20:47:31.766 settlement town_EN2: 440 pieces unpacked in 455 ms, 2574 rows indexed in 18 ms
+20:47:32.181 people: Epicrotea: 381 usable points, 33 tags (49 npc_common, 234 paired), 90 generic ones thinned, 84 left out where they bunch, 0 in alleys (from 243 props)
+20:47:32.191 people: Epicrotea: first spot off the navmesh at (25537.7,25452.5,64.41) sp_shop_seller,npc_wait: face (enabled only) False id -1, any face False id -1 z NaN, terrain 64.15, ground 64.41
+20:47:32.193 people: Epicrotea: 229 spots for the cast (31 off the navmesh, 1 role spots moved onto it, 50 closed at night, 56 generic ones thinned to 60 %)
+20:47:32.262 people: Epicrotea: center 51 (486 spots), tavern 30 (158 spots), lordshall 11 (91 spots), prison 16 (103 spots), arena 1 (14 spots), port 106 (0 spots), house_1 0 (26 spots), house_2 0 (26 spots), house_3 0 (26 spots)
+20:47:32.272 people: Epicrotea tavern: 64 usable points, 18 tags (25 npc_common, 56 paired), 0 generic ones thinned, 0 left out where they bunch, 0 in alleys (the room's own)
+20:47:32.417 interiors: 2 guards before Epicrotea's lordshall door (The guards say the lord's hall is not open to someone of your standing.)
+20:47:32.419 interiors: 2 guards before Epicrotea's prison door (The guards say the dungeon is not open to someone of your standing.)
+20:47:32.489 autotest:   battles: your battles so far 0, other battles shown now 0, campaign encounter OPEN, last outcome: 
+20:47:32.497 autotest: t=45s campaign Summer 1, 1084 (+9.0 h); parties moved: median 0 m, max 2224 m (world scale); 673 of 1351 moving
+20:47:32.498 autotest:   player (25586,25524) -> main party at map (508.7,509.4) = scene (Vec2) X: 25435.35 Y: 25471.61
+20:47:32.498 autotest:   parties shown around the player: 0; stragglers caught up out of sight so far: 0
+20:47:32.499 autotest:   parties at their real size: 0 parties, 0 men walking; spawns 232, fades 228, catch-ups 241, in view 0
+20:47:33.177 people: no spot for Thug (alley_1) in Epicrotea center
+20:47:33.178 people: no spot for Thug (alley_1) in Epicrotea center
+20:47:33.204 people: no spot for Expert Thug (alley_1) in Epicrotea center
+20:47:33.204 people: no spot for Master Thug (alley_1) in Epicrotea center
+20:47:33.204 people: no spot for Master Thug (alley_1) in Epicrotea center
+20:47:33.238 people: no spot for Thug (alley_3) in Epicrotea center
+20:47:33.238 people: no spot for Thug (alley_3) in Epicrotea center
+20:47:33.238 people: no spot for Expert Thug (alley_3) in Epicrotea center
+20:47:33.271 people: no spot for Master Thug (alley_3) in Epicrotea center
+20:47:33.271 people: no spot for Master Thug (alley_3) in Epicrotea center
+20:47:33.485 people: no spot for Thug (alley_1) in Epicrotea center
+20:47:33.485 people: no spot for Thug (alley_1) in Epicrotea center
+20:47:33.516 people: no spot for Expert Thug (alley_1) in Epicrotea center
+20:47:33.516 people: no spot for Master Thug (alley_1) in Epicrotea center
+20:47:33.516 people: no spot for Master Thug (alley_1) in Epicrotea center
+20:47:33.556 people: no spot for Thug (alley_3) in Epicrotea center
+20:47:33.556 people: no spot for Thug (alley_3) in Epicrotea center
+20:47:33.556 people: no spot for Expert Thug (alley_3) in Epicrotea center
+20:47:33.587 people: no spot for Master Thug (alley_3) in Epicrotea center
+20:47:33.587 people: no spot for Master Thug (alley_3) in Epicrotea center
+20:47:37.680 campaign: Summer 2, 1084, 718 ticks, 1421 active parties; frame 34.0 ms (wall clock), campaign real tick 0.6 + tick 1.0 + AI 0.4 ms per frame; sun set 0x; worst frame 247 ms, 33 over 50 ms, 2 over 100 ms; gen2 GCs so far 37; occluder rebuilds 24; world systems (ms per frame): CampaignTicker 2.03 (worst 20), NativeSettlementLoader 1.99 (worst 11), InteriorLoader 1.59 (worst 30), campaign.Tick 1.00 (worst 12), campaign.RealTick 0.59 (worst 4), FloraStream 0.45 (worst 20), campaign.LateAITick 0.38 (worst 15), PortalDoors 0.23 (worst 62), Townsfolk 0.04 (worst 2), TerrainRing 0.03 (worst 1), SiegeTransition 0.02 (worst 0), HideoutPresence 0.02 (worst 0), ReachabilityGuard 0.01 (worst 0), CampaignAssault 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), OpenWorldBattles 0.01 (worst 1), PartyPresence 0.01 (worst 0), TickGate 0.00 (worst 0), WaterStreamer 0.00 (worst 0), ArmyPreload 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.0 ms: Settlements 1.86, Flora 0.43, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 1.59; 155 forced starts
+20:47:38.349 flora stream: grass rebuilt around (25586,25524) in 144.4 ms over 37 frames, 37 records (most in a frame 20.0 ms; rebuild 2)
+20:47:38.548 atmosphere director: sky: hour 11.00, year 1.05 (season 1), sun elev 59.2 bearing 151, moon elev 10.6 phase 0.79 (39% lit), light hour 10.63 (clock 10.63), dark False (0.00); director 0.099 ms/frame avg, worst 11.39 ms; curves 189, sun writes 359, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_EN1 100% (empire_town_g: fog start 30, falloff 0.00, grade '', wind 1.40,1.20); fog start 30, falloff 0.00, grade blend - 0.00, world grade '' on
+20:47:39.520 reachability: agent 35 had no path to (25520,25481); held at (25527,25477)
+20:47:41.980 preload: 32 new items queued from parties within 2500 m (42 troop types seen)
+20:47:42.428 preload: 42 troop types, 258 items loaded so far (529 ms in all, slowest item 18.6 ms)
+20:47:43.360 settlement village_EN1_1: scratch scene dropped in 6 ms
+20:47:43.360 settlement village_EN1_1: collision check -- 0 of 20 rays hit a streamed entity, 20 bare ground, 0 nothing
+20:47:43.365 settlement village_EN1_1: in the world (private 17647 MB, occlusion blocks freed 1220) -- 190 pieces, 1150 ms of loading in all (read 1090, copy 160, adopt 6), worst piece 14 ms = cwe_naval_full__village_EN1_1__0158 (12 ms read, 2 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 1 running, 165 started, 164 finished, 822 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:43.398 settlement tile_c50_51: loading 3 pieces (882 m away; private 17647 MB)
+20:47:43.586 autotest:   snaps 1: at (25586,25524) heading 210, ground 67.2
+20:47:44.837 autotest:     floating within 150 m: 0
+20:47:44.980 autotest:     water within 250 m: 20 water planes; boats 3, afloat 3, aground 0:  at (25427,25344) hull 55.5, ground 55.2, water 55.6 AFLOAT;  at (25533,25603) hull 55.6, ground 55.1, water 55.6 AFLOAT;  at (25545,25617) hull 55.5, ground 54.9, water 55.6 AFLOAT
+20:47:44.986 long frame 1425 ms: GCs in it gen0 9, gen1 3, gen2 0; managed heap 596 MB; world systems in it: campaign.RealTick 2 ms, campaign.Tick 1 ms, campaign.LateAITick 1 ms, NativeSettlementLoader 0 ms, InteriorLoader 0 ms
+20:47:45.215 settlement tile_c50_51: scratch scene dropped in 6 ms
+20:47:45.215 settlement tile_c50_51: collision check -- 0 of 3 rays hit a streamed entity, 3 bare ground, 0 nothing
+20:47:45.220 settlement tile_c50_51: in the world (private 17641 MB, occlusion blocks freed 1224) -- 3 pieces, 14 ms of loading in all (read 15, copy 1, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c50_51__0000 (6 ms read, -1 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 1 running, 165 started, 164 finished, 824 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:45.254 settlement tile_c51_48: loading 2 pieces (982 m away; private 17641 MB)
+20:47:45.560 settlement tile_c51_48: scratch scene dropped in 4 ms
+20:47:45.560 settlement tile_c51_48: collision check -- 0 of 2 rays hit a streamed entity, 2 bare ground, 0 nothing
+20:47:45.566 settlement tile_c51_48: in the world (private 17629 MB, occlusion blocks freed 1224) -- 2 pieces, 10 ms of loading in all (read 10, copy 1, adopt 0), worst piece 6 ms = cwe_naval_full__tile_c51_48__0000 (6 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 165 started, 165 finished, 827 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:45.596 settlement tile_c48_51: loading 1 pieces (1081 m away; private 17629 MB)
+20:47:45.705 settlement tile_c48_51: scratch scene dropped in 2 ms
+20:47:45.705 settlement tile_c48_51: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:47:45.713 settlement tile_c48_51: in the world (private 17629 MB, occlusion blocks freed 1228) -- 1 pieces, 5 ms of loading in all (read 5, copy 0, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c48_51__0000 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 165 started, 165 finished, 827 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:47:45.745 settlement village_EN1_2: loading 129 pieces (1102 m away; private 17629 MB)
+20:47:45.985 settlement tile_c47_55: 3 pieces unpacked in 4 ms, 0 rows indexed in 0 ms
+20:47:47.272 reachability: agent 35 released towards (25520,25481)
+20:47:48.922 terrain ring: 9 nodes fine, 9 swaps, 0 deferrals for agents
+20:47:48.924 frame governor: on, target 16.7 ms, headroom 1.0 ms a frame on average (last frame 27.1 ms, own cost 26.2); used ms a frame: Settlements 4.38, Flora 0.15, Terrain 0.20, Water 0.00, Roads 0.00, Interiors 1.33; 709 unsplittable starts, 707 forced after 4 refusals
+20:47:49.045 campaign: Summer 2, 1084, 897 ticks, 1444 active parties; frame 31.7 ms (wall clock), campaign real tick 0.7 + tick 0.7 + AI 0.3 ms per frame; sun set 0x; worst frame 1425 ms, 2 over 50 ms, 1 over 100 ms; gen2 GCs so far 37; occluder rebuilds 20; world systems (ms per frame): NativeSettlementLoader 2.26 (worst 18), CampaignTicker 1.74 (worst 11), InteriorLoader 1.56 (worst 22), campaign.Tick 0.71 (worst 9), campaign.RealTick 0.65 (worst 3), campaign.LateAITick 0.33 (worst 2), ArmyPreload 0.23 (worst 19), PortalDoors 0.06 (worst 4), FloraStream 0.05 (worst 3), TerrainRing 0.04 (worst 5), ReachabilityGuard 0.03 (worst 2), Townsfolk 0.02 (worst 1), SiegeTransition 0.02 (worst 0), HideoutPresence 0.02 (worst 0), CampaignAssault 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), PartyPresence 0.01 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), StreamFade 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.0 ms: Settlements 2.13, Flora 0.04, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 1.55; 147 forced starts
+20:47:49.908 atmosphere director: sky: hour 11.00, year 1.05 (season 1), sun elev 59.3 bearing 151, moon elev 12.2 phase 0.79 (37% lit), light hour 10.63 (clock 10.63), dark False (0.00); director 0.094 ms/frame avg, worst 11.39 ms; curves 226, sun writes 401, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_EN1 100% (empire_town_g: fog start 30, falloff 0.00, grade '', wind 1.40,1.20); fog start 30, falloff 0.00, grade blend - 0.00, world grade '' on
+20:47:54.182 long frame 1283 ms: GCs in it gen0 0, gen1 0, gen2 0; managed heap 598 MB; world systems in it: NativeSettlementLoader 9 ms, campaign.RealTick 1 ms, campaign.Tick 1 ms, campaign.LateAITick 0 ms, InteriorLoader 0 ms
+20:47:54.602 reachability: agent 363 had no path to (25568,25494); held at (25568,25494)
+20:47:57.273 reachability: agent 81 had no path to (25575,25510); held at (25575,25508)
+20:47:57.806 reachability: agent 358 had no path to (25578,25507); held at (25577,25507)
+20:47:58.159 people: 30 of Epicrotea's tavern cast gone with its pocket (hidden)
+20:47:58.159 interiors: navmesh of empire_house_c_tavern_a parked in 0.1 ms
+20:47:58.171 interiors: town_EN1 -- unloading 7 interiors (327 pieces); private 17730 MB
+20:47:58.181 interiors: town_B4 -- loading tavern battania_town_house_a_interior_a_tavern (63 pieces), lordshall battania_castle_keep_a_l1_interior (72 pieces), prison battania_dungeon_stealth (155 pieces) above (21970,24651), 4 more near their doors; private 17731 MB
+20:47:58.182 interiors: town_B4 house_1 (battania_town_house_b_interior_b_house, 20 pieces) -- loading, the player is near its door
+20:47:58.283 interiors: battania_town_house_b_interior_b_house: 20 pieces unpacked in 101 ms
+20:47:58.431 interiors: battania_town_house_a_interior_a_tavern: 63 pieces unpacked in 257 ms
+20:47:58.451 interiors: battania_castle_keep_a_l1_interior: 72 pieces unpacked in 278 ms
+20:47:58.505 menus: exited
+20:47:58.511 settlements: left Epicrotea on foot -- in settlement none, encounter closed, menu none
+20:47:58.552 people: left Epicrotea -- 48 agents removed (walking ticks held with no settlement current so far: 30; put back onto the navmesh 0; idle people sent strolling 0, legs walked in all 0)
+20:47:58.601 interiors: battania_dungeon_stealth: 155 pieces unpacked in 426 ms
+20:47:59.261 terrain ring: node 5,7 fine -- node 5,7 -> level 10 (physics 10): 11.1 + 0.0 + 8.2 + 25.9 ms over 4 frames; ground check: max 0.03 m, mean 0.01 m off the given heights at 25 points; given 62.3..284.8; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 60E44D6E420 hf2 60E44D6E4C0
+20:47:59.629 preload: 118 new items queued from parties within 2500 m (79 troop types seen)
+20:48:00.290 campaign: Summer 2, 1084, 1067 ticks, 1457 active parties; frame 33.1 ms (wall clock), campaign real tick 0.7 + tick 0.9 + AI 0.4 ms per frame; sun set 0x; worst frame 1283 ms, 7 over 50 ms, 1 over 100 ms; gen2 GCs so far 37; occluder rebuilds 47; world systems (ms per frame): InteriorLoader 2.35 (worst 27), NativeSettlementLoader 2.01 (worst 10), CampaignTicker 2.00 (worst 11), campaign.Tick 0.91 (worst 9), campaign.RealTick 0.69 (worst 5), campaign.LateAITick 0.36 (worst 2), ArmyPreload 0.32 (worst 10), TerrainRing 0.20 (worst 28), FloraStream 0.08 (worst 4), WaterStreamer 0.08 (worst 19), PortalDoors 0.07 (worst 8), Townsfolk 0.03 (worst 1), SiegeTransition 0.02 (worst 0), HideoutPresence 0.02 (worst 0), ReachabilityGuard 0.02 (worst 0), CampaignAssault 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), PartyPresence 0.01 (worst 0), StreamFade 0.00 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), RoadStreamer 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.0 ms: Settlements 1.86, Flora 0.07, Terrain 0.16, Water 0.07, Roads 0.00, Interiors 2.34; 142 forced starts
+20:48:00.549 terrain ring: node 5,8 fine -- node 5,8 -> level 10 (physics 10): 10.6 + 0.0 + 7.3 + 25.7 ms over 4 frames; ground check: max 0.09 m, mean 0.02 m off the given heights at 25 points; given -13.0..243.2; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 60E44CEE920 hf2 60E44CEA820
+20:48:01.164 atmosphere director: sky: hour 11.00, year 1.06 (season 1), sun elev 59.4 bearing 151, moon elev 13.8 phase 0.80 (36% lit), light hour 10.63 (clock 10.63), dark False (0.00); director 0.090 ms/frame avg, worst 11.39 ms; curves 264, sun writes 443, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_B4 100% (battania_town_b: fog start 35, falloff 0.00, grade 'color_grade_battania_soft', wind NaN,NaN); fog start 35, falloff 0.00, grade blend color_grade_battania_soft 1.00, world grade '' on
+20:48:01.696 preload: 79 troop types, 376 items loaded so far (856 ms in all, slowest item 18.6 ms)
+20:48:02.037 terrain ring: node 5,6 fine -- node 5,6 -> level 10 (physics 10): 11.1 + 0.0 + 7.5 + 27.2 ms over 4 frames; ground check: max 0.03 m, mean 0.02 m off the given heights at 25 points; given 15.3..194.3; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 5BBF016AC80 hf2 5BBF016EA60
+20:48:02.336 interiors: removed; private 17949 MB
+20:48:04.486 flora stream: grass rebuilt around (21867,24751) in 127.2 ms over 37 frames, 37 records (most in a frame 15.7 ms; rebuild 3)
+20:48:05.299 autotest:   battles: your battles so far 0, other battles shown now 0, campaign encounter none, last outcome: 
+20:48:05.301 autotest: t=75s campaign Summer 2, 1084 (+18.0 h); parties moved: median 27 m, max 4453 m (world scale); 669 of 1335 moving
+20:48:05.301 autotest:   player (21867,24751) -> main party at map (437.3,495.0) = scene (Vec2) X: 21866.7 Y: 24750.6
+20:48:05.302 autotest:   parties shown around the player: 0; stragglers caught up out of sight so far: 0
+20:48:05.302 autotest:   parties at their real size: 0 parties, 0 men walking; spawns 232, fades 228, catch-ups 241, in view 0
+20:48:06.509 long frame 1225 ms: GCs in it gen0 0, gen1 0, gen2 0; managed heap 685 MB; world systems in it: InteriorLoader 5 ms, NativeSettlementLoader 1 ms, campaign.RealTick 1 ms, campaign.Tick 0 ms, campaign.LateAITick 0 ms
+20:48:11.405 autotest:   snaps 2: at (21867,24751) heading 134, ground 94.8
+20:48:12.687 autotest:     floating within 150 m: 0
+20:48:12.760 autotest:     water within 250 m: 0 water planes; boats 0, afloat 0, aground 0
+20:48:12.768 long frame 1380 ms: GCs in it gen0 6, gen1 2, gen2 0; managed heap 435 MB; world systems in it: campaign.Tick 2 ms, NativeSettlementLoader 2 ms, campaign.RealTick 1 ms, InteriorLoader 1 ms, campaign.LateAITick 0 ms
+20:48:12.787 custom assets: 38 in the scene of 1042 placements (81 spawned, 43 removed so far), 13 assets built in 2219 ms (worst 742 ms), 81 with collision
+20:48:12.878 campaign: Summer 2, 1084, 1251 ticks, 1463 active parties; frame 34.1 ms (wall clock), campaign real tick 0.6 + tick 0.8 + AI 0.3 ms per frame; sun set 0x; worst frame 1380 ms, 13 over 50 ms, 3 over 100 ms; gen2 GCs so far 38; occluder rebuilds 133; world systems (ms per frame): NativeSettlementLoader 2.10 (worst 8), CampaignTicker 1.79 (worst 49), InteriorLoader 1.75 (worst 25), campaign.Tick 0.83 (worst 47), campaign.RealTick 0.60 (worst 3), ArmyPreload 0.60 (worst 18), campaign.LateAITick 0.30 (worst 2), FloraStream 0.29 (worst 16), TerrainRing 0.26 (worst 29), HideoutPresence 0.02 (worst 0), Townsfolk 0.02 (worst 0), SiegeTransition 0.02 (worst 0), CampaignSiegeSync 0.01 (worst 0), CampaignAssault 0.01 (worst 0), PortalDoors 0.01 (worst 0), ReachabilityGuard 0.01 (worst 0), PartyPresence 0.01 (worst 0), OpenWorldBattles 0.00 (worst 0), TickGate 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0), StreamFade 0.00 (worst 0); streaming governor headroom 1.0 ms: Settlements 1.89, Flora 0.28, Terrain 0.21, Water 0.00, Roads 0.00, Interiors 1.75; 105 forced starts
+20:48:13.685 settlement town_EN1: removed (out of sight), released in 0 ms; private 17852 MB
+20:48:13.726 atmosphere director: sky: hour 11.00, year 1.07 (season 1), sun elev 59.6 bearing 151, moon elev 15.5 phase 0.80 (35% lit), light hour 10.63 (clock 10.64), dark False (0.00); director 0.084 ms/frame avg, worst 11.39 ms; curves 302, sun writes 485, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_B4 100% (battania_town_b: fog start 35, falloff 0.00, grade 'color_grade_battania_soft', wind NaN,NaN); fog start 35, falloff 0.00, grade blend color_grade_battania_soft 1.00, world grade '' on
+20:48:14.250 preload: 1 new items queued from parties within 2500 m (81 troop types seen)
+20:48:14.250 preload: 81 troop types, 377 items loaded so far (856 ms in all, slowest item 18.6 ms)
+20:48:14.494 settlement tile_c43_48: loading 1 pieces (680 m away; private 17841 MB)
+20:48:14.517 settlement tile_c37_51: 1 pieces unpacked in 19 ms, 0 rows indexed in 0 ms
+20:48:14.518 settlement tile_c38_44: 1 pieces unpacked in 19 ms, 0 rows indexed in 0 ms
+20:48:14.518 settlement tile_c38_45: 1 pieces unpacked in 18 ms, 0 rows indexed in 0 ms
+20:48:14.526 settlement tile_c39_44: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:14.533 settlement tile_c37_50: 2 pieces unpacked in 42 ms, 0 rows indexed in 0 ms
+20:48:14.533 settlement tile_c39_52: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:14.535 settlement tile_c40_44: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:14.537 settlement tile_c40_45: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:14.541 settlement tile_c38_52: 2 pieces unpacked in 38 ms, 0 rows indexed in 0 ms
+20:48:14.549 settlement tile_c40_50: 1 pieces unpacked in 15 ms, 0 rows indexed in 0 ms
+20:48:14.551 settlement tile_c40_43: 2 pieces unpacked in 32 ms, 0 rows indexed in 0 ms
+20:48:14.551 settlement tile_c39_53: 2 pieces unpacked in 33 ms, 0 rows indexed in 0 ms
+20:48:14.563 settlement tile_c40_51: 2 pieces unpacked in 29 ms, 0 rows indexed in 0 ms
+20:48:14.566 settlement tile_c40_53: 2 pieces unpacked in 30 ms, 0 rows indexed in 0 ms
+20:48:14.572 settlement tile_c39_47: 4 pieces unpacked in 64 ms, 0 rows indexed in 0 ms
+20:48:14.572 settlement tile_c39_43: 4 pieces unpacked in 68 ms, 0 rows indexed in 0 ms
+20:48:14.572 settlement tile_c39_45: 4 pieces unpacked in 66 ms, 0 rows indexed in 0 ms
+20:48:14.581 settlement tile_c41_46: 2 pieces unpacked in 31 ms, 0 rows indexed in 0 ms
+20:48:14.583 settlement tile_c41_48: 2 pieces unpacked in 32 ms, 0 rows indexed in 0 ms
+20:48:14.583 settlement tile_c41_51: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:14.585 settlement tile_c41_42: 3 pieces unpacked in 48 ms, 0 rows indexed in 0 ms
+20:48:14.586 settlement tile_c41_43: 3 pieces unpacked in 45 ms, 0 rows indexed in 0 ms
+20:48:14.588 settlement tile_c42_42: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:48:14.589 settlement tile_c40_47: 4 pieces unpacked in 62 ms, 0 rows indexed in 0 ms
+20:48:14.589 settlement tile_c39_46: 5 pieces unpacked in 82 ms, 0 rows indexed in 0 ms
+20:48:14.590 settlement tile_c41_53: 1 pieces unpacked in 18 ms, 0 rows indexed in 0 ms
+20:48:14.603 settlement tile_c42_44: 1 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+20:48:14.603 settlement tile_c42_48: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:14.605 settlement tile_c42_51: 1 pieces unpacked in 18 ms, 0 rows indexed in 0 ms
+20:48:14.606 settlement tile_c42_52: 1 pieces unpacked in 18 ms, 0 rows indexed in 0 ms
+20:48:14.607 settlement tile_c42_53: 1 pieces unpacked in 18 ms, 0 rows indexed in 0 ms
+20:48:14.608 settlement tile_c38_46: 6 pieces unpacked in 105 ms, 0 rows indexed in 0 ms
+20:48:14.619 settlement tile_c41_47: 4 pieces unpacked in 69 ms, 0 rows indexed in 0 ms
+20:48:14.621 settlement tile_c41_50: 3 pieces unpacked in 56 ms, 0 rows indexed in 0 ms
+20:48:14.626 settlement tile_c39_51: 7 pieces unpacked in 116 ms, 0 rows indexed in 0 ms
+20:48:14.627 settlement tile_c43_47: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:14.627 settlement tile_c42_43: 3 pieces unpacked in 55 ms, 0 rows indexed in 0 ms
+20:48:14.640 settlement tile_c42_49: 3 pieces unpacked in 55 ms, 0 rows indexed in 0 ms
+20:48:14.640 settlement tile_c40_46: 7 pieces unpacked in 120 ms, 0 rows indexed in 0 ms
+20:48:14.646 settlement tile_c43_54: 1 pieces unpacked in 19 ms, 0 rows indexed in 0 ms
+20:48:14.647 settlement tile_c43_45: 2 pieces unpacked in 42 ms, 0 rows indexed in 0 ms
+20:48:14.647 settlement tile_c43_42: 3 pieces unpacked in 58 ms, 0 rows indexed in 0 ms
+20:48:14.648 settlement tile_c43_51: 2 pieces unpacked in 40 ms, 0 rows indexed in 0 ms
+20:48:14.659 settlement tile_c43_53: 2 pieces unpacked in 38 ms, 0 rows indexed in 0 ms
+20:48:14.661 settlement tile_c44_53: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:14.663 settlement tile_c43_46: 3 pieces unpacked in 56 ms, 0 rows indexed in 0 ms
+20:48:14.664 settlement tile_c45_44: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:48:14.664 settlement tile_c43_44: 3 pieces unpacked in 60 ms, 0 rows indexed in 0 ms
+20:48:14.665 settlement tile_c46_44: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:48:14.676 settlement tile_c43_52: 3 pieces unpacked in 56 ms, 0 rows indexed in 0 ms
+20:48:14.678 settlement tile_c43_43: 4 pieces unpacked in 75 ms, 0 rows indexed in 0 ms
+20:48:14.680 settlement tile_c44_45: 2 pieces unpacked in 40 ms, 0 rows indexed in 0 ms
+20:48:14.680 settlement tile_c45_43: 2 pieces unpacked in 33 ms, 0 rows indexed in 0 ms
+20:48:14.680 settlement tile_c44_44: 3 pieces unpacked in 53 ms, 0 rows indexed in 0 ms
+20:48:14.683 settlement tile_c44_43: 3 pieces unpacked in 56 ms, 0 rows indexed in 0 ms
+20:48:14.683 settlement tile_c42_54: 5 pieces unpacked in 94 ms, 0 rows indexed in 0 ms
+20:48:14.688 settlement tile_c42_50: 6 pieces unpacked in 103 ms, 0 rows indexed in 0 ms
+20:48:15.189 settlement tile_c43_48: scratch scene dropped in 4 ms
+20:48:15.189 settlement tile_c43_48: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:48:15.195 settlement tile_c43_48: in the world (private 17770 MB, occlusion blocks freed 2092) -- 1 pieces, 8 ms of loading in all (read 8, copy 0, adopt 0), worst piece 8 ms = cwe_naval_full__tile_c43_48__0000 (8 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 273 started, 273 finished, 1367 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:48:15.329 settlement hideout_mountain_18: 60 pieces unpacked in 832 ms, 822 rows indexed in 5 ms
+20:48:15.421 settlement hideout_mountain_2: 68 pieces unpacked in 918 ms, 888 rows indexed in 11 ms
+20:48:15.606 settlement tile_c42_48: loading 1 pieces (288 m away; private 17786 MB)
+20:48:15.613 settlement tile_c42_48: scratch scene dropped in 1 ms
+20:48:15.613 settlement tile_c42_48: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:48:15.619 settlement tile_c42_48: in the world (private 17786 MB, occlusion blocks freed 2112) -- 1 pieces, 5 ms of loading in all (read 5, copy 0, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c42_48__0000 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 273 started, 273 finished, 1367 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:48:15.781 settlement village_B4_1: 109 pieces unpacked in 1286 ms, 739 rows indexed in 6 ms
+20:48:15.790 settlement tile_c42_49: loading 3 pieces (503 m away; private 17786 MB)
+20:48:15.958 settlement village_B1_2: 129 pieces unpacked in 1464 ms, 784 rows indexed in 5 ms
+20:48:16.020 settlement village_EN1_1: removed (out of sight), released in 0 ms; private 17786 MB
+20:48:16.043 settlement tile_c48_49: removed (out of sight), released in 0 ms; private 17786 MB
+20:48:16.067 settlement tile_c48_51: removed (out of sight), released in 0 ms; private 17786 MB
+20:48:16.166 settlement tile_c49_48: removed (out of sight), released in 0 ms; private 17784 MB
+20:48:16.192 settlement tile_c49_49: removed (out of sight), released in 0 ms; private 17784 MB
+20:48:16.240 settlement tile_c49_50: removed (out of sight), released in 0 ms; private 17784 MB
+20:48:16.271 settlement castle_village_B4_2: 137 pieces unpacked in 1780 ms, 629 rows indexed in 2 ms
+20:48:16.284 settlement tile_c49_51: removed (out of sight), released in 0 ms; private 17784 MB
+20:48:16.318 settlement castle_village_B4_1: 149 pieces unpacked in 1825 ms, 629 rows indexed in 5 ms
+20:48:16.331 settlement tile_c50_48: removed (out of sight), released in 0 ms; private 17783 MB
+20:48:16.361 settlement tile_c50_49: removed (out of sight), released in 0 ms; private 17783 MB
+20:48:16.388 settlement tile_c50_50: removed (out of sight), released in 0 ms; private 17783 MB
+20:48:16.453 settlement tile_c50_51: removed (out of sight), released in 0 ms; private 17783 MB
+20:48:16.497 settlement tile_c51_48: removed (out of sight), released in 0 ms; private 17783 MB
+20:48:16.527 settlement tile_c51_49: removed (out of sight), released in 0 ms; private 17783 MB
+20:48:16.536 settlement village_B3_1: 172 pieces unpacked in 2042 ms, 493 rows indexed in 5 ms
+20:48:16.554 settlement tile_c51_50: removed (out of sight), released in 0 ms; private 17783 MB
+20:48:16.716 settlement castle_village_EW8_1: 190 pieces unpacked in 2218 ms, 1594 rows indexed in 10 ms
+20:48:16.721 interiors: town_B4 tavern (battania_town_house_a_interior_a_tavern) ready -- 63 pieces, 38 lights, 511 ms of loading over 18543 ms, worst piece 25 ms; private 17851 MB
+20:48:16.804 settlement castle_village_B5_1: 200 pieces unpacked in 2301 ms, 1241 rows indexed in 15 ms
+20:48:16.806 settlement village_B1_1: 203 pieces unpacked in 2302 ms, 1241 rows indexed in 16 ms
+20:48:16.813 settlement village_B4_2: 203 pieces unpacked in 2321 ms, 662 rows indexed in 2 ms
+20:48:16.851 settlement castle_village_B5_2: 209 pieces unpacked in 2352 ms, 1241 rows indexed in 11 ms
+20:48:16.856 settlement village_B4_3: 210 pieces unpacked in 2364 ms, 662 rows indexed in 2 ms
+20:48:16.863 settlement tile_c42_49: scratch scene dropped in 6 ms
+20:48:16.863 settlement tile_c42_49: collision check -- 0 of 3 rays hit a streamed entity, 3 bare ground, 0 nothing
+20:48:16.870 settlement tile_c42_49: in the world (private 17788 MB, occlusion blocks freed 2132) -- 3 pieces, 17 ms of loading in all (read 17, copy 1, adopt 0), worst piece 6 ms = cwe_naval_full__tile_c42_49__0000 (6 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 273 started, 273 finished, 1367 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:48:16.897 settlement tile_c41_48: loading 2 pieces (506 m away; private 17794 MB)
+20:48:16.981 settlement hideout_seaside_2: 247 pieces unpacked in 2467 ms, 2698 rows indexed in 24 ms
+20:48:17.071 settlement castle_B4: 282 pieces unpacked in 2565 ms, 2136 rows indexed in 20 ms
+20:48:17.074 settlement castle_B5: 285 pieces unpacked in 2567 ms, 2212 rows indexed in 20 ms
+20:48:17.171 settlement tile_c41_48: scratch scene dropped in 4 ms
+20:48:17.171 settlement tile_c41_48: collision check -- 0 of 2 rays hit a streamed entity, 2 bare ground, 0 nothing
+20:48:17.178 settlement tile_c41_48: in the world (private 17793 MB, occlusion blocks freed 2132) -- 2 pieces, 11 ms of loading in all (read 11, copy 1, adopt 0), worst piece 6 ms = cwe_naval_full__tile_c41_48__0001 (6 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 273 started, 273 finished, 1367 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:48:17.201 settlement village_B4_3: loading 210 pieces (781 m away; private 17793 MB)
+20:48:17.268 preload: 1 new items queued from parties within 2500 m (83 troop types seen)
+20:48:17.269 preload: 83 troop types, 378 items loaded so far (857 ms in all, slowest item 18.6 ms)
+20:48:17.557 settlement town_B1: 551 pieces unpacked in 3060 ms, 2832 rows indexed in 11 ms
+20:48:17.925 settlement town_B4: 845 pieces unpacked in 3364 ms, 6705 rows indexed in 74 ms
+20:48:21.647 long frame 946 ms: GCs in it gen0 0, gen1 0, gen2 0; managed heap 437 MB; world systems in it: InteriorLoader 5 ms, CampaignTicker 2 ms, NativeSettlementLoader 1 ms, HideoutPresence 0 ms, SiegeTransition 0 ms
+20:48:21.695 settlement tile_c38_43: 2 pieces unpacked in 3 ms, 0 rows indexed in 0 ms
+20:48:23.602 night bandits: night ending day 91078: 8.0 h dark (spawn scale 0.50): 37 looter parties, 23 bandit parties over 9 night hours (Native: 4 night hours at scale 1)
+20:48:23.756 campaign: Summer 2, 1084, 1484 ticks, 1461 active parties; frame 23.3 ms (wall clock), campaign real tick 0.6 + tick 0.6 + AI 0.3 ms per frame; sun set 0x; worst frame 946 ms, 2 over 50 ms, 1 over 100 ms; gen2 GCs so far 39; occluder rebuilds 38; world systems (ms per frame): NativeSettlementLoader 2.35 (worst 23), CampaignTicker 1.53 (worst 14), InteriorLoader 1.01 (worst 15), campaign.Tick 0.63 (worst 9), campaign.RealTick 0.58 (worst 2), campaign.LateAITick 0.27 (worst 11), TerrainRing 0.02 (worst 1), HideoutPresence 0.02 (worst 0), SiegeTransition 0.01 (worst 0), Townsfolk 0.01 (worst 0), FloraStream 0.01 (worst 0), PortalDoors 0.01 (worst 0), CampaignAssault 0.01 (worst 0), ReachabilityGuard 0.00 (worst 0), CampaignSiegeSync 0.00 (worst 0), PartyPresence 0.00 (worst 0), ArmyPreload 0.00 (worst 1), OpenWorldBattles 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), TickGate 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.5 ms: Settlements 2.22, Flora 0.00, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 1.01; 150 forced starts
+20:48:24.616 atmosphere director: sky: hour 11.00, year 1.07 (season 1), sun elev 59.7 bearing 151, moon elev 17.1 phase 0.80 (33% lit), light hour 10.64 (clock 10.64), dark False (0.00); director 0.078 ms/frame avg, worst 11.39 ms; curves 340, sun writes 527, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_B4 100% (battania_town_b: fog start 35, falloff 0.00, grade 'color_grade_battania_soft', wind NaN,NaN); fog start 35, falloff 0.00, grade blend color_grade_battania_soft 1.00, world grade '' on
+20:48:25.619 settlement tile_c47_44: 1 pieces unpacked in 3 ms, 0 rows indexed in 0 ms
+20:48:25.623 settlement tile_c44_42: 2 pieces unpacked in 6 ms, 0 rows indexed in 0 ms
+20:48:25.623 settlement tile_c46_43: 2 pieces unpacked in 7 ms, 0 rows indexed in 0 ms
+20:48:25.660 menus: entered town
+20:48:25.660 settlements: entered Seonon on foot -- Settlement.CurrentSettlement Seonon, location center, menu town (unseen)
+20:48:25.677 people: visit to Seonon -- the cast follows once it has streamed in
+20:48:25.677 people: location now center
+20:48:29.312 flora stream: grass rebuilt around (21970,24651) in 75.1 ms over 37 frames, 37 records (most in a frame 16.0 ms; rebuild 4)
+20:48:29.830 interiors: town_B4 lordshall (battania_castle_keep_a_l1_interior) ready -- 72 pieces, 60 lights, 464 ms of loading over 31652 ms, worst piece 14 ms; private 17914 MB
+20:48:33.765 campaign: Summer 2, 1084, 1725 ticks, 1462 active parties; frame 20.8 ms (wall clock), campaign real tick 0.6 + tick 0.5 + AI 0.2 ms per frame; sun set 0x; worst frame 46 ms, 0 over 50 ms, 0 over 100 ms; gen2 GCs so far 39; occluder rebuilds 11; world systems (ms per frame): NativeSettlementLoader 1.79 (worst 21), CampaignTicker 1.30 (worst 10), InteriorLoader 0.64 (worst 9), campaign.RealTick 0.58 (worst 3), campaign.Tick 0.47 (worst 8), campaign.LateAITick 0.23 (worst 1), FloraStream 0.16 (worst 16), TerrainRing 0.02 (worst 1), HideoutPresence 0.02 (worst 0), SiegeTransition 0.01 (worst 0), Townsfolk 0.01 (worst 0), PortalDoors 0.01 (worst 0), CampaignAssault 0.00 (worst 0), ReachabilityGuard 0.00 (worst 0), PartyPresence 0.00 (worst 0), CampaignSiegeSync 0.00 (worst 0), ArmyPreload 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), TickGate 0.00 (worst 0), WaterStreamer 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0), StreamFade 0.00 (worst 0); streaming governor headroom 1.3 ms: Settlements 1.70, Flora 0.16, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 0.64; 229 forced starts
+20:48:34.640 atmosphere director: sky: hour 11.00, year 1.08 (season 1), sun elev 59.8 bearing 151, moon elev 18.7 phase 0.81 (32% lit), light hour 10.64 (clock 10.64), dark False (0.00); director 0.072 ms/frame avg, worst 11.39 ms; curves 378, sun writes 568, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_B4 100% (battania_town_b: fog start 35, falloff 0.00, grade 'color_grade_battania_soft', wind NaN,NaN); fog start 35, falloff 0.00, grade blend color_grade_battania_soft 1.00, world grade '' on
+20:48:37.590 autotest:   snaps 3: at (21970,24651) heading 0, ground 93.7
+20:48:38.840 autotest:     floating within 150 m: 0
+20:48:38.933 autotest:     water within 250 m: 0 water planes; boats 0, afloat 0, aground 0
+20:48:38.949 long frame 1373 ms: GCs in it gen0 7, gen1 2, gen2 0; managed heap 454 MB; world systems in it: NativeSettlementLoader 5 ms, InteriorLoader 4 ms, campaign.RealTick 4 ms, campaign.Tick 1 ms, campaign.LateAITick 1 ms
+20:48:39.962 autotest:   battles: your battles so far 0, other battles shown now 0, campaign encounter OPEN, last outcome: 
+20:48:39.963 autotest: t=105s campaign Summer 2, 1084 (+27.0 h); parties moved: median 0 m, max 6639 m (world scale); 657 of 1318 moving
+20:48:39.963 autotest:   player (21970,24651) -> main party at map (434.3,494.4) = scene (Vec2) X: 21713.22 Y: 24722.39
+20:48:39.963 autotest:   parties shown around the player: 0; stragglers caught up out of sight so far: 0
+20:48:39.964 autotest:   parties at their real size: 0 parties, 0 men walking; spawns 232, fades 228, catch-ups 241, in view 0
+20:48:39.968 settlement tile_c40_42: 2 pieces unpacked in 3 ms, 0 rows indexed in 0 ms
+20:48:41.597 settlement village_B4_3: scratch scene dropped in 1 ms
+20:48:41.597 settlement village_B4_3: collision check -- 14 of 20 rays hit a streamed entity, 6 bare ground, 0 nothing
+20:48:41.605 settlement village_B4_3: in the world (private 17898 MB, occlusion blocks freed 2240) -- 210 pieces, 1139 ms of loading in all (read 1147, copy 103, adopt 6), worst piece 20 ms = cwe_naval_full__village_B4_3__0109 (20 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 1 running, 275 started, 274 finished, 1373 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:48:41.624 settlement town_B4: loading 845 pieces (40 m away; private 17898 MB)
+20:48:45.110 campaign: Summer 2, 1084, 1934 ticks, 1457 active parties; frame 27.1 ms (wall clock), campaign real tick 0.5 + tick 0.6 + AI 0.3 ms per frame; sun set 0x; worst frame 1373 ms, 1 over 50 ms, 1 over 100 ms; gen2 GCs so far 39; occluder rebuilds 59; world systems (ms per frame): NativeSettlementLoader 3.22 (worst 25), CampaignTicker 1.43 (worst 5), InteriorLoader 1.38 (worst 14), campaign.Tick 0.61 (worst 4), campaign.RealTick 0.54 (worst 4), campaign.LateAITick 0.25 (worst 1), TerrainRing 0.02 (worst 0), HideoutPresence 0.02 (worst 0), Townsfolk 0.01 (worst 1), SiegeTransition 0.01 (worst 0), PortalDoors 0.01 (worst 0), FloraStream 0.01 (worst 0), CampaignSiegeSync 0.00 (worst 0), CampaignAssault 0.00 (worst 0), ReachabilityGuard 0.00 (worst 0), PartyPresence 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), ArmyPreload 0.00 (worst 0), TickGate 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0), StreamFade 0.00 (worst 0); streaming governor headroom 1.4 ms: Settlements 3.10, Flora 0.00, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 1.38; 143 forced starts
+20:48:45.957 atmosphere director: sky: hour 11.00, year 1.08 (season 1), sun elev 59.9 bearing 151, moon elev 20.3 phase 0.81 (31% lit), light hour 10.64 (clock 10.64), dark False (0.00); director 0.068 ms/frame avg, worst 11.39 ms; curves 417, sun writes 610, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: town_B4 100% (battania_town_b: fog start 35, falloff 0.00, grade 'color_grade_battania_soft', wind NaN,NaN); fog start 35, falloff 0.00, grade blend color_grade_battania_soft 1.00, world grade '' on
+20:48:46.550 preload: 3 new items queued from parties within 2500 m (89 troop types seen)
+20:48:46.589 preload: 89 troop types, 381 items loaded so far (860 ms in all, slowest item 18.6 ms)
+20:48:48.025 long frame 1151 ms: GCs in it gen0 0, gen1 0, gen2 0; managed heap 458 MB; world systems in it: NativeSettlementLoader 5 ms, CampaignTicker 3 ms, InteriorLoader 0 ms, HideoutPresence 0 ms, SiegeTransition 0 ms
+20:48:50.585 interiors: floor material default + ground_earth_d
+20:48:51.987 custom assets: cwe_standing_stone_battania built: 36 triangles in 2 meshes (materials moss_b_mat, rock_1_plain), LODs 36/36/24/12 triangles, collision 12 triangles
+20:48:51.991 interiors: town_B4 -- unloading 7 interiors (291 pieces); private 17906 MB
+20:48:52.204 custom assets: cwe_watchtower_sturgia built: 1140 triangles in 5 meshes (materials natural_stone_wall_noparallax, nord_log_wall_lvl2_mat_noparallax, roof_wood_nord_a, wood_nord_detail_a, sturgia_wall_a), LODs 1140/936/148/148 triangles, collision 72 triangles
+20:48:52.266 custom assets: cwe_timber_keep built: 412 triangles in 4 meshes (materials interior_wood_a, plank_c_trunk, plank_b2, stone_wall_2a_noparallax), LODs 412/412/160/52 triangles, collision 24 triangles
+20:48:52.334 menus: exited
+20:48:52.334 settlements: left Seonon on foot -- in settlement none, encounter closed, menu none
+20:48:52.353 people: left Seonon -- 0 agents removed (walking ticks held with no settlement current so far: 30; put back onto the navmesh 0; idle people sent strolling 0, legs walked in all 0)
+20:48:53.030 alive: charcoal site 65 of Tor Leiad, 475 m from it: 5 spots
+20:48:53.085 terrain ring: node 6,9 fine -- node 6,9 -> level 10 (physics 10): 9.8 + 0.0 + 6.2 + 23.6 ms over 4 frames; ground check: max 0.20 m, mean 0.01 m off the given heights at 25 points; given -4.5..155.8; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 60DD2B46C20 hf2 60DD2B46680
+20:48:54.233 terrain ring: node 5,9 fine -- node 5,9 -> level 10 (physics 10): 12.0 + 0.0 + 5.6 + 18.4 ms over 4 frames; ground check: max 0.01 m, mean 0.00 m off the given heights at 25 points; given 4.0..76.1; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 60DD2B45FA0 hf2 60DD2B45F00
+20:48:55.035 interiors: removed; private 17967 MB
+20:48:55.325 terrain ring: node 7,9 fine -- node 7,9 -> level 10 (physics 10): 10.3 + 0.0 + 6.6 + 24.0 ms over 4 frames; ground check: max 0.11 m, mean 0.03 m off the given heights at 25 points; given -3.3..151.2; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 10 V 1025 image 1025x1025 fmt 13; record level 10 V 1025 quad 3.180 min -101.20 max 317.21 hf1 60DD2B44EC0 hf2 60DD2B46360
+20:48:56.385 campaign: Summer 2, 1084, 2109 ticks, 1469 active parties; frame 32.2 ms (wall clock), campaign real tick 0.5 + tick 0.6 + AI 0.3 ms per frame; sun set 0x; worst frame 1151 ms, 7 over 50 ms, 3 over 100 ms; gen2 GCs so far 39; occluder rebuilds 102; world systems (ms per frame): NativeSettlementLoader 4.58 (worst 17), InteriorLoader 1.71 (worst 19), CampaignTicker 1.44 (worst 10), campaign.Tick 0.57 (worst 5), campaign.RealTick 0.54 (worst 3), FloraStream 0.42 (worst 20), TerrainRing 0.39 (worst 25), campaign.LateAITick 0.29 (worst 2), HideoutPresence 0.02 (worst 0), WaterStreamer 0.02 (worst 3), Townsfolk 0.01 (worst 0), ArmyPreload 0.01 (worst 3), SiegeTransition 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), PortalDoors 0.01 (worst 0), CampaignAssault 0.01 (worst 0), ReachabilityGuard 0.00 (worst 0), PartyPresence 0.00 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), StreamFade 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.1 ms: Settlements 4.41, Flora 0.42, Terrain 0.33, Water 0.01, Roads 0.00, Interiors 1.71; 81 forced starts
+20:48:56.525 settlement hideout_seaside_2: loading 247 pieces (793 m away; private 17953 MB)
+20:48:56.552 settlement tile_3: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:56.553 settlement tile_4: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:56.555 settlement tile_5: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:56.561 settlement tile_7: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:56.561 settlement tile_6: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:56.562 settlement tile_9: 1 pieces unpacked in 15 ms, 0 rows indexed in 0 ms
+20:48:56.562 settlement tile_10: 1 pieces unpacked in 14 ms, 0 rows indexed in 0 ms
+20:48:56.562 settlement tile_8: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:48:56.562 settlement tile_11: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+20:48:56.568 settlement tile_36: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+20:48:56.569 settlement tile_34: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:56.569 settlement tile_35: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:56.574 settlement tile_42: 1 pieces unpacked in 19 ms, 0 rows indexed in 0 ms
+20:48:56.574 settlement tile_37: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:56.575 settlement tile_12: 1 pieces unpacked in 23 ms, 0 rows indexed in 0 ms
+20:48:56.576 settlement tile_63: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:56.576 settlement tile_38: 1 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+20:48:56.576 settlement tile_39: 1 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+20:48:56.576 settlement tile_43: 1 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+20:48:56.577 settlement tile_64: 1 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+20:48:56.578 settlement tile_65: 1 pieces unpacked in 18 ms, 0 rows indexed in 0 ms
+20:48:56.578 settlement tile_62: 1 pieces unpacked in 23 ms, 0 rows indexed in 0 ms
+20:48:56.580 settlement tile_c35_51: 1 pieces unpacked in 19 ms, 0 rows indexed in 0 ms
+20:48:56.581 settlement tile_89: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:56.585 settlement tile_66: 1 pieces unpacked in 24 ms, 0 rows indexed in 0 ms
+20:48:56.590 settlement tile_c35_53: 1 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+20:48:56.591 settlement tile_c35_55: 1 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+20:48:56.592 settlement tile_c35_54: 1 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+20:48:56.593 settlement tile_c36_50: 1 pieces unpacked in 23 ms, 0 rows indexed in 0 ms
+20:48:56.596 settlement tile_c37_51: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:56.596 settlement tile_c36_53: 1 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+20:48:56.597 settlement tile_c36_56: 1 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+20:48:56.601 settlement tile_c37_52: 1 pieces unpacked in 24 ms, 0 rows indexed in 0 ms
+20:48:56.602 settlement tile_c37_55: 1 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+20:48:56.609 settlement tile_c35_52: 2 pieces unpacked in 42 ms, 0 rows indexed in 0 ms
+20:48:56.612 settlement tile_c38_56: 1 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+20:48:56.612 settlement tile_c39_54: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:56.615 settlement tile_c36_51: 2 pieces unpacked in 40 ms, 0 rows indexed in 0 ms
+20:48:56.616 settlement tile_c39_55: 1 pieces unpacked in 23 ms, 0 rows indexed in 0 ms
+20:48:56.616 settlement tile_c36_54: 2 pieces unpacked in 41 ms, 0 rows indexed in 0 ms
+20:48:56.619 settlement tile_c40_55: 1 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+20:48:56.621 settlement tile_c41_55: 1 pieces unpacked in 19 ms, 0 rows indexed in 0 ms
+20:48:56.621 settlement tile_c34_55: 3 pieces unpacked in 59 ms, 0 rows indexed in 0 ms
+20:48:56.629 settlement tile_c43_54: 1 pieces unpacked in 17 ms, 0 rows indexed in 0 ms
+20:48:56.631 settlement tile_c39_53: 2 pieces unpacked in 39 ms, 0 rows indexed in 0 ms
+20:48:56.632 settlement tile_c40_53: 2 pieces unpacked in 35 ms, 0 rows indexed in 0 ms
+20:48:56.632 settlement tile_c45_55: 1 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+20:48:56.633 settlement tile_c45_56: 1 pieces unpacked in 18 ms, 0 rows indexed in 0 ms
+20:48:56.638 settlement tile_c34_52: 4 pieces unpacked in 75 ms, 0 rows indexed in 0 ms
+20:48:56.641 settlement tile_c41_54: 2 pieces unpacked in 40 ms, 0 rows indexed in 0 ms
+20:48:56.641 settlement tile_c38_54: 3 pieces unpacked in 60 ms, 0 rows indexed in 0 ms
+20:48:56.645 settlement tile_c38_55: 3 pieces unpacked in 60 ms, 0 rows indexed in 0 ms
+20:48:56.653 settlement tile_c37_53: 4 pieces unpacked in 75 ms, 0 rows indexed in 0 ms
+20:48:56.663 settlement tile_c40_54: 4 pieces unpacked in 66 ms, 0 rows indexed in 0 ms
+20:48:56.663 settlement tile_c36_55: 5 pieces unpacked in 87 ms, 0 rows indexed in 0 ms
+20:48:56.665 settlement tile_c38_53: 5 pieces unpacked in 84 ms, 0 rows indexed in 0 ms
+20:48:56.671 settlement tile_c37_54: 6 pieces unpacked in 93 ms, 0 rows indexed in 0 ms
+20:48:56.728 settlement tile_c42_54: 5 pieces unpacked in 119 ms, 0 rows indexed in 0 ms
+20:48:56.754 settlement tile_c34_54: 10 pieces unpacked in 193 ms, 0 rows indexed in 0 ms
+20:48:56.889 settlement hideout_forest_19: 30 pieces unpacked in 354 ms, 571 rows indexed in 2 ms
+20:48:56.896 flora stream: grass rebuilt around (20600,27931) in 156.7 ms over 37 frames, 37 records (most in a frame 20.0 ms; rebuild 5)
+20:48:57.236 atmosphere director: sky: hour 11.00, year 1.09 (season 1), sun elev 60.1 bearing 151, moon elev 21.9 phase 0.82 (29% lit), light hour 10.64 (clock 10.64), dark False (0.00); director 0.067 ms/frame avg, worst 11.39 ms; curves 454, sun writes 649, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: village_B3_3 8% (battania_village_g: fog start 50, falloff 0.00, grade '', wind 0.80,0.60); fog start 50, falloff 0.00, grade blend - 0.00, world grade '' on
+20:48:57.343 settlement castle_village_B6_1: 96 pieces unpacked in 814 ms, 739 rows indexed in 2 ms
+20:48:57.635 settlement village_B3_2: 139 pieces unpacked in 1102 ms, 790 rows indexed in 3 ms
+20:48:57.858 settlement castle_village_B7_1: 150 pieces unpacked in 1324 ms, 629 rows indexed in 6 ms
+20:48:57.914 settlement town_B4: removed (out of sight), released in 0 ms; private 17962 MB
+20:48:57.937 settlement village_B3_3: 166 pieces unpacked in 1405 ms, 493 rows indexed in 2 ms
+20:48:57.994 settlement castle_S3: 176 pieces unpacked in 1458 ms, 1810 rows indexed in 12 ms
+20:48:58.058 settlement castle_village_B3_1: 186 pieces unpacked in 1515 ms, 917 rows indexed in 16 ms
+20:48:58.144 settlement castle_village_B6_2: 212 pieces unpacked in 1613 ms, 662 rows indexed in 3 ms
+20:48:58.272 settlement town_B3_port: 243 pieces unpacked in 1734 ms, 1739 rows indexed in 8 ms
+20:48:58.378 settlement castle_B6: 269 pieces unpacked in 1833 ms, 2090 rows indexed in 19 ms
+20:48:58.631 settlement town_B2: 388 pieces unpacked in 2100 ms, 1641 rows indexed in 8 ms
+20:48:58.850 settlement town_B3: 473 pieces unpacked in 2306 ms, 2733 rows indexed in 21 ms
+20:48:59.300 settlement village_EN1_2: removed (out of sight), released in 0 ms; private 17963 MB
+20:49:02.371 settlement village_B4_3: removed (out of sight), released in 0 ms; private 17949 MB
+20:49:02.406 settlement tile_c43_48: removed (out of sight), released in 0 ms; private 17936 MB
+20:49:04.188 autotest:   snaps 4: at (20600,27931) heading 45, ground 62.3
+20:49:05.629 autotest:     floating within 150 m: 0
+20:49:05.781 autotest:     water within 250 m: 0 water planes; boats 0, afloat 0, aground 0
+20:49:05.783 long frame 1610 ms: GCs in it gen0 6, gen1 3, gen2 1; managed heap 433 MB; world systems in it: CampaignTicker 3 ms, NativeSettlementLoader 0 ms, HideoutPresence 0 ms, InteriorLoader 0 ms, CampaignAssault 0 ms
+20:49:06.764 settlement tile_c34_56: 1 pieces unpacked in 4 ms, 0 rows indexed in 0 ms
+20:49:07.948 campaign: Summer 3, 1084, 2340 ticks, 1491 active parties; frame 25.0 ms (wall clock), campaign real tick 0.6 + tick 0.7 + AI 0.3 ms per frame; sun set 0x; worst frame 1610 ms, 4 over 50 ms, 1 over 100 ms; gen2 GCs so far 40; occluder rebuilds 34; world systems (ms per frame): NativeSettlementLoader 2.57 (worst 15), CampaignTicker 1.58 (worst 12), campaign.Tick 0.68 (worst 10), campaign.RealTick 0.60 (worst 2), campaign.LateAITick 0.26 (worst 1), InteriorLoader 0.14 (worst 0), FloraStream 0.04 (worst 3), TerrainRing 0.03 (worst 1), SiegeTransition 0.02 (worst 0), Townsfolk 0.02 (worst 1), HideoutPresence 0.02 (worst 0), CampaignAssault 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), PortalDoors 0.01 (worst 0), ReachabilityGuard 0.00 (worst 0), PartyPresence 0.00 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), ArmyPreload 0.00 (worst 0), WaterStreamer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.3 ms: Settlements 2.41, Flora 0.02, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 0.13; 45 forced starts
+20:49:08.791 atmosphere director: sky: hour 11.00, year 1.10 (season 1), sun elev 60.2 bearing 150, moon elev 23.6 phase 0.82 (28% lit), light hour 10.64 (clock 10.65), dark False (0.00); director 0.066 ms/frame avg, worst 11.39 ms; curves 493, sun writes 692, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: village_B3_3 8% (battania_village_g: fog start 50, falloff 0.00, grade '', wind 0.80,0.60); fog start 50, falloff 0.00, grade blend - 0.00, world grade '' on
+20:49:12.800 autotest:   battles: your battles so far 0, other battles shown now 0, campaign encounter none, last outcome: 
+20:49:12.802 autotest: t=135s campaign Summer 3, 1084 (+36.0 h); parties moved: median 0 m, max 9151 m (world scale); 643 of 1303 moving
+20:49:12.803 autotest:   player (20600,27931) -> main party at map (412.0,558.6) = scene (Vec2) X: 20600 Y: 27931.3
+20:49:12.803 autotest:   parties shown around the player: 0; stragglers caught up out of sight so far: 0
+20:49:12.804 autotest:   parties at their real size: 0 parties, 0 men walking; spawns 232, fades 228, catch-ups 241, in view 0
+20:49:14.017 long frame 1231 ms: GCs in it gen0 0, gen1 0, gen2 0; managed heap 430 MB; world systems in it: NativeSettlementLoader 6 ms, CampaignTicker 2 ms, InteriorLoader 0 ms, HideoutPresence 0 ms, FloraStream 0 ms
+20:49:16.084 long frame 1211 ms: GCs in it gen0 0, gen1 0, gen2 0; managed heap 432 MB; world systems in it: campaign.Tick 2 ms, campaign.RealTick 1 ms, NativeSettlementLoader 0 ms, campaign.LateAITick 0 ms, InteriorLoader 0 ms
+20:49:20.115 custom assets: 63 in the scene of 1042 placements (144 spawned, 81 removed so far), 16 assets built in 2442 ms (worst 742 ms), 144 with collision
+20:49:20.272 campaign: Summer 3, 1084, 2597 ticks, 1512 active parties; frame 24.0 ms (wall clock), campaign real tick 0.6 + tick 0.5 + AI 0.2 ms per frame; sun set 0x; worst frame 1231 ms, 2 over 50 ms, 2 over 100 ms; gen2 GCs so far 40; occluder rebuilds 0; world systems (ms per frame): NativeSettlementLoader 2.11 (worst 15), CampaignTicker 1.37 (worst 5), campaign.RealTick 0.58 (worst 2), campaign.Tick 0.50 (worst 3), campaign.LateAITick 0.25 (worst 1), InteriorLoader 0.13 (worst 3), TerrainRing 0.05 (worst 15), HideoutPresence 0.02 (worst 0), SiegeTransition 0.02 (worst 0), Townsfolk 0.02 (worst 1), FloraStream 0.01 (worst 0), CampaignAssault 0.01 (worst 0), PortalDoors 0.01 (worst 0), PartyPresence 0.01 (worst 0), CampaignSiegeSync 0.00 (worst 0), ReachabilityGuard 0.00 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), ArmyPreload 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.7 ms: Settlements 2.00, Flora 0.00, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 0.13; 102 forced starts
+20:49:21.103 atmosphere director: sky: hour 11.00, year 1.10 (season 1), sun elev 60.3 bearing 150, moon elev 25.2 phase 0.83 (27% lit), light hour 10.65 (clock 10.65), dark False (0.00); director 0.065 ms/frame avg, worst 11.39 ms; curves 531, sun writes 734, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: village_B3_3 8% (battania_village_g: fog start 50, falloff 0.00, grade '', wind 0.80,0.60); fog start 50, falloff 0.00, grade blend - 0.00, world grade '' on
+20:49:27.319 alive: Tor Leiad's flock (6) and its shepherd -- out, pasture 329 m out
+20:49:30.058 water streamer: 13 of 8702 streamed water planes live (within 1500 m; 283 created, 270 removed so far)
+20:49:30.286 campaign: Summer 3, 1084, 2837 ticks, 1517 active parties; frame 20.9 ms (wall clock), campaign real tick 0.6 + tick 0.7 + AI 0.3 ms per frame; sun set 0x; worst frame 53 ms, 1 over 50 ms, 0 over 100 ms; gen2 GCs so far 40; occluder rebuilds 0; world systems (ms per frame): NativeSettlementLoader 2.24 (worst 20), CampaignTicker 1.63 (worst 7), campaign.Tick 0.66 (worst 4), campaign.RealTick 0.64 (worst 4), campaign.LateAITick 0.29 (worst 2), InteriorLoader 0.14 (worst 3), TerrainRing 0.02 (worst 1), SiegeTransition 0.02 (worst 0), HideoutPresence 0.02 (worst 0), Townsfolk 0.02 (worst 1), FloraStream 0.01 (worst 0), CampaignAssault 0.01 (worst 0), PortalDoors 0.01 (worst 0), PartyPresence 0.01 (worst 0), ReachabilityGuard 0.01 (worst 0), CampaignSiegeSync 0.00 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), ArmyPreload 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.2 ms: Settlements 2.12, Flora 0.00, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 0.14; 96 forced starts
+20:49:31.141 atmosphere director: sky: hour 11.00, year 1.11 (season 1), sun elev 60.4 bearing 150, moon elev 26.8 phase 0.83 (26% lit), light hour 10.65 (clock 10.65), dark False (0.00); director 0.066 ms/frame avg, worst 11.39 ms; curves 569, sun writes 776, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: village_B3_3 8% (battania_village_g: fog start 50, falloff 0.00, grade '', wind 0.80,0.60); fog start 50, falloff 0.00, grade blend - 0.00, world grade '' on
+20:49:31.251 settlement hideout_seaside_2: scratch scene dropped in 0 ms
+20:49:31.251 settlement hideout_seaside_2: collision check -- 7 of 20 rays hit a streamed entity, 13 bare ground, 0 nothing
+20:49:31.256 settlement hideout_seaside_2: in the world (private 18104 MB, occlusion blocks freed 2956) -- 247 pieces, 1464 ms of loading in all (read 1480, copy 110, adopt 9), worst piece 19 ms = cwe_naval_full__hideout_seaside_2__0017 (19 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 289 started, 289 finished, 1448 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:49:31.281 settlement tile_c40_54: loading 4 pieces (113 m away; private 18104 MB)
+20:49:31.371 settlement tile_c40_54: scratch scene dropped in 6 ms
+20:49:31.372 settlement tile_c40_54: collision check -- 0 of 4 rays hit a streamed entity, 4 bare ground, 0 nothing
+20:49:31.378 settlement tile_c40_54: in the world (private 18104 MB, occlusion blocks freed 2956) -- 4 pieces, 17 ms of loading in all (read 19, copy 1, adopt 0), worst piece 5 ms = cwe_naval_full__tile_c40_54__0000 (5 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 289 started, 289 finished, 1448 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:49:31.412 settlement tile_8: loading 1 pieces (296 m away; private 18109 MB)
+20:49:31.421 settlement tile_8: scratch scene dropped in 3 ms
+20:49:31.422 settlement tile_8: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:49:31.427 settlement tile_8: in the world (private 18104 MB, occlusion blocks freed 2956) -- 1 pieces, 6 ms of loading in all (read 6, copy 0, adopt 0), worst piece 6 ms = cwe_naval_full__tile_8__0000 (6 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 289 started, 289 finished, 1448 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:49:31.456 settlement tile_c39_54: loading 1 pieces (300 m away; private 18109 MB)
+20:49:31.465 settlement tile_c39_54: scratch scene dropped in 2 ms
+20:49:31.465 settlement tile_c39_54: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:49:31.471 settlement tile_c39_54: in the world (private 18104 MB, occlusion blocks freed 2956) -- 1 pieces, 6 ms of loading in all (read 6, copy 0, adopt 0), worst piece 6 ms = cwe_naval_full__tile_c39_54__0000 (6 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 289 started, 289 finished, 1448 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:49:31.505 settlement tile_c40_55: loading 1 pieces (418 m away; private 18104 MB)
+20:49:31.600 settlement tile_c40_55: scratch scene dropped in 2 ms
+20:49:31.600 settlement tile_c40_55: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+20:49:31.607 settlement tile_c40_55: in the world (private 18104 MB, occlusion blocks freed 2956) -- 1 pieces, 6 ms of loading in all (read 6, copy 0, adopt 0), worst piece 6 ms = cwe_naval_full__tile_c40_55__0000 (6 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 289 started, 289 finished, 1448 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:49:31.631 settlement tile_c40_53: loading 2 pieces (439 m away; private 18104 MB)
+20:49:31.813 settlement tile_c40_53: scratch scene dropped in 1 ms
+20:49:31.813 settlement tile_c40_53: collision check -- 0 of 2 rays hit a streamed entity, 2 bare ground, 0 nothing
+20:49:31.820 settlement tile_c40_53: in the world (private 18120 MB, occlusion blocks freed 2956) -- 2 pieces, 11 ms of loading in all (read 11, copy 0, adopt 0), worst piece 6 ms = cwe_naval_full__tile_c40_53__0001 (6 ms read, 0 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 0 running, 289 started, 289 finished, 1448 alpha calls (1.00 s, steps 4, standins,water,roads)
+20:49:31.842 settlement village_B3_3: loading 166 pieces (475 m away; private 18120 MB)
+20:49:34.399 alive: sp_villager_woodcutter at village_B3_3 has no usable machine once placed
+20:49:34.400 alive: sp_villager_woodcutter at village_B3_3 has no usable machine once placed
+20:49:35.386 world map: recognition: A walled town ahead
+20:49:40.316 campaign: Summer 3, 1084, 3071 ticks, 1519 active parties; frame 21.4 ms (wall clock), campaign real tick 0.7 + tick 0.6 + AI 0.3 ms per frame; sun set 0x; worst frame 65 ms, 1 over 50 ms, 0 over 100 ms; gen2 GCs so far 40; occluder rebuilds 10; world systems (ms per frame): NativeSettlementLoader 2.47 (worst 25), CampaignTicker 1.53 (worst 6), campaign.RealTick 0.65 (worst 3), campaign.Tick 0.55 (worst 4), campaign.LateAITick 0.29 (worst 1), InteriorLoader 0.13 (worst 0), TerrainRing 0.03 (worst 1), Townsfolk 0.02 (worst 1), SiegeTransition 0.02 (worst 0), HideoutPresence 0.02 (worst 0), FloraStream 0.01 (worst 0), CampaignAssault 0.01 (worst 0), PortalDoors 0.01 (worst 0), CampaignSiegeSync 0.01 (worst 0), ReachabilityGuard 0.01 (worst 0), PartyPresence 0.00 (worst 0), TickGate 0.00 (worst 0), OpenWorldBattles 0.00 (worst 0), OpenWorldPlayer 0.00 (worst 0), ArmyPreload 0.00 (worst 0), BakedSiegeNav 0.00 (worst 0), WaterStreamer 0.00 (worst 0), RoadStreamer 0.00 (worst 0), PartyMirror 0.00 (worst 0); streaming governor headroom 1.2 ms: Settlements 2.35, Flora 0.00, Terrain 0.00, Water 0.00, Roads 0.00, Interiors 0.13; 93 forced starts
+20:49:41.149 atmosphere director: sky: hour 11.00, year 1.11 (season 1), sun elev 60.5 bearing 150, moon elev 28.4 phase 0.84 (24% lit), light hour 10.65 (clock 10.65), dark False (0.00); director 0.066 ms/frame avg, worst 11.39 ms; curves 608, sun writes 820, skybox crossings 5 (fades 2), weather rebuilds 0, envmap refreshes 0; sky campaign_map; scene look: village_B3_3 8% (battania_village_g: fog start 50, falloff 0.00, grade '', wind 0.80,0.60); fog start 50, falloff 0.00, grade blend - 0.00, world grade '' on
+20:49:45.145 autotest:   battles: your battles so far 0, other battles shown now 0, campaign encounter none, last outcome: 
+20:49:45.147 autotest: t=165s campaign Summer 3, 1084 (+45.0 h); parties moved: median 0 m, max 11394 m (world scale); 630 of 1291 moving
+20:49:45.147 autotest:   player (20600,27931) -> main party at map (412.0,558.6) = scene (Vec2) X: 20600 Y: 27931.3
+20:49:45.148 autotest:   parties shown around the player: 0; stragglers caught up out of sight so far: 0
+20:49:45.148 autotest:   parties at their real size: 0 parties, 0 men walking; spawns 232, fades 228, catch-ups 241, in view 0
+20:49:45.149 autotest:   frame governor: on, target 16.7 ms, headroom 1.2 ms a frame on average (last frame 25.5 ms, own cost 18.1); used ms a frame: Settlements 2.92, Flora 0.10, Terrain 0.10, Water 0.01, Roads 0.00, Interiors 0.95; 1942 unsplittable starts, 1940 forced after 4 refusals
+20:49:45.150 autotest: AUTOTEST DONE
+20:49:45.162 forced gc: a blocking GC.Collect skipped in the open world (1 so far)
+20:49:54.983 shutdown: game end (active state none, mission none)
+20:49:55.213 shutdown: module unloaded (active state none, mission none)
+23:08:13.542 modules: Bannerlord.Harmony, Native, SandBoxCore, Sandbox, StoryMode, CustomBattle, NavalDLC, CalradiaWorldEngine
+23:08:13.551 xml pool patch: xml documents now parse into a 512 MB pool (was 32 MB), scenes hold up to 4194304 entities (was 262144), positions up to 200 km (was 10385 m); 42 sites
+23:08:13.551 code patch: entity removal searches the entity list from the back
+23:08:13.552 code patch: agent contact overflow is no longer logged per contact
+23:08:13.552 code patch: navmesh nearest-face lookup no longer scans every face for far positions
+23:08:13.555 battle settings: shipping profile (326 keys) with 0 overrides from battle_settings.txt
+23:08:13.555 code patch: contact solver: 3 passes for big crowds of touching agents
+23:08:13.556 code patch: physics: at most 2 substeps a frame
+23:08:13.556 code patch: AI no longer searches every agent for a free horse (the player still mounts)
+23:08:13.560 code patch: navmesh path search cap installed -- none until a siege scopes one
+23:08:13.569 code patch: navmesh prefab imports redo islands and face data for the new faces only (0x4C6A82 / 0x400510 / 0x4C6A8E); face switches by id walk only the id's imported block (0x4020D0); navmesh vectors grow with slack (0x3FEBF4 / 0x3FEF1E / 0x3FF1CF)
+23:08:13.571 code patch: occlusion culler frees its old vertex arrays when it rebuilds
+23:08:13.597 render alloc patch: page shift 12 -> 15 (30 sites, GPU buffers shrink): 2,097,152 render objects a frame per pool (was 262,144), pages 5120 KB / 9728 KB on demand; 4 pages made before the patch retired
+23:08:13.599 native: battle size 2000 needs an agent cap of 2900
+23:08:13.615 native: agent pools 2040 -> 3000 (1725 sites patched, Mission 25 MB)
+23:08:13.657 native: agent cap 2040 -> 2900 at 0x7FFAC5BC5760
+23:08:13.664 harmony: patched ConversationManager.OpenMapConversation (prefix)
+23:08:13.669 harmony: patched CampaignMission.OpenConversationMission (prefix)
+23:08:13.674 harmony: PlayerCaptivity.set_CaptorParty: 1 MapState cast(s) now take the map state under the open world
+23:08:13.678 harmony: patched PlayerCaptivity.CaptorParty (setter) (transpiler)
+23:08:13.680 harmony: MenuHelper.EncounterOrderAttack: 1 MapState cast(s) now take the map state under the open world
+23:08:13.685 harmony: patched MenuHelper.EncounterOrderAttack (transpiler)
+23:08:13.689 harmony: patched Mission.EndMission (prefix)
+23:08:13.695 harmony: patched Mission.EndMissionInternal (prefix)
+23:08:13.700 harmony: patched GameStateManager.CleanStates (quit scope)
+23:08:13.701 harmony: patched CoreCallbacksGenerated.Mission_EndMission (quit scope)
+23:08:13.702 harmony: patched MapState.EnterMenuMode (postfix)
+23:08:13.702 harmony: patched MapState.ExitMenuMode (postfix)
+23:08:13.706 harmony: patched GameType.IsClanWindowAccessibleAtMission (getter) (postfix)
+23:08:13.707 harmony: patched MapScreen.TaleWorlds.CampaignSystem.GameState.IMapStateHandler.OnBattleSimulationStarted (prefix)
+23:08:13.707 harmony: patched MapScreen.TaleWorlds.CampaignSystem.GameState.IMapStateHandler.OnBattleSimulationEnded (prefix)
+23:08:13.710 harmony: NavalInitializationCampaignBehavior.OnCharacterCreationIsOver: 1 story pop-up call(s) now go through story_popups
+23:08:13.712 harmony: patched NavalInitializationCampaignBehavior.OnCharacterCreationIsOver (transpiler)
+23:08:13.715 harmony: patched SandBoxMissionViews.OpenSimpleMountedPlayerMission (postfix)
+23:08:13.716 kingdom: Phase 4 fixes off (battle_settings.txt phase4_fixes=1 turns them on)
+23:08:13.719 arena: patched FightTournamentGame.OpenMission
+23:08:13.720 arena: patched CampaignMission.OpenArenaStartMission
+23:08:13.720 arena: patched CampaignMissionManager.TaleWorlds.CampaignSystem.CampaignMission.ICampaignMissionManager.OpenArenaStartMission
+23:08:13.721 arena: patched ArenaPracticeFightMissionController.StartPlayerPractice
+23:08:13.722 arena: patched ArenaMasterCampaignBehavior.conversation_arena_join_tournament_on_consequence
+23:08:13.722 arena: patched TournamentVM.EndTournamentMission
+23:08:13.751 roads: patched DefaultPartySpeedCalculatingModel.CalculateFinalSpeed (road speed; on with roads_speed=1)
+23:08:13.758 roads: patched MobileParty.ComputePath (parties follow the roads; on with roads_ai=1)
+23:08:13.761 quest scroll: patched (LoadMovie True, quests screen close True)
+23:08:13.776 knowledge: log entries become facts
+23:08:13.809 mount probe: on (Agent.Mount logged for the player)
+23:08:13.810 kingdom: Phase 4 build off (battle_settings.txt phase4_build=1 with phase4_fixes=1 turns it on; now False/False)
+23:08:13.834 hideouts: patches -- 8 applied
+23:08:13.902 quests: quest scenes in place on
+23:08:13.915 gameplay: Harmony 2.4.2.0: 85 patches applied, 0 failed
+23:08:13.929 nav island patch: 10 navmesh calls timed
+23:08:13.931 nav island patch: ready (nav_island_patch on: siege scopes skip the whole-map island re-floods)
+23:08:13.931 forced gc: Common.MemoryCleanupGC skipped while the open world runs
+23:08:13.934 code patch: environment probe far plane from our float (2000 m; 0x380BFC)
+23:08:13.939 code patch: navmesh segment walks (ladder queues) give up below depth 1024 instead of overflowing the stack
+23:08:13.957 sieges: Harmony patches applied (tag queries, inside-castle face id)
+23:08:13.963 sieges: patched CampaignMission.OpenSiegeMissionWithDeployment
+23:08:13.964 sieges: patched CampaignMission.OpenSiegeLordsHallFightMission
+23:08:13.965 sieges: patched CampaignMissionManager.TaleWorlds.CampaignSystem.CampaignMission.ICampaignMissionManager.OpenSiegeMissionWithDeployment
+23:08:13.966 sieges: patched CampaignMissionManager.TaleWorlds.CampaignSystem.CampaignMission.ICampaignMissionManager.OpenSiegeLordsHallFightMission
+23:08:13.967 sieges: patched MenuContext.OpenTroopSelection
+23:08:13.969 sieges: patched LadderQueueManager.ConditionsAreMet
+23:08:13.970 sieges: patched TeamAISiegeComponent.SetAreLaddersReady
+23:08:13.976 sieges: patched DestructableComponent.OnHit
+23:08:13.978 sieges: patched Scene.MergeFacesWithId (diagnostics)
+23:08:13.979 sieges: patched Scene.SeparateFacesWithId (diagnostics)
+23:08:13.980 sieges: patched Scene.SwapFaceConnectionsWithID (diagnostics)
+23:08:13.982 sieges: patched Formation.CountUnitsOnNavMeshIDMod10
+23:08:13.996 sieges: patched SiegeQuerySystem.LocateAttackers
+23:08:13.997 sieges: patched SiegeLane.IsUnderAttack
+23:08:13.998 sieges: re-entry guard on PlayerEncounter.Update
+23:08:14.000 sieges: re-entry guard on GameMenu.ActivateGameMenu
+23:08:14.001 sieges: re-entry guard on GameMenu.SwitchToMenu
+23:08:14.002 sieges: re-entry guard on MenuContext.Refresh
+23:08:14.004 sieges: re-entry guard on CampaignMapConversation.OpenConversation
+23:08:14.010 sieges: re-entry guard on PlayerEncounter.Finish
+23:08:14.015 sieges: re-entry guard on PlayerEncounter.Init
+23:08:14.031 sieges: re-entry guard on EncounterManager.StartSettlementEncounter
+23:08:14.033 sieges: re-entry guard on EnterSettlementAction.ApplyForParty
+23:08:14.035 sieges: re-entry guard on LeaveSettlementAction.ApplyForParty
+23:08:14.035 sieges: re-entry guard on MapState.EnterMenuMode
+23:08:14.037 sieges: re-entry guard on MapState.ExitMenuMode
+23:08:14.038 sieges: patched GameMenu.SwitchToMenu
+23:08:14.043 sieges: patched UsableMachine.GetValidVacantReachableStandingPointForAgent (a throw = no usable point)
+23:08:14.045 sieges: re-entry guard on ConversationManager.OpenMapConversation
+23:08:14.048 sieges: re-entry guard on PlayerEncounter.DoCaptureHeroes
+23:08:14.049 sieges: patched SiegeLane.IsDefended
+23:08:14.050 sieges: patched SiegeLane.IsPowerBehindLane
+23:08:14.052 sieges: patched UsableMachine.TaleWorlds.MountAndBlade.IDetachment.GetExactCostOfAgentAtSlot
+23:08:14.055 sieges: UsableMachine.IsAgentOnInconvenientNavmesh reads the face at the agent (1 cached-face calls replaced)
+23:08:14.057 sieges: SiegeTower.IsAgentOnInconvenientNavmesh reads the face at the agent (1 cached-face calls replaced)
+23:08:14.058 sieges: StrategicArea.IsAgentOnInconvenientNavmesh reads the face at the agent (1 cached-face calls replaced)
+23:08:14.076 breach: Mission.MissileHitCallback postfixed (siege_wall_damage)
+23:08:14.086 world ready: 12 of 12 in place, 0 load-bearing missing
+23:08:14.086   ok  engine build: TaleWorlds.Native.dll 6ac88eb2
+23:08:14.086   ok  XmlPoolPatch (position limit 200 km, entity pools): applied
+23:08:14.086   ok  RenderAllocPatch (render objects a frame): page shift 15
+23:08:14.086   ok  NavmeshImportPatch (incremental navmesh imports): applied
+23:08:14.086   ok  NodeCapPatch (terrain nodes per axis): off (not applied)
+23:08:14.086   ok  OcclusionLeakPatch (culler frees its arrays): applied
+23:08:14.086   ok  campaign tick (Campaign.RealTick / Tick / LateAITick by reflection): found
+23:08:14.086   ok  TerrainLod (fine-height ring, scratch-slot probe): engine functions bound
+23:08:14.086   ok  CultureAtmospheres name patch (0x62B8D1): off (off (atmo_cultures=0)) (optional)
+23:08:14.086   ok  EnvmapPatch (probe far plane): 2000 m (optional)
+23:08:14.086   ok  AStarCapPatch (path search cap): off (cap 2147483647) (optional)
+23:08:14.086   ok  FloraPatch (far grass bands): off (not applied) (optional)
+23:08:34.931 autotest: main menu reached, starting a new sandbox campaign
+23:08:38.293 night follows the sun: day 04:00-20:00 (civil dawn 4.11, dusk 19.89; year 1.02)
+23:08:42.769 living world: cwe_naval_full, scene = map * 50 - (0, 0)
+23:11:17.721 autotest: character creation up -- the player's (free play)
+23:11:17.723 autotest: character creation -- stage CharacterCreationCultureStage (1 of 7), culture none, gamepad False
+23:16:15.561 autotest: character creation -- stage CharacterCreationCultureStage (1 of 7), culture none, gamepad True
+23:16:17.221 autotest: character creation -- stage CharacterCreationFaceGeneratorStage (2 of 7), culture vlandia, gamepad True
+23:16:17.618 autotest: character creation -- stage CharacterCreationNarrativeStage (3 of 7), menu narrative_parent_menu, culture vlandia, gamepad True
+23:16:17.992 autotest: character creation -- stage CharacterCreationNarrativeStage (3 of 7), menu narrative_childhood_menu, culture vlandia, gamepad True
+23:16:18.311 autotest: character creation -- stage CharacterCreationNarrativeStage (3 of 7), menu narrative_education_menu, culture vlandia, gamepad True
+23:16:18.700 autotest: character creation -- stage CharacterCreationNarrativeStage (3 of 7), menu narrative_youth_menu, culture vlandia, gamepad True
+23:16:19.050 autotest: character creation -- stage CharacterCreationNarrativeStage (3 of 7), menu narrative_adulthood_menu, culture vlandia, gamepad True
+23:16:19.420 autotest: character creation -- stage CharacterCreationNarrativeStage (3 of 7), menu narrative_age_selection_menu, culture vlandia, gamepad True
+23:16:19.890 autotest: character creation -- stage CharacterCreationBannerEditorStage (4 of 7), culture vlandia, gamepad True
+23:16:20.112 autotest: character creation -- stage CharacterCreationClanNamingStage (5 of 7), culture vlandia, gamepad True
+23:16:20.362 autotest: character creation -- stage CharacterCreationReviewStage (6 of 7), culture vlandia, gamepad True
+23:16:21.056 autotest: character creation -- stage CharacterCreationOptionsStage (7 of 7), culture vlandia, gamepad True
+23:16:21.524 roads: cwe_naval_full -- 1497 segments (938 km: T1 224 km, T2 413 km, T3 301 km), 1267 nodes, tier raster 2085²; read in 155 ms
+23:16:22.006 story pop-up "Call of the Oceans" not shown (story_popups=0): its "Continue" taken (it has no action)
+23:16:22.069 start: character creation over -- Galric of the Vlandia, party at map (Vec2) X: 305 Y: 414
+23:16:22.222 autotest: main party put at town_EN1's gate, map (Vec2) X: 508.707 Y: 509.4321
+23:16:22.435 autotest: campaign map up, opening the open world over it
+23:16:22.438 world ready (open world): ok  engine build: TaleWorlds.Native.dll 6ac88eb2; ok  XmlPoolPatch (position limit 200 km, entity pools): applied; ok  RenderAllocPatch (render objects a frame): page shift 15; ok  NavmeshImportPatch (incremental navmesh imports): applied; ok  NodeCapPatch (terrain nodes per axis): off (not applied); ok  OcclusionLeakPatch (culler frees its arrays): applied; ok  campaign tick (Campaign.RealTick / Tick / LateAITick by reflection): found; ok  TerrainLod (fine-height ring, scratch-slot probe): engine functions bound; ok  CultureAtmospheres name patch (0x62B8D1): off (off (atmo_cultures=0)) (optional); ok  EnvmapPatch (probe far plane): 2000 m (optional); ok  AStarCapPatch (path search cap): off (cap 2147483647) (optional); ok  FloraPatch (far grass bands): off (not applied) (optional)
+23:16:22.462 flora stream: cwe_naval_full streams its grass; its terrain node images stay after loading
+23:16:22.581 open world: mission views MissionCampaignView, MissionConversationCameraView, MissionGauntletConversationView, MissionGauntletBarterView, MissionGauntletSingleplayerEscapeMenu, MissionGauntletOptionsUIHandler, MissionGauntletMainAgentEquipDropView, MissionSingleplayerViewHandler, MissionGauntletNavalAgentStatus, MissionGauntletMainAgentEquipmentControllerView, MissionGauntletAgentLockVisualizerView, MissionAgentContourControllerView, OpenWorldMenuView, SimulationView, WorldMapView, CombatHudView, WorldMusicDirector
+23:16:22.783 living world: opened cwe_naval_full from the campaign at map (Vec2) X: 508.707 Y: 509.4321
+23:17:31.391 portal doors: MissionScreen.UpdateCamera (postfix) and Scene.BoxCastOnlyForCamera (prefix) patched
+23:17:31.399 people: CampaignMissionComponent.OnCharacterLocationChanged patched
+23:17:31.407 people: WalkingBehavior.Tick patched (waits while no settlement is current)
+23:17:31.672 living world: Galric spawned at scene (25435,25472)
+23:17:31.674 open world: campaign mission context up -- CampaignMission.Current CampaignMissionComponent, mode StartUp; behaviours: BasicMissionHandler, CasualtyHandler, AgentCommonAILogic, MissionOptionsComponent, OpenWorldBattles, ArmyPreload, OpenWorldPlayer, CampaignTicker, PartyMirror, CampaignSiegeSync, CampaignMissionComponent, MissionConversationLogic, OpenWorldCampaignContext, OpenWorldConversations, InteractionHub, SettlementPresence, QuestScenes, WorldFightHandler, PocketDuel, WorldAlleys, WorldPrisonBreak, CaptivityPresence, PartyPresence, PartyOrders, Scouts, PartyHail, SingleOrders, CampRest, BattleViewGate, ArenaPocket, PocketTournament, ArenaPractice, LootField, RoadMountCap, Signposts, WeatherDirector, MudWorld, PlayerCamp, HorseWind, Guide, StallBarks, BattleFatigue, Gathering, HeraldryLogic, LawLogic, Parley, RoutineDirector, CurfewGates, Torches, TownLights, WildlifeLogic, Dogs, BaggageTrain, PartyPacks, BattleSites, VillageScars, TownScars, RaidFlames, Banter, WildernessLife, RealmBridges, FastHorse, Ambushes, WorkLife, Crier, TownEvents, MarketLook, TownDecor, RoomLife, HolyDayLife, Executions, PhysicalIncidents, Happenings, TavernLife, Fishing, ShoreDressing, TavernExtras, FistFights, NoticeBoards, Places, Contests, GateTraffic, PlaytestSnap, HideoutPresence, HideoutRaid, HideoutBoss, Harbour, RaidPresence, GauntletCustomBattleMissionCheatView, MissionGauntletCrosshair, MissionGamepadEffectsView, MissionMainAgentController, MissionGauntletMainAgentControlModeView, RangedSiegeWeaponViewController, MissionGauntletCategoryLoadManager, MissionSettlementPrepareView, MissionSoundParametersView, MissionCampaignView, MissionConversationCameraView, MissionGauntletConversationView, MissionGauntletBarterView, MissionGauntletSingleplayerEscapeMenu, MissionGauntletOptionsUIHandler, MissionGauntletMainAgentEquipDropView, MissionSingleplayerViewHandler, MissionGauntletNavalAgentStatus, MissionGauntletMainAgentEquipmentControllerView, MissionGauntletAgentLockVisualizerView, MissionAgentContourControllerView, OpenWorldMenuView, SimulationView, WorldMapView, CombatHudView, WorldMusicDirector, StatisticsMissionLogic, OpenWorldFlee, FrameGovernor, WorldHealth, CellStreamer, NativeSettlementLoader, InteriorLoader, PortalDoors, SettlementPeople, RoadStreamer, BakedSiegeNav, CustomAssets, WaterStreamer, TickGate, StreamFade, TerrainRing, GroundPlates, FlickerAb, FloraStream, Townsfolk, SiegeTransition, ReachabilityGuard, CampaignAssault, LordsHallFight, BreachPlanner, AtmosphereDirector
+23:17:31.674 interaction: handlers join_hunt, stageprisonbreak, prisonbreak, alley, sendtroops, house, curfew, wild_talk, roadside, fish, notices, place, contests, gate-traffic, talk, joinbattle, hail, harbour, village, defend, horse, plead, signpost, door, people
+23:17:31.683 settlements: 440 settlement areas to enter on foot
+23:17:31.693 quests: street-fight team made (5 teams in the world)
+23:17:31.693 keys: T make camp / wait in town, Y scouts out / back, M world map, H ask where you are, End / Insert playtest snapshot, Ctrl+O from the campaign map into the world
+23:17:31.703 torches: key Home, one in 10 of the column after dark, item torch
+23:17:31.796 world map: 539 places (99 hideouts at their campaign position), 235119 road segments
+23:17:31.978 ambush sites: 10 sites by 8 of 99 hideouts (73 candidates of 171 road points near hideouts, 16703 sampled every 50 m; banks 10, bends 2) in 173 ms
+23:17:31.979 ambushes: on -- 10 sites by 8 of 99 hideouts (73 candidates of 171 road points near hideouts, 16703 sampled every 50 m; banks 10, bends 2) in 173 ms; ambush key O
+23:17:31.984 hideouts: 99 placed spots in cwe_naval_full
+23:17:31.993 hideouts: 99 camps in the world, 40 occupied, 0 spotted
+23:17:32.542 settlements: baked into the scene -- 0 settlement entities, 0 matched to prop rows, 0 gates taken over
+23:17:32.747 settlements: packed world -- pieces unpacked from C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\CalradiaWorldEngine\StreamPacks\cwe_naval_full as settlements come within 3100 m
+23:17:35.622 settlements: prewarmed every piece resource -- read 107 ms, meshes and textures 1507 ms, 2088 physics bodies 116 ms, drop 1125 ms; private 12437 -> 14198 MB
+23:17:35.623 settlements: streamed -- 133281 piece scenes for 568 settlements and 2634 battle tiles, loaded within 2500 m (4 ms per frame), removed beyond 3200 m
+23:17:35.624 settlements: 3202 in cwe_naval_full, 862496 entities, 0 navmesh pieces (266 scripted static face ids), streamed within 900 m
+23:17:35.695 interiors: set interiors4, 54 interior scenes, 133 settlements with interiors (580 locations); loaded within 350 m of a settlement's doors
+23:17:35.881 interiors: navmesh park at (11210,7411), 6746 m from the nearest settlement
+23:17:37.574 interiors: navmesh cwe_in4__all_0 imported at id 1000050 in 49 ms, 49 interiors attached in 1826 ms; scene faces now 5282421
+23:17:37.753 interiors: navmesh cwe_in4__all_1 imported at id 1000100 in 5 ms, 5 interiors attached in 173 ms; scene faces now 5284933
+23:17:37.753 portal doors: on (clearance 0.42 m, aperture 1.5 x 2.4 m, live view off: doorway still)
+23:17:37.782 tick gate: 304 baked roots (2,572 direct children) of 24,909 entities, gated beyond 400 m; always: ; 0 had the flag already, 0 span the map and stay ticking () (22 ms); streamed settlement pieces join as they come in
+23:17:37.795 flora stream on: layers 9,10,11,12,13,14,15, radius 300 m, step 120 m
+23:17:37.817 scene look: on; world fog start 50 -> base 50 m, falloff offset 0.00, enforced grade '' kept; 469 settlements, 568 looks from the tsv (the rest read from scene.xscene on demand)
+23:17:37.818 atmosphere director: on (curves True, cultures off: off (atmo_cultures=0), latitude 46.0, sun step 0.05 deg, static shadows on, envmap far 2000 m); sun 42.9 deg at bearing 113, light hour 7.85
+23:17:37.932 world map: texture cwe_map_traveller_a98f563d10151045.dds loaded in 12 ms (4096 x 4096, 8.0 MB, loaded True)
+23:17:37.935 world map: texture cwe_map_atlas_traveller_a98f563d10151045.dds loaded in 3 ms (1024 x 1024, 1.0 MB, loaded True)
+23:17:37.935 world map: sheet traveller a98f563d10151045 (17 landmarks, 258 road links, 139 places drawn, warp True)
+23:17:37.976 people: 268 usable prefabs in 118 prefab files
+23:17:38.021 people: 104834 native spots in 495 settlements
+23:17:40.251 nav grid (open world): 1024x1024 cells of 47.8 x 47.1 m from (3104,0); 648408 non-empty, 9701566 face entries, mean 15, max 1558, 3088 cells over 500, 0 over 2000; fullest cell (17672,18921): 1558 entries, 1558 distinct faces
+23:17:40.251 terrain ring: on -- 16x16 nodes of 3256 m, fine level 10 (3.18 m), physics level 10, heights -101.2..317.2
+23:17:40.252 terrain ring: town nodes at level 12 (0.79 m, physics 11): 1 nodes with data in C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\CalradiaWorldEngine\terrain_fine_cwe_naval_full_L12
+23:17:40.269 water streamer: 8702 water planes streamed from water_planes_cwe_naval_full.tsv (created within 1500 m, removed beyond +300 m)
+23:17:40.278 custom assets: 1042 placements in custom_assets_cwe_naval_full.tsv (32 assets); spawned within 2500 m of the player, removed beyond 3200 m
+23:17:40.297 custom assets: cwe_watchtower_a built: 270 triangles in 3 meshes (materials stone_wall_2a_noparallax, plank_b2, thatched_roof_b), LODs 270 triangles, collision 24 triangles
+23:17:40.304 custom assets: ray down onto cwe_watchtower_a: hit at z 65.0 (8.8 m above its base; terrain 56.5)
+23:17:40.304 custom assets: path across cwe_watchtower_a along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 810723 id 0
+23:17:40.304 custom assets: path across cwe_watchtower_a along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 810723 id 0
+23:17:40.311 baked siege navmesh: 0 settlements, 0 faces in 0 ids; switched off within 3500 m, 4 ids a frame
+23:17:40.318 people: recruiting line added to notables' dialogue
+23:17:40.336 interiors: town_EN1 -- loading tavern empire_house_c_tavern_a (53 pieces), lordshall empire_castle_keep_a_l2_interior (36 pieces), prison empire_dungeon_stealth (252 pieces) above (25578,25495), 4 more near their doors; private 15706 MB
+23:17:40.373 settlement tile_15: 1 pieces unpacked in 10 ms, 0 rows indexed in 2 ms
+23:17:40.374 settlement tile_16: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+23:17:40.375 settlement tile_c43_48: 1 pieces unpacked in 14 ms, 0 rows indexed in 0 ms
+23:17:40.384 settlement tile_c44_49: 1 pieces unpacked in 9 ms, 0 rows indexed in 0 ms
+23:17:40.385 settlement tile_c44_50: 1 pieces unpacked in 9 ms, 0 rows indexed in 0 ms
+23:17:40.386 settlement tile_14: 2 pieces unpacked in 25 ms, 0 rows indexed in 0 ms
+23:17:40.395 settlement tile_c45_46: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.395 interiors: empire_castle_keep_a_l2_interior: 36 pieces unpacked in 62 ms
+23:17:40.395 settlement tile_c45_47: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.402 settlement tile_17: 4 pieces unpacked in 41 ms, 0 rows indexed in 0 ms
+23:17:40.402 settlement tile_c44_48: 3 pieces unpacked in 29 ms, 0 rows indexed in 0 ms
+23:17:40.404 settlement tile_c44_47: 4 pieces unpacked in 42 ms, 0 rows indexed in 0 ms
+23:17:40.406 settlement tile_c45_51: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.406 settlement tile_c44_46: 4 pieces unpacked in 45 ms, 0 rows indexed in 0 ms
+23:17:40.407 settlement tile_c45_48: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.418 settlement tile_c46_48: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.418 settlement tile_c46_49: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.419 places: 221 (88 shrine, 73 lookout, 60 ruin)
+23:17:40.423 settlement tile_c45_52: 2 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+23:17:40.423 settlement tile_c45_53: 2 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+23:17:40.425 settlement tile_c45_50: 3 pieces unpacked in 31 ms, 0 rows indexed in 0 ms
+23:17:40.426 settlement tile_c45_49: 3 pieces unpacked in 31 ms, 0 rows indexed in 0 ms
+23:17:40.428 settlement tile_c46_47: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.428 notice boards: Epicrotea's board at (25448,25480), point True
+23:17:40.435 settlement tile_c46_46: 3 pieces unpacked in 31 ms, 0 rows indexed in 0 ms
+23:17:40.436 settlement tile_c47_44: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.439 settlement tile_c47_47: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.445 settlement tile_c46_52: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.445 settlement tile_c46_53: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.447 settlement tile_c47_49: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.449 settlement tile_c47_46: 2 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+23:17:40.455 settlement tile_c47_50: 1 pieces unpacked in 16 ms, 0 rows indexed in 0 ms
+23:17:40.456 settlement tile_c46_50: 3 pieces unpacked in 37 ms, 0 rows indexed in 0 ms
+23:17:40.457 settlement tile_c47_52: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.458 settlement tile_c47_51: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.459 settlement tile_c47_53: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.464 settlement tile_c48_51: 1 pieces unpacked in 8 ms, 0 rows indexed in 0 ms
+23:17:40.464 settlement tile_c48_52: 1 pieces unpacked in 8 ms, 0 rows indexed in 0 ms
+23:17:40.465 settlement tile_c47_48: 3 pieces unpacked in 29 ms, 0 rows indexed in 0 ms
+23:17:40.471 settlement tile_18: 10 pieces unpacked in 109 ms, 0 rows indexed in 0 ms
+23:17:40.471 settlement tile_c48_54: 1 pieces unpacked in 13 ms, 0 rows indexed in 0 ms
+23:17:40.472 settlement tile_c48_49: 2 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+23:17:40.477 settlement tile_c49_44: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.484 settlement tile_c49_49: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.490 settlement tile_c49_52: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.493 settlement tile_c46_51: 6 pieces unpacked in 74 ms, 0 rows indexed in 0 ms
+23:17:40.495 settlement tile_c48_55: 3 pieces unpacked in 35 ms, 0 rows indexed in 0 ms
+23:17:40.502 settlement tile_c49_54: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.506 settlement tile_c49_55: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.508 settlement tile_c49_51: 3 pieces unpacked in 36 ms, 0 rows indexed in 0 ms
+23:17:40.508 settlement tile_c49_50: 3 pieces unpacked in 36 ms, 0 rows indexed in 0 ms
+23:17:40.513 settlement tile_c50_47: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.519 settlement tile_c49_53: 3 pieces unpacked in 36 ms, 0 rows indexed in 0 ms
+23:17:40.520 settlement tile_c50_49: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.521 settlement tile_c50_50: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.539 settlement tile_c49_48: 6 pieces unpacked in 72 ms, 0 rows indexed in 0 ms
+23:17:40.540 settlement tile_c50_48: 3 pieces unpacked in 34 ms, 0 rows indexed in 0 ms
+23:17:40.541 settlement tile_c49_47: 6 pieces unpacked in 76 ms, 0 rows indexed in 0 ms
+23:17:40.542 settlement tile_c50_46: 4 pieces unpacked in 46 ms, 0 rows indexed in 0 ms
+23:17:40.543 settlement tile_c50_53: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.543 settlement tile_c50_54: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.548 settlement tile_c50_51: 3 pieces unpacked in 34 ms, 0 rows indexed in 0 ms
+23:17:40.548 interiors: empire_house_c_tavern_a: 53 pieces unpacked in 215 ms
+23:17:40.551 settlement tile_c51_44: 1 pieces unpacked in 12 ms, 0 rows indexed in 0 ms
+23:17:40.554 settlement tile_c51_50: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.559 settlement tile_c51_52: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.559 settlement tile_c48_53: 9 pieces unpacked in 102 ms, 0 rows indexed in 0 ms
+23:17:40.561 settlement tile_c51_46: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.562 settlement tile_c51_53: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.562 settlement tile_c50_52: 4 pieces unpacked in 42 ms, 0 rows indexed in 0 ms
+23:17:40.563 settlement tile_c51_47: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.564 settlement tile_c51_48: 2 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+23:17:40.564 settlement tile_c51_49: 2 pieces unpacked in 22 ms, 0 rows indexed in 0 ms
+23:17:40.565 settlement tile_c52_46: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.570 settlement tile_c51_51: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.570 settlement tile_c52_48: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.573 settlement tile_c52_55: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.574 settlement tile_c53_46: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.575 settlement tile_c53_48: 1 pieces unpacked in 10 ms, 0 rows indexed in 0 ms
+23:17:40.576 settlement tile_c52_54: 1 pieces unpacked in 14 ms, 0 rows indexed in 0 ms
+23:17:40.576 settlement tile_c54_48: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.581 settlement tile_c55_48: 1 pieces unpacked in 11 ms, 0 rows indexed in 0 ms
+23:17:40.584 settlement tile_c53_47: 2 pieces unpacked in 21 ms, 0 rows indexed in 0 ms
+23:17:40.585 settlement tile_c54_47: 2 pieces unpacked in 20 ms, 0 rows indexed in 0 ms
+23:17:40.597 settlement tile_c52_49: 4 pieces unpacked in 37 ms, 0 rows indexed in 0 ms
+23:17:40.662 wilderness: 673 sites (1 beacon, 131 campground, 22 fort, 18 hermitage, 59 inn, 100 landmark, 11 mill, 37 relay_post, 60 ruin, 56 shieling, 3 toll, 43 tower, 14 trading_post, 118 working_site)
+23:17:40.872 settlement hideout_forest_18: 35 pieces unpacked in 507 ms, 571 rows indexed in 4 ms
+23:17:40.887 settlement hideout_forest_17: 38 pieces unpacked in 525 ms, 571 rows indexed in 1 ms
+23:17:40.902 alive: 104834 native spots in 495 settlements; 5741 work spots
+23:17:40.931 wildlife: deer -> cwe_deer_standin (stand-in (no cwe_deer mesh yet))
+23:17:40.937 wildlife: 3 deer (stand-in) for cell 98_99 at (25217,25480)
+23:17:40.978 roads: signposts -- post bd_pole_3m found, board shop_sign__a found
+23:17:41.027 orders: the player commands their team (8 formations)
+23:17:41.223 orders: the order bar is up in the world (the native battle order keys)
+23:17:41.297 pacing: on -- time scale 0.0286 (50 m a map unit): a 100-man foot party walks 1.40 m/s, mounted (+30%) 1.82 m/s; a campaign day lasts 46.6 min; waits run at 1 x the map's fast-forward (a day in 20 s)
+23:17:41.309 campaign: Summer 1, 1084, 0 ticks, 1398 active parties; frame 78818.7 ms (wall clock), campaign real tick 0.0 + tick 0.0 + AI 0.0 ms per frame; sun set 0x; worst frame 0 ms, 0 over 50 ms, 0 over 100 ms; gen2 GCs so far 39; occluder rebuilds 0; world systems (ms per frame): WildlifeLogic 35.93 (worst 36), PartyPresence 32.72 (worst 33), WaterStreamer 17.58 (worst 18), InteriorLoader 16.50 (worst 16), NativeSettlementLoader 15.90 (worst 16), TerrainRing 15.76 (worst 16), HideoutPresence 13.97 (worst 14), RaidPresence 9.44 (worst 9), Townsfolk 8.24 (worst 8), BakedSiegeNav 7.30 (worst 7), Ambushes 6.83 (worst 7), PortalDoors 6.74 (worst 7), FloraStream 4.55 (worst 5), PartyMirror 3.92 (worst 4), CampaignAssault 3.65 (worst 4), ReachabilityGuard 3.42 (worst 3), RoadStreamer 3.18 (worst 3), CampaignSiegeSync 2.32 (worst 2), SiegeTransition 2.29 (worst 2), TickGate 1.38 (worst 1); streaming governor headroom 1.0 ms: Settlements 3.86, Flora 0.00, Terrain 0.00, Water 1.57, Roads 0.00, Interiors 14.97; 0 forced starts
+23:17:41.312 render: camera near 0.10 far 12500 fov 1.59 at (25435, 25470, 61); time of day 3.1 (day True), flora instances 0, water strength 10.00, scene cwe_naval_full, mission mode StartUp
+23:17:41.312 scene physics flags: +0xCA 1, +0xCB 0, +0x2D9A 1
+23:17:41.316 preload: 230 new items queued from parties within 2500 m (35 troop types seen)
+23:17:41.337 settlement hideout_forest_16: 94 pieces unpacked in 972 ms, 931 rows indexed in 5 ms
+23:17:41.338 settlement castle_village_EN9_1: 95 pieces unpacked in 979 ms, 464 rows indexed in 1 ms
+23:17:41.383 settlement castle_village_S3_1: 98 pieces unpacked in 1018 ms, 696 rows indexed in 6 ms
+23:17:41.583 settlement castle_village_EN9_2: 115 pieces unpacked in 1222 ms, 881 rows indexed in 3 ms
+23:17:41.647 settlement castle_village_EW8_2: 120 pieces unpacked in 1265 ms, 662 rows indexed in 23 ms
+23:17:41.685 settlement village_EN1_2: 129 pieces unpacked in 1319 ms, 977 rows indexed in 7 ms
+23:17:41.714 settlement village_EN1_3: 134 pieces unpacked in 1341 ms, 675 rows indexed in 14 ms
+23:17:41.765 settlement castle_S2: 148 pieces unpacked in 1404 ms, 996 rows indexed in 1 ms
+23:17:41.875 settlement castle_village_S2_2: 174 pieces unpacked in 1513 ms, 1232 rows indexed in 2 ms
+23:17:41.886 settlement castle_S3: 176 pieces unpacked in 1521 ms, 1810 rows indexed in 5 ms
+23:17:41.934 custom assets: cwe_inn_vlandia built: 2588 triangles in 8 meshes (materials interior_wood_a, crude_iron, plank_c_trunk, plank_b2, stucco_9, stone_wall_2a_noparallax, stone_wall_new_b, thatched_roof_b), LODs 2588/1892/584/264 triangles, collision 180 triangles
+23:17:41.934 custom assets: ray down onto cwe_inn_vlandia: hit at z 66.0 (9.5 m above its base; terrain 57.0)
+23:17:41.934 custom assets: path across cwe_inn_vlandia along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 811814 id 0
+23:17:41.934 custom assets: path across cwe_inn_vlandia along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 811814 id 0
+23:17:41.941 settlement tile_c49_49: loading 1 pieces (325 m away; private 15804 MB)
+23:17:41.946 settlement village_EN1_1: 190 pieces unpacked in 1583 ms, 998 rows indexed in 4 ms
+23:17:41.959 settlement tile_c49_49: scratch scene dropped in 1 ms
+23:17:41.962 settlement tile_c49_49: collision check -- 0 of 1 rays hit a streamed entity, 1 bare ground, 0 nothing
+23:17:41.967 settlement castle_EW8: 197 pieces unpacked in 1606 ms, 1021 rows indexed in 2 ms
+23:17:41.968 settlement tile_c49_49: in the world (private 15804 MB, occlusion blocks freed 0) -- 1 pieces, 11 ms of loading in all (read 7, copy 2, adopt 2), worst piece 11 ms = cwe_naval_full__tile_c49_49__0000 (7 ms read, 4 ms copy+adopt), 0 gates; 0 frames skipped as slow so far; fades: 29 running, 29 started, 0 finished, 57 alpha calls (1.00 s, steps 4, standins,water,roads)
+23:17:41.969 world health: World ready: 112 world systems running, nothing stopped. Running: Ambushes, ArenaPocket, ArenaPractice, ArmyPreload, AtmosphereDirector, BaggageTrain, BakedSiegeNav, Banter, BattleFatigue, BattleSites, BattleViewGate, BreachPlanner, CampaignAssault, CampaignSiegeSync, CampaignTicker, CampRest, CaptivityPresence, CellStreamer, CombatHudView, Contests, Crier, CurfewGates, CustomAssets, Dogs, Executions, FastHorse, Fishing, FistFights, FlickerAb, FloraStream, FrameGovernor, GateTraffic, Gathering, GroundPlates, Guide, Happenings, Harbour, HeraldryLogic, HideoutBoss, HideoutPresence, HideoutRaid, HolyDayLife, HorseWind, InteractionHub, InteriorLoader, LawLogic, LootField, LordsHallFight, MarketLook, MudWorld, NativeSettlementLoader, NoticeBoards, OpenWorldBattles, OpenWorldCampaignContext, OpenWorldConversations, OpenWorldFlee, OpenWorldMenuView, OpenWorldPlayer, Parley, PartyHail, PartyMirror, PartyOrders, PartyPacks, PartyPresence, PhysicalIncidents, Places, PlayerCamp, PlaytestSnap, PocketDuel, PocketTournament, PortalDoors, QuestScenes, RaidFlames, RaidPresence, ReachabilityGuard, RealmBridges, RoadMountCap, RoadStreamer, RoomLife, RoutineDirector, Scouts, SettlementPeople, SettlementPresence, ShoreDressing, SiegeTransition, Signposts, SimulationView, SingleOrders, StallBarks, StreamFade, TavernExtras, TavernLife, TerrainRing, TickGate, Torches, TownDecor, TownEvents, TownLights, TownScars, Townsfolk, VillageScars, WaterStreamer, WeatherDirector, WildernessLife, WildlifeLogic, WorkLife, WorldAlleys, WorldFightHandler, WorldHealth, WorldMapView, WorldMusicDirector, WorldPrisonBreak
+23:17:41.975 settlement castle_village_B8_2: 200 pieces unpacked in 1609 ms, 631 rows indexed in 6 ms
+23:17:41.981 settlement village_B4_4: 200 pieces unpacked in 1617 ms, 662 rows indexed in 3 ms
+23:17:42.007 settlement castle_village_B8_1: 210 pieces unpacked in 1645 ms, 661 rows indexed in 2 ms
+23:17:42.019 interiors: empire_dungeon_stealth: 252 pieces unpacked in 1686 ms
+23:17:42.033 long frame 723 ms: GCs in it gen0 13, gen1 4, gen2 1; managed heap 388 MB; world systems in it: PartyPresence 52 ms, NativeSettlementLoader 50 ms (2 GCs), WildlifeLogic 42 ms (1 GCs), CampaignTicker 25 ms, WaterStreamer 18 ms (1 GCs)
+23:17:42.247 settlement castle_B8: 291 pieces unpacked in 1879 ms, 2212 rows indexed in 10 ms
+23:17:42.290 settlement castle_EN9: 327 pieces unpacked in 1921 ms, 1747 rows indexed in 11 ms
+23:17:42.321 settlement castle_EN3: 336 pieces unpacked in 1931 ms, 2758 rows indexed in 31 ms
+23:17:42.457 settlement town_EN1: 574 pieces unpacked in 2086 ms, 4199 rows indexed in 12 ms
+23:17:42.682 custom assets: cwe_watchtower_vlandia built: 2688 triangles in 5 meshes (materials interior_wood_a, crude_iron, plank_b2, stone_wall_2a_noparallax, thatched_roof_b), LODs 2688/2148/540/172 triangles, collision 120 triangles
+23:17:42.682 custom assets: ray down onto cwe_watchtower_vlandia: hit at z 69.8 (12.3 m above its base; terrain 57.9)
+23:17:42.682 custom assets: path across cwe_watchtower_vlandia along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: none
+23:17:42.682 custom assets: path across cwe_watchtower_vlandia along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: none
+23:17:42.691 settlement town_EN1: loading 574 pieces (144 m away; private 15885 MB)
+23:17:42.741 long frame 717 ms: GCs in it gen0 11, gen1 4, gen2 1; managed heap 387 MB; world systems in it: PartyPresence 46 ms, CampaignTicker 37 ms, NativeSettlementLoader 12 ms, ArmyPreload 2 ms, WildlifeLogic 0 ms
+23:17:42.820 custom assets: cwe_watchtower_battania built: 380 triangles in 4 meshes (materials interior_wood_a, natural_stone_wall_noparallax, moss_b_mat, thatched_roof), LODs 380/352/228/228 triangles, collision 12 triangles
+23:17:42.821 custom assets: ray down onto cwe_watchtower_battania: hit at z 69.7 (9.0 m above its base; terrain 61.3)
+23:17:42.821 custom assets: path across cwe_watchtower_battania along (1,0): 23.2 m for 18.0 m straight; navmesh under its centre: none
+23:17:42.821 custom assets: path across cwe_watchtower_battania along (0,1): 24.3 m for 18.0 m straight; navmesh under its centre: none
+23:17:42.968 custom assets: cwe_fence_palisade built: 696 triangles in 3 meshes (materials interior_wood_a, plank_c_trunk, plank_b2), LODs 696/472/12/12 triangles, collision 12 triangles
+23:17:43.022 custom assets: cwe_gate_tower built: 316 triangles in 3 meshes (materials interior_wood_a, plank_c_trunk, plank_b2), LODs 316/316/196/112 triangles, collision 48 triangles
+23:17:43.022 custom assets: ray down onto cwe_gate_tower: hit at z 69.1 (7.9 m above its base; terrain 61.6)
+23:17:43.022 custom assets: path across cwe_gate_tower along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 5220557 id 0
+23:17:43.022 custom assets: path across cwe_gate_tower along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 5220557 id 0
+23:17:43.046 parties: Manteos' Party shown with 6 men (6 spawned so far), 535 m from the player, camera 542 m from the last one
+23:17:43.339 custom assets: cwe_inn_battania built: 1360 triangles in 5 meshes (materials interior_wood_a, natural_stone_wall_noparallax, moss_b_mat, thatched_roof, battania_walls_inside), LODs 1360/1360/724/680 triangles, collision 336 triangles
+23:17:43.339 custom assets: ray down onto cwe_inn_battania: hit at z 91.5 (5.0 m above its base; terrain 86.7)
+23:17:43.339 custom assets: path across cwe_inn_battania along (1,0): 36.3 m for 18.0 m straight; navmesh under its centre: none
+23:17:43.339 custom assets: path across cwe_inn_battania along (0,1): 33.9 m for 18.0 m straight; navmesh under its centre: none
+23:17:43.376 custom assets: cwe_fence_hitching built: 120 triangles in 3 meshes (materials interior_wood_a, crude_iron, plank_c_trunk), LODs 120/36/36/36 triangles, collision 12 triangles
+23:17:43.388 parties: Looters shown with 3 men (3 spawned so far), 587 m from the player, camera 587 m from the last one
+23:17:43.445 custom assets: cwe_idol_sturgia built: 300 triangles in 5 meshes (materials interior_wood_a, plank_c_trunk, roof_wood_nord_a, wood_nord_detail_a, rock_1_plain), LODs 300/252/92/36 triangles, collision 12 triangles
+23:17:43.445 custom assets: ray down onto cwe_idol_sturgia: hit at z 78.7 (0.4 m above its base; terrain 78.7)
+23:17:43.445 custom assets: path across cwe_idol_sturgia along (1,0): 18.0 m for 18.0 m straight; navmesh under its centre: face 879947 id 0
+23:17:43.445 custom assets: path across cwe_idol_sturgia along (0,1): 18.0 m for 18.0 m straight; navmesh under its centre: face 879947 id 0
+23:17:43.453 parties: Looters shown with 3 men (3 spawned so far), 662 m from the player, camera 663 m from the last one
+23:17:43.647 custom assets: cwe_watermill_empire built: 836 triangles in 8 meshes (materials interior_wood_a, empire_wall_a, crude_iron, plank_b2, stone_wall_2a_noparallax, stone_wall_new_b, roman_roof, water_plane_dirty), LODs 836/632/136/124 triangles, collision 36 triangles
+23:17:43.647 custom assets: ray down onto cwe_watermill_empire: hit at z 80.2 (5.5 m above its base; terrain 75.3)
+23:17:43.647 custom assets: path across cwe_watermill_empire along (1,0): 22.6 m for 18.0 m straight; navmesh under its centre: none
+23:17:43.647 custom assets: path across cwe_watermill_empire along (0,1): 22.4 m for 18.0 m straight; navmesh under its centre: none
+23:17:43.723 custom assets: cwe_watchtower_empire built: 424 triangles in 6 meshes (materials interior_wood_a, empire_wall_brick, plank_b2, stone_wall_2a_noparallax, stone_wall_new_b, roman_roof), LODs 424/424/112/52 triangles, collision 24 triangles
+23:17:43.866 custom assets: cwe_trading_post built: 1024 triangles in 9 meshes (materials awning_cloth_a, interior_wood_a, bd_fabric_a, fence_old_b, crude_iron, plank_c_trunk, plank_b2, ship_ropes_a, thatched_roof_b), LODs 1024/760/616/68 triangles, collision 48 triangles
+23:17:43.902 custom assets: cwe_milestone_empire built: 168 triangles in 2 meshes (materials empire_wall_a, stone_wall_new_b), LODs 168/168/64/64 triangles, collision 12 triangles
+23:17:44.027 atmosphere director: 16 skybox keyframes pre-warmed, one a frame
+23:17:44.048 weather: the scene starts with Clear 0.00
+23:17:44.203 settlements: 0 gates set to their settlement's state after mission start
+23:17:44.211 alive: work life on -- Summer, day 1, 9.0 h
+23:17:44.232 alive: 234 countryside work sites (46 fold, 12 salt, 27 horses, 19 mine, 36 fish, 16 lumber, 16 charcoal, 16 vines, 20 olive, 17 clay, 9 hunters)
+23:17:44.886 terrain ring: node 7,7 fine -- node 7,7 -> level 12 (physics 11): 65.8 + 10.8 (commit 0.1, image 10.0) + 0.0 + 102.2 + 0.0 ms over 5 frames; ground check: max 0.06 m, mean 0.02 m off the given heights at 25 points; given 35.9..198.5; terrain range -101.20..317.21 (+0x154 raw C2CA6666); node level 12 V 4097 image 4097x4097 fmt 13; record level 11 V 2049 quad 1.590 min -101.20 max 317.21 hf1 40951D937A0 hf2 40951D93520
+23:17:45.342 wildlife: hare -> cwe_hare (our own mesh)
+23:17:45.342 wildlife: 1 hare for cell 98_100 at (25187,25764)
+23:17:45.342 wildlife: 2 hare for cell 100_98 at (25772,25241)

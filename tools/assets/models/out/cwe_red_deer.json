@@ -1,0 +1,23 @@
+{
+ "name": "cwe_red_deer",
+ "skeleton": "horse_skeleton",
+ "bones": 32,
+ "lod_triangles": [
+  4442,
+  1776,
+  532,
+  332
+ ],
+ "weights": "nearest two bone segments, inverse distance^4 (deterministic)",
+ "unweighted_vertices": 0,
+ "head_bone": "horse_head",
+ "bone_axes": {
+  "blender_y": "+s",
+  "blender_z": "u",
+  "votes": {
+   "+f": 1,
+   "+s": 27,
+   "-s": 3
+  }
+ }
+}

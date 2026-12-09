@@ -1,0 +1,24 @@
+{
+ "name": "cwe_grey_wolf",
+ "skeleton": "dog_skeleton",
+ "bones": 52,
+ "lod_triangles": [
+  2818,
+  1126,
+  337,
+  84
+ ],
+ "weights": "nearest two bone segments, inverse distance^4 (deterministic)",
+ "unweighted_vertices": 0,
+ "head_bone": "Rig_Head",
+ "bone_axes": {
+  "blender_y": "+s",
+  "blender_z": "u",
+  "votes": {
+   "+s": 41,
+   "-s": 3,
+   "+u": 2,
+   "-u": 2
+  }
+ }
+}

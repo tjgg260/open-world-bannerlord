@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Run once, to create the Workshop item (it prints the new item id; put it in WorkshopUpdate.xml.template):
+     "<game>\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.SteamWorkshop.exe" WorkshopCreate.xml
+     Steam must be running and logged in as the publishing account. See DISTRIBUTION.md. -->
+<Tasks>
+  <CreateItem/>
+</Tasks>

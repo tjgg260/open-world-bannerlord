@@ -1,0 +1,12 @@
+# The decal materials the mod makes at run time (R-132 P6, 11-30, after D079): each a copy of a base material (a settings key) with
+# its own textures and flags, laid by a C# file behind a switch. P6 judges each recipe the world would draw; test_decals.py fails
+# when a C# file makes a copy of the deferred decal material (BattleSettings.GroundPlatesMaterial or "deferred_decal") with no row.
+# Columns:
+#   id, cs (the file under CalradiaWorldEngine/src), switch (its settings key), base (the settings key of the base material),
+#   textures: 'table:<file pattern with {world}>:<column>' (a world table's texture names, in the packages),
+#             'files:<file pattern with {world}>' (the module's own image files), or 'procedural' (made in code: not read offline),
+#   blend (the settings key of its MBAlphaBlendMode, '-' = the base's), alpha_test (the settings key, '-' = none),
+#   status: proven / bad / unverified (a class not proven by a game crop), evidence
+road_ruts	Gameplay/World/RoadRuts.cs	road_ruts	ground_plates_material	table:road_ruts_{world}.tsv:6	road_ruts_blend_mode	road_ruts_alpha_test	bad	D079: bright wooden planks and black rectangles on every road (vc10 run 20261127_153159 with the base blend; vc11 run 20261127_183644 with blend 10 and alpha test 0.08): road_mud_02_decal_d is a whole-carriageway strip, puddles_d an atlas
+ground_plates	Gameplay/World/GroundPlates.cs	ground_plates	ground_plates_material	files:ground_plates_{world}.tsv	-	-	unverified	built 10-2x, off; no game crop of a plate on the valley worlds
+party_tracks	Gameplay/Realm/PartyTracks.cs	party_tracks	ground_plates_material	procedural	-	-	unverified	shipped on in 0.1 (hoof and foot prints made in code); no game crop proves the class

@@ -1,0 +1,8 @@
+far stand-ins: 60 trimmed (no bodies; 0 collision-only or clutter entities left out)
+build cache stream_pieces: 0 reused, 71 built
+road decals streamed: 33224 of 33224 decals -> 1039 pieces in the packs of 69 settlements; 0 left baked, 0 to units of their own (beyond 2000 m of any settlement)
+battle tiles and countryside units streamed: 331 units, 28957 entities -> packs of their own (tile_<k>, tile_c<ix>_<iy>)
+water planes streamed: 35 planes (0 tilted sheets) -> water_planes_cwe_naval_rm89e1.tsv
+far shells: 38 towns and castles, 468 chunks (13469 xml entities)
+prewarm scene: 2867 distinct resource entities
+settlements streamed: 71 groups -> 15921 piece scenes (~12 xml entities each) in 402 pack files, world scene xml 65 -> 1 MB

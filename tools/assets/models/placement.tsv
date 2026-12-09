@@ -1,0 +1,298 @@
+kind	culture	template	piece	asset	dx	dy	dyaw_deg	flags
+inn	vlandia	coaching_inn	1	cwe_inn_vlandia	0.0	0.0	0.0	
+inn	empire	mansio	1	cwe_inn_empire	0.0	0.0	0.0	
+inn	sturgia	posting_house	1	cwe_inn_sturgia	0.0	0.0	0.0	
+inn	battania	hall_inn	1	cwe_inn_battania	0.0	0.0	0.0	
+inn	khuzait	yam_station	1	cwe_inn_khuzait	0.0	0.0	0.0	
+inn	vlandia	coaching_inn	2	cwe_fence_hitching	-9.5	-13.5	0.0	nonav
+inn	empire	mansio	2	cwe_fence_hitching	5.0	-10.5	0.0	nonav
+inn	sturgia	posting_house	2	cwe_fence_hitching	-5.0	-18.0	0.0	nonav
+inn	battania	hall_inn	2	cwe_fence_hitching	-6.0	-19.5	0.0	nonav
+inn	khuzait	yam_station	2	cwe_signpost	7.0	-14.0	0.0	nonav
+relay_post	vlandia	alehouse	1	cwe_alehouse_vlandia	0.0	0.0	0.0	
+relay_post	empire	mutatio	1	cwe_relay_empire	0.0	0.0	0.0	
+relay_post	aserai	well_station	1	cwe_well_station_aserai	0.0	0.0	0.0	
+relay_post	khuzait	minor_yam	1	cwe_tent_khuzait	0.0	0.0	0.0	
+relay_post	khuzait	minor_yam	2	cwe_fence_hitching	6.0	-5.0	0.0	nonav
+relay_post	khuzait	minor_yam	3	cwe_fence_hitching	10.0	-5.0	0.0	nonav
+trading_post	empire	customs_post	1	cwe_trading_post	0.0	0.0	0.0	
+trading_post	vlandia	fairground	1	cwe_trading_post	0.0	0.0	0.0	
+trading_post	sturgia	pogost	1	cwe_trading_post	0.0	0.0	0.0	
+trading_post	nord	beach_market	1	cwe_trading_post	0.0	0.0	0.0	
+trading_post	battania	border_market	1	cwe_trading_post	0.0	0.0	0.0	
+trading_post	khuzait	steppe_market	1	cwe_trading_post	0.0	0.0	0.0	
+trading_post	aserai	oasis_market	1	cwe_trading_post	0.0	0.0	0.0	
+trading_post	khuzait	steppe_market	2	cwe_tent_khuzait	-16.0	6.0	0.0	
+trading_post	khuzait	steppe_market	3	cwe_tent_khuzait	-16.0	-3.0	0.0	
+trading_post	aserai	oasis_market	2	cwe_tent_aserai	-16.0	4.0	11.46	
+tower	empire	burgus_tower	1	cwe_watchtower_empire	0.0	0.0	0.0	
+tower	vlandia	timber_tower_mound	1	cwe_watchtower_vlandia	0.0	0.0	0.0	
+tower	battania	crag_tower	1	cwe_watchtower_battania	0.0	0.0	0.0	
+tower	sturgia	timber_tower	1	cwe_watchtower_sturgia	0.0	0.0	0.0	
+tower	nord	shore_tower	1	cwe_watchtower_nord	0.0	0.0	0.0	
+tower	aserai	ribat_tower	1	cwe_watchtower_empire	0.0	0.0	0.0	
+tower	khuzait	wooden_lookout	1	cwe_watchtower_khuzait	0.0	0.0	0.0	
+beacon	empire	fire_tower	1	cwe_watchtower_empire	0.0	0.0	0.0	
+beacon	aserai	tower_fire	1	cwe_watchtower_empire	0.0	0.0	0.0	
+beacon	battania	hill_fire	1	cwe_beacon_pyre	0.0	0.0	0.0	
+beacon	nord	vardha	1	cwe_beacon_varda	0.0	0.0	0.0	
+beacon	*	*	1	cwe_beacon_pyre	0.0	0.0	0.0	
+fort	vlandia	motte_and_bailey	1	cwe_motte	0.0	0.0	0.0	
+fort	vlandia	motte_and_bailey	2	cwe_timber_keep	0	0	0.0	dz=5
+fort	vlandia	motte_and_bailey	3	cwe_fence_palisade	21.911	1.972	95.14	nonav
+fort	vlandia	motte_and_bailey	4	cwe_fence_palisade	21.207	5.853	105.43	nonav
+fort	vlandia	motte_and_bailey	5	cwe_fence_palisade	19.821	9.545	115.71	nonav
+fort	vlandia	motte_and_bailey	6	cwe_fence_palisade	17.798	12.931	126.0	nonav
+fort	vlandia	motte_and_bailey	7	cwe_fence_palisade	15.203	15.901	136.29	nonav
+fort	vlandia	motte_and_bailey	8	cwe_fence_palisade	12.12	18.361	146.57	nonav
+fort	vlandia	motte_and_bailey	9	cwe_fence_palisade	8.647	20.23	156.86	nonav
+fort	vlandia	motte_and_bailey	10	cwe_fence_palisade	4.895	21.448	167.14	nonav
+fort	vlandia	motte_and_bailey	11	cwe_fence_palisade	0.987	21.978	177.43	nonav
+fort	vlandia	motte_and_bailey	12	cwe_fence_palisade	-2.953	21.801	187.71	nonav
+fort	vlandia	motte_and_bailey	13	cwe_fence_palisade	-6.798	20.923	198.0	nonav
+fort	vlandia	motte_and_bailey	14	cwe_fence_palisade	-10.425	19.373	208.29	nonav
+fort	vlandia	motte_and_bailey	15	cwe_fence_palisade	-13.717	17.2	218.57	nonav
+fort	vlandia	motte_and_bailey	16	cwe_fence_palisade	-16.568	14.475	228.86	nonav
+fort	vlandia	motte_and_bailey	17	cwe_fence_palisade	-18.886	11.284	239.14	nonav
+fort	vlandia	motte_and_bailey	18	cwe_fence_palisade	-20.597	7.73	249.43	nonav
+fort	vlandia	motte_and_bailey	19	cwe_fence_palisade	-21.646	3.928	259.71	nonav
+fort	vlandia	motte_and_bailey	20	cwe_fence_palisade	-22.0	0.0	270.0	nonav
+fort	vlandia	motte_and_bailey	21	cwe_fence_palisade	-21.646	-3.928	280.29	nonav
+fort	vlandia	motte_and_bailey	22	cwe_fence_palisade	-20.597	-7.73	290.57	nonav
+fort	vlandia	motte_and_bailey	23	cwe_fence_palisade	-18.886	-11.284	300.86	nonav
+fort	vlandia	motte_and_bailey	24	cwe_fence_palisade	-16.568	-14.475	311.14	nonav
+fort	vlandia	motte_and_bailey	25	cwe_fence_palisade	-13.717	-17.2	321.43	nonav
+fort	vlandia	motte_and_bailey	26	cwe_fence_palisade	-10.425	-19.373	331.71	nonav
+fort	vlandia	motte_and_bailey	27	cwe_fence_palisade	-6.798	-20.923	342.0	nonav
+fort	vlandia	motte_and_bailey	28	cwe_fence_palisade	8.647	-20.23	383.14	nonav
+fort	vlandia	motte_and_bailey	29	cwe_fence_palisade	12.12	-18.361	393.43	nonav
+fort	vlandia	motte_and_bailey	30	cwe_fence_palisade	15.203	-15.901	403.71	nonav
+fort	vlandia	motte_and_bailey	31	cwe_fence_palisade	17.798	-12.931	414.0	nonav
+fort	vlandia	motte_and_bailey	32	cwe_fence_palisade	19.821	-9.545	424.29	nonav
+fort	vlandia	motte_and_bailey	33	cwe_fence_palisade	21.207	-5.853	434.57	nonav
+fort	vlandia	motte_and_bailey	34	cwe_fence_palisade	21.911	-1.972	444.86	nonav
+fort	vlandia	motte_and_bailey	35	cwe_gate_tower	0	-22.0	0.0	nonav
+fort	sturgia	log_fort	1	cwe_timber_keep	0	4.0	0.0	
+fort	sturgia	log_fort	2	cwe_fence_palisade	17.887	2.015	96.43	nonav
+fort	sturgia	log_fort	3	cwe_fence_palisade	16.99	5.945	109.29	nonav
+fort	sturgia	log_fort	4	cwe_fence_palisade	15.241	9.577	122.14	nonav
+fort	sturgia	log_fort	5	cwe_fence_palisade	12.728	12.728	135.0	nonav
+fort	sturgia	log_fort	6	cwe_fence_palisade	9.577	15.241	147.86	nonav
+fort	sturgia	log_fort	7	cwe_fence_palisade	5.945	16.99	160.71	nonav
+fort	sturgia	log_fort	8	cwe_fence_palisade	2.015	17.887	173.57	nonav
+fort	sturgia	log_fort	9	cwe_fence_palisade	-2.015	17.887	186.43	nonav
+fort	sturgia	log_fort	10	cwe_fence_palisade	-5.945	16.99	199.29	nonav
+fort	sturgia	log_fort	11	cwe_fence_palisade	-9.577	15.241	212.14	nonav
+fort	sturgia	log_fort	12	cwe_fence_palisade	-12.728	12.728	225.0	nonav
+fort	sturgia	log_fort	13	cwe_fence_palisade	-15.241	9.577	237.86	nonav
+fort	sturgia	log_fort	14	cwe_fence_palisade	-16.99	5.945	250.71	nonav
+fort	sturgia	log_fort	15	cwe_fence_palisade	-17.887	2.015	263.57	nonav
+fort	sturgia	log_fort	16	cwe_fence_palisade	-17.887	-2.015	276.43	nonav
+fort	sturgia	log_fort	17	cwe_fence_palisade	-16.99	-5.945	289.29	nonav
+fort	sturgia	log_fort	18	cwe_fence_palisade	-15.241	-9.577	302.14	nonav
+fort	sturgia	log_fort	19	cwe_fence_palisade	-12.728	-12.728	315.0	nonav
+fort	sturgia	log_fort	20	cwe_fence_palisade	-9.577	-15.241	327.86	nonav
+fort	sturgia	log_fort	21	cwe_fence_palisade	-5.945	-16.99	340.71	nonav
+fort	sturgia	log_fort	22	cwe_fence_palisade	5.945	-16.99	379.29	nonav
+fort	sturgia	log_fort	23	cwe_fence_palisade	9.577	-15.241	392.14	nonav
+fort	sturgia	log_fort	24	cwe_fence_palisade	12.728	-12.728	405.0	nonav
+fort	sturgia	log_fort	25	cwe_fence_palisade	15.241	-9.577	417.86	nonav
+fort	sturgia	log_fort	26	cwe_fence_palisade	16.99	-5.945	430.71	nonav
+fort	sturgia	log_fort	27	cwe_fence_palisade	17.887	-2.015	443.57	nonav
+fort	sturgia	log_fort	28	cwe_gate_tower	0	-18.0	0.0	nonav
+fort	nord	ring_fort	1	cwe_timber_keep	0	4.0	0.0	
+fort	nord	ring_fort	2	cwe_fence_palisade	19.897	2.023	95.81	nonav
+fort	nord	ring_fort	3	cwe_fence_palisade	19.083	5.987	107.42	nonav
+fort	nord	ring_fort	4	cwe_fence_palisade	17.487	9.706	119.03	nonav
+fort	nord	ring_fort	5	cwe_fence_palisade	15.175	13.027	130.65	nonav
+fort	nord	ring_fort	6	cwe_fence_palisade	12.242	15.816	142.26	nonav
+fort	nord	ring_fort	7	cwe_fence_palisade	8.808	17.956	153.87	nonav
+fort	nord	ring_fort	8	cwe_fence_palisade	5.013	19.362	165.48	nonav
+fort	nord	ring_fort	9	cwe_fence_palisade	1.013	19.974	177.1	nonav
+fort	nord	ring_fort	10	cwe_fence_palisade	-3.029	19.769	188.71	nonav
+fort	nord	ring_fort	11	cwe_fence_palisade	-6.946	18.755	200.32	nonav
+fort	nord	ring_fort	12	cwe_fence_palisade	-10.579	16.973	211.94	nonav
+fort	nord	ring_fort	13	cwe_fence_palisade	-13.779	14.496	223.55	nonav
+fort	nord	ring_fort	14	cwe_fence_palisade	-16.415	11.425	235.16	nonav
+fort	nord	ring_fort	15	cwe_fence_palisade	-18.379	7.887	246.77	nonav
+fort	nord	ring_fort	16	cwe_fence_palisade	-19.591	4.026	258.39	nonav
+fort	nord	ring_fort	17	cwe_fence_palisade	-20.0	0.0	270.0	nonav
+fort	nord	ring_fort	18	cwe_fence_palisade	-19.591	-4.026	281.61	nonav
+fort	nord	ring_fort	19	cwe_fence_palisade	-18.379	-7.887	293.23	nonav
+fort	nord	ring_fort	20	cwe_fence_palisade	-16.415	-11.425	304.84	nonav
+fort	nord	ring_fort	21	cwe_fence_palisade	-13.779	-14.496	316.45	nonav
+fort	nord	ring_fort	22	cwe_fence_palisade	-10.579	-16.973	328.06	nonav
+fort	nord	ring_fort	23	cwe_fence_palisade	-6.946	-18.755	339.68	nonav
+fort	nord	ring_fort	24	cwe_fence_palisade	8.808	-17.956	386.13	nonav
+fort	nord	ring_fort	25	cwe_fence_palisade	12.242	-15.816	397.74	nonav
+fort	nord	ring_fort	26	cwe_fence_palisade	15.175	-13.027	409.35	nonav
+fort	nord	ring_fort	27	cwe_fence_palisade	17.487	-9.706	420.97	nonav
+fort	nord	ring_fort	28	cwe_fence_palisade	19.083	-5.987	432.58	nonav
+fort	nord	ring_fort	29	cwe_fence_palisade	19.897	-2.023	444.19	nonav
+fort	nord	ring_fort	30	cwe_gate_tower	0	-20.0	0.0	nonav
+fort	empire	burgus_fort	1	cwe_watchtower_empire	0.0	0.0	0.0	
+fort	empire	burgus_fort	2	cwe_fence_palisade	15.874	2.005	97.2	nonav
+fort	empire	burgus_fort	3	cwe_fence_palisade	14.876	5.89	111.6	nonav
+fort	empire	burgus_fort	4	cwe_fence_palisade	12.944	9.405	126.0	nonav
+fort	empire	burgus_fort	5	cwe_fence_palisade	10.199	12.328	140.4	nonav
+fort	empire	burgus_fort	6	cwe_fence_palisade	6.812	14.477	154.8	nonav
+fort	empire	burgus_fort	7	cwe_fence_palisade	2.998	15.717	169.2	nonav
+fort	empire	burgus_fort	8	cwe_fence_palisade	-1.005	15.968	183.6	nonav
+fort	empire	burgus_fort	9	cwe_fence_palisade	-4.944	15.217	198.0	nonav
+fort	empire	burgus_fort	10	cwe_fence_palisade	-8.573	13.509	212.4	nonav
+fort	empire	burgus_fort	11	cwe_fence_palisade	-11.663	10.953	226.8	nonav
+fort	empire	burgus_fort	12	cwe_fence_palisade	-14.021	7.708	241.2	nonav
+fort	empire	burgus_fort	13	cwe_fence_palisade	-15.497	3.979	255.6	nonav
+fort	empire	burgus_fort	14	cwe_fence_palisade	-16.0	0.0	270.0	nonav
+fort	empire	burgus_fort	15	cwe_fence_palisade	-15.497	-3.979	284.4	nonav
+fort	empire	burgus_fort	16	cwe_fence_palisade	-14.021	-7.708	298.8	nonav
+fort	empire	burgus_fort	17	cwe_fence_palisade	-11.663	-10.953	313.2	nonav
+fort	empire	burgus_fort	18	cwe_fence_palisade	-8.573	-13.509	327.6	nonav
+fort	empire	burgus_fort	19	cwe_fence_palisade	-4.944	-15.217	342.0	nonav
+fort	empire	burgus_fort	20	cwe_fence_palisade	6.812	-14.477	385.2	nonav
+fort	empire	burgus_fort	21	cwe_fence_palisade	10.199	-12.328	399.6	nonav
+fort	empire	burgus_fort	22	cwe_fence_palisade	12.944	-9.405	414.0	nonav
+fort	empire	burgus_fort	23	cwe_fence_palisade	14.876	-5.89	428.4	nonav
+fort	empire	burgus_fort	24	cwe_fence_palisade	15.874	-2.005	442.8	nonav
+fort	empire	burgus_fort	25	cwe_gate_tower	0	-16.0	0.0	nonav
+fort	battania	hillfort	1	cwe_watchtower_battania	0.0	0.0	0.0	
+fort	battania	hillfort	2	cwe_fence_palisade	19.897	2.023	95.81	nonav
+fort	battania	hillfort	3	cwe_fence_palisade	19.083	5.987	107.42	nonav
+fort	battania	hillfort	4	cwe_fence_palisade	17.487	9.706	119.03	nonav
+fort	battania	hillfort	5	cwe_fence_palisade	15.175	13.027	130.65	nonav
+fort	battania	hillfort	6	cwe_fence_palisade	12.242	15.816	142.26	nonav
+fort	battania	hillfort	7	cwe_fence_palisade	8.808	17.956	153.87	nonav
+fort	battania	hillfort	8	cwe_fence_palisade	5.013	19.362	165.48	nonav
+fort	battania	hillfort	9	cwe_fence_palisade	1.013	19.974	177.1	nonav
+fort	battania	hillfort	10	cwe_fence_palisade	-3.029	19.769	188.71	nonav
+fort	battania	hillfort	11	cwe_fence_palisade	-6.946	18.755	200.32	nonav
+fort	battania	hillfort	12	cwe_fence_palisade	-10.579	16.973	211.94	nonav
+fort	battania	hillfort	13	cwe_fence_palisade	-13.779	14.496	223.55	nonav
+fort	battania	hillfort	14	cwe_fence_palisade	-16.415	11.425	235.16	nonav
+fort	battania	hillfort	15	cwe_fence_palisade	-18.379	7.887	246.77	nonav
+fort	battania	hillfort	16	cwe_fence_palisade	-19.591	4.026	258.39	nonav
+fort	battania	hillfort	17	cwe_fence_palisade	-20.0	0.0	270.0	nonav
+fort	battania	hillfort	18	cwe_fence_palisade	-19.591	-4.026	281.61	nonav
+fort	battania	hillfort	19	cwe_fence_palisade	-18.379	-7.887	293.23	nonav
+fort	battania	hillfort	20	cwe_fence_palisade	-16.415	-11.425	304.84	nonav
+fort	battania	hillfort	21	cwe_fence_palisade	-13.779	-14.496	316.45	nonav
+fort	battania	hillfort	22	cwe_fence_palisade	-10.579	-16.973	328.06	nonav
+fort	battania	hillfort	23	cwe_fence_palisade	-6.946	-18.755	339.68	nonav
+fort	battania	hillfort	24	cwe_fence_palisade	8.808	-17.956	386.13	nonav
+fort	battania	hillfort	25	cwe_fence_palisade	12.242	-15.816	397.74	nonav
+fort	battania	hillfort	26	cwe_fence_palisade	15.175	-13.027	409.35	nonav
+fort	battania	hillfort	27	cwe_fence_palisade	17.487	-9.706	420.97	nonav
+fort	battania	hillfort	28	cwe_fence_palisade	19.083	-5.987	432.58	nonav
+fort	battania	hillfort	29	cwe_fence_palisade	19.897	-2.023	444.19	nonav
+fort	battania	hillfort	30	cwe_gate_tower	0	-20.0	0.0	nonav
+fort	aserai	ribat	1	cwe_watchtower_empire	0.0	0.0	0.0	
+fort	aserai	ribat	2	cwe_fence_drystone	15.874	2.005	97.2	nonav
+fort	aserai	ribat	3	cwe_fence_drystone	14.876	5.89	111.6	nonav
+fort	aserai	ribat	4	cwe_fence_drystone	12.944	9.405	126.0	nonav
+fort	aserai	ribat	5	cwe_fence_drystone	10.199	12.328	140.4	nonav
+fort	aserai	ribat	6	cwe_fence_drystone	6.812	14.477	154.8	nonav
+fort	aserai	ribat	7	cwe_fence_drystone	2.998	15.717	169.2	nonav
+fort	aserai	ribat	8	cwe_fence_drystone	-1.005	15.968	183.6	nonav
+fort	aserai	ribat	9	cwe_fence_drystone	-4.944	15.217	198.0	nonav
+fort	aserai	ribat	10	cwe_fence_drystone	-8.573	13.509	212.4	nonav
+fort	aserai	ribat	11	cwe_fence_drystone	-11.663	10.953	226.8	nonav
+fort	aserai	ribat	12	cwe_fence_drystone	-14.021	7.708	241.2	nonav
+fort	aserai	ribat	13	cwe_fence_drystone	-15.497	3.979	255.6	nonav
+fort	aserai	ribat	14	cwe_fence_drystone	-16.0	0.0	270.0	nonav
+fort	aserai	ribat	15	cwe_fence_drystone	-15.497	-3.979	284.4	nonav
+fort	aserai	ribat	16	cwe_fence_drystone	-14.021	-7.708	298.8	nonav
+fort	aserai	ribat	17	cwe_fence_drystone	-11.663	-10.953	313.2	nonav
+fort	aserai	ribat	18	cwe_fence_drystone	-8.573	-13.509	327.6	nonav
+fort	aserai	ribat	19	cwe_fence_drystone	-4.944	-15.217	342.0	nonav
+fort	aserai	ribat	20	cwe_fence_drystone	6.812	-14.477	385.2	nonav
+fort	aserai	ribat	21	cwe_fence_drystone	10.199	-12.328	399.6	nonav
+fort	aserai	ribat	22	cwe_fence_drystone	12.944	-9.405	414.0	nonav
+fort	aserai	ribat	23	cwe_fence_drystone	14.876	-5.89	428.4	nonav
+fort	aserai	ribat	24	cwe_fence_drystone	15.874	-2.005	442.8	nonav
+fort	aserai	ribat	25	cwe_gate_tower	0	-16.0	0.0	nonav
+mill	empire	watermill	1	cwe_watermill_empire	0.0	0.0	0.0	
+mill	vlandia	watermill	1	cwe_watermill_vlandia	0.0	0.0	0.0	
+mill	*	watermill	1	cwe_watermill_vlandia	0.0	0.0	0.0	
+mill	vlandia	windmill	1	cwe_windmill_vlandia	0.0	0.0	0.0	
+mill	empire	windmill	1	cwe_windmill_vlandia	0.0	0.0	0.0	
+mill	aserai	animal_mill	1	cwe_animal_mill_aserai	0.0	0.0	0.0	
+mill	sturgia	windmill	1	native:sturgia_windmill_a	0.0	0.0	0.0	
+mill	sturgia	windmill	2	native:sturgia_windmill_fan_a_open	0.0	-2.57	-6.2	nonav,dz=10.88
+working_site	*	logging	1	cwe_charcoal_clamp	0.0	0.0	0.0	
+working_site	*	mine	1	cwe_mine_mouth	0.0	0.0	0.0	
+working_site	*	salt_works	1	cwe_salt_pans	0.0	0.0	0.0	
+working_site	*	olive_press	1	cwe_olive_press	0.0	0.0	0.0	
+toll	empire	*	1	cwe_toll_empire	0.0	0.0	0.0	
+toll	*	*	1	cwe_toll_booth	0.0	0.0	0.0	
+ferry	*	*	1	cwe_ferry_landing	0.0	0.0	0.0	
+ferry	*	*	2	cwe_signpost	-4.0	12.0	0.0	nonav
+landmark	battania	standing_stone	1	cwe_standing_stone_battania	0.0	0.0	0.0	nonav
+landmark	sturgia	wooden_idol	1	cwe_idol_sturgia	0.0	0.0	0.0	nonav
+landmark	nord	rune_stone	1	cwe_runestone_nord	0.0	0.0	0.0	nonav
+landmark	khuzait	ovoo	1	cwe_ovoo_khuzait	0.0	0.0	0.0	nonav
+landmark	vlandia	wayside_cross	1	cwe_wayside_cross_vlandia	0.0	0.0	0.0	nonav
+landmark	empire	old_shrine	1	cwe_chapel_empire	0.0	0.0	0.0	
+hermitage	empire	monastery_cell	1	cwe_chapel_empire	0.0	0.0	0.0	
+hermitage	vlandia	hermitage	1	cwe_chapel_vlandia	0.0	0.0	0.0	
+hermitage	sturgia	skete	1	cwe_chapel_sturgia	0.0	0.0	0.0	
+hermitage	aserai	zawiya	1	cwe_zawiya_aserai	0.0	0.0	0.0	
+hermitage	battania	island_cell	1	cwe_clochan_battania	0.0	0.0	0.0	
+hermitage	vlandia	hermitage	2	cwe_beehives	6.5	3.0	-22.92	nonav
+hermitage	empire	monastery_cell	2	cwe_beehives	6.5	3.0	-22.92	nonav
+hermitage	vlandia	chapel_of_ease	1	cwe_chapel_vlandia	0.0	0.0	0.0	
+hermitage	empire	chapel_of_ease	1	cwe_chapel_empire	0.0	0.0	0.0	
+hermitage	sturgia	chapel_of_ease	1	cwe_chapel_sturgia	0.0	0.0	0.0	
+hermitage	battania	holy_well	1	cwe_holy_well_battania	0.0	0.0	0.0	
+hermitage	khuzait	spirit_shrine	1	cwe_shrine_khuzait	0.0	0.0	0.0	
+hermitage	aserai	qubba	1	cwe_qubba_aserai	0.0	0.0	0.0	
+hermitage	vlandia	parish_church	1	cwe_church_vlandia	0.0	0.0	0.0	
+hermitage	empire	parish_church	1	cwe_church_empire	0.0	0.0	0.0	
+hermitage	sturgia	parish_church	1	cwe_church_sturgia	0.0	0.0	0.0	
+hermitage	nord	parish_church	1	cwe_church_nord	0.0	0.0	0.0	
+hermitage	battania	holy_well	2	cwe_clochan_battania	7.5	3.0	17.19	
+hermitage	vlandia	abbey	1	cwe_monastery_vlandia	0.0	0.0	0.0	
+hermitage	empire	abbey	1	cwe_monastery_empire	0.0	0.0	0.0	
+landmark	empire	bath_house	1	cwe_bath_house_empire	0.0	0.0	0.0	
+tower	*	road_watch	1	cwe_watchtower_a	0.0	0.0	0.0	
+hermitage	aserai	musalla	1	cwe_mosque_aserai	0.0	0.0	0.0	
+hermitage	aserai	musalla	2	cwe_minaret_aserai	19.5	-11.0	0.0	
+milestone	*	*	1	cwe_milestone_empire	0.0	0.0	0.0	nonav
+signpost	*	*	1	cwe_signpost	0.0	0.0	0.0	nonav
+shrine	aserai	*	1	cwe_qubba_aserai	0.0	0.0	0.0	
+campground	vlandia	*	1	cwe_tent_vlandia	7.0	0.0	90.0	nonav
+campground	vlandia	*	2	cwe_tent_vlandia	-3.5	6.062	210.0	nonav
+campground	vlandia	*	3	cwe_tent_pavilion	-3.5	-6.062	330.0	nonav
+campground	vlandia	*	4	cwe_fence_hitching	12.0	-3.0	0.0	nonav
+campground	empire	*	1	cwe_tent_vlandia	7.0	0.0	90.0	nonav
+campground	empire	*	2	cwe_tent_vlandia	-3.5	6.062	210.0	nonav
+campground	empire	*	3	cwe_tent_pavilion	-3.5	-6.062	330.0	nonav
+campground	empire	*	4	cwe_fence_hitching	12.0	-3.0	0.0	nonav
+campground	sturgia	*	1	cwe_tent_sturgia	7.0	0.0	90.0	nonav
+campground	sturgia	*	2	cwe_tent_sturgia	-3.5	6.062	210.0	nonav
+campground	sturgia	*	3	cwe_tent_sturgia	-3.5	-6.062	330.0	nonav
+campground	sturgia	*	4	cwe_fence_hitching	12.0	-3.0	0.0	nonav
+campground	nord	*	1	cwe_tent_sturgia	7.0	0.0	90.0	nonav
+campground	nord	*	2	cwe_tent_sturgia	-7.0	0.0	270.0	nonav
+campground	nord	*	3	cwe_fence_hitching	12.0	-3.0	0.0	nonav
+campground	battania	*	1	cwe_tent_battania	7.0	0.0	90.0	nonav
+campground	battania	*	2	cwe_tent_battania	-3.5	6.062	210.0	nonav
+campground	battania	*	3	cwe_tent_battania	-3.5	-6.062	330.0	nonav
+campground	battania	*	4	cwe_fence_hitching	12.0	-3.0	0.0	nonav
+campground	khuzait	*	1	cwe_tent_khuzait	7.0	0.0	90.0	nonav
+campground	khuzait	*	2	cwe_tent_khuzait	-7.0	0.0	270.0	nonav
+campground	khuzait	*	3	cwe_fence_hitching	12.0	-3.0	0.0	nonav
+campground	aserai	*	1	cwe_tent_aserai	7.0	0.0	90.0	nonav
+campground	aserai	*	2	cwe_tent_aserai	-7.0	0.0	270.0	nonav
+campground	aserai	*	3	cwe_fence_hitching	12.0	-3.0	0.0	nonav
+shieling	khuzait	yurt_camp	1	cwe_tent_khuzait	-5.0	0.0	0.0	nonav
+shieling	khuzait	yurt_camp	2	cwe_tent_khuzait	5.0	0.0	17.19	nonav
+shieling	khuzait	yurt_camp	3	cwe_fence_rail	-6.0	-9.0	0.0	nonav
+shieling	khuzait	yurt_camp	4	cwe_fence_rail	-2.0	-9.0	0.0	nonav
+shieling	khuzait	yurt_camp	5	cwe_fence_rail	2.0	-9.0	0.0	nonav
+shieling	khuzait	yurt_camp	6	cwe_fence_rail	6.0	-9.0	0.0	nonav
+shieling	aserai	bedouin_tents	1	cwe_tent_aserai	-5.0	0.0	0.0	nonav
+shieling	aserai	bedouin_tents	2	cwe_tent_aserai	5.0	0.0	17.19	nonav
+shieling	aserai	bedouin_tents	3	cwe_fence_rail	-6.0	-9.0	0.0	nonav
+shieling	aserai	bedouin_tents	4	cwe_fence_rail	-2.0	-9.0	0.0	nonav
+shieling	aserai	bedouin_tents	5	cwe_fence_rail	2.0	-9.0	0.0	nonav
+shieling	aserai	bedouin_tents	6	cwe_fence_rail	6.0	-9.0	0.0	nonav

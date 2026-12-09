@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calradia World Engine: prosthetics for lasting wounds (src/Gameplay/Combat/LastingWounds.cs, COMBAT.md 7).
+     No native hook, peg leg or eyepatch mesh exists: these borrow native meshes (an arm wrap, wrapped shoes) until
+     new ones are made (the Modding Kit editor's import). -->
+<Items>
+	<Item
+		id="cwe_hook_hand"
+		name="{=!}Iron Hook"
+		mesh="sneak_costume_hand"
+		culture="Culture.neutral_culture"
+		weight="0.6"
+		difficulty="0"
+		appearance="0.2"
+		value="300"
+		Type="HandArmor">
+		<ItemComponent>
+			<Armor
+				arm_armor="2"
+				covers_hands="false"
+				modifier_group="cloth_unarmoured"
+				material_type="Cloth" />
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+	<Item
+		id="cwe_wooden_leg"
+		name="{=!}Wooden Leg"
+		mesh="wrapped_shoes"
+		culture="Culture.neutral_culture"
+		weight="1.5"
+		appearance="0.2"
+		value="200"
+		Type="LegArmor">
+		<ItemComponent>
+			<Armor
+				leg_armor="2"
+				covers_legs="true"
+				modifier_group="cloth_unarmoured"
+				material_type="Cloth" />
+		</ItemComponent>
+		<Flags
+			Civilian="true" />
+	</Item>
+</Items>

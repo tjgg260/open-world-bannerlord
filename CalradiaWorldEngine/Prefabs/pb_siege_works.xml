@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Persistent Bannerlord's siege-works pieces, copied as they are with their names kept (R-136; the Persistent
+     Bannerlord team's permission, 2026-11-29: "take as much as you want"; credit them in releases). Native meshes and
+     native scripts only, no .tpac. Placed bare by SiegeCampVisible (no script callbacks): siege_works_pb_front,
+     siege_works_pb_yard. Source: Persistent Bannerlord 1.8.0, Prefabs/pb_buildable_siege.xml, pb_constructor.xml, pb_deployed_pavise.xml, pb_destructable_structures.xml. -->
+<prefabs>
+	<!-- pb_buildable_siege.xml -->
+	<game_entity name="pb_buildable_earth_baskets" old_prefab_name="" mobility="1">
+		<flags>
+			<flag name="record_to_scene_replay" value="true"/>
+		</flags>
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<scripts>
+			<script name="DestructableComponent">
+				<variables>
+					<variable name="DestructionStates" value="destroyed"/>
+					<variable name="DestroyedByStoneOnly" value="false"/>
+					<variable name="CanBeDestroyedInitially" value="false"/>
+					<variable name="MaxHitPoint" value="2000.000"/>
+					<variable name="DestroyOnAnyHit" value="false"/>
+					<variable name="PassHitOnToParent" value="false"/>
+					<variable name="ReferenceEntityTag" value="reference"/>
+					<variable name="HeavyHitParticlesTag" value=""/>
+					<variable name="HeavyHitParticlesThreshold" value="5.000"/>
+					<variable name="ParticleEffectOnDestroy" value="psys_game_wooden_barricade_destruction"/>
+					<variable name="SoundEffectOnDestroy" value=""/>
+					<variable name="SoundAndParticleEffectHeightOffset" value="0.000"/>
+					<variable name="SoundAndParticleEffectForwardOffset" value="0.000"/>
+					<variable name="BattleSide" value="None"/>
+					<variable name="NavMeshPrefabName" value=""/>
+				</variables>
+			</script>
+		</scripts>
+		<children>
+			<game_entity name="clean" old_prefab_name="" mobility="1">
+				<tags>
+					<tag name="clean"/>
+					<tag name="state_0"/>
+					<tag name="reference"/>
+				</tags>
+				<scripts>
+					<script name="SynchedMissionObject">
+						<variables>
+							<variable name="NavMeshPrefabName" value=""/>
+						</variables>
+					</script>
+				</scripts>
+				<children>
+					<game_entity name="_to_carry_bd_basket_prefab_test" old_prefab_name="" mobility="1">
+						<transform position="-0.409, 0.000, 0.000" rotation_euler="0.000, 0.000, -0.268" scale="1.114, 1.114, 1.114"/>
+						<physics shape="bo_bd_basket_a" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_basket_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="_to_carry_bd_basket_prefab_test" old_prefab_name="" mobility="1">
+						<transform position="0.431, 0.000, -0.020" rotation_euler="0.000, 0.000, -1.122" scale="1.114, 1.114, 1.114"/>
+						<physics shape="bo_bd_basket_a" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_basket_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="_to_carry_bd_basket_prefab_test" old_prefab_name="" mobility="1">
+						<transform position="-1.259, 0.000, 0.000" rotation_euler="0.000, 0.000, 1.373" scale="1.114, 1.114, 1.114"/>
+						<physics shape="bo_bd_basket_a" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_basket_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="foods_flour_pile" old_prefab_name="" mobility="1">
+						<transform position="1.281, 0.000, 0.890" rotation_euler="0.000, 0.000, 0.936" scale="1.564, 1.564, 0.557"/>
+						<components>
+							<meta_mesh_component name="flour_pile">
+								<mesh name="flour_pile" material="ground_earth"/>
+							</meta_mesh_component>
+						</components>
+					</game_entity>
+					<game_entity name="foods_flour_pile" old_prefab_name="" mobility="1">
+						<transform position="0.449, 0.000, 0.890" rotation_euler="0.000, 0.000, 0.000" scale="1.564, 1.564, 0.518"/>
+						<components>
+							<meta_mesh_component name="flour_pile">
+								<mesh name="flour_pile" material="ground_earth"/>
+							</meta_mesh_component>
+						</components>
+					</game_entity>
+					<game_entity name="foods_flour_pile" old_prefab_name="" mobility="1">
+						<transform position="-0.390, 0.000, 0.890" rotation_euler="0.000, 0.000, -1.058" scale="1.564, 1.564, 0.654"/>
+						<components>
+							<meta_mesh_component name="flour_pile">
+								<mesh name="flour_pile" material="ground_earth"/>
+							</meta_mesh_component>
+						</components>
+					</game_entity>
+					<game_entity name="foods_flour_pile" old_prefab_name="" mobility="1">
+						<transform position="-1.254, 0.000, 0.890" rotation_euler="0.000, 0.000, 2.683" scale="1.564, 1.564, 0.654"/>
+						<components>
+							<meta_mesh_component name="flour_pile">
+								<mesh name="flour_pile" material="ground_earth"/>
+							</meta_mesh_component>
+						</components>
+					</game_entity>
+					<game_entity name="_to_carry_bd_basket_prefab_test" old_prefab_name="" mobility="1">
+						<transform position="1.281, 0.000, -0.020" rotation_euler="0.000, 0.000, -2.729" scale="1.114, 1.114, 1.114"/>
+						<physics shape="bo_bd_basket_a" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_basket_a"/>
+						</components>
+					</game_entity>
+				</children>
+			</game_entity>
+			<game_entity name="destroyed" old_prefab_name="" visible="false" mobility="1">
+				<tags>
+					<tag name="state_1"/>
+					<tag name="reference"/>
+				</tags>
+				<scripts>
+					<script name="SynchedMissionObject">
+						<variables>
+							<variable name="NavMeshPrefabName" value=""/>
+						</variables>
+					</script>
+				</scripts>
+				<children>
+					<game_entity name="foods_flour_pile" old_prefab_name="" mobility="1">
+						<transform position="1.124, -0.722, -0.025" rotation_euler="0.000, 0.000, 0.751" scale="3.400, 4.982, 1.892"/>
+						<components>
+							<meta_mesh_component name="flour_pile">
+								<mesh name="flour_pile" material="ground_earth"/>
+							</meta_mesh_component>
+						</components>
+					</game_entity>
+					<game_entity name="_to_carry_bd_basket_prefab_test" old_prefab_name="" mobility="1">
+						<transform position="0.675, -0.224, 0.167" rotation_euler="0.438, 1.521, -0.793" scale="1.114, 1.114, 1.114"/>
+						<physics shape="bo_bd_basket_a" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_basket_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="foods_flour_pile" old_prefab_name="" mobility="1">
+						<transform position="-1.460, -0.037, -0.046" rotation_euler="0.000, 0.000, -1.498" scale="3.400, 4.982, 1.892"/>
+						<components>
+							<meta_mesh_component name="flour_pile">
+								<mesh name="flour_pile" material="ground_earth"/>
+							</meta_mesh_component>
+						</components>
+					</game_entity>
+					<game_entity name="_to_carry_bd_basket_prefab_test" old_prefab_name="" mobility="1">
+						<transform position="-0.531, 0.007, 0.195" rotation_euler="-0.327, 1.618, -3.078" scale="1.114, 1.114, 1.114"/>
+						<physics shape="bo_bd_basket_a" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_basket_a"/>
+						</components>
+					</game_entity>
+				</children>
+			</game_entity>
+		</children>
+	</game_entity>
+	<game_entity name="pb_buildable_earth_sack" old_prefab_name="" mobility="1">
+		<flags>
+			<flag name="record_to_scene_replay" value="true"/>
+		</flags>
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<scripts>
+			<script name="DestructableComponent">
+				<variables>
+					<variable name="DestructionStates" value="destroyed"/>
+					<variable name="DestroyedByStoneOnly" value="false"/>
+					<variable name="CanBeDestroyedInitially" value="false"/>
+					<variable name="MaxHitPoint" value="1400.000"/>
+					<variable name="DestroyOnAnyHit" value="false"/>
+					<variable name="PassHitOnToParent" value="false"/>
+					<variable name="ReferenceEntityTag" value="reference"/>
+					<variable name="HeavyHitParticlesTag" value=""/>
+					<variable name="HeavyHitParticlesThreshold" value="5.000"/>
+					<variable name="ParticleEffectOnDestroy" value="psys_game_wooden_barricade_destruction"/>
+					<variable name="SoundEffectOnDestroy" value=""/>
+					<variable name="SoundAndParticleEffectHeightOffset" value="0.000"/>
+					<variable name="SoundAndParticleEffectForwardOffset" value="0.000"/>
+					<variable name="BattleSide" value="None"/>
+					<variable name="NavMeshPrefabName" value=""/>
+				</variables>
+			</script>
+		</scripts>
+		<children>
+			<game_entity name="clean" old_prefab_name="" mobility="1">
+				<tags>
+					<tag name="clean"/>
+					<tag name="state_0"/>
+					<tag name="reference"/>
+				</tags>
+				<scripts>
+					<script name="SynchedMissionObject">
+						<variables>
+							<variable name="NavMeshPrefabName" value=""/>
+						</variables>
+					</script>
+				</scripts>
+				<children>
+					<game_entity name="bd_sack_c" old_prefab_name="" mobility="1">
+						<transform position="1.128, 0.557, 0.049" rotation_euler="0.020, -0.277, -2.554"/>
+						<physics shape="bo_bd_sack_c" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_c"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_b" old_prefab_name="" mobility="1">
+						<transform position="1.544, -0.144, 0.000" rotation_euler="-0.536, -0.027, 0.638"/>
+						<physics shape="bo_bd_sack_b" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_b"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_c" old_prefab_name="" mobility="1">
+						<transform position="0.222, 0.021, 0.028" rotation_euler="-0.129, 0.399, 0.032"/>
+						<physics shape="bo_bd_sack_c" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_c"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_b" old_prefab_name="" mobility="1">
+						<transform position="-1.639, 0.237, -0.017" rotation_euler="0.722, 0.190, 1.201"/>
+						<physics shape="bo_bd_sack_b" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_b"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_c" old_prefab_name="" mobility="1">
+						<transform position="-0.437, -0.129, -0.109" rotation_euler="0.000, 0.000, -3.018"/>
+						<physics shape="bo_bd_sack_c" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_c"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_a" old_prefab_name="" mobility="1">
+						<transform position="-0.937, 0.076, 0.557" rotation_euler="-1.401, 0.000, -1.571"/>
+						<physics shape="bo_bd_sack_a" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_c" old_prefab_name="" mobility="1">
+						<transform position="0.234, 0.153, 0.806" rotation_euler="0.035, 0.757, 0.219"/>
+						<physics shape="bo_bd_sack_c" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_c"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_c" old_prefab_name="" mobility="1">
+						<transform position="-0.563, 0.084, 0.837" rotation_euler="0.040, 0.102, 2.975"/>
+						<physics shape="bo_bd_sack_c" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_c"/>
+						</components>
+					</game_entity>
+				</children>
+			</game_entity>
+			<game_entity name="destroyed" old_prefab_name="" visible="false" mobility="1">
+				<tags>
+					<tag name="reference"/>
+					<tag name="state_1"/>
+				</tags>
+				<scripts>
+					<script name="SynchedMissionObject">
+						<variables>
+							<variable name="NavMeshPrefabName" value=""/>
+						</variables>
+					</script>
+				</scripts>
+				<children>
+					<game_entity name="bd_sack_c" old_prefab_name="" mobility="1">
+						<transform position="-0.440, -0.130, -0.110" rotation_euler="0.000, 0.000, -3.018"/>
+						<physics shape="bo_bd_sack_c" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_c"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_sack_b" old_prefab_name="" mobility="1">
+						<transform position="1.429, 0.013, 0.399" rotation_euler="-1.475, -2.897, -2.246"/>
+						<physics shape="bo_bd_sack_b" override_material="straw"/>
+						<components>
+							<meta_mesh_component name="bd_sack_b"/>
+						</components>
+					</game_entity>
+					<game_entity name="foods_flour_pile" old_prefab_name="" mobility="1">
+						<transform position="0.560, 0.595, 0.000" rotation_euler="0.000, 0.000, -0.676" scale="3.400, 4.982, 1.892"/>
+						<components>
+							<meta_mesh_component name="flour_pile">
+								<mesh name="flour_pile" material="ground_earth"/>
+							</meta_mesh_component>
+						</components>
+					</game_entity>
+				</children>
+			</game_entity>
+		</children>
+	</game_entity>
+	<!-- pb_constructor.xml -->
+	<game_entity name="pb_buildable_constructor" old_prefab_name="" mobility="1">
+		<flags>
+			<flag name="record_to_scene_replay" value="true"/>
+		</flags>
+		<tags>
+			<tag name="pb_constructable:constructor"/>
+		</tags>
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<scripts>
+			<script name="DestructableComponent">
+				<variables>
+					<variable name="DestructionStates" value=""/>
+					<variable name="DestroyedByStoneOnly" value="false"/>
+					<variable name="CanBeDestroyedInitially" value="false"/>
+					<variable name="MaxHitPoint" value="200.000"/>
+					<variable name="DestroyOnAnyHit" value="false"/>
+					<variable name="PassHitOnToParent" value="false"/>
+					<variable name="ReferenceEntityTag" value=""/>
+					<variable name="HeavyHitParticlesTag" value="light_hit"/>
+					<variable name="HeavyHitParticlesThreshold" value="20.000"/>
+					<variable name="ParticleEffectOnDestroy" value="psys_game_wooden_barricade_destruction"/>
+					<variable name="SoundEffectOnDestroy" value="event:/mission/siege/merlon/wood_destroy"/>
+					<variable name="SoundAndParticleEffectHeightOffset" value="0.600"/>
+					<variable name="SoundAndParticleEffectForwardOffset" value="0.000"/>
+					<variable name="BattleSide" value="None"/>
+					<variable name="NavMeshPrefabName" value=""/>
+				</variables>
+			</script>
+		</scripts>
+		<children>
+			<game_entity name="arabian_building_detail_a" old_prefab_name="" mobility="1">
+				<transform position="0.038, -0.104, 0.814" rotation_euler="1.571, 0.000, 0.000" scale="0.600, 0.600, 0.600"/>
+				<physics shape="bo_arabian_building_detail_abc" override_material="wood"/>
+				<components>
+					<meta_mesh_component name="arabian_building_detail_a"/>
+				</components>
+			</game_entity>
+			<game_entity name="bd_wood_c" old_prefab_name="" mobility="1">
+				<transform position="0.069, -0.115, 0.575" rotation_euler="0.000, 0.000, -3.134" scale="0.600, 0.600, 0.600"/>
+				<physics shape="bo_bd_wood_c" override_material="wood"/>
+				<components>
+					<meta_mesh_component name="bd_wood_c"/>
+				</components>
+			</game_entity>
+			<game_entity name="bd_cloth_hanging_g" old_prefab_name="" mobility="1">
+				<transform position="-0.123, -0.316, -0.111" rotation_euler="0.000, 0.000, 1.596" scale="0.700, 0.500, 0.500"/>
+				<components>
+					<meta_mesh_component name="bd_cloth_hanging_g"/>
+				</components>
+			</game_entity>
+			<game_entity name="bd_rope_b" old_prefab_name="" mobility="1">
+				<transform position="-0.367, 0.455, -0.020"/>
+				<physics shape="bo_bd_rope_b"/>
+				<components>
+					<meta_mesh_component name="bd_rope_b"/>
+				</components>
+			</game_entity>
+			<game_entity name="battania_castle_keep_wood_stake_a" old_prefab_name="" mobility="1">
+				<transform position="-0.337, 0.171, 0.306" rotation_euler="0.000, 0.000, 0.000" scale="0.900, 0.900, 1.000"/>
+				<physics shape="bo_battania_castle_keep_wood_stake_a"/>
+				<components>
+					<meta_mesh_component name="battania_castle_keep_wood_stake_a"/>
+				</components>
+			</game_entity>
+		</children>
+	</game_entity>
+	<!-- pb_deployed_pavise.xml -->
+	<game_entity name="pb_deployed_pavise" old_prefab_name="">
+		<tags>
+			<tag name="pb_constructable:pavise"/>
+		</tags>
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<children>
+			<game_entity name="pb_pavise_shield" old_prefab_name="">
+				<transform position="-0.071, 0.031, 0.908" rotation_euler="-1.406, 0.000, 0.000" scale="1.250, 1.250, 1.000"/>
+				<physics shape="bo_kite_shield_e">
+					<body_flags>
+						<body_flag name="two_sided"/>
+					</body_flags>
+				</physics>
+				<components>
+					<meta_mesh_component name="kite_shield_e"/>
+				</components>
+			</game_entity>
+			<game_entity name="pb_pavise_support" old_prefab_name="">
+				<transform position="0.136, -0.363, 0.507" rotation_euler="0.000, -0.894, 1.571" scale="0.312, 1.000, 1.000"/>
+				<components>
+					<meta_mesh_component name="bd_cloth_stick_5m"/>
+				</components>
+			</game_entity>
+		</children>
+	</game_entity>
+	<!-- pb_destructable_structures.xml -->
+	<game_entity name="pb_wood_watch_tower_destroyable" old_prefab_name="" mobility="1">
+		<flags>
+			<flag name="record_to_scene_replay" value="true"/>
+		</flags>
+		<transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000"/>
+		<scripts>
+			<script name="DestructableComponent">
+				<variables>
+					<variable name="DestructionStates" value="state2"/>
+					<variable name="DestroyedByStoneOnly" value="false"/>
+					<variable name="CanBeDestroyedInitially" value="true"/>
+					<variable name="MaxHitPoint" value="1000.000"/>
+					<variable name="DestroyOnAnyHit" value="false"/>
+					<variable name="PassHitOnToParent" value="false"/>
+					<variable name="ReferenceEntityTag" value="reference"/>
+					<variable name="HeavyHitParticlesTag" value=""/>
+					<variable name="HeavyHitParticlesThreshold" value="5.000"/>
+					<variable name="ParticleEffectOnDestroy" value=""/>
+					<variable name="SoundEffectOnDestroy" value=""/>
+					<variable name="SoundAndParticleEffectHeightOffset" value="0.000"/>
+					<variable name="SoundAndParticleEffectForwardOffset" value="0.000"/>
+					<variable name="BattleSide" value="None"/>
+					<variable name="NavMeshPrefabName" value=""/>
+				</variables>
+			</script>
+		</scripts>
+		<children>
+			<game_entity name="state1" old_prefab_name="" mobility="1">
+				<tags>
+					<tag name="operational"/>
+					<tag name="reference"/>
+				</tags>
+				<transform position="-1.253, -0.124, 0.150"/>
+				<physics shape="bo_wooden_platform_2_plank_f_column"/>
+				<components>
+					<meta_mesh_component name="wooden_platform_2_plank_f_column"/>
+				</components>
+				<children>
+					<game_entity name="wooden_platform_2_plank_f_column" old_prefab_name="" mobility="1">
+						<transform position="2.600, 0.000, 0.000"/>
+						<physics shape="bo_wooden_platform_2_plank_f_column"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_plank_f_column"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_2_plank_f_column" old_prefab_name="" mobility="1">
+						<transform position="2.588, -2.075, 0.000"/>
+						<physics shape="bo_wooden_platform_2_plank_f_column"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_plank_f_column"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_2_plank_f_column" old_prefab_name="" mobility="1">
+						<transform position="0.000, -2.186, 0.000"/>
+						<physics shape="bo_wooden_platform_2_plank_f_column"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_plank_f_column"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_2_fence_a" old_prefab_name="" mobility="1">
+						<transform position="1.340, -2.352, 5.236" rotation_euler="0.000, 0.000, 0.000" scale="0.701, 0.976, 0.719"/>
+						<physics shape="bo_wooden_platform_2_fence_a"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_fence_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_2_fence_a" old_prefab_name="" mobility="1">
+						<transform position="2.603, -0.977, 5.236" rotation_euler="0.000, 0.000, 1.571" scale="0.701, 0.976, 0.719"/>
+						<physics shape="bo_wooden_platform_2_fence_a"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_fence_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_2_fence_a" old_prefab_name="" mobility="1">
+						<transform position="-0.040, -1.050, 5.236" rotation_euler="0.000, 0.000, -1.569" scale="0.701, 0.976, 0.719"/>
+						<physics shape="bo_wooden_platform_2_fence_a"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_fence_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="civilian_ladder_6m" old_prefab_name="" mobility="1">
+						<tags>
+							<tag name="do_not_optimize"/>
+						</tags>
+						<transform position="1.293, 3.394, -0.015" rotation_euler="-0.522, 0.000, 3.119"/>
+						<physics shape="bo_civilian_ladder_6m">
+							<body_flags>
+								<body_flag name="ladder"/>
+							</body_flags>
+						</physics>
+						<components>
+							<meta_mesh_component name="civilian_ladder_6m"/>
+						</components>
+					</game_entity>
+					<game_entity name="vlandia_arena_grandstand_roof_cloth_a4" old_prefab_name="" mobility="1">
+						<transform position="-0.041, 0.262, 5.419" rotation_euler="0.000, 0.000, -1.566" scale="0.217, 0.276, 0.351"/>
+						<physics shape="bo_vlandia_arena_grandstand_roof_cloth_a1"/>
+						<components>
+							<meta_mesh_component name="vlandia_arena_grandstand_roof_cloth_a4"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_a" old_prefab_name="" mobility="1">
+						<transform position="1.295, -1.042, 4.868" rotation_euler="0.000, 0.000, 0.000" scale="0.573, 0.573, 1.000"/>
+						<physics shape="bo_wooden_platform_a"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_a"/>
+						</components>
+					</game_entity>
+				</children>
+			</game_entity>
+			<game_entity name="state2" old_prefab_name="" visible="false" mobility="1">
+				<tags>
+					<tag name="reference"/>
+				</tags>
+				<transform position="-1.237, -0.095, 0.153" rotation_euler="1.571, -3.142, -3.142"/>
+				<physics shape="bo_wooden_platform_2_plank_f_column"/>
+				<components>
+					<meta_mesh_component name="wooden_platform_2_plank_f_column"/>
+				</components>
+				<children>
+					<game_entity name="wooden_platform_a" old_prefab_name="" mobility="1">
+						<transform position="1.206, -0.067, 1.021" rotation_euler="-1.562, 0.189, 0.000" scale="0.573, 0.573, 1.000"/>
+						<physics shape="bo_wooden_platform_a"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_a"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_2_plank_f_column" old_prefab_name="" mobility="1">
+						<transform position="3.578, 0.050, 2.797" rotation_euler="0.159, -2.204, -0.112"/>
+						<physics shape="bo_wooden_platform_2_plank_f_column"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_plank_f_column"/>
+						</components>
+					</game_entity>
+					<game_entity name="wooden_platform_2_fence_b" old_prefab_name="" mobility="1">
+						<transform position="1.650, 0.292, 2.459" rotation_euler="0.431, 0.051, -0.145" scale="0.653, 1.000, 0.653"/>
+						<physics shape="bo_wooden_platform_2_fence_b"/>
+						<components>
+							<meta_mesh_component name="wooden_platform_2_fence_b"/>
+						</components>
+					</game_entity>
+					<game_entity name="bd_cloth_hanging_g" old_prefab_name="" mobility="1">
+						<transform position="1.632, 0.321, 2.144" rotation_euler="-0.065, 3.133, -1.816"/>
+						<components>
+							<meta_mesh_component name="bd_cloth_hanging_g"/>
+						</components>
+					</game_entity>
+				</children>
+			</game_entity>
+		</children>
+	</game_entity>
+</prefabs>
