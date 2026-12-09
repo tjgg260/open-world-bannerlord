@@ -53,3 +53,6 @@ and Rhubarb Lip Sync (synthetic voices; no real person's voice was recorded or c
 ## Licence
 
 MIT for this project's own work; see `LICENSE` for its scope.
+
+The MIT licence covers this project's own code, tools, data and documents only: not Bannerlord, War Sails or anything of
+TaleWorlds', and not the works of the other mod authors named in the credits (their files are not included).
